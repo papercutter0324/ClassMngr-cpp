@@ -38,6 +38,31 @@ Navigation preferences remain page-owned. See the [C45 run report](../../artifac
 and [final captures](../../captures/next-c45-preferences-windows-x64-20261128/post-layout-repair/).
 Candidate 46, Admin/permission gates, is next after the C45 commit.
 
+### 2026-11-28 — Candidate 46 Windows x64 Admin/permission acceptance
+
+Accepted C46 after independent Tester PASS at C45 HEAD
+`38488d4a590b442375c86ec80171adc5c34d0285`; production and test sources were
+unchanged. The incremental standard `build/windows-x64-debug` Debug build
+passed for `ClassMngrNextCampusDirectoryTests`,
+`ClassMngrNextNavigationTests`,
+`ClassMngrNextApplicationCampusDashboardCampusIdentitySavePolicyTests`, and
+`ClassMngrNextBootstrapTests`. Focused CTests #210, #248, and #277 passed 3/3
+on same-binary out-of-sandbox reruns. The direct bootstrap slot
+`dirtyPageBlocksNavigationOpenNewAndWindowClose` also passed.
+
+The sandbox build first failed with MSBuild FileTracker `E_ACCESSDENIED`.
+Sandbox runs of #210 and #248 and the bootstrap slot could not read generated
+`Resources`; #277 passed in-sandbox. Reviewed out-of-sandbox reruns passed the
+requested checks. The 12 existing C46 captures from C24 remain valid for the
+audited scope; all 54 files in the C24 capture tree retained their hashes, and
+no new captures were generated. Source review found only an unrelated CMake
+roster-test registration change.
+
+Acceptance covers the local `--enable-admin` capability, not OS/admin-token or
+account-role authentication. No production defect was observed. The full #213
+suite, native-window behavior, OS permission behavior, and broader parity gates
+were not run. See the [C46 run report](../../artifacts/phase10/p10-win-c46-admin-permission-20261128/report.md).
+
 ### 2026-11-27 — Candidate 39 Windows x64 AI-assisted comments acceptance
 
 Accepted Candidate 39 for the supplemental Windows x64 slice at starting
