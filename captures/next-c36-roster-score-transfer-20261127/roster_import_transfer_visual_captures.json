@@ -1,0 +1,218 @@
+{
+    "captures": [
+        {
+            "image": "roster_import_en_US_light.png",
+            "locale": "en_US",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Inter",
+            "resolvedEditorFamily": "Inter",
+            "resolvedTableFamily": "Inter",
+            "state": "imported scores",
+            "theme": "light"
+        },
+        {
+            "image": "roster_transfer_en_US_light.png",
+            "locale": "en_US",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Inter",
+            "resolvedEditorFamily": "Inter",
+            "resolvedTableFamily": "Inter",
+            "state": "student transferred",
+            "theme": "light"
+        },
+        {
+            "image": "roster_import_en_US_dark.png",
+            "locale": "en_US",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Inter",
+            "resolvedEditorFamily": "Inter",
+            "resolvedTableFamily": "Inter",
+            "state": "imported scores",
+            "theme": "dark"
+        },
+        {
+            "image": "roster_transfer_en_US_dark.png",
+            "locale": "en_US",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Inter",
+            "resolvedEditorFamily": "Inter",
+            "resolvedTableFamily": "Inter",
+            "state": "student transferred",
+            "theme": "dark"
+        },
+        {
+            "image": "roster_import_ko_KR_light.png",
+            "locale": "ko_KR",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Pretendard Variable",
+            "resolvedEditorFamily": "Pretendard Variable",
+            "resolvedTableFamily": "Pretendard Variable",
+            "state": "imported scores",
+            "theme": "light"
+        },
+        {
+            "image": "roster_transfer_ko_KR_light.png",
+            "locale": "ko_KR",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Pretendard Variable",
+            "resolvedEditorFamily": "Pretendard Variable",
+            "resolvedTableFamily": "Pretendard Variable",
+            "state": "student transferred",
+            "theme": "light"
+        },
+        {
+            "image": "roster_import_ko_KR_dark.png",
+            "locale": "ko_KR",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Pretendard Variable",
+            "resolvedEditorFamily": "Pretendard Variable",
+            "resolvedTableFamily": "Pretendard Variable",
+            "state": "imported scores",
+            "theme": "dark"
+        },
+        {
+            "image": "roster_transfer_ko_KR_dark.png",
+            "locale": "ko_KR",
+            "modelColumns": 6,
+            "modelRows": 25,
+            "resolvedApplicationFamily": "Pretendard Variable",
+            "resolvedEditorFamily": "Pretendard Variable",
+            "resolvedTableFamily": "Pretendard Variable",
+            "state": "student transferred",
+            "theme": "dark"
+        }
+    ],
+    "fontPresentations": [
+        {
+            "applicationFontFamilies": [
+                "Inter",
+                "Pretendard Variable"
+            ],
+            "hangulFamily": "Pretendard Variable",
+            "hangulGlyphAvailable": true,
+            "hangulProbeAdvance": 14,
+            "hangulProbeText": "가",
+            "hangulRawFontValid": true,
+            "latinFamily": "Inter",
+            "latinGlyphAvailable": true,
+            "latinProbeAdvance": 73,
+            "latinProbeText": "Student A",
+            "latinRawFontValid": true,
+            "locale": "en_US",
+            "pointSizePreserved": true,
+            "resolvedApplicationFamily": "Inter",
+            "theme": "light"
+        },
+        {
+            "applicationFontFamilies": [
+                "Inter",
+                "Pretendard Variable"
+            ],
+            "hangulFamily": "Pretendard Variable",
+            "hangulGlyphAvailable": true,
+            "hangulProbeAdvance": 14,
+            "hangulProbeText": "가",
+            "hangulRawFontValid": true,
+            "latinFamily": "Inter",
+            "latinGlyphAvailable": true,
+            "latinProbeAdvance": 73,
+            "latinProbeText": "Student A",
+            "latinRawFontValid": true,
+            "locale": "en_US",
+            "pointSizePreserved": true,
+            "resolvedApplicationFamily": "Inter",
+            "theme": "dark"
+        },
+        {
+            "applicationFontFamilies": [
+                "Pretendard Variable",
+                "Inter"
+            ],
+            "hangulFamily": "Pretendard Variable",
+            "hangulGlyphAvailable": true,
+            "hangulProbeAdvance": 14,
+            "hangulProbeText": "가",
+            "hangulRawFontValid": true,
+            "latinFamily": "Inter",
+            "latinGlyphAvailable": true,
+            "latinProbeAdvance": 73,
+            "latinProbeText": "Student A",
+            "latinRawFontValid": true,
+            "locale": "ko_KR",
+            "pointSizePreserved": true,
+            "resolvedApplicationFamily": "Pretendard Variable",
+            "theme": "light"
+        },
+        {
+            "applicationFontFamilies": [
+                "Pretendard Variable",
+                "Inter"
+            ],
+            "hangulFamily": "Pretendard Variable",
+            "hangulGlyphAvailable": true,
+            "hangulProbeAdvance": 14,
+            "hangulProbeText": "가",
+            "hangulRawFontValid": true,
+            "latinFamily": "Inter",
+            "latinGlyphAvailable": true,
+            "latinProbeAdvance": 73,
+            "latinProbeText": "Student A",
+            "latinRawFontValid": true,
+            "locale": "ko_KR",
+            "pointSizePreserved": true,
+            "resolvedApplicationFamily": "Pretendard Variable",
+            "theme": "dark"
+        }
+    ],
+    "limit": "Presentation evidence only; images do not establish pixel parity.",
+    "modelSchema": "25 resident rows and six base columns for import/transfer captures",
+    "packagedFontResources": [
+        {
+            "registeredFamily": "Inter",
+            "registrationPath": "ResourceLoader::loadFileBackedFont",
+            "resourceId": "resource:assets/fonts/Inter-Regular.ttf"
+        },
+        {
+            "registeredFamily": "Inter",
+            "registrationPath": "ResourceLoader::loadFileBackedFont",
+            "resourceId": "resource:assets/fonts/Inter-Medium.ttf"
+        },
+        {
+            "registeredFamily": "Inter",
+            "registrationPath": "ResourceLoader::loadFileBackedFont",
+            "resourceId": "resource:assets/fonts/Inter-SemiBold.ttf"
+        },
+        {
+            "registeredFamily": "Inter",
+            "registrationPath": "ResourceLoader::loadFileBackedFont",
+            "resourceId": "resource:assets/fonts/Inter-Bold.ttf"
+        },
+        {
+            "registeredFamily": "Inter",
+            "registrationPath": "ResourceLoader::loadFileBackedFont",
+            "resourceId": "resource:assets/fonts/Inter-BoldItalic.ttf"
+        },
+        {
+            "registeredFamily": "Inter",
+            "registrationPath": "ResourceLoader::loadFileBackedFont",
+            "resourceId": "resource:assets/fonts/Inter-Black.ttf"
+        },
+        {
+            "registeredFamily": "Pretendard Variable",
+            "registrationPath": "ResourceLoader::loadFont",
+            "resourceId": "resource:assets/fonts/PretendardVariable.ttf"
+        }
+    ],
+    "scope": "Roster score import and student transfer presentation captures",
+    "viewport": {
+        "height": 768,
+        "width": 1024
+    }
+}
