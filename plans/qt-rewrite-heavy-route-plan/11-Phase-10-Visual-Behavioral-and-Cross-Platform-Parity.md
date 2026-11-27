@@ -37,9 +37,10 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Depends on: Phases 7 through 9
 - Blocks: Final release qualification
 - Owner: Unassigned
-- Last updated: 2026-11-27
-- Current note: Phase 10 remains In progress. Candidate 40 is the next Windows
-  x64 slice; macOS x86_64 runtime and other cross-platform gates remain open.
+- Last updated: 2026-11-28
+- Current note: Phase 10 remains In progress. Candidate 43 is next after the
+  C40 candidate commit; macOS x86_64 runtime and other
+  cross-platform gates remain open.
   See the [current
   slice-batch tracker](Current-Slice-Batches.md) for live scope and the
   [Phase 10 progress log](11-Phase-10-Progress-Log.md) for historical

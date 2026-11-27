@@ -3926,6 +3926,11 @@ Rm: %1</source>
         <translation>선택한 폴더에서 출력 파일을 완료할 수 없습니다.</translation>
     </message>
     <message>
+        <location filename="../../../src/features/speaking_eval/services/speaking_eval_report_output.cpp" line="53"/>
+        <source>%1 Backup files are available for recovery at: %2</source>
+        <translation>%1 복구할 수 있도록 백업 파일을 다음 위치에 보관했습니다: %2</translation>
+    </message>
+    <message>
         <location line="+28"/>
         <source>Internal Template (Default)</source>
         <translation>내부 템플릿 (기본값)</translation>

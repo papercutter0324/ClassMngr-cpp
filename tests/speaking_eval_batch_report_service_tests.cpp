@@ -1,4 +1,5 @@
 #include "features/speaking_eval/services/speaking_eval_batch_report_service.h"
+#include "features/speaking_eval/services/speaking_eval_report_output.h"
 #include "core/qt_pdf_generation_adapter.h"
 #include "core/fontmanager.h"
 #include "shared/speaking_evaluation/qt_powerpoint_automation_adapter.h"
@@ -170,6 +171,16 @@ quint32 readLe32(
 {
     return static_cast<quint32>(readLe16(data, offset))
         | (static_cast<quint32>(readLe16(data, offset + 2)) << 16);
+}
+
+QByteArray fileContent(const QString& path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly))
+    {
+        return {};
+    }
+    return file.readAll();
 }
 
 QHash<QString, QByteArray> storedZipEntries(
@@ -576,6 +587,10 @@ private slots:
     void legacyAndNextOutputPathsMatchForStandardAndAdvanced();
     void singleReportCanBeSavedToAnExactFilePath();
     void overwriteExistingReportWhenAllowed();
+    void failedBackupRestorationDuringPreparationPreservesBackup();
+    void failedBackupRestorationDuringCopyPreservesBackup();
+    void failedBackupRestorationDuringFinalizationPreservesBackup();
+    void existingBackupIsNeverOverwritten();
     void previewDialogOffersActionsForTheSelectedReport();
     void selectedSourceRowMapsToItsFilteredReport();
     void reportContentProjectionUsesUnsavedRowsAndKeepsDtoContext();
@@ -2629,6 +2644,274 @@ void SpeakingEvalBatchReportServiceTests::overwriteExistingReportWhenAllowed()
     QCOMPARE(document.load(targetPath), QPdfDocument::Error::None);
     QCOMPARE(document.pageCount(), 1);
     QVERIFY(!QFileInfo::exists(targetPath + QStringLiteral(".classmngr-backup")));
+}
+
+void SpeakingEvalBatchReportServiceTests::
+failedBackupRestorationDuringPreparationPreservesBackup()
+{
+    QTemporaryDir temporaryRoot;
+    QVERIFY(temporaryRoot.isValid());
+
+    const QString stagedFirst =
+        temporaryRoot.filePath(QStringLiteral("staged-first.pdf"));
+    const QString stagedSecond =
+        temporaryRoot.filePath(QStringLiteral("staged-second.pdf"));
+    const QString targetFirst =
+        temporaryRoot.filePath(QStringLiteral("target-first.pdf"));
+    const QString targetSecond =
+        temporaryRoot.filePath(QStringLiteral("target-second.pdf"));
+    const QString backupFirst =
+        targetFirst + QStringLiteral(".classmngr-backup");
+    const QString backupSecond =
+        targetSecond + QStringLiteral(".classmngr-backup");
+    const QByteArray firstOriginal("first original bytes");
+    const QByteArray secondOriginal("second original bytes");
+
+    const auto writeFile = [](const QString& path, const QByteArray& bytes)
+    {
+        QFile file(path);
+        return file.open(QIODevice::WriteOnly)
+            && file.write(bytes) == bytes.size();
+    };
+    QVERIFY(writeFile(stagedFirst, QByteArray("first staged bytes")));
+    QVERIFY(writeFile(stagedSecond, QByteArray("second staged bytes")));
+    QVERIFY(writeFile(targetFirst, firstOriginal));
+    QVERIFY(writeFile(targetSecond, secondOriginal));
+
+    const auto injectedRename = [=](
+        const QString& sourcePath,
+        const QString& targetPath
+        )
+    {
+        if ((sourcePath == targetSecond && targetPath == backupSecond)
+            || (sourcePath == backupFirst && targetPath == targetFirst))
+        {
+            return false;
+        }
+        return QFile::rename(sourcePath, targetPath);
+    };
+
+    QString errorMessage;
+    QVERIFY(!SpeakingEvalReportOutput::commitFiles(
+        {stagedFirst, stagedSecond},
+        {targetFirst, targetSecond},
+        true,
+        &errorMessage,
+        injectedRename
+        ));
+
+    QVERIFY(errorMessage.contains(backupFirst));
+    QVERIFY(QFileInfo::exists(backupFirst));
+    QFile backupFile(backupFirst);
+    QVERIFY(backupFile.open(QIODevice::ReadOnly));
+    QCOMPARE(backupFile.readAll(), firstOriginal);
+    QCOMPARE(fileContent(targetSecond), secondOriginal);
+    QVERIFY(!QFileInfo::exists(targetFirst));
+    QVERIFY(!QFileInfo::exists(backupSecond));
+    QVERIFY(!QFileInfo::exists(targetFirst + QStringLiteral(".classmngr-part")));
+    QVERIFY(!QFileInfo::exists(targetSecond + QStringLiteral(".classmngr-part")));
+}
+
+void SpeakingEvalBatchReportServiceTests::
+failedBackupRestorationDuringCopyPreservesBackup()
+{
+    QTemporaryDir temporaryRoot;
+    QVERIFY(temporaryRoot.isValid());
+
+    const QString stagedFirst =
+        temporaryRoot.filePath(QStringLiteral("staged-first.pdf"));
+    const QString stagedSecond =
+        temporaryRoot.filePath(QStringLiteral("staged-second.pdf"));
+    const QString targetFirst =
+        temporaryRoot.filePath(QStringLiteral("target-first.pdf"));
+    const QString targetSecond =
+        temporaryRoot.filePath(QStringLiteral("target-second.pdf"));
+    const QString backupFirst =
+        targetFirst + QStringLiteral(".classmngr-backup");
+    const QString backupSecond =
+        targetSecond + QStringLiteral(".classmngr-backup");
+    const QByteArray firstOriginal("first original bytes");
+    const QByteArray secondOriginal("second original bytes");
+
+    const auto writeFile = [](const QString& path, const QByteArray& bytes)
+    {
+        QFile file(path);
+        return file.open(QIODevice::WriteOnly)
+            && file.write(bytes) == bytes.size();
+    };
+    QVERIFY(writeFile(stagedFirst, QByteArray("first staged bytes")));
+    QVERIFY(writeFile(stagedSecond, QByteArray("second staged bytes")));
+    QVERIFY(writeFile(targetFirst, firstOriginal));
+    QVERIFY(writeFile(targetSecond, secondOriginal));
+
+    bool laterStageFailed = false;
+    bool partialCopyCreated = false;
+    const auto injectedCopy = [&](
+        const QString& sourcePath,
+        const QString& targetPath
+        )
+    {
+        if (sourcePath == stagedSecond)
+        {
+            laterStageFailed = true;
+            partialCopyCreated = QFile::copy(sourcePath, targetPath);
+            return false;
+        }
+        return QFile::copy(sourcePath, targetPath);
+    };
+    const auto injectedRename = [=](
+        const QString& sourcePath,
+        const QString& targetPath
+        )
+    {
+        if (sourcePath == backupFirst && targetPath == targetFirst)
+        {
+            return false;
+        }
+        return QFile::rename(sourcePath, targetPath);
+    };
+
+    QString errorMessage;
+    QVERIFY(!SpeakingEvalReportOutput::commitFiles(
+        {stagedFirst, stagedSecond},
+        {targetFirst, targetSecond},
+        true,
+        &errorMessage,
+        injectedCopy,
+        injectedRename
+        ));
+
+    QVERIFY(laterStageFailed);
+    QVERIFY(partialCopyCreated);
+    QVERIFY(errorMessage.contains(backupFirst));
+    QVERIFY(QFileInfo::exists(backupFirst));
+    QFile backupFile(backupFirst);
+    QVERIFY(backupFile.open(QIODevice::ReadOnly));
+    QCOMPARE(backupFile.readAll(), firstOriginal);
+    QCOMPARE(fileContent(targetSecond), secondOriginal);
+    QVERIFY(!QFileInfo::exists(targetFirst));
+    QVERIFY(!QFileInfo::exists(backupSecond));
+    QVERIFY(!QFileInfo::exists(
+        targetFirst + QStringLiteral(".classmngr-part")));
+    QVERIFY(!QFileInfo::exists(
+        targetSecond + QStringLiteral(".classmngr-part")));
+}
+
+void SpeakingEvalBatchReportServiceTests::
+failedBackupRestorationDuringFinalizationPreservesBackup()
+{
+    QTemporaryDir temporaryRoot;
+    QVERIFY(temporaryRoot.isValid());
+
+    const QString stagedFirst =
+        temporaryRoot.filePath(QStringLiteral("staged-first.pdf"));
+    const QString stagedSecond =
+        temporaryRoot.filePath(QStringLiteral("staged-second.pdf"));
+    const QString targetFirst =
+        temporaryRoot.filePath(QStringLiteral("target-first.pdf"));
+    const QString targetSecond =
+        temporaryRoot.filePath(QStringLiteral("target-second.pdf"));
+    const QString backupFirst =
+        targetFirst + QStringLiteral(".classmngr-backup");
+    const QString backupSecond =
+        targetSecond + QStringLiteral(".classmngr-backup");
+    const QByteArray firstOriginal("first original bytes");
+    const QByteArray secondOriginal("second original bytes");
+
+    const auto writeFile = [](const QString& path, const QByteArray& bytes)
+    {
+        QFile file(path);
+        return file.open(QIODevice::WriteOnly)
+            && file.write(bytes) == bytes.size();
+    };
+    QVERIFY(writeFile(stagedFirst, QByteArray("first staged bytes")));
+    QVERIFY(writeFile(stagedSecond, QByteArray("second staged bytes")));
+    QVERIFY(writeFile(targetFirst, firstOriginal));
+    QVERIFY(writeFile(targetSecond, secondOriginal));
+
+    const auto injectedRename = [=](
+        const QString& sourcePath,
+        const QString& targetPath
+        )
+    {
+        if ((sourcePath == targetSecond + QStringLiteral(".classmngr-part")
+             && targetPath == targetSecond)
+            || (sourcePath == backupFirst && targetPath == targetFirst))
+        {
+            return false;
+        }
+        return QFile::rename(sourcePath, targetPath);
+    };
+
+    QString errorMessage;
+    QVERIFY(!SpeakingEvalReportOutput::commitFiles(
+        {stagedFirst, stagedSecond},
+        {targetFirst, targetSecond},
+        true,
+        &errorMessage,
+        injectedRename
+        ));
+
+    QVERIFY(errorMessage.contains(backupFirst));
+    QVERIFY(QFileInfo::exists(backupFirst));
+    QFile backupFile(backupFirst);
+    QVERIFY(backupFile.open(QIODevice::ReadOnly));
+    QCOMPARE(backupFile.readAll(), firstOriginal);
+    QVERIFY(!QFileInfo::exists(targetFirst));
+    QCOMPARE(fileContent(targetSecond), secondOriginal);
+    QVERIFY(!QFileInfo::exists(backupSecond));
+    QVERIFY(!QFileInfo::exists(targetFirst + QStringLiteral(".classmngr-part")));
+    QVERIFY(!QFileInfo::exists(targetSecond + QStringLiteral(".classmngr-part")));
+}
+
+void SpeakingEvalBatchReportServiceTests::existingBackupIsNeverOverwritten()
+{
+    QTemporaryDir temporaryRoot;
+    QVERIFY(temporaryRoot.isValid());
+
+    const QString stagedPath =
+        temporaryRoot.filePath(QStringLiteral("staged.pdf"));
+    const QString targetPath =
+        temporaryRoot.filePath(QStringLiteral("target.pdf"));
+    const QString backupPath =
+        targetPath + QStringLiteral(".classmngr-backup");
+    const QByteArray originalBytes("current original bytes");
+    const QByteArray recoveryBytes("prior recovery bytes");
+
+    const auto writeFile = [](const QString& path, const QByteArray& bytes)
+    {
+        QFile file(path);
+        return file.open(QIODevice::WriteOnly)
+            && file.write(bytes) == bytes.size();
+    };
+    QVERIFY(writeFile(stagedPath, QByteArray("staged bytes")));
+    QVERIFY(writeFile(targetPath, originalBytes));
+    QVERIFY(writeFile(backupPath, recoveryBytes));
+
+    bool renameCalled = false;
+    const auto injectedRename = [&renameCalled](
+        const QString& sourcePath,
+        const QString& targetPath
+        )
+    {
+        renameCalled = true;
+        return QFile::rename(sourcePath, targetPath);
+    };
+
+    QString errorMessage;
+    QVERIFY(!SpeakingEvalReportOutput::commitFiles(
+        {stagedPath},
+        {targetPath},
+        true,
+        &errorMessage,
+        injectedRename
+        ));
+
+    QVERIFY(!renameCalled);
+    QVERIFY(errorMessage.contains(backupPath));
+    QCOMPARE(fileContent(targetPath), originalBytes);
+    QCOMPARE(fileContent(backupPath), recoveryBytes);
+    QVERIFY(!QFileInfo::exists(targetPath + QStringLiteral(".classmngr-part")));
 }
 
 void SpeakingEvalBatchReportServiceTests::singleReportCanBeSavedToAnExactFilePath()

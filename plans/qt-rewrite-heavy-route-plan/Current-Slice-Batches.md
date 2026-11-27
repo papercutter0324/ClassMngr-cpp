@@ -10,8 +10,8 @@
 | Candidate 37 - Roster templates/printing | Complete ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1034)) |
 | Candidate 38 - Speaking Evaluation core | Complete ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1067)) |
 | Candidate 39 - AI-assisted comments/batch workflow | Complete - supplemental Windows x64 acceptance; prior macOS evidence is arm64 runtime only. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1107)) |
-| Candidate 40 - Reports/PDF/PowerPoint/export jobs | Queued / next - Cover report widgets, batch reports, PDF output without a widget, and UI/export states; use injected or fake Office automation only. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1133)) |
-| Candidate 43 - Document viewer lifecycle/actions | Queued - Run Next viewer tests and Legacy/Next captures for PDF open/loading/error, close/release, and reopen behavior. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1354)) |
+| Candidate 40 - Reports/PDF/PowerPoint/export jobs | Complete - supplemental Windows x64 scope accepted. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1133)) |
+| Candidate 43 - Document viewer lifecycle/actions | Queued - next after the C40 commit; then begin bounded Windows x64 verification of PDF open/loading/error, close/release, and reopen behavior in Next and Legacy. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1354)) |
 | Candidate 44 - Sub Prep class information/output | Queued - Build current class-model/page and print targets, then capture the page and output. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1412)) |
 | Candidate 45 - App-wide Preferences | Queued - Verify model/snapshot adapters and the production Preferences route in Next bootstrap. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1456)) |
 | Candidate 46 - Admin/permission gates | Queued - Run operation-level Admin navigation and Campus Dashboard save/identity permission tests. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1496)) |

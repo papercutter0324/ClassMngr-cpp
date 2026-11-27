@@ -11,6 +11,50 @@
 
 namespace SpeakingEvalReportOutput
 {
+namespace
+{
+QStringList restoreBackups(
+    const QStringList& backupPaths,
+    const QStringList& targetPaths,
+    const RenameFile& renameFile
+    )
+{
+    QStringList recoveryPaths;
+    for (int index = 0; index < backupPaths.size(); ++index)
+    {
+        const QString& backupPath = backupPaths.at(index);
+        if (!backupPath.isEmpty()
+            && !renameFile(backupPath, targetPaths.at(index)))
+        {
+            recoveryPaths.append(backupPath);
+        }
+    }
+    return recoveryPaths;
+}
+
+void setFailureMessage(
+    QString* errorMessage,
+    const QString& failureMessage,
+    const QStringList& recoveryPaths
+    )
+{
+    if (!errorMessage)
+    {
+        return;
+    }
+
+    if (recoveryPaths.isEmpty())
+    {
+        *errorMessage = failureMessage;
+        return;
+    }
+
+    *errorMessage = QObject::tr(
+        "%1 Backup files are available for recovery at: %2"
+        ).arg(failureMessage, recoveryPaths.join(QStringLiteral(", ")));
+}
+}
+
 bool targetFilePaths(
     const SpeakingEvalBatchReportService::Request& request,
     bool saveIndividualPdfFiles,
@@ -120,6 +164,67 @@ bool commitFiles(
     QString* errorMessage
     )
 {
+    return commitFiles(
+        stagedPaths,
+        targetPaths,
+        overwriteExisting,
+        errorMessage,
+        [](const QString& sourcePath, const QString& targetPath)
+        {
+            return QFile::copy(sourcePath, targetPath);
+        },
+        [](const QString& sourcePath, const QString& targetPath)
+        {
+            return QFile::rename(sourcePath, targetPath);
+        }
+        );
+}
+
+bool commitFiles(
+    const QStringList& stagedPaths,
+    const QStringList& targetPaths,
+    bool overwriteExisting,
+    QString* errorMessage,
+    RenameFile renameFile
+    )
+{
+    return commitFiles(
+        stagedPaths,
+        targetPaths,
+        overwriteExisting,
+        errorMessage,
+        [](const QString& sourcePath, const QString& targetPath)
+        {
+            return QFile::copy(sourcePath, targetPath);
+        },
+        renameFile
+        );
+}
+
+bool commitFiles(
+    const QStringList& stagedPaths,
+    const QStringList& targetPaths,
+    bool overwriteExisting,
+    QString* errorMessage,
+    CopyFile copyFile,
+    RenameFile renameFile
+    )
+{
+    if (!copyFile)
+    {
+        copyFile = [](const QString& sourcePath, const QString& targetPath)
+        {
+            return QFile::copy(sourcePath, targetPath);
+        };
+    }
+    if (!renameFile)
+    {
+        renameFile = [](const QString& sourcePath, const QString& targetPath)
+        {
+            return QFile::rename(sourcePath, targetPath);
+        };
+    }
+
     if (stagedPaths.size() != targetPaths.size())
     {
         if (errorMessage)
@@ -143,25 +248,26 @@ bool commitFiles(
 
         const QString backupPath =
             targetPath + QStringLiteral(".classmngr-backup");
-        QFile::remove(backupPath);
-        if (!QFile::rename(targetPath, backupPath))
+        if (QFileInfo::exists(backupPath)
+            || !renameFile(targetPath, backupPath))
         {
-            for (int index = 0; index < backupTargets.size(); ++index)
+            QStringList recoveryPaths = restoreBackups(
+                backupTargets,
+                targetPaths,
+                renameFile
+                );
+            if (QFileInfo::exists(backupPath)
+                && !recoveryPaths.contains(backupPath))
             {
-                if (!backupTargets.at(index).isEmpty())
-                {
-                    QFile::rename(
-                        backupTargets.at(index),
-                        targetPaths.at(index)
-                        );
-                }
+                recoveryPaths.append(backupPath);
             }
-            if (errorMessage)
-            {
-                *errorMessage = QObject::tr(
+            setFailureMessage(
+                errorMessage,
+                QObject::tr(
                     "An existing output file could not be prepared for replacement."
-                    );
-            }
+                    ),
+                recoveryPaths
+                );
             return false;
         }
         backupTargets.append(backupPath);
@@ -174,30 +280,25 @@ bool commitFiles(
             targetPaths.at(index) + QStringLiteral(".classmngr-part");
         QFile::remove(temporaryTarget);
 
-        if (!QFile::copy(stagedPaths.at(index), temporaryTarget))
+        if (!copyFile(stagedPaths.at(index), temporaryTarget))
         {
             for (const QString& createdPath : temporaryTargets)
             {
                 QFile::remove(createdPath);
             }
-            for (int backupIndex = 0;
-                 backupIndex < backupTargets.size();
-                 ++backupIndex)
-            {
-                if (!backupTargets.at(backupIndex).isEmpty())
-                {
-                    QFile::rename(
-                        backupTargets.at(backupIndex),
-                        targetPaths.at(backupIndex)
-                        );
-                }
-            }
-            if (errorMessage)
-            {
-                *errorMessage = QObject::tr(
+            QFile::remove(temporaryTarget);
+            const QStringList recoveryPaths = restoreBackups(
+                backupTargets,
+                targetPaths,
+                renameFile
+                );
+            setFailureMessage(
+                errorMessage,
+                QObject::tr(
                     "An output file could not be copied to the selected folder."
-                    );
-            }
+                    ),
+                recoveryPaths
+                );
             return false;
         }
 
@@ -207,7 +308,7 @@ bool commitFiles(
     QStringList committedTargets;
     for (int index = 0; index < temporaryTargets.size(); ++index)
     {
-        if (!QFile::rename(temporaryTargets.at(index), targetPaths.at(index)))
+        if (!renameFile(temporaryTargets.at(index), targetPaths.at(index)))
         {
             for (const QString& createdPath : temporaryTargets)
             {
@@ -217,24 +318,18 @@ bool commitFiles(
             {
                 QFile::remove(committedPath);
             }
-            for (int backupIndex = 0;
-                 backupIndex < backupTargets.size();
-                 ++backupIndex)
-            {
-                if (!backupTargets.at(backupIndex).isEmpty())
-                {
-                    QFile::rename(
-                        backupTargets.at(backupIndex),
-                        targetPaths.at(backupIndex)
-                        );
-                }
-            }
-            if (errorMessage)
-            {
-                *errorMessage = QObject::tr(
+            const QStringList recoveryPaths = restoreBackups(
+                backupTargets,
+                targetPaths,
+                renameFile
+                );
+            setFailureMessage(
+                errorMessage,
+                QObject::tr(
                     "An output file could not be finalized in the selected folder."
-                    );
-            }
+                    ),
+                recoveryPaths
+                );
             return false;
         }
 

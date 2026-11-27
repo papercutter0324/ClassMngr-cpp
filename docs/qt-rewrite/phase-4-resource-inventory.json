@@ -3,10 +3,13 @@
   "title": "Phase 4 effective resource inventory",
   "source_snapshot": {
     "tracked_source_tree_ids": {
-      "resources": "1dc817b1c95217003c759579050a871fac7c3978",
+      "resources": "ca886909c37512754f65922d9020ccaea568e09b",
       "calendar_qml": "b75d01f27817b205ad63deca347be0506e3b9796"
     },
     "tracked_input_worktree_changes": [
+      "resources/assets/templates/speaking-eval/advanced-manifest.json",
+      "resources/assets/templates/speaking-eval/sources/standard/map.svg",
+      "resources/assets/templates/speaking-eval/standard-manifest.json",
       "resources/assets/translations/ClassMngr_en_AU.ts",
       "resources/assets/translations/ClassMngr_en_CA.ts",
       "resources/assets/translations/ClassMngr_en_GB.ts",
@@ -20,8 +23,8 @@
     "tracked_files_under_resources_assets": 232,
     "tracked_files_under_resources_windows": 4,
     "tracked_calendar_qml_sources_outside_resources": 2,
-    "resource_asset_source_bytes_exact": 68606905,
-    "all_tracked_resources_source_bytes_exact": 68608237,
+    "resource_asset_source_bytes_exact": 68662757,
+    "all_tracked_resources_source_bytes_exact": 68664089,
     "calendar_qml_source_bytes_exact": 35154,
     "disposition_record_counts": {
       "build_only_excluded": 32,
@@ -64,11 +67,11 @@
       },
       "templates": {
         "files": 55,
-        "source_bytes": 2749071
+        "source_bytes": 2803354
       },
       "translations": {
         "files": 5,
-        "source_bytes": 2117214
+        "source_bytes": 2118783
       }
     },
     "resource_categories": {
@@ -114,11 +117,11 @@
       },
       "templates": {
         "files": 55,
-        "source_bytes": 2749071
+        "source_bytes": 2803354
       },
       "translations": {
         "files": 5,
-        "source_bytes": 2117214
+        "source_bytes": 2118783
       }
     }
   },
@@ -5650,8 +5653,8 @@
       "package_disposition": "runtime_packaged",
       "disposition_reason": "Canonical source payload is part of the v2 installed resource tree.",
       "source_file": {
-        "bytes": 11637,
-        "sha256": "02ee422dfbd95e1dbc3a5ed11f93f1bb26066d38803dd514af0a5fadbc945922"
+        "bytes": 39613,
+        "sha256": "17990bfd36028391be19c782b5c837d2e8933bcd4fa0f40a08049ccb35441bf1"
       },
       "installed_size": {
         "bytes": null,
@@ -6066,8 +6069,8 @@
       "package_disposition": "runtime_packaged",
       "disposition_reason": "Canonical source payload is part of the v2 installed resource tree.",
       "source_file": {
-        "bytes": 11088,
-        "sha256": "cb0a303b8b6197a29639d3aa1496cb9103f04d0372c467f0edaa1a868afa22fd"
+        "bytes": 37391,
+        "sha256": "a1b6b59abc140eb7363a30fc98c5cff4c1042ab056fb7b5f2871f53621dd8b50"
       },
       "installed_size": {
         "bytes": null,
@@ -6322,8 +6325,8 @@
       "package_disposition": "runtime_packaged_generated",
       "disposition_reason": "Qt Linguist produces the runtime .qm from this tracked TS source; only the selected locale is loaded.",
       "source_file": {
-        "bytes": 383965,
-        "sha256": "50237e67a37e4b7581f3c251e58838399e37782734a8d11d9e065ee8bf33f2e3"
+        "bytes": 384272,
+        "sha256": "ab41c6aeb6147a6b58210b00d9787a38aa5c29edd02b9a062a1928bf68cc059a"
       },
       "installed_size": {
         "bytes": null,
@@ -6354,8 +6357,8 @@
       "package_disposition": "runtime_packaged_generated",
       "disposition_reason": "Qt Linguist produces the runtime .qm from this tracked TS source; only the selected locale is loaded.",
       "source_file": {
-        "bytes": 383556,
-        "sha256": "99e3f50573d841b0aa3639e81b266d8cc549deac3cc6147190bd7b83b5f064f4"
+        "bytes": 383863,
+        "sha256": "6bcaef3d40d8430818bdd46d65add5d1097c9a0ab97e432dff844f21161a8635"
       },
       "installed_size": {
         "bytes": null,
@@ -6386,8 +6389,8 @@
       "package_disposition": "runtime_packaged_generated",
       "disposition_reason": "Qt Linguist produces the runtime .qm from this tracked TS source; only the selected locale is loaded.",
       "source_file": {
-        "bytes": 383965,
-        "sha256": "d3fee87b5c646797a653a0d1be7bd9bdf03e489a423a6b26b24166f154a005d7"
+        "bytes": 384272,
+        "sha256": "d62ce5a0c9de9da367bcabbf0ea88ab5c7003e1293341bf4082077d1a1c535be"
       },
       "installed_size": {
         "bytes": null,
@@ -6418,8 +6421,8 @@
       "package_disposition": "runtime_packaged_generated",
       "disposition_reason": "Qt Linguist produces the runtime .qm from this tracked TS source; only the selected locale is loaded.",
       "source_file": {
-        "bytes": 416038,
-        "sha256": "e5f6d90b1e9b562f3f96aeb7108e1fa5b62e7654c0630524d60b43836c5dc320"
+        "bytes": 416345,
+        "sha256": "2696f8b94b7b8b681f32bdbcfb0dc12c45459e130ac65401986fdc271a3fe00e"
       },
       "installed_size": {
         "bytes": null,
@@ -6450,8 +6453,8 @@
       "package_disposition": "runtime_packaged_generated",
       "disposition_reason": "Qt Linguist produces the runtime .qm from this tracked TS source; only the selected locale is loaded.",
       "source_file": {
-        "bytes": 549690,
-        "sha256": "b31f8725672bc6555cb805dd54ea8ae6fbec660c075e0156b089690280dbea8e"
+        "bytes": 550031,
+        "sha256": "96cd89a07f49594a718707f6f36ba5b4c043167f956c6b0a5cc06ea38bb78b0d"
       },
       "installed_size": {
         "bytes": null,
@@ -7218,8 +7221,8 @@
       "package_disposition": "build_only_excluded",
       "disposition_reason": "Source art/specification inputs used to produce the checked-in speaking-evaluation runtime artwork; this sources/ subtree is excluded from the runtime resource pack.",
       "source_file": {
-        "bytes": 8470,
-        "sha256": "6059ad3a1ede8b84b6a9f5e3fc9582d23cf683f590fe11379ea3f377f6f3491f"
+        "bytes": 8474,
+        "sha256": "7142bdc2a71ad84e043d1e5ae0317407a2511fc570ba50f505b9464f22ffcff4"
       },
       "installed_size": {
         "bytes": null,

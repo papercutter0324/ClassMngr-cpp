@@ -1712,3 +1712,27 @@ See the [committed C38 captures](../../captures/next-c38-speaking-evaluation-cor
 and [run report](../../artifacts/phase10/p10-win-c38-speaking-evaluation-core-20261127/run-report.md)
 for the selected slot names, commands, and detailed inventories. By user
 direction, stop after Candidate 38; Candidate 39 is next when work resumes.
+
+### 2026-11-28 — Candidate 40 Windows x64 Speaking Evaluation reports/output
+
+Candidate 40 is accepted for the supplemental Windows x64 slice from base
+commit `63e19ad8d807a0143df1c3f983ec82c0535d4c45`. The output commit path now
+checks backup restoration and reports the path of any backup that could not be
+restored; regression tests cover preparation, staged-copy, finalization, and
+existing-backup cases. The Standard template map lowers the native and Korean
+teacher fields' minimum scale to 0.7. Widget and PDF evidence shows the complete
+`Teacher North` and `교사 북` values, while preserving the existing 26-point
+signature bounds.
+
+The standard Windows x64 Debug build, CTests #189–191, #195–201, #213, #265,
+#297, and #486 passed. The ten assigned C40 slots passed directly; CTest #332
+was not run as a whole. The isolated capture package contains ten PNGs and a
+synthetic one-page PDF, and all 12 package files match their recorded hashes.
+The full shared C39/C40 capture tree was restored with zero path, length, or
+SHA-256 differences. This is focused offscreen evidence: it does not establish
+full-suite or native-window parity. PowerPoint used injected/fake automation;
+no live Office/COM integration ran. The Advanced manifest change is
+serialization-only, and the Phase 4 inventory was regenerated and checked.
+See the [C40 run report](../../artifacts/phase10/p10-win-c40-speaking-evaluation-reports-20261127/run-report.md)
+for selected slots, commands, hashes, and verification details. Candidate 43,
+Document viewer lifecycle/actions, is next.

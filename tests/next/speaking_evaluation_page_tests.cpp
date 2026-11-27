@@ -3516,6 +3516,7 @@ capturesSpeakingEvaluationReportsForEnglishKoreanLightAndDark()
 
     const QLocale originalLocale;
     const QPalette originalPalette = qApp->palette();
+    const QFont originalApplicationFont = qApp->font();
     const QString originalStyleSheet = qApp->styleSheet();
     QTranslator translator;
     bool translatorInstalled = false;
@@ -3541,7 +3542,7 @@ capturesSpeakingEvaluationReportsForEnglishKoreanLightAndDark()
             {QStringLiteral("kind"), kind},
             {QStringLiteral("locale"), locale},
             {QStringLiteral("theme"), theme},
-            {QStringLiteral("path"), path},
+            {QStringLiteral("path"), fileName},
             {QStringLiteral("width"), image.width()},
             {QStringLiteral("height"), image.height()}
         });
@@ -3550,6 +3551,15 @@ capturesSpeakingEvaluationReportsForEnglishKoreanLightAndDark()
 
     for (const QString& locale : {QStringLiteral("en_US"), QStringLiteral("ko_KR")})
     {
+        const bool koreanLocale = locale == QStringLiteral("ko_KR");
+        QFont captureFont(koreanLocale ? assets.koreanFamily : assets.latinFamily);
+        captureFont.setFamilies(koreanLocale
+            ? QStringList{assets.koreanFamily, assets.latinFamily}
+            : QStringList{assets.latinFamily, assets.koreanFamily});
+        const int basePointSize = originalApplicationFont.pointSize() > 0
+            ? originalApplicationFont.pointSize() : 10;
+        captureFont.setPointSize(basePointSize);
+        qApp->setFont(captureFont);
         if (locale == QStringLiteral("ko_KR"))
         {
             QVERIFY(translator.load(QDir(translationDirectory).filePath(
@@ -3704,20 +3714,36 @@ capturesSpeakingEvaluationReportsForEnglishKoreanLightAndDark()
     QPdfDocument pdf;
     QCOMPARE(pdf.load(pdfPath), QPdfDocument::Error::None);
     QCOMPARE(pdf.pageCount(), 1);
+    const QString pdfText = pdf.getAllText(0).text();
+    const QStringList pdfEvidence{
+        QStringLiteral("Jin Park"),
+        QStringLiteral("E5 Athena"),
+        QStringLiteral("Teacher North"),
+        QStringLiteral("Jin explains ideas clearly")
+    };
+    for (const QString& text : pdfEvidence)
+    {
+        QVERIFY2(pdfText.contains(text),
+            qPrintable(QStringLiteral("Synthetic PDF is missing text: %1")
+                .arg(text)));
+    }
 
     if (translatorInstalled) qApp->removeTranslator(&translator);
     QLocale::setDefault(originalLocale);
     qApp->setPalette(originalPalette);
     qApp->setStyleSheet(originalStyleSheet);
+    qApp->setFont(originalApplicationFont);
     for (const int fontId : fontIds)
         QFontDatabase::removeApplicationFont(fontId);
 
     QJsonObject manifest{
         {QStringLiteral("captures"), captures},
         {QStringLiteral("pdf"), QJsonObject{
-            {QStringLiteral("path"), pdfPath},
+            {QStringLiteral("path"), QFileInfo(pdfPath).fileName()},
             {QStringLiteral("pages"), pdf.pageCount()},
-            {QStringLiteral("syntheticInput"), true}
+            {QStringLiteral("syntheticInput"), true},
+            {QStringLiteral("extractedTextLength"), pdfText.size()},
+            {QStringLiteral("textEvidence"), QJsonArray::fromStringList(pdfEvidence)}
         }},
         {QStringLiteral("claim"), QStringLiteral(
             "Synthetic C40 report UI and output evidence; no Legacy/Next pixel-parity claim.")}

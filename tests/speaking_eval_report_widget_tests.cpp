@@ -12,6 +12,8 @@
 #include <QPainter>
 #include <QPlainTextEdit>
 #include <QRegion>
+#include <QTextLayout>
+#include <QTextOption>
 
 #include <memory>
 #include <utility>
@@ -311,6 +313,7 @@ private slots:
     void cleanupTestCase();
     void templateAssetsAreValidAndUseAuthoritativeGeometry();
     void standardMetadataUsesSharedFontAndHalfPointGradeFitting();
+    void nativeTeacherNameRemainsVisibleAtFullLength();
     void commentsUseSharedFontFourteenPointMaximumAndWholePointFitting();
     void templateUsesPortraitSize_data();
     void templateUsesPortraitSize();
@@ -823,12 +826,15 @@ void SpeakingEvalReportWidgetTests::
             ),
         englishName.fontSizePoints
         );
-    QCOMPARE(
-        speakingEvalFittedFieldFontSize(
-            nativeTeacher,
-            QStringLiteral("Aristotle")
-            ),
-        englishName.fontSizePoints
+    QCOMPARE(nativeTeacher.minimumScale, 0.7);
+    const qreal fittedNativeTeacherSize = speakingEvalFittedFieldFontSize(
+        nativeTeacher,
+        QStringLiteral("Aristotle")
+        );
+    QVERIFY(fittedNativeTeacherSize < nativeTeacher.fontSizePoints);
+    QVERIFY(
+        fittedNativeTeacherSize
+            >= nativeTeacher.fontSizePoints * nativeTeacher.minimumScale
         );
     QCOMPARE(
         speakingEvalFittedFieldFontSize(
@@ -859,6 +865,107 @@ void SpeakingEvalReportWidgetTests::
         qreal(qRound(widestGradeSize * 2.0))
         );
     QCOMPARE(widestGradeSize, wholePointGradeSize + 0.5);
+}
+
+void SpeakingEvalReportWidgetTests::
+    nativeTeacherNameRemainsVisibleAtFullLength()
+{
+    const SpeakingEvalTemplateAssets& standard =
+        speakingEvalTemplateAssets(
+            SpeakingEvalReportTemplate::Standard
+            );
+    const QList<QPair<QString, QString>> teacherFields{
+        {QStringLiteral("nativeTeacher"), QStringLiteral("Teacher North")},
+        {QStringLiteral("koreanTeacher"), QStringLiteral("교사 북")}
+    };
+
+    for (const auto& [fieldName, teacherName] : teacherFields)
+    {
+        const auto fieldIterator = standard.fields.constFind(fieldName);
+        QVERIFY(fieldIterator != standard.fields.cend());
+        const SpeakingEvalFieldAsset& field = fieldIterator.value();
+        const qreal fittedPointSize = speakingEvalFittedFieldFontSize(
+            field,
+            teacherName
+            );
+        const QRectF available = field.rect.marginsRemoved(field.margins);
+        QFont font =
+            speakingEvalTemplateFont(field.fontRole, fittedPointSize);
+        font.setLetterSpacing(QFont::AbsoluteSpacing, field.letterSpacing);
+        font.setWordSpacing(field.wordSpacing);
+
+        QTextLayout layout(teacherName, font);
+        QTextOption option;
+        option.setWrapMode(QTextOption::NoWrap);
+        layout.setTextOption(option);
+        layout.beginLayout();
+        QTextLine line = layout.createLine();
+        QVERIFY(line.isValid());
+        line.setLineWidth(available.width());
+        layout.endLayout();
+        QVERIFY2(
+            line.naturalTextWidth() <= available.width(),
+            qPrintable(QStringLiteral(
+                "The full value for %1 must fit its visible report field."
+                ).arg(fieldName))
+            );
+
+        const qreal alignedX =
+            (available.width() - line.naturalTextWidth()) / 2.0;
+        const qreal lastCharacterStart =
+            line.cursorToX(teacherName.size() - 1);
+        const qreal lastCharacterEnd =
+            line.cursorToX(teacherName.size());
+        const QRectF lastCharacterBounds(
+            available.left() + qMax(0.0, alignedX)
+                + qMin(lastCharacterStart, lastCharacterEnd),
+            available.top(),
+            qAbs(lastCharacterEnd - lastCharacterStart) + 1.0,
+            available.height()
+            );
+
+        SpeakingEvalReportData blank;
+        blank.reportTemplate = SpeakingEvalReportTemplate::Standard;
+        const QImage baseline = renderReport(blank);
+        SpeakingEvalReportData populated = blank;
+        if (fieldName == QStringLiteral("nativeTeacher"))
+        {
+            populated.nativeTeacher = teacherName;
+        }
+        else
+        {
+            populated.koreanTeacher = teacherName;
+        }
+        const QImage rendered = renderReport(populated);
+        const QRect lastCharacterPixels =
+            rasterRect(lastCharacterBounds).intersected(rendered.rect());
+        QVERIFY(lastCharacterPixels.isValid());
+
+        int changedPixels = 0;
+        for (
+            int y = lastCharacterPixels.top();
+            y <= lastCharacterPixels.bottom();
+            ++y
+            )
+        {
+            for (
+                int x = lastCharacterPixels.left();
+                x <= lastCharacterPixels.right();
+                ++x
+                )
+            {
+                if (rendered.pixel(x, y) != baseline.pixel(x, y))
+                {
+                    ++changedPixels;
+                }
+            }
+        }
+        QVERIFY2(changedPixels > 0,
+            qPrintable(QStringLiteral(
+                "The final character for %1 must be painted in its field."
+                ).arg(fieldName))
+            );
+    }
 }
 
 void SpeakingEvalReportWidgetTests::

@@ -3745,6 +3745,11 @@ Rm: %1</source>
         <translation>An output file could not be finalized in the selected folder.</translation>
     </message>
     <message>
+        <location filename="../../../src/features/speaking_eval/services/speaking_eval_report_output.cpp" line="53"/>
+        <source>%1 Backup files are available for recovery at: %2</source>
+        <translation>%1 Backup files are available for recovery at: %2</translation>
+    </message>
+    <message>
         <location line="+28"/>
         <source>Internal Template (Default)</source>
         <translation type="unfinished"></translation>

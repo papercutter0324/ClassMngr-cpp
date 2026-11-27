@@ -1,0 +1,97 @@
+{
+    "captures": [
+        {
+            "height": 900,
+            "kind": "report-preview",
+            "locale": "en_US",
+            "path": "report-preview_en_US-light.png",
+            "theme": "light",
+            "width": 940
+        },
+        {
+            "height": 500,
+            "kind": "report-batch",
+            "locale": "en_US",
+            "path": "report-batch_en_US-light.png",
+            "theme": "light",
+            "width": 760
+        },
+        {
+            "height": 900,
+            "kind": "report-preview",
+            "locale": "en_US",
+            "path": "report-preview_en_US-dark.png",
+            "theme": "dark",
+            "width": 940
+        },
+        {
+            "height": 500,
+            "kind": "report-batch",
+            "locale": "en_US",
+            "path": "report-batch_en_US-dark.png",
+            "theme": "dark",
+            "width": 760
+        },
+        {
+            "height": 900,
+            "kind": "report-preview",
+            "locale": "ko_KR",
+            "path": "report-preview_ko_KR-light.png",
+            "theme": "light",
+            "width": 940
+        },
+        {
+            "height": 500,
+            "kind": "report-batch",
+            "locale": "ko_KR",
+            "path": "report-batch_ko_KR-light.png",
+            "theme": "light",
+            "width": 760
+        },
+        {
+            "height": 500,
+            "kind": "report-batch-powerpoint",
+            "locale": "ko_KR",
+            "path": "report-batch-powerpoint_ko_KR-light.png",
+            "theme": "light",
+            "width": 760
+        },
+        {
+            "height": 900,
+            "kind": "report-preview",
+            "locale": "ko_KR",
+            "path": "report-preview_ko_KR-dark.png",
+            "theme": "dark",
+            "width": 940
+        },
+        {
+            "height": 500,
+            "kind": "report-batch",
+            "locale": "ko_KR",
+            "path": "report-batch_ko_KR-dark.png",
+            "theme": "dark",
+            "width": 760
+        },
+        {
+            "height": 500,
+            "kind": "report-batch-powerpoint",
+            "locale": "ko_KR",
+            "path": "report-batch-powerpoint_ko_KR-dark.png",
+            "theme": "dark",
+            "width": 760
+        }
+    ],
+    "claim": "Synthetic C40 report UI and output evidence; no Legacy/Next pixel-parity claim.",
+    "pdf": {
+        "extractedTextLength": 127,
+        "pages": 1,
+        "path": "synthetic-speaking-evaluation-report.pdf",
+        "syntheticInput": true,
+        "textEvidence": [
+            "Jin Park",
+            "E5 Athena",
+            "Teacher North",
+            "Jin explains ideas clearly"
+        ]
+    }
+}
