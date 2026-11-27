@@ -1,0 +1,165 @@
+{
+    "captures": [
+        {
+            "fixture": "Synthetic FIXTURE values only",
+            "locale": "en_US",
+            "regularPreviewEvidence": {
+                "expectedPdfText": [
+                    "Monday",
+                    "FIXTURE S0",
+                    "FIXTURE S1"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/roster_preview_en_US_dark.png",
+                "imageSha256": "2ba1b393a6cadec78ae637fcfa1f6ec65dd5c7fb5e9a9832d5b9b3d319d9f7c4",
+                "pageNonWhitePixels": 99580,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_en_US_dark.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "cbde24c4637324976c6311fc3489033bd7b6ad985b3761bfee49aba51705cdc7",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_en_US_dark-page.png",
+                "visiblePageMatchesPdfRaster": true
+            },
+            "testingPreviewEvidence": {
+                "expectedPdfText": [
+                    "FIXTURE TEST",
+                    "FIXTURE EXTRA",
+                    "FIXTURE VALUE"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/testing_roster_preview_en_US_dark.png",
+                "imageSha256": "8703dd855e53d27959337b21cd1f58854f28f0a6170789e1d94f2309f788d629",
+                "pageNonWhitePixels": 25760,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_en_US_dark.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "8953b1d2f2e509cc8ce5c193df1cd41ea3be974a3f0e8e0aa4729e9e40ac0850",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_en_US_dark-page.png",
+                "selectedExtraColumns": [
+                    "FIXTURE EXTRA"
+                ],
+                "visiblePageMatchesPdfRaster": true
+            },
+            "theme": "dark"
+        },
+        {
+            "fixture": "Synthetic FIXTURE values only",
+            "locale": "en_US",
+            "regularPreviewEvidence": {
+                "expectedPdfText": [
+                    "Monday",
+                    "FIXTURE S0",
+                    "FIXTURE S1"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/roster_preview_en_US_light.png",
+                "imageSha256": "4932cb9f49a5d0b5defb39954691d8071c2c4bce5f18fd746833de5a885bae51",
+                "pageNonWhitePixels": 99580,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_en_US_light.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "2a864acb6c20852f5d9da0c8bdecb491e7efb895ac6ff85893956674a193286c",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_en_US_light-page.png",
+                "visiblePageMatchesPdfRaster": true
+            },
+            "testingPreviewEvidence": {
+                "expectedPdfText": [
+                    "FIXTURE TEST",
+                    "FIXTURE EXTRA",
+                    "FIXTURE VALUE"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/testing_roster_preview_en_US_light.png",
+                "imageSha256": "4b45a31b9ff600a7b21cbbe49ed883dfbe01e0b94020d4728c0924dbac8fa56c",
+                "pageNonWhitePixels": 25760,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_en_US_light.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "c7c3bff303747b368e1e20b47f868f29ec35346ed04c2a73cc73b3297a4d47d7",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_en_US_light-page.png",
+                "selectedExtraColumns": [
+                    "FIXTURE EXTRA"
+                ],
+                "visiblePageMatchesPdfRaster": true
+            },
+            "theme": "light"
+        },
+        {
+            "fixture": "Synthetic FIXTURE values only",
+            "locale": "ko_KR",
+            "regularPreviewEvidence": {
+                "expectedPdfText": [
+                    "Monday",
+                    "FIXTURE S0",
+                    "FIXTURE S1"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/roster_preview_ko_KR_dark.png",
+                "imageSha256": "f7e1cc71d71a47aa1af1830714aaacec7f2b1893d18c32d128359618c0611d29",
+                "pageNonWhitePixels": 99580,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_ko_KR_dark.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "a2d72aad185d8617b5a4226d412b1080421cb56742d8110c1e3c56499ce25635",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_ko_KR_dark-page.png",
+                "visiblePageMatchesPdfRaster": true
+            },
+            "testingPreviewEvidence": {
+                "expectedPdfText": [
+                    "FIXTURE TEST",
+                    "FIXTURE EXTRA",
+                    "FIXTURE VALUE"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/testing_roster_preview_ko_KR_dark.png",
+                "imageSha256": "2907a1c30d6de0d6f82e73966e9fb33d6ba5c9405bfeba5ef764220df4e73ab5",
+                "pageNonWhitePixels": 25760,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_ko_KR_dark.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "7d8deb30ffd27d83449a55a413cb949a75b529ad2932922581377f90ac15bcbe",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_ko_KR_dark-page.png",
+                "selectedExtraColumns": [
+                    "FIXTURE EXTRA"
+                ],
+                "visiblePageMatchesPdfRaster": true
+            },
+            "theme": "dark"
+        },
+        {
+            "fixture": "Synthetic FIXTURE values only",
+            "locale": "ko_KR",
+            "regularPreviewEvidence": {
+                "expectedPdfText": [
+                    "Monday",
+                    "FIXTURE S0",
+                    "FIXTURE S1"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/roster_preview_ko_KR_light.png",
+                "imageSha256": "682872f552806556b45911fd549d629830aade7fffae6082719927cb4d7fbd98",
+                "pageNonWhitePixels": 99580,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_ko_KR_light.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "a0d3f47b8433680d63458a198201bb4de6335845e80445c0ce8d789751daf659",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/roster_preview_ko_KR_light-page.png",
+                "visiblePageMatchesPdfRaster": true
+            },
+            "testingPreviewEvidence": {
+                "expectedPdfText": [
+                    "FIXTURE TEST",
+                    "FIXTURE EXTRA",
+                    "FIXTURE VALUE"
+                ],
+                "image": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-visual-captures/testing_roster_preview_ko_KR_light.png",
+                "imageSha256": "4d447d72bf090643b1c48a5cb44d6422db05c2df02d008c83328a032b967c188",
+                "pageNonWhitePixels": 25760,
+                "pdf": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_ko_KR_light.pdf",
+                "pdfContainsExpectedFixtureText": true,
+                "pdfPageCount": 1,
+                "pdfSha256": "a5fd67176f973023c95e684110a845de85e5e4ed8a8ff45edf8cc3e73182d055",
+                "renderedPage": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/roster-output-evidence/dark-preview-repair/testing_roster_preview_ko_KR_light-page.png",
+                "selectedExtraColumns": [
+                    "FIXTURE EXTRA"
+                ],
+                "visiblePageMatchesPdfRaster": true
+            },
+            "theme": "light"
+        }
+    ],
+    "task": "P7-C37-IMPLEMENT"
+}
