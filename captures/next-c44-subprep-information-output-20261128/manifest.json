@@ -1,0 +1,419 @@
+{
+    "memoryThreshold": "Not evaluated; Phase 9 packaged Release owns the 250 MiB gate",
+    "platform": "offscreen",
+    "route": "Next Sub Prep",
+    "schemaVersion": 1,
+    "style": "Fusion",
+    "successfulOutput": {
+        "files": [
+            {
+                "bytes": 24846,
+                "name": "Rosters - By Day.pdf"
+            },
+            {
+                "bytes": 26384,
+                "name": "Sub Prep.pdf"
+            }
+        ],
+        "fixture": "tests/fixtures/workspaces/representative_startup.sql",
+        "outputFolder": "temporary/generated-package-success/C44 Next (23 Nov 2026)",
+        "status": "The package was created at: <temporary output>",
+        "visibleSummaryCount": 6
+    },
+    "taskId": "phase7_c44_subprep_implementation_01",
+    "variants": [
+        {
+            "fixture": "tests/fixtures/workspaces/large_startup.sql (96 classes, 8 slots each)",
+            "legacySelectedReference": "D:/Git/ClassMngr-cpp/docs/qt-rewrite/visual-baseline/release/large-sub-prep-visual-states/english-light/sub-prep-selected.png",
+            "locale": "en_US",
+            "states": {
+                "changedSelection": {
+                    "classId": "50",
+                    "image": "changed-selection-en-light.png",
+                    "metrics": {
+                        "activeGradeRowCount": 24,
+                        "projectionClassCount": 96,
+                        "scheduleReadCount": 1,
+                        "selectedClassId": "50",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 2,
+                        "selectedDetailsRetained": true,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 1,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 96,
+                        "widgetCount": 105
+                    }
+                },
+                "empty": {
+                    "image": "empty-english-light.png",
+                    "metrics": {
+                        "activeGradeRowCount": 0,
+                        "projectionClassCount": 0,
+                        "scheduleReadCount": 7,
+                        "selectedClassId": "",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 6,
+                        "selectedDetailsRetained": false,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 6,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 0,
+                        "widgetCount": 105
+                    }
+                },
+                "memory": {
+                    "active": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:30.285",
+                        "peakWorkingSetBytes": 69582848,
+                        "platform": "windows",
+                        "privateUsageBytes": 26525696,
+                        "privateWorkingSetBytes": 23740416,
+                        "workingSetBytes": 69582848
+                    },
+                    "beforePage": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:29.941",
+                        "peakWorkingSetBytes": 45346816,
+                        "platform": "windows",
+                        "privateUsageBytes": 18776064,
+                        "privateWorkingSetBytes": 16355328,
+                        "workingSetBytes": 44613632
+                    },
+                    "scope": "Process-wide samples; not per-page allocations and no Phase 9 threshold",
+                    "suspended": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:39.214",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 30834688,
+                        "privateWorkingSetBytes": 27389952,
+                        "workingSetBytes": 77828096
+                    }
+                },
+                "outputFailure": {
+                    "image": "output-conflict-en-light.png",
+                    "metrics": {
+                        "activeGradeRowCount": 24,
+                        "projectionClassCount": 96,
+                        "scheduleReadCount": 2,
+                        "selectedClassId": "50",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 2,
+                        "selectedDetailsRetained": true,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 1,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 96,
+                        "widgetCount": 105
+                    },
+                    "packageFolderCreated": false,
+                    "status": "Multiple selected classes use the Monday 4:00 PM slot."
+                },
+                "selected": {
+                    "image": "selected-english-light.png",
+                    "metrics": {
+                        "activeGradeRowCount": 24,
+                        "projectionClassCount": 96,
+                        "scheduleReadCount": 1,
+                        "selectedClassId": "25",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 1,
+                        "selectedDetailsRetained": true,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 1,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 96,
+                        "widgetCount": 105
+                    },
+                    "modeLabel": "Regular Schedule",
+                    "mondayLabel": "Monday"
+                },
+                "suspendedMetrics": {
+                    "activeGradeRowCount": 0,
+                    "projectionClassCount": 0,
+                    "scheduleReadCount": 7,
+                    "selectedClassId": "",
+                    "selectedDetailPanelCount": 1,
+                    "selectedDetailReadCount": 6,
+                    "selectedDetailsRetained": false,
+                    "summaryModelCount": 1,
+                    "summaryReadCount": 6,
+                    "textEditorCount": 6,
+                    "visibleSummaryCount": 0,
+                    "widgetCount": 105
+                }
+            },
+            "theme": "light"
+        },
+        {
+            "fixture": "tests/fixtures/workspaces/large_startup.sql (96 classes, 8 slots each)",
+            "legacySelectedReference": "D:/Git/ClassMngr-cpp/docs/qt-rewrite/visual-baseline/release/large-sub-prep-visual-states/english-dark/sub-prep-selected.png",
+            "locale": "en_US",
+            "states": {
+                "empty": {
+                    "image": "empty-english-dark.png",
+                    "metrics": {
+                        "activeGradeRowCount": 0,
+                        "projectionClassCount": 0,
+                        "scheduleReadCount": 6,
+                        "selectedClassId": "",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 5,
+                        "selectedDetailsRetained": false,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 6,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 0,
+                        "widgetCount": 105
+                    }
+                },
+                "memory": {
+                    "active": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:39.624",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 29908992,
+                        "privateWorkingSetBytes": 26865664,
+                        "workingSetBytes": 77316096
+                    },
+                    "beforePage": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:39.298",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 25600000,
+                        "privateWorkingSetBytes": 22949888,
+                        "workingSetBytes": 73400320
+                    },
+                    "scope": "Process-wide samples; not per-page allocations and no Phase 9 threshold",
+                    "suspended": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:40.404",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 29847552,
+                        "privateWorkingSetBytes": 26943488,
+                        "workingSetBytes": 77398016
+                    }
+                },
+                "selected": {
+                    "image": "selected-english-dark.png",
+                    "metrics": {
+                        "activeGradeRowCount": 24,
+                        "projectionClassCount": 96,
+                        "scheduleReadCount": 1,
+                        "selectedClassId": "25",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 1,
+                        "selectedDetailsRetained": true,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 1,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 96,
+                        "widgetCount": 105
+                    },
+                    "modeLabel": "Regular Schedule",
+                    "mondayLabel": "Monday"
+                },
+                "suspendedMetrics": {
+                    "activeGradeRowCount": 0,
+                    "projectionClassCount": 0,
+                    "scheduleReadCount": 6,
+                    "selectedClassId": "",
+                    "selectedDetailPanelCount": 1,
+                    "selectedDetailReadCount": 5,
+                    "selectedDetailsRetained": false,
+                    "summaryModelCount": 1,
+                    "summaryReadCount": 6,
+                    "textEditorCount": 6,
+                    "visibleSummaryCount": 0,
+                    "widgetCount": 105
+                }
+            },
+            "theme": "dark"
+        },
+        {
+            "fixture": "tests/fixtures/workspaces/large_startup.sql (96 classes, 8 slots each)",
+            "legacySelectedReference": "D:/Git/ClassMngr-cpp/docs/qt-rewrite/visual-baseline/release/large-sub-prep-visual-states/korean-light/sub-prep-selected.png",
+            "locale": "ko_KR",
+            "states": {
+                "empty": {
+                    "image": "empty-korean-light.png",
+                    "metrics": {
+                        "activeGradeRowCount": 0,
+                        "projectionClassCount": 0,
+                        "scheduleReadCount": 6,
+                        "selectedClassId": "",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 5,
+                        "selectedDetailsRetained": false,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 6,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 0,
+                        "widgetCount": 105
+                    }
+                },
+                "memory": {
+                    "active": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:40.833",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 30969856,
+                        "privateWorkingSetBytes": 27914240,
+                        "workingSetBytes": 78659584
+                    },
+                    "beforePage": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:40.489",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 26251264,
+                        "privateWorkingSetBytes": 23465984,
+                        "workingSetBytes": 73969664
+                    },
+                    "scope": "Process-wide samples; not per-page allocations and no Phase 9 threshold",
+                    "suspended": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:41.645",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 31072256,
+                        "privateWorkingSetBytes": 28147712,
+                        "workingSetBytes": 78893056
+                    }
+                },
+                "selected": {
+                    "image": "selected-korean-light.png",
+                    "metrics": {
+                        "activeGradeRowCount": 24,
+                        "projectionClassCount": 96,
+                        "scheduleReadCount": 1,
+                        "selectedClassId": "25",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 1,
+                        "selectedDetailsRetained": true,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 1,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 96,
+                        "widgetCount": 105
+                    },
+                    "modeLabel": "정규 수업 일정",
+                    "mondayLabel": "월요일"
+                },
+                "suspendedMetrics": {
+                    "activeGradeRowCount": 0,
+                    "projectionClassCount": 0,
+                    "scheduleReadCount": 6,
+                    "selectedClassId": "",
+                    "selectedDetailPanelCount": 1,
+                    "selectedDetailReadCount": 5,
+                    "selectedDetailsRetained": false,
+                    "summaryModelCount": 1,
+                    "summaryReadCount": 6,
+                    "textEditorCount": 6,
+                    "visibleSummaryCount": 0,
+                    "widgetCount": 105
+                }
+            },
+            "theme": "light"
+        },
+        {
+            "fixture": "tests/fixtures/workspaces/large_startup.sql (96 classes, 8 slots each)",
+            "legacySelectedReference": "D:/Git/ClassMngr-cpp/docs/qt-rewrite/visual-baseline/release/large-sub-prep-visual-states/korean-dark/sub-prep-selected.png",
+            "locale": "ko_KR",
+            "states": {
+                "empty": {
+                    "image": "empty-korean-dark.png",
+                    "metrics": {
+                        "activeGradeRowCount": 0,
+                        "projectionClassCount": 0,
+                        "scheduleReadCount": 6,
+                        "selectedClassId": "",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 5,
+                        "selectedDetailsRetained": false,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 6,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 0,
+                        "widgetCount": 105
+                    }
+                },
+                "memory": {
+                    "active": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:42.068",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 31358976,
+                        "privateWorkingSetBytes": 28278784,
+                        "workingSetBytes": 79024128
+                    },
+                    "beforePage": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:41.730",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 26894336,
+                        "privateWorkingSetBytes": 24227840,
+                        "workingSetBytes": 74973184
+                    },
+                    "scope": "Process-wide samples; not per-page allocations and no Phase 9 threshold",
+                    "suspended": {
+                        "available": true,
+                        "capturedAt": "2026-11-28T05:34:42.945",
+                        "peakWorkingSetBytes": 117751808,
+                        "platform": "windows",
+                        "privateUsageBytes": 31064064,
+                        "privateWorkingSetBytes": 28033024,
+                        "workingSetBytes": 78778368
+                    }
+                },
+                "selected": {
+                    "image": "selected-korean-dark.png",
+                    "metrics": {
+                        "activeGradeRowCount": 24,
+                        "projectionClassCount": 96,
+                        "scheduleReadCount": 1,
+                        "selectedClassId": "25",
+                        "selectedDetailPanelCount": 1,
+                        "selectedDetailReadCount": 1,
+                        "selectedDetailsRetained": true,
+                        "summaryModelCount": 1,
+                        "summaryReadCount": 1,
+                        "textEditorCount": 6,
+                        "visibleSummaryCount": 96,
+                        "widgetCount": 105
+                    },
+                    "modeLabel": "정규 수업 일정",
+                    "mondayLabel": "월요일"
+                },
+                "suspendedMetrics": {
+                    "activeGradeRowCount": 0,
+                    "projectionClassCount": 0,
+                    "scheduleReadCount": 6,
+                    "selectedClassId": "",
+                    "selectedDetailPanelCount": 1,
+                    "selectedDetailReadCount": 5,
+                    "selectedDetailsRetained": false,
+                    "summaryModelCount": 1,
+                    "summaryReadCount": 6,
+                    "textEditorCount": 6,
+                    "visibleSummaryCount": 0,
+                    "widgetCount": 105
+                }
+            },
+            "theme": "dark"
+        }
+    ],
+    "viewport": {
+        "height": 600,
+        "width": 800
+    }
+}

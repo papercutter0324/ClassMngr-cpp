@@ -976,6 +976,7 @@ QSet<int> teacherSectionsRequiringPageBreak(
         previousLastPage = lastPage;
     }
 
+    constexpr int minimumTerminalRunCardCount = 3;
     QSet<int> pageBreaksForFittingRuns;
     QSet<int> coveredGroups;
     for (int groupIndex = 0; groupIndex < cards.size(); ++groupIndex)
@@ -1042,11 +1043,14 @@ QSet<int> teacherSectionsRequiringPageBreak(
             runStart = previousIndex;
         }
 
-        if (
-            runFitsOnFreshPage
-            && runEnd > runStart
-            && groupIndex <= runEnd
-            )
+        const bool isTerminalTeacherCardRun =
+            runEnd == cards.size() - 1
+            && (runEnd - runStart + 1) >= minimumTerminalRunCardCount;
+
+        // Keep the accepted final multi-card run together before Sub Notes.
+        // Internal and smaller runs retain the established per-card breaks;
+        // expanding those runs changes unrelated page assignments.
+        if (runFitsOnFreshPage && isTerminalTeacherCardRun)
         {
             pageBreaksForFittingRuns.insert(runStart);
             for (int index = runStart; index <= runEnd; ++index)

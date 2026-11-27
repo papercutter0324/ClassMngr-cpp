@@ -358,8 +358,9 @@ batch is 18 slices:
    test evidence.
 9. [Candidate 44 — Sub Prep class information/output](08-Phase-7-Progress-Log.md#L1412):
    class model/page, captures, and print tests; rebuild and capture current
-   source because P10 C4/C53 renderer inputs changed and the prior
-   page-grouping comparison remains open.
+   source because P10 C4/C53 renderer inputs changed. C53's terminal three-card
+   grouping decision was resolved; C44 later found and repaired separate
+   synthetic-reference page-assignment shifts in #165.
 10. [Candidate 45 — App-wide Preferences](08-Phase-7-Progress-Log.md#L1456):
     model/snapshot adapters and the production Preferences route in Next
     bootstrap; no matching Windows route package.
@@ -1767,3 +1768,42 @@ window behavior, full Legacy MainWindow behavior, pixel parity, a full-suite
 pass, or broader platform coverage. See the [C43 run report](../../artifacts/phase10/p10-win-c43-document-viewer-lifecycle-20261128/run-report.md),
 [visual review](../../artifacts/phase10/p10-win-c43-document-viewer-lifecycle-20261128/visual-review.md),
 and [fresh captures](../../captures/next-c43-document-viewer-lifecycle-20261128/).
+
+### 2026-11-28 — Candidate 44 Windows x64 Sub Prep class information/output
+
+Accepted C44 for the focused supplemental Windows x64 Debug slice after the
+C43 commit `0f0530d`. The only production source change is
+`src/features/sub_prep/services/sub_prep_pdf_renderer.cpp`; no test or static
+reference file changed. The initial #165 run exposed five moved teacher blocks
+in the checked-in synthetic Windows reference. The generic internal-run
+grouping introduced by `6208ebe9` caused those shifts. The authorized repair
+keeps a fitting terminal teacher-card run together only when it has at least
+three cards; smaller terminal runs and nonterminal runs retain per-card page
+breaks. No teacher or fixture identifiers are special-cased. Independent
+review accepted the repaired result: all 19 pages match the accepted reference
+in geometry, text, and raster, with all block assignments restored. The
+reference remains the accepted #165 oracle despite weak provenance; no
+comparison to the unavailable historical PDF is claimed.
+
+The incremental standard `build/windows-x64-debug` Debug build passed. Focused
+CTests #47, #49, #152, #330, #388, #422, #423, #494, #495, #163, and #165 all
+passed on final source. The selected
+`subPrepRouteUsesTheActiveGatewayAndReleasesAcrossLifecycle` bootstrap slot
+passed 3/3 with reviewed access. Its normal-sandbox retry failed while staging
+the generated `light.qss` resource (`E_ACCESSDENIED`); the exact retry with
+reviewed access passed. This is focused verification, not a full-suite pass.
+
+The fresh C44 package has ten 800×600 offscreen PNGs and a refreshed manifest
+for selected/empty English/Korean light/dark, changed-selection, and
+output-conflict states. All ten PNGs are byte-identical to the pre-repair
+captures. The representative PDFs were temporary and deleted; the manifest
+records sizes of 24,846 and 26,384 bytes. A fresh C53 SQL capture has 12 Sub
+Prep and five roster pages; all 17 Legacy/Next raster pairs match. Teachers
+22–24 remain together on page 11 and Sub Notes alone on page 12. Native-window,
+physical-print, full-suite, and Phase 9 memory-gate evidence are not included.
+The C53 used-code diagnostic still reports 903 U+0009/TAB mappings, so strict
+Sub Prep copy/search correctness remains open. Shared C53/C39/C40/C6/C43/C33/
+C34 outputs were unchanged; the fixed #331 output path remained absent and
+#331 was not run. See the [C44 run report](../../artifacts/phase10/p10-win-c44-subprep-information-output-20261128/run-report.md),
+[renderer repair evidence](../../artifacts/phase10/p10-win-c44-subprep-information-output-20261128/repair-evidence-20261128/),
+and [bootstrap resource-access diagnosis](../../artifacts/phase10/p10-win-c44-subprep-information-output-20261128/bootstrap-slot-diagnosis-20261128/).
