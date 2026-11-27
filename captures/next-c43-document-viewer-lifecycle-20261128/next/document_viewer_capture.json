@@ -1,0 +1,968 @@
+{
+    "activeResourceCountMeaning": "One active primary file-backed stream while open/reopened, zero after error/close; ResourceLoader exposes no global active-stream counter, so this is the viewer-owned handle count.",
+    "captureLimits": [
+        "Qt 6.12.0 offscreen/Fusion capture at 1024x720; no native window manager, system font rasterizer, printer, or file dialog is exercised.",
+        "Whole-process memory and process handle/thread counts include Qt and allocator state; they are observations without a threshold.",
+        "Legacy companion captures instantiate PdfViewerPage directly at the same widget viewport; they do not claim full-window or pixel parity with the Next application shell.",
+        "Print and export buttons show capability state; the printer and interactive save dialog are not invoked by this capture harness."
+    ],
+    "captures": [
+        {
+            "errorMessage": "",
+            "file": "document_viewer_en_US_light_ready.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:37.013",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 20746240,
+                    "threadCount": 14,
+                    "workingSetBytes": 63266816
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "ready",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "The file was not found.",
+            "file": "document_viewer_en_US_light_error.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:37.372",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 12824576,
+                    "threadCount": 14,
+                    "workingSetBytes": 55943168
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "document_missing_capture_selection",
+            "state": "error",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_en_US_light_closed.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:37.555",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 13164544,
+                    "threadCount": 14,
+                    "workingSetBytes": 56119296
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "",
+            "state": "closed",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_en_US_light_reopened.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 2,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:38.722",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 21176320,
+                    "threadCount": 14,
+                    "workingSetBytes": 63868928
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "reopened",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_en_US_dark_ready.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:41.971",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 21032960,
+                    "threadCount": 14,
+                    "workingSetBytes": 64069632
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "ready",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "The file was not found.",
+            "file": "document_viewer_en_US_dark_error.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:42.317",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 13549568,
+                    "threadCount": 14,
+                    "workingSetBytes": 56877056
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "document_missing_capture_selection",
+            "state": "error",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_en_US_dark_closed.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:42.493",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 13725696,
+                    "threadCount": 14,
+                    "workingSetBytes": 57032704
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "",
+            "state": "closed",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_en_US_dark_reopened.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 2,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:43.648",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 21291008,
+                    "threadCount": 14,
+                    "workingSetBytes": 64241664
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "en_US",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "reopened",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_ko_KR_light_ready.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:45.565",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 21622784,
+                    "threadCount": 14,
+                    "workingSetBytes": 64737280
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "ready",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "파일을 찾을 수 없습니다.",
+            "file": "document_viewer_ko_KR_light_error.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:45.924",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 14630912,
+                    "threadCount": 14,
+                    "workingSetBytes": 57794560
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "document_missing_capture_selection",
+            "state": "error",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_ko_KR_light_closed.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:46.102",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 14643200,
+                    "threadCount": 14,
+                    "workingSetBytes": 57929728
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "",
+            "state": "closed",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_ko_KR_light_reopened.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 2,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:47.261",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 21921792,
+                    "threadCount": 14,
+                    "workingSetBytes": 64954368
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "reopened",
+            "theme": "light",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_ko_KR_dark_ready.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:49.160",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 22032384,
+                    "threadCount": 14,
+                    "workingSetBytes": 64860160
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "ready",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "파일을 찾을 수 없습니다.",
+            "file": "document_viewer_ko_KR_dark_error.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:49.509",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 14848000,
+                    "threadCount": 14,
+                    "workingSetBytes": 58191872
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "document_missing_capture_selection",
+            "state": "error",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_ko_KR_dark_closed.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 0,
+                "activeResourceHandles": 0,
+                "contentSessionPhase": "Released",
+                "documentBodyOpenDiagnosticsThisCombination": 1,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:49.685",
+                    "handleCount": 257,
+                    "platform": "windows",
+                    "privateUsageBytes": 14848000,
+                    "threadCount": 14,
+                    "workingSetBytes": 58191872
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Null"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "",
+            "state": "closed",
+            "theme": "dark",
+            "width": 1024
+        },
+        {
+            "errorMessage": "",
+            "file": "document_viewer_ko_KR_dark_reopened.png",
+            "height": 720,
+            "lifecycle": {
+                "activePrimaryStreams": 1,
+                "activeResourceHandles": 1,
+                "contentSessionPhase": "Ready",
+                "documentBodyOpenDiagnosticsThisCombination": 2,
+                "processMemory": {
+                    "available": true,
+                    "capturedAt": "2026-11-28T03:13:50.849",
+                    "handleCount": 258,
+                    "platform": "windows",
+                    "privateUsageBytes": 22040576,
+                    "threadCount": 14,
+                    "workingSetBytes": 65126400
+                },
+                "qpdfDocumentInstances": 1,
+                "qpdfDocumentStatus": "Ready"
+            },
+            "locale": "ko_KR",
+            "selectedDocumentId": "document_guides_lesson_planning",
+            "state": "reopened",
+            "theme": "dark",
+            "width": 1024
+        }
+    ],
+    "catalogSource": "ResourceDocumentCatalogPort projection of packaged documents.json metadata",
+    "comparison": "Next captures show the full Next application shell and viewer; the companion Legacy capture target instantiates production PdfViewerPage at the same 1024x720 widget viewport. Legacy keeps print/export in application actions and has no in-page Close button; Next puts Print, Export, and Close in its viewer action row. These are structural observations from matched page-state captures, not pixel-parity claims.",
+    "documentBodyOpenDiagnostics": 8,
+    "errorState": "Unknown stable DocumentId; the prior QPdfDocument is closed and its stream/session are released before the missing selection is reported",
+    "legacyCompanionManifest": "legacy_document_viewer_capture.json",
+    "measurements": [
+        {
+            "locale": "en_US",
+            "metricSource": "PlatformProcessMemorySnapshotProvider (whole-process working set/private usage plus process handles and threads)",
+            "stages": [
+                {
+                    "stage": "baseline",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 0,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:35.725",
+                            "handleCount": 209,
+                            "platform": "windows",
+                            "privateUsageBytes": 5353472,
+                            "threadCount": 4,
+                            "workingSetBytes": 28897280
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                },
+                {
+                    "stage": "open",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:37.013",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 20746240,
+                            "threadCount": 14,
+                            "workingSetBytes": 63266816
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "error",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:37.372",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 12824576,
+                            "threadCount": 14,
+                            "workingSetBytes": 55943168
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "release",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:37.555",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 13164544,
+                            "threadCount": 14,
+                            "workingSetBytes": 56119296
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "reopen",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:38.722",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 21176320,
+                            "threadCount": 14,
+                            "workingSetBytes": 63868928
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "pageRelease",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:40.704",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 9605120,
+                            "threadCount": 13,
+                            "workingSetBytes": 52813824
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                }
+            ],
+            "theme": "light"
+        },
+        {
+            "locale": "en_US",
+            "metricSource": "PlatformProcessMemorySnapshotProvider (whole-process working set/private usage plus process handles and threads)",
+            "stages": [
+                {
+                    "stage": "baseline",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 0,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:40.730",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 9674752,
+                            "threadCount": 13,
+                            "workingSetBytes": 52871168
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                },
+                {
+                    "stage": "open",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:41.971",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 21032960,
+                            "threadCount": 14,
+                            "workingSetBytes": 64069632
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "error",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:42.317",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 13549568,
+                            "threadCount": 14,
+                            "workingSetBytes": 56877056
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "release",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:42.493",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 13725696,
+                            "threadCount": 14,
+                            "workingSetBytes": 57032704
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "reopen",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:43.648",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 21291008,
+                            "threadCount": 14,
+                            "workingSetBytes": 64241664
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "pageRelease",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:44.254",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 10305536,
+                            "threadCount": 13,
+                            "workingSetBytes": 53579776
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                }
+            ],
+            "theme": "dark"
+        },
+        {
+            "locale": "ko_KR",
+            "metricSource": "PlatformProcessMemorySnapshotProvider (whole-process working set/private usage plus process handles and threads)",
+            "stages": [
+                {
+                    "stage": "baseline",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 0,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:44.285",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 10899456,
+                            "threadCount": 13,
+                            "workingSetBytes": 53956608
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                },
+                {
+                    "stage": "open",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:45.565",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 21622784,
+                            "threadCount": 14,
+                            "workingSetBytes": 64737280
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "error",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:45.924",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 14630912,
+                            "threadCount": 14,
+                            "workingSetBytes": 57794560
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "release",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:46.102",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 14643200,
+                            "threadCount": 14,
+                            "workingSetBytes": 57929728
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "reopen",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:47.261",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 21921792,
+                            "threadCount": 14,
+                            "workingSetBytes": 64954368
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "pageRelease",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:47.869",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 11034624,
+                            "threadCount": 13,
+                            "workingSetBytes": 54292480
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                }
+            ],
+            "theme": "light"
+        },
+        {
+            "locale": "ko_KR",
+            "metricSource": "PlatformProcessMemorySnapshotProvider (whole-process working set/private usage plus process handles and threads)",
+            "stages": [
+                {
+                    "stage": "baseline",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 0,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:47.896",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 11124736,
+                            "threadCount": 13,
+                            "workingSetBytes": 54353920
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                },
+                {
+                    "stage": "open",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:49.160",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 22032384,
+                            "threadCount": 14,
+                            "workingSetBytes": 64860160
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "error",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:49.509",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 14848000,
+                            "threadCount": 14,
+                            "workingSetBytes": 58191872
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "release",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "Released",
+                        "documentBodyOpenDiagnosticsThisCombination": 1,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:49.685",
+                            "handleCount": 257,
+                            "platform": "windows",
+                            "privateUsageBytes": 14848000,
+                            "threadCount": 14,
+                            "workingSetBytes": 58191872
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Null"
+                    }
+                },
+                {
+                    "stage": "reopen",
+                    "state": {
+                        "activePrimaryStreams": 1,
+                        "activeResourceHandles": 1,
+                        "contentSessionPhase": "Ready",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:50.849",
+                            "handleCount": 258,
+                            "platform": "windows",
+                            "privateUsageBytes": 22040576,
+                            "threadCount": 14,
+                            "workingSetBytes": 65126400
+                        },
+                        "qpdfDocumentInstances": 1,
+                        "qpdfDocumentStatus": "Ready"
+                    }
+                },
+                {
+                    "stage": "pageRelease",
+                    "state": {
+                        "activePrimaryStreams": 0,
+                        "activeResourceHandles": 0,
+                        "contentSessionPhase": "absent",
+                        "documentBodyOpenDiagnosticsThisCombination": 2,
+                        "processMemory": {
+                            "available": true,
+                            "capturedAt": "2026-11-28T03:13:51.457",
+                            "handleCount": 254,
+                            "platform": "windows",
+                            "privateUsageBytes": 11112448,
+                            "threadCount": 13,
+                            "workingSetBytes": 54415360
+                        },
+                        "qpdfDocumentInstances": 0,
+                        "qpdfDocumentStatus": "absent"
+                    }
+                }
+            ],
+            "theme": "dark"
+        }
+    ],
+    "purpose": "Paired Next and Legacy document viewer ready/error/closed/reopened captures plus Next process/resource lifecycle observations",
+    "qtPlatformPlugin": "offscreen",
+    "qtVersion": "6.12.0",
+    "selectionRoute": "ApplicationShell typed DocumentId callback bound with bindDocumentViewerSelection; reopen reselects the same tree row after clearing it",
+    "style": "Fusion with packaged light/dark stylesheet",
+    "taskId": "phase7_c43_document_viewer_implementation_01",
+    "viewport": {
+        "height": 720,
+        "width": 1024
+    }
+}

@@ -38,8 +38,8 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-28
-- Current note: Phase 10 remains In progress. Candidate 43 is next after the
-  C40 candidate commit; macOS x86_64 runtime and other
+- Current note: Phase 10 remains In progress. Candidate 44 is next after the
+  C43 commit; macOS x86_64 runtime and other
   cross-platform gates remain open.
   See the [current
   slice-batch tracker](Current-Slice-Batches.md) for live scope and the

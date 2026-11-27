@@ -352,8 +352,10 @@ batch is 18 slices:
    applicable P10 C5/C7 outputs and add current report UI/export cases. Make
    no live Office automation claim.
 8. [Candidate 43 — Document viewer lifecycle/actions](08-Phase-7-Progress-Log.md#L1354):
-   Next viewer tests/captures, including Legacy viewer; no current Windows
-   viewer artifact, and C22 did not open a PDF.
+   P10 C6 already had 16 Next and 16 Legacy captures whose source hashes match
+   current viewer inputs, but did not run the focused Next QtPdf release
+   suite; C22 did not open a PDF. C43 adds fresh captures and that lifecycle
+   test evidence.
 9. [Candidate 44 — Sub Prep class information/output](08-Phase-7-Progress-Log.md#L1412):
    class model/page, captures, and print tests; rebuild and capture current
    source because P10 C4/C53 renderer inputs changed and the prior
@@ -1736,3 +1738,32 @@ serialization-only, and the Phase 4 inventory was regenerated and checked.
 See the [C40 run report](../../artifacts/phase10/p10-win-c40-speaking-evaluation-reports-20261127/run-report.md)
 for selected slots, commands, hashes, and verification details. Candidate 43,
 Document viewer lifecycle/actions, is next.
+
+### 2026-11-28 — Candidate 43 Windows x64 document viewer lifecycle acceptance
+
+Accepted Candidate 43 for the focused supplemental Windows x64 Debug slice at
+the C40 source commit `595ed356`; no production or test source changed. The
+incremental target build succeeded in the standard `build/windows-x64-debug`
+folder. `ClassMngrNextDocumentViewerTests`,
+`ClassMngrNextApplicationDocumentContentTests`, and
+`ClassMngrNextPlatformQtPdfSessionReleaseTests` passed. Four selected Legacy
+`ClassMngrPageManagerTests` slots also passed:
+`leavingPdfViewerReleasesTheDocument`, `referencedPdfLoadTracksReadyAndRelease`,
+`referencedPdfFailureCanStartANewGeneration`, and
+`referencedPdfReplacementUsesTheCurrentGeneration`.
+
+The fresh isolated capture package contains 32 PNGs and two manifests: 16 each
+for Next and Legacy, across en_US/ko_KR, light/dark, and ready/error/closed/
+reopened states at 1024×720. Independent hash, length, dimension, and manifest
+checks passed, and both contact sheets were reviewed. The Next error image is
+a missing `DocumentId` selection, not a failed PDF load; the Legacy error image
+is an actual missing-file load. A real Next QtPdf failed-path error and
+recovery are covered by release/PageManager tests. Application-content tests
+verify the Loading phase, but no deterministic Loading screenshot is claimed.
+
+All six shared C6/C39/C40 output trees had zero path, length, or hash changes.
+This is focused offscreen/Fusion evidence only: it does not establish native
+window behavior, full Legacy MainWindow behavior, pixel parity, a full-suite
+pass, or broader platform coverage. See the [C43 run report](../../artifacts/phase10/p10-win-c43-document-viewer-lifecycle-20261128/run-report.md),
+[visual review](../../artifacts/phase10/p10-win-c43-document-viewer-lifecycle-20261128/visual-review.md),
+and [fresh captures](../../captures/next-c43-document-viewer-lifecycle-20261128/).
