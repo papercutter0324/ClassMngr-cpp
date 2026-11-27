@@ -1,0 +1,1801 @@
+{
+    "applicationIdentity": {
+        "buildCpuArchitecture": "x86_64",
+        "currentCpuArchitecture": "x86_64",
+        "executablePath": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/Debug/ClassMngrNextCalendarPageTests.exe",
+        "executableSha256": "c33ee5927ab2b39d16e81c3fc65347e8288f3506aeef4ed5ce7ca970369ad89c",
+        "qtVersion": "6.12.0"
+    },
+    "buildIdentity": {
+        "cmakeCachePath": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/CMakeCache.txt",
+        "cmakeCacheSha256": "3634b8e83f532d2a0bcdda49820312e4f7b6f3e8b4867f3154b80d732cde6241",
+        "configuration": "Debug",
+        "directory": "D:/Git/ClassMngr-cpp/build/windows-x64-debug"
+    },
+    "captureTest": "CalendarPageTests::calendarWidgetViewMatchesQmlCapturesAcrossContexts",
+    "comparisonSemantics": {
+        "acceptanceThresholdApplied": false,
+        "alpha": "Absolute alpha differences; mean divides by compared pixels.",
+        "rgb": "Sum absolute per-channel differences over R, G, and B; mean divides by compared pixels times three."
+    },
+    "completedAtUtc": "2026-11-27T01:29:57.447Z",
+    "contexts": [
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#ffffff",
+                "qmlGridLine": "#b8b8b8",
+                "widgetCalendarBackground": "#ffffff",
+                "widgetGridLine": "#b8b8b8"
+            },
+            "calendarTitle": {
+                "accessibleName": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "availableWidth": 1018,
+                "expectedFullText": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "expectedInkPixelCount": 3316,
+                "expectedSuffix": "Fall Wk 7",
+                "fitsSingleLine": true,
+                "fontPixelSize": 21,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 149,
+                            "referenceInkPixelCount": 229,
+                            "renderedInkPixelCount": 229,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 150,
+                            "referenceInkPixelCount": 230,
+                            "renderedInkPixelCount": 230,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 59,
+                            "renderedInkPixelCount": 59,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 518,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff536f8a",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3316,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "textAdvance": 528,
+                "toolTip": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 149,
+                            "referenceInkPixelCount": 229,
+                            "renderedInkPixelCount": 229,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 150,
+                            "referenceInkPixelCount": 230,
+                            "renderedInkPixelCount": 230,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 59,
+                            "renderedInkPixelCount": 59,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 518,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 24180,
+            "comparedPixelCount": 682000,
+            "comparedSize": [
+                1100,
+                620
+            ],
+            "context": "standalone",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Inter",
+                    "Pretendard Variable"
+                ],
+                "resolvedApplicationFamily": "Inter",
+                "resolvedQmlFamily": "Inter",
+                "resolvedWidgetFamily": "Inter"
+            },
+            "imageSize": [
+                1100,
+                620
+            ],
+            "locale": "en",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 255,
+            "meanAbsoluteChannelDelta": 1.9481396627565983,
+            "palette": "light",
+            "qmlImage": "calendar-en-light-standalone-qml.png",
+            "qmlSha256": "dc609a06404aebcf3109e35692f8c47225b2f42447b810e39034a39b399f55b8",
+            "rgbChangedPixelCount": 24180,
+            "rgbChannelDifferenceSum": 5314525,
+            "rgbMeanAbsoluteChannelDelta": 2.597519550342131,
+            "widgetImage": "calendar-en-light-standalone-widget.png",
+            "widgetSha256": "812fbb515401ae3f03a765590b55d2890e5b4aacfad21ff26dda37f8e8506311"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#272c33",
+                "qmlGridLine": "#b8b8b8",
+                "widgetCalendarBackground": "#272c33",
+                "widgetGridLine": "#b8b8b8"
+            },
+            "calendarTitle": {
+                "accessibleName": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "availableWidth": 1018,
+                "expectedFullText": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "expectedInkPixelCount": 3316,
+                "expectedSuffix": "Fall Wk 7",
+                "fitsSingleLine": true,
+                "fontPixelSize": 21,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 166,
+                            "referenceInkPixelCount": 254,
+                            "renderedInkPixelCount": 254,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 153,
+                            "referenceInkPixelCount": 235,
+                            "renderedInkPixelCount": 235,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 60,
+                            "renderedInkPixelCount": 60,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 549,
+                    "toolbarBackground": "#353b43",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff353b43",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3316,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "textAdvance": 528,
+                "toolTip": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 166,
+                            "referenceInkPixelCount": 254,
+                            "renderedInkPixelCount": 254,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 153,
+                            "referenceInkPixelCount": 235,
+                            "renderedInkPixelCount": 235,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 60,
+                            "renderedInkPixelCount": 60,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 549,
+                    "toolbarBackground": "#353b43",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 24177,
+            "comparedPixelCount": 682000,
+            "comparedSize": [
+                1100,
+                620
+            ],
+            "context": "standalone",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Inter",
+                    "Pretendard Variable"
+                ],
+                "resolvedApplicationFamily": "Inter",
+                "resolvedQmlFamily": "Inter",
+                "resolvedWidgetFamily": "Inter"
+            },
+            "imageSize": [
+                1100,
+                620
+            ],
+            "locale": "en",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 204,
+            "meanAbsoluteChannelDelta": 2.317286290322581,
+            "palette": "dark",
+            "qmlImage": "calendar-en-dark-standalone-qml.png",
+            "qmlSha256": "5beab1aca80dfa3e4a8cb0cda39e82bfa9fc8fc9b81bb0928c2a7b287a958ae7",
+            "rgbChangedPixelCount": 24177,
+            "rgbChannelDifferenceSum": 6321557,
+            "rgbMeanAbsoluteChannelDelta": 3.089715053763441,
+            "widgetImage": "calendar-en-dark-standalone-widget.png",
+            "widgetSha256": "9d92f34673bdb6dfb616c04176c8e8d04142350cf3254778b99c3ede03707243"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#f5f3ee",
+                "qmlGridLine": "#cbc9c2",
+                "widgetCalendarBackground": "#f5f3ee",
+                "widgetGridLine": "#cbc9c2"
+            },
+            "calendarTitle": {
+                "accessibleName": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "availableWidth": 1018,
+                "expectedFullText": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "expectedInkPixelCount": 3316,
+                "expectedSuffix": "Fall Wk 7",
+                "fitsSingleLine": true,
+                "fontPixelSize": 21,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 149,
+                            "referenceInkPixelCount": 229,
+                            "renderedInkPixelCount": 229,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 150,
+                            "referenceInkPixelCount": 230,
+                            "renderedInkPixelCount": 230,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 59,
+                            "renderedInkPixelCount": 59,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 518,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff536f8a",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3316,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "textAdvance": 528,
+                "toolTip": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 149,
+                            "referenceInkPixelCount": 229,
+                            "renderedInkPixelCount": 229,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 150,
+                            "referenceInkPixelCount": 230,
+                            "renderedInkPixelCount": 230,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 59,
+                            "renderedInkPixelCount": 59,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 518,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 25580,
+            "comparedPixelCount": 990000,
+            "comparedSize": [
+                1100,
+                900
+            ],
+            "context": "embedded",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Inter",
+                    "Pretendard Variable"
+                ],
+                "resolvedApplicationFamily": "Inter",
+                "resolvedQmlFamily": "Inter",
+                "resolvedWidgetFamily": "Inter"
+            },
+            "imageSize": [
+                1100,
+                900
+            ],
+            "locale": "en",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 206,
+            "meanAbsoluteChannelDelta": 1.1014123737373738,
+            "palette": "light",
+            "qmlImage": "calendar-en-light-embedded-qml.png",
+            "qmlSha256": "135719a443d91a1bdcdc6c4c6b008a3e375a06a06ff95a6cdd09af9b1c3ff221",
+            "rgbChangedPixelCount": 25580,
+            "rgbChannelDifferenceSum": 4361593,
+            "rgbMeanAbsoluteChannelDelta": 1.4685498316498315,
+            "widgetImage": "calendar-en-light-embedded-widget.png",
+            "widgetSha256": "b2432579dfd80d01b5c597d37335ea924b461e00dbbcc541d35b9de890996bc2"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#f5f3ee",
+                "qmlGridLine": "#cbc9c2",
+                "widgetCalendarBackground": "#f5f3ee",
+                "widgetGridLine": "#cbc9c2"
+            },
+            "calendarTitle": {
+                "accessibleName": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "availableWidth": 1018,
+                "expectedFullText": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "expectedInkPixelCount": 3316,
+                "expectedSuffix": "Fall Wk 7",
+                "fitsSingleLine": true,
+                "fontPixelSize": 21,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 149,
+                            "referenceInkPixelCount": 229,
+                            "renderedInkPixelCount": 229,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 150,
+                            "referenceInkPixelCount": 230,
+                            "renderedInkPixelCount": 230,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 59,
+                            "renderedInkPixelCount": 59,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 518,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff536f8a",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3316,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "textAdvance": 528,
+                "toolTip": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "Fall",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "Wk",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "October 2026 — Elem: Summer Wk 11 · MS: Fall Wk 7",
+                    "expectedFullTitleAdvance": 528,
+                    "expectedSuffix": "Fall Wk 7",
+                    "fontPixelSize": 21,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "Fall",
+                        "Wk",
+                        "7"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 757,
+                            "minimumRequiredInkPixelCount": 149,
+                            "referenceInkPixelCount": 229,
+                            "renderedInkPixelCount": 229,
+                            "startX": 724,
+                            "text": "Fall",
+                            "visible": true
+                        },
+                        {
+                            "endX": 796,
+                            "minimumRequiredInkPixelCount": 150,
+                            "referenceInkPixelCount": 230,
+                            "renderedInkPixelCount": 230,
+                            "startX": 763,
+                            "text": "Wk",
+                            "visible": true
+                        },
+                        {
+                            "endX": 814,
+                            "minimumRequiredInkPixelCount": 39,
+                            "referenceInkPixelCount": 59,
+                            "renderedInkPixelCount": 59,
+                            "startX": 802,
+                            "text": "7",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 518,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 25580,
+            "comparedPixelCount": 990000,
+            "comparedSize": [
+                1100,
+                900
+            ],
+            "context": "embedded",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Inter",
+                    "Pretendard Variable"
+                ],
+                "resolvedApplicationFamily": "Inter",
+                "resolvedQmlFamily": "Inter",
+                "resolvedWidgetFamily": "Inter"
+            },
+            "imageSize": [
+                1100,
+                900
+            ],
+            "locale": "en",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 206,
+            "meanAbsoluteChannelDelta": 1.1014123737373738,
+            "palette": "dark",
+            "qmlImage": "calendar-en-dark-embedded-qml.png",
+            "qmlSha256": "135719a443d91a1bdcdc6c4c6b008a3e375a06a06ff95a6cdd09af9b1c3ff221",
+            "rgbChangedPixelCount": 25580,
+            "rgbChannelDifferenceSum": 4361593,
+            "rgbMeanAbsoluteChannelDelta": 1.4685498316498315,
+            "widgetImage": "calendar-en-dark-embedded-widget.png",
+            "widgetSha256": "b2432579dfd80d01b5c597d37335ea924b461e00dbbcc541d35b9de890996bc2"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#ffffff",
+                "qmlGridLine": "#b8b8b8",
+                "widgetCalendarBackground": "#ffffff",
+                "widgetGridLine": "#b8b8b8"
+            },
+            "calendarTitle": {
+                "accessibleName": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "availableWidth": 1018,
+                "expectedFullText": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "expectedInkPixelCount": 3027,
+                "expectedSuffix": "가을 7주차",
+                "fitsSingleLine": true,
+                "fontPixelSize": 22,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 158,
+                            "referenceInkPixelCount": 243,
+                            "renderedInkPixelCount": 243,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 201,
+                            "referenceInkPixelCount": 309,
+                            "renderedInkPixelCount": 309,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 552,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff536f8a",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3027,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "textAdvance": 446,
+                "toolTip": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 158,
+                            "referenceInkPixelCount": 243,
+                            "renderedInkPixelCount": 243,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 201,
+                            "referenceInkPixelCount": 309,
+                            "renderedInkPixelCount": 309,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 552,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 26642,
+            "comparedPixelCount": 682000,
+            "comparedSize": [
+                1100,
+                620
+            ],
+            "context": "standalone",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Pretendard Variable",
+                    "Inter"
+                ],
+                "resolvedApplicationFamily": "Pretendard Variable",
+                "resolvedQmlFamily": "Pretendard Variable",
+                "resolvedWidgetFamily": "Pretendard Variable"
+            },
+            "imageSize": [
+                1100,
+                620
+            ],
+            "locale": "ko",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 255,
+            "meanAbsoluteChannelDelta": 2.1830465542521993,
+            "palette": "light",
+            "qmlImage": "calendar-ko-light-standalone-qml.png",
+            "qmlSha256": "b49b79fc72f9ba57228757353578d07fd57e72e85fc31d534b52b8a86ff2517a",
+            "rgbChangedPixelCount": 26642,
+            "rgbChannelDifferenceSum": 5955351,
+            "rgbMeanAbsoluteChannelDelta": 2.9107287390029324,
+            "widgetImage": "calendar-ko-light-standalone-widget.png",
+            "widgetSha256": "90b2d4da9ca52572dc6ddb2bd8632d294f475d2d40c525e8ccbc339bacc8a428"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#272c33",
+                "qmlGridLine": "#b8b8b8",
+                "widgetCalendarBackground": "#272c33",
+                "widgetGridLine": "#b8b8b8"
+            },
+            "calendarTitle": {
+                "accessibleName": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "availableWidth": 1018,
+                "expectedFullText": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "expectedInkPixelCount": 3027,
+                "expectedSuffix": "가을 7주차",
+                "fitsSingleLine": true,
+                "fontPixelSize": 22,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 190,
+                            "referenceInkPixelCount": 292,
+                            "renderedInkPixelCount": 292,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 207,
+                            "referenceInkPixelCount": 317,
+                            "renderedInkPixelCount": 317,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 609,
+                    "toolbarBackground": "#353b43",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff353b43",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3027,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "textAdvance": 446,
+                "toolTip": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 190,
+                            "referenceInkPixelCount": 292,
+                            "renderedInkPixelCount": 292,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 207,
+                            "referenceInkPixelCount": 317,
+                            "renderedInkPixelCount": 317,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 609,
+                    "toolbarBackground": "#353b43",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 26644,
+            "comparedPixelCount": 682000,
+            "comparedSize": [
+                1100,
+                620
+            ],
+            "context": "standalone",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Pretendard Variable",
+                    "Inter"
+                ],
+                "resolvedApplicationFamily": "Pretendard Variable",
+                "resolvedQmlFamily": "Pretendard Variable",
+                "resolvedWidgetFamily": "Pretendard Variable"
+            },
+            "imageSize": [
+                1100,
+                620
+            ],
+            "locale": "ko",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 204,
+            "meanAbsoluteChannelDelta": 2.700567082111437,
+            "palette": "dark",
+            "qmlImage": "calendar-ko-dark-standalone-qml.png",
+            "qmlSha256": "d3fd5e1be1f988672912ca715dd4af2e84ef5af82df8ca9f44e83143de39b780",
+            "rgbChangedPixelCount": 26644,
+            "rgbChannelDifferenceSum": 7367147,
+            "rgbMeanAbsoluteChannelDelta": 3.600756109481916,
+            "widgetImage": "calendar-ko-dark-standalone-widget.png",
+            "widgetSha256": "61343bf087c577c85f6c2e5d87a2b3a8d0e0358f2aadc9adac87aca13820874a"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#f5f3ee",
+                "qmlGridLine": "#cbc9c2",
+                "widgetCalendarBackground": "#f5f3ee",
+                "widgetGridLine": "#cbc9c2"
+            },
+            "calendarTitle": {
+                "accessibleName": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "availableWidth": 1018,
+                "expectedFullText": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "expectedInkPixelCount": 3027,
+                "expectedSuffix": "가을 7주차",
+                "fitsSingleLine": true,
+                "fontPixelSize": 22,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 158,
+                            "referenceInkPixelCount": 243,
+                            "renderedInkPixelCount": 243,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 201,
+                            "referenceInkPixelCount": 309,
+                            "renderedInkPixelCount": 309,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 552,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff536f8a",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3027,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "textAdvance": 446,
+                "toolTip": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 158,
+                            "referenceInkPixelCount": 243,
+                            "renderedInkPixelCount": 243,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 201,
+                            "referenceInkPixelCount": 309,
+                            "renderedInkPixelCount": 309,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 552,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 29219,
+            "comparedPixelCount": 990000,
+            "comparedSize": [
+                1100,
+                900
+            ],
+            "context": "embedded",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Pretendard Variable",
+                    "Inter"
+                ],
+                "resolvedApplicationFamily": "Pretendard Variable",
+                "resolvedQmlFamily": "Pretendard Variable",
+                "resolvedWidgetFamily": "Pretendard Variable"
+            },
+            "imageSize": [
+                1100,
+                900
+            ],
+            "locale": "ko",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 206,
+            "meanAbsoluteChannelDelta": 1.2558454545454545,
+            "palette": "light",
+            "qmlImage": "calendar-ko-light-embedded-qml.png",
+            "qmlSha256": "340571573931cb4e03032d3cd7b87c08c9692df5e00e4f738d7e382f456c0e04",
+            "rgbChangedPixelCount": 29219,
+            "rgbChannelDifferenceSum": 4973148,
+            "rgbMeanAbsoluteChannelDelta": 1.674460606060606,
+            "widgetImage": "calendar-ko-light-embedded-widget.png",
+            "widgetSha256": "0c772f65e3fe37df465aa713ba7668170a8db2e8dd80a0261d5e17af1183f72c"
+        },
+        {
+            "alphaChangedPixelCount": 0,
+            "alphaDifferenceSum": 0,
+            "alphaMeanAbsoluteDelta": 0,
+            "appearanceColors": {
+                "paletteMid": "#b8b8b8",
+                "qmlCalendarBackground": "#f5f3ee",
+                "qmlGridLine": "#cbc9c2",
+                "widgetCalendarBackground": "#f5f3ee",
+                "widgetGridLine": "#cbc9c2"
+            },
+            "calendarTitle": {
+                "accessibleName": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "availableWidth": 1018,
+                "expectedFullText": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "expectedInkPixelCount": 3027,
+                "expectedSuffix": "가을 7주차",
+                "fitsSingleLine": true,
+                "fontPixelSize": 22,
+                "qmlMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "qmlRenderedComplete": true,
+                "qmlRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 158,
+                            "referenceInkPixelCount": 243,
+                            "renderedInkPixelCount": 243,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 201,
+                            "referenceInkPixelCount": 309,
+                            "renderedInkPixelCount": 309,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 552,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                },
+                "referenceCaptureRoute": "QWidget::grab().toImage()",
+                "referenceParentBackgroundColor": "#ff536f8a",
+                "referenceParentObjectName": "calendarWidgetMonthToolbar",
+                "referenceWidgetSize": [
+                    1018,
+                    48
+                ],
+                "referenceWordWrap": true,
+                "renderedInkPixelCount": 3027,
+                "renderedPixelMatch": true,
+                "renderedPixelMismatchCount": 0,
+                "text": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "textAdvance": 446,
+                "toolTip": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                "widgetMissingSuffixPixelControls": [
+                    {
+                        "erasedSuffixGroup": "가을",
+                        "missingGroupRejected": true
+                    },
+                    {
+                        "erasedSuffixGroup": "7주차",
+                        "missingGroupRejected": true
+                    }
+                ],
+                "widgetRenderedComplete": true,
+                "widgetRenderedSuffix": {
+                    "allSuffixGroupsVisible": true,
+                    "expectedFullTitle": "10월 2026 — 초등: 여름 11주차 · 중등: 가을 7주차",
+                    "expectedFullTitleAdvance": 446,
+                    "expectedSuffix": "가을 7주차",
+                    "fontPixelSize": 22,
+                    "imageWidth": 1100,
+                    "referenceWidth": 4096,
+                    "suffixGroups": [
+                        "가을",
+                        "7주차"
+                    ],
+                    "suffixGroupsEvidence": [
+                        {
+                            "endX": 717,
+                            "minimumRequiredInkPixelCount": 158,
+                            "referenceInkPixelCount": 243,
+                            "renderedInkPixelCount": 243,
+                            "startX": 679,
+                            "text": "가을",
+                            "visible": true
+                        },
+                        {
+                            "endX": 773,
+                            "minimumRequiredInkPixelCount": 201,
+                            "referenceInkPixelCount": 309,
+                            "renderedInkPixelCount": 309,
+                            "startX": 723,
+                            "text": "7주차",
+                            "visible": true
+                        }
+                    ],
+                    "suffixInkPixelCount": 552,
+                    "toolbarBackground": "#536f8a",
+                    "toolbarHeight": 48
+                }
+            },
+            "changedPixelCount": 29219,
+            "comparedPixelCount": 990000,
+            "comparedSize": [
+                1100,
+                900
+            ],
+            "context": "embedded",
+            "fontResolution": {
+                "requestedApplicationFamilies": [
+                    "Pretendard Variable",
+                    "Inter"
+                ],
+                "resolvedApplicationFamily": "Pretendard Variable",
+                "resolvedQmlFamily": "Pretendard Variable",
+                "resolvedWidgetFamily": "Pretendard Variable"
+            },
+            "imageSize": [
+                1100,
+                900
+            ],
+            "locale": "ko",
+            "maximumAbsoluteAlphaDelta": 0,
+            "maximumAbsoluteRgbChannelDelta": 206,
+            "meanAbsoluteChannelDelta": 1.2558454545454545,
+            "palette": "dark",
+            "qmlImage": "calendar-ko-dark-embedded-qml.png",
+            "qmlSha256": "340571573931cb4e03032d3cd7b87c08c9692df5e00e4f738d7e382f456c0e04",
+            "rgbChangedPixelCount": 29219,
+            "rgbChannelDifferenceSum": 4973148,
+            "rgbMeanAbsoluteChannelDelta": 1.674460606060606,
+            "widgetImage": "calendar-ko-dark-embedded-widget.png",
+            "widgetSha256": "0c772f65e3fe37df465aa713ba7668170a8db2e8dd80a0261d5e17af1183f72c"
+        }
+    ],
+    "createdAtUtc": "2026-11-27T01:29:47.786Z",
+    "fixtureIdentity": {
+        "contexts": [
+            "standalone",
+            "embedded"
+        ],
+        "firstWeekday": "Monday",
+        "imageCapture": "QWidget::grab without screenshot postprocessing",
+        "locales": [
+            "en_US",
+            "ko_KR"
+        ],
+        "palettes": [
+            "light",
+            "dark"
+        ],
+        "seedEvents": [
+            {
+                "date": "2026-10-06",
+                "title": "Campus meeting",
+                "type": "Meeting"
+            },
+            {
+                "date": "2026-10-15",
+                "title": "Term planning",
+                "type": "Workshop"
+            },
+            {
+                "allDay": true,
+                "date": "2026-10-26",
+                "title": "School holiday",
+                "type": "Holiday"
+            }
+        ],
+        "upcomingScope": "This month",
+        "visibleMonth": "2026-10"
+    },
+    "fixtureIdentitySha256": "1ca28212f182dbfc3b4f6d5e9aacf711ea23818f8fd9d1228d89cd99714968e6",
+    "fontRegistrationMechanism": {
+        "applicationFontPresenter": "FontSizePresenter with QtFontFamilyAvailabilityAdapter",
+        "bootstrapPath": "ApplicationBootstrap::loadRequiredFonts",
+        "interRegistration": "ResourceLoader::loadFileBackedFont for all six packaged weights",
+        "pretendardRegistration": "ResourceLoader::loadFont for packaged variable font",
+        "registrationScope": "Startup/application-bootstrap"
+    },
+    "fontRegistrationRecords": [
+        {
+            "applicationFontFamilies": [
+                "Inter",
+                "Pretendard Variable"
+            ],
+            "applicationFontPixelSize": 19,
+            "applicationFontPointSize": 14,
+            "englishFamily": "Inter",
+            "englishFamilyResolves": "Inter",
+            "englishProbeAdvance": 106,
+            "englishProbeText": "October 2026",
+            "hangulGlyphAvailable": true,
+            "koreanFamily": "Pretendard Variable",
+            "koreanFamilyResolves": "Pretendard Variable",
+            "koreanProbeAdvance": 28,
+            "koreanProbeText": "달력",
+            "latinGlyphAvailable": true,
+            "locale": "en",
+            "packagedFontResources": [
+                {
+                    "catalogExpectedBytes": 411640,
+                    "catalogExpectedSha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Regular.ttf",
+                    "packageFileBytes": 411640,
+                    "packageFileSha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+                    "packageRelativePath": "assets/fonts/Inter-Regular.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Regular.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Regular.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 417300,
+                    "catalogExpectedSha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Medium.ttf",
+                    "packageFileBytes": 417300,
+                    "packageFileSha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+                    "packageRelativePath": "assets/fonts/Inter-Medium.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Medium.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Medium.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 419744,
+                    "catalogExpectedSha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-SemiBold.ttf",
+                    "packageFileBytes": 419744,
+                    "packageFileSha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+                    "packageRelativePath": "assets/fonts/Inter-SemiBold.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-SemiBold.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-SemiBold.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 420428,
+                    "catalogExpectedSha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Bold.ttf",
+                    "packageFileBytes": 420428,
+                    "packageFileSha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+                    "packageRelativePath": "assets/fonts/Inter-Bold.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Bold.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Bold.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 425296,
+                    "catalogExpectedSha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-BoldItalic.ttf",
+                    "packageFileBytes": 425296,
+                    "packageFileSha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+                    "packageRelativePath": "assets/fonts/Inter-BoldItalic.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-BoldItalic.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-BoldItalic.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 419968,
+                    "catalogExpectedSha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Black.ttf",
+                    "packageFileBytes": 419968,
+                    "packageFileSha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+                    "packageRelativePath": "assets/fonts/Inter-Black.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Black.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Black.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 6739336,
+                    "catalogExpectedSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/PretendardVariable.ttf",
+                    "packageFileBytes": 6739336,
+                    "packageFileSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+                    "packageRelativePath": "assets/fonts/PretendardVariable.ttf",
+                    "registeredFamilyNames": [
+                        "Pretendard Variable"
+                    ],
+                    "registeredSourceFile": "",
+                    "registrationPath": "ResourceLoader::loadFont",
+                    "resourceId": "resource:assets/fonts/PretendardVariable.ttf"
+                }
+            ],
+            "registrationScope": "Startup/application-bootstrap",
+            "registrationSequence": "ApplicationBootstrap::loadRequiredFonts",
+            "resolvedApplicationFamily": "Inter"
+        },
+        {
+            "applicationFontFamilies": [
+                "Pretendard Variable",
+                "Inter"
+            ],
+            "applicationFontPixelSize": 20,
+            "applicationFontPointSize": 15,
+            "englishFamily": "Inter",
+            "englishFamilyResolves": "Inter",
+            "englishProbeAdvance": 106,
+            "englishProbeText": "October 2026",
+            "hangulGlyphAvailable": true,
+            "koreanFamily": "Pretendard Variable",
+            "koreanFamilyResolves": "Pretendard Variable",
+            "koreanProbeAdvance": 28,
+            "koreanProbeText": "달력",
+            "latinGlyphAvailable": true,
+            "locale": "ko",
+            "packagedFontResources": [
+                {
+                    "catalogExpectedBytes": 411640,
+                    "catalogExpectedSha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Regular.ttf",
+                    "packageFileBytes": 411640,
+                    "packageFileSha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+                    "packageRelativePath": "assets/fonts/Inter-Regular.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Regular.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Regular.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 417300,
+                    "catalogExpectedSha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Medium.ttf",
+                    "packageFileBytes": 417300,
+                    "packageFileSha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+                    "packageRelativePath": "assets/fonts/Inter-Medium.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Medium.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Medium.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 419744,
+                    "catalogExpectedSha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-SemiBold.ttf",
+                    "packageFileBytes": 419744,
+                    "packageFileSha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+                    "packageRelativePath": "assets/fonts/Inter-SemiBold.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-SemiBold.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-SemiBold.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 420428,
+                    "catalogExpectedSha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Bold.ttf",
+                    "packageFileBytes": 420428,
+                    "packageFileSha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+                    "packageRelativePath": "assets/fonts/Inter-Bold.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Bold.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Bold.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 425296,
+                    "catalogExpectedSha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-BoldItalic.ttf",
+                    "packageFileBytes": 425296,
+                    "packageFileSha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+                    "packageRelativePath": "assets/fonts/Inter-BoldItalic.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-BoldItalic.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-BoldItalic.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 419968,
+                    "catalogExpectedSha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Black.ttf",
+                    "packageFileBytes": 419968,
+                    "packageFileSha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+                    "packageRelativePath": "assets/fonts/Inter-Black.ttf",
+                    "registeredFamilyNames": [
+                        "Inter"
+                    ],
+                    "registeredSourceFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Black.ttf",
+                    "registrationPath": "ResourceLoader::loadFileBackedFont",
+                    "resourceId": "resource:assets/fonts/Inter-Black.ttf"
+                },
+                {
+                    "catalogExpectedBytes": 6739336,
+                    "catalogExpectedSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+                    "catalogLocation": "packageFile",
+                    "packageFile": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/PretendardVariable.ttf",
+                    "packageFileBytes": 6739336,
+                    "packageFileSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+                    "packageRelativePath": "assets/fonts/PretendardVariable.ttf",
+                    "registeredFamilyNames": [
+                        "Pretendard Variable"
+                    ],
+                    "registeredSourceFile": "",
+                    "registrationPath": "ResourceLoader::loadFont",
+                    "resourceId": "resource:assets/fonts/PretendardVariable.ttf"
+                }
+            ],
+            "registrationScope": "Startup/application-bootstrap",
+            "registrationSequence": "ApplicationBootstrap::loadRequiredFonts",
+            "resolvedApplicationFamily": "Pretendard Variable"
+        }
+    ],
+    "qmlFactory": "createQmlCalendarView",
+    "repositoryRoot": "D:/Git/ClassMngr-cpp",
+    "resourcePackageIdentity": {
+        "catalogPath": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/resource-catalog.json",
+        "catalogSha256": "5343a2eff4e66e5aa01620f80d487762a8f88bd31e14868f410914408967a534",
+        "resourceRoot": "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources"
+    },
+    "runId": "20261127T012947786Z-eb548db0-9e6b-4df7-87c9-4a04916b9f08",
+    "schema": "classmngr-phase9-calendar-view-font-parity-v8",
+    "sourceIdentity": {
+        "files": [
+            {
+                "path": "tests/next/calendar_page_tests.cpp",
+                "sha256": "80fe60c8264f04918f86ae53a9874348b29c2862676e92b7e88ae3686ace385f",
+                "sizeBytes": 262368
+            },
+            {
+                "path": "cmake/tests/next.cmake",
+                "sha256": "db299cd8fa9770a4b9eaf54bf7182b9b8801e4e633c456dbf20124a0fc982bc6",
+                "sizeBytes": 299310
+            },
+            {
+                "path": "src/next/bootstrap/application_bootstrap.cpp",
+                "sha256": "62fb808bfa04edb89fce11c4d15c90205921152eaf6f8cf11d93f47e79adfccd",
+                "sizeBytes": 318208
+            },
+            {
+                "path": "src/next/platform/qt_font_family_availability_adapter.cpp",
+                "sha256": "84a4f6374ffec2b362fe8b489393bcd6332877c4bd32cd19471d1f439300f4af",
+                "sizeBytes": 1363
+            },
+            {
+                "path": "src/next/ui/font_size_presenter.h",
+                "sha256": "4ffa1f64b3de476202f6c169169d382ae57b9394f7d1af94ad23ed85b1dc15ea",
+                "sizeBytes": 4805
+            },
+            {
+                "path": "src/next/resources/resource_loader.cpp",
+                "sha256": "4ae637307ef310bf0f10a19400aa498f3e3b21b2f1397049a7dc515c9b9d0288",
+                "sizeBytes": 37980
+            },
+            {
+                "path": "src/next/ui/calendar_view.cpp",
+                "sha256": "ebc99a720fca8386e13f89c9f914d42a2fba6ada2c8ec96b8c2ae1a7fdce7376",
+                "sizeBytes": 44763
+            },
+            {
+                "path": "src/next/ui/calendar_view.h",
+                "sha256": "904ef16a7b19424d869b1a460dc0082ae4c9aec86af1e1b2a2e87afe019b64e8",
+                "sizeBytes": 1798
+            },
+            {
+                "path": "scripts/phase9/run_calendar_view_ab_probe.ps1",
+                "sha256": "71dff719fafe457b74ca54cbc666dabf6325f67308fd656823d7c9f7a31c4ac5",
+                "sizeBytes": 12582
+            },
+            {
+                "path": "src/features/calendar/ui/qml/EventCalendar.qml",
+                "sha256": "e315aa364f2824278d34364acc415030ac5c307fc3d90572378bd71d7ddd37d2",
+                "sizeBytes": 24681
+            },
+            {
+                "path": "src/features/calendar/ui/qml/MonthGridDelegate.qml",
+                "sha256": "484eac472401b048eeeff35a5121fe0b99d16e92b6037caff3e674263e946afe",
+                "sizeBytes": 10473
+            }
+        ],
+        "sha256": "048e33b419986b720a339dca81214f9283013d11c07b53cf4db9a296ea32ae84"
+    },
+    "status": "complete",
+    "taskId": "P9_07_CALENDAR_TITLE_PARITY_FIX",
+    "widgetFactory": "createWidgetCalendarView"
+}

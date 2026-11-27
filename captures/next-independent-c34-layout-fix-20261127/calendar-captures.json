@@ -1,0 +1,1588 @@
+{
+    "captures": {
+        "en-dark": {
+            "activeWidgetCount": 33,
+            "cacheDateBucketCount": 3,
+            "cacheEventCount": 3,
+            "cacheRetainedRangeCount": 1,
+            "calendarViewConstructionCount": 1,
+            "firstWeekday": "Monday",
+            "image": "calendar-en-dark.png",
+            "importStates": {
+                "canceled": "calendar-import-canceled-en-dark.png",
+                "error": "calendar-import-error-en-dark.png",
+                "loading": "calendar-import-loading-en-dark.png",
+                "success": "calendar-import-success-en-dark.png"
+            },
+            "memoryProcessWide": {
+                "active": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:30.075",
+                    "handleCount": 254,
+                    "peakWorkingSetBytes": 149614592,
+                    "platform": "windows",
+                    "privateUsageBytes": 62402560,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 43184128,
+                    "threadCount": 16,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 118046720,
+                    "workingSetBytesAvailable": true
+                },
+                "before": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:29.190",
+                    "handleCount": 246,
+                    "peakWorkingSetBytes": 149614592,
+                    "platform": "windows",
+                    "privateUsageBytes": 22290432,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 18583552,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 93446144,
+                    "workingSetBytesAvailable": true
+                },
+                "released": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:31.108",
+                    "handleCount": 248,
+                    "peakWorkingSetBytes": 149868544,
+                    "platform": "windows",
+                    "privateUsageBytes": 67014656,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 63967232,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 138829824,
+                    "workingSetBytesAvailable": true
+                },
+                "scope": "Whole-process observations, not page allocation or memory budgets"
+            },
+            "pageComposition": {
+                "attemptCount": 4,
+                "captureMethod": "QQuickWidget frame / child grab / page grab / QQuickWidget frame",
+                "comparison": {
+                    "directAfterVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            127
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directAfterVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsAfter": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            127
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directBeforeVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "geometryStable": true
+                },
+                "maximumThresholdDifferenceRatio": 0.005,
+                "qpaPlatform": "offscreen"
+            },
+            "preferencesImage": "calendar-preferences-en-dark.png",
+            "releasedCalendarRoots": 0,
+            "releasedCalendarViews": 0,
+            "upcomingRangeDays": 31,
+            "upcomingResultCount": 3,
+            "upcomingResultLimit": 10,
+            "upcomingScope": "This month",
+            "visibleGridDays": 35,
+            "visibleMonth": "2026-10"
+        },
+        "en-light": {
+            "activeWidgetCount": 33,
+            "cacheDateBucketCount": 3,
+            "cacheEventCount": 3,
+            "cacheRetainedRangeCount": 1,
+            "calendarViewConstructionCount": 1,
+            "firstWeekday": "Monday",
+            "image": "calendar-en-light.png",
+            "importStates": {
+                "canceled": "calendar-import-canceled-en-light.png",
+                "error": "calendar-import-error-en-light.png",
+                "loading": "calendar-import-loading-en-light.png",
+                "success": "calendar-import-success-en-light.png"
+            },
+            "memoryProcessWide": {
+                "active": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:26.992",
+                    "handleCount": 219,
+                    "peakWorkingSetBytes": 110784512,
+                    "platform": "windows",
+                    "privateUsageBytes": 57081856,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 39444480,
+                    "threadCount": 8,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 109723648,
+                    "workingSetBytesAvailable": true
+                },
+                "before": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:26.246",
+                    "handleCount": 201,
+                    "peakWorkingSetBytes": 30097408,
+                    "platform": "windows",
+                    "privateUsageBytes": 4706304,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 2670592,
+                    "threadCount": 5,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 30097408,
+                    "workingSetBytesAvailable": true
+                },
+                "released": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:27.774",
+                    "handleCount": 245,
+                    "peakWorkingSetBytes": 144764928,
+                    "platform": "windows",
+                    "privateUsageBytes": 64241664,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 61124608,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 135520256,
+                    "workingSetBytesAvailable": true
+                },
+                "scope": "Whole-process observations, not page allocation or memory budgets"
+            },
+            "pageComposition": {
+                "attemptCount": 4,
+                "captureMethod": "QQuickWidget frame / child grab / page grab / QQuickWidget frame",
+                "comparison": {
+                    "directAfterVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            127
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directAfterVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsAfter": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            127
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            127,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directBeforeVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ffe7ebe5",
+                                "directArgb": "#ffe7ebe5",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ff7a5f9e",
+                                "directArgb": "#ff7a5f9e",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "geometryStable": true
+                },
+                "maximumThresholdDifferenceRatio": 0.005,
+                "qpaPlatform": "offscreen"
+            },
+            "preferencesImage": "calendar-preferences-en-light.png",
+            "releasedCalendarRoots": 0,
+            "releasedCalendarViews": 0,
+            "upcomingRangeDays": 31,
+            "upcomingResultCount": 3,
+            "upcomingResultLimit": 10,
+            "upcomingScope": "This month",
+            "visibleGridDays": 35,
+            "visibleMonth": "2026-10"
+        },
+        "ko-dark": {
+            "activeWidgetCount": 33,
+            "cacheDateBucketCount": 3,
+            "cacheEventCount": 3,
+            "cacheRetainedRangeCount": 1,
+            "calendarViewConstructionCount": 1,
+            "firstWeekday": "Monday",
+            "image": "calendar-ko-dark.png",
+            "importStates": {
+                "canceled": "calendar-import-canceled-ko-dark.png",
+                "error": "calendar-import-error-ko-dark.png",
+                "loading": "calendar-import-loading-ko-dark.png",
+                "success": "calendar-import-success-ko-dark.png"
+            },
+            "memoryProcessWide": {
+                "active": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:31.996",
+                    "handleCount": 252,
+                    "peakWorkingSetBytes": 149868544,
+                    "platform": "windows",
+                    "privateUsageBytes": 61661184,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 43380736,
+                    "threadCount": 16,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 118243328,
+                    "workingSetBytesAvailable": true
+                },
+                "before": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:31.148",
+                    "handleCount": 246,
+                    "peakWorkingSetBytes": 149868544,
+                    "platform": "windows",
+                    "privateUsageBytes": 21463040,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 18534400,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 93396992,
+                    "workingSetBytesAvailable": true
+                },
+                "released": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:33.034",
+                    "handleCount": 246,
+                    "peakWorkingSetBytes": 150110208,
+                    "platform": "windows",
+                    "privateUsageBytes": 67817472,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 64409600,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 139272192,
+                    "workingSetBytesAvailable": true
+                },
+                "scope": "Whole-process observations, not page allocation or memory budgets"
+            },
+            "pageComposition": {
+                "attemptCount": 4,
+                "captureMethod": "QQuickWidget frame / child grab / page grab / QQuickWidget frame",
+                "comparison": {
+                    "directAfterVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            130
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directAfterVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsAfter": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            130
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directBeforeVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "geometryStable": true
+                },
+                "maximumThresholdDifferenceRatio": 0.005,
+                "qpaPlatform": "offscreen"
+            },
+            "preferencesImage": "calendar-preferences-ko-dark.png",
+            "releasedCalendarRoots": 0,
+            "releasedCalendarViews": 0,
+            "upcomingRangeDays": 31,
+            "upcomingResultCount": 3,
+            "upcomingResultLimit": 10,
+            "upcomingScope": "This month",
+            "visibleGridDays": 35,
+            "visibleMonth": "2026-10"
+        },
+        "ko-light": {
+            "activeWidgetCount": 33,
+            "cacheDateBucketCount": 3,
+            "cacheEventCount": 3,
+            "cacheRetainedRangeCount": 1,
+            "calendarViewConstructionCount": 1,
+            "firstWeekday": "Monday",
+            "image": "calendar-ko-light.png",
+            "importStates": {
+                "canceled": "calendar-import-canceled-ko-light.png",
+                "error": "calendar-import-error-ko-light.png",
+                "loading": "calendar-import-loading-ko-light.png",
+                "success": "calendar-import-success-ko-light.png"
+            },
+            "memoryProcessWide": {
+                "active": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:28.408",
+                    "handleCount": 252,
+                    "peakWorkingSetBytes": 144764928,
+                    "platform": "windows",
+                    "privateUsageBytes": 60567552,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 42745856,
+                    "threadCount": 16,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 117567488,
+                    "workingSetBytesAvailable": true
+                },
+                "before": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:27.806",
+                    "handleCount": 243,
+                    "peakWorkingSetBytes": 144764928,
+                    "platform": "windows",
+                    "privateUsageBytes": 20307968,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 17068032,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 91570176,
+                    "workingSetBytesAvailable": true
+                },
+                "released": {
+                    "available": true,
+                    "capturedAt": "2026-11-27T10:29:29.156",
+                    "handleCount": 246,
+                    "peakWorkingSetBytes": 149614592,
+                    "platform": "windows",
+                    "privateUsageBytes": 66265088,
+                    "privateUsageBytesAvailable": true,
+                    "privateWorkingSetBytes": 63062016,
+                    "threadCount": 15,
+                    "threadCountAvailable": true,
+                    "workingSetBytes": 137924608,
+                    "workingSetBytesAvailable": true
+                },
+                "scope": "Whole-process observations, not page allocation or memory budgets"
+            },
+            "pageComposition": {
+                "attemptCount": 4,
+                "captureMethod": "QQuickWidget frame / child grab / page grab / QQuickWidget frame",
+                "comparison": {
+                    "directAfterVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            130
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directAfterVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsAfter": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "directBeforeVsPageSceneCrop": {
+                        "clippedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "cropSize": [
+                            1240,
+                            500
+                        ],
+                        "cropUnclipped": true,
+                        "directDevicePixelRatio": 1,
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "pageDevicePixelRatio": 1,
+                        "pageMappedOrigin": [
+                            20,
+                            130
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "quickSceneSize": [
+                            1240,
+                            500
+                        ],
+                        "quickWindowDevicePixelRatio": 1,
+                        "quickWindowSize": [
+                            1240,
+                            500
+                        ],
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ],
+                        "requestedCropRect": [
+                            20,
+                            130,
+                            1240,
+                            500
+                        ],
+                        "rootItemSize": [
+                            1240,
+                            500
+                        ],
+                        "viewGeometry": [
+                            0,
+                            0,
+                            1240,
+                            500
+                        ]
+                    },
+                    "directBeforeVsWidgetSceneCrop": {
+                        "comparisonSize": [
+                            1240,
+                            500
+                        ],
+                        "directSize": [
+                            1240,
+                            500
+                        ],
+                        "exactDifferenceCount": 0,
+                        "exactDifferenceRatio": 0,
+                        "maxChannelDifferenceOver8Count": 0,
+                        "maxChannelDifferenceOver8Ratio": 0,
+                        "meanAbsoluteChannelDifference": 0,
+                        "pageCropRescaledToDirectSize": false,
+                        "pageCropSizeBeforeNormalization": [
+                            1240,
+                            500
+                        ],
+                        "performed": true,
+                        "pixelCount": 620000,
+                        "representativePixels": [
+                            {
+                                "cropArgb": "#ff8a4f5d",
+                                "directArgb": "#ff8a4f5d",
+                                "name": "October 6 Campus meeting row",
+                                "x": 303,
+                                "y": 225
+                            },
+                            {
+                                "cropArgb": "#ff8aa180",
+                                "directArgb": "#ff8aa180",
+                                "name": "October 15 Term planning row",
+                                "x": 620,
+                                "y": 305
+                            },
+                            {
+                                "cropArgb": "#ffb5a6c9",
+                                "directArgb": "#ffb5a6c9",
+                                "name": "October 26 School holiday row",
+                                "x": 141,
+                                "y": 470
+                            }
+                        ]
+                    },
+                    "geometryStable": true
+                },
+                "maximumThresholdDifferenceRatio": 0.005,
+                "qpaPlatform": "offscreen"
+            },
+            "preferencesImage": "calendar-preferences-ko-light.png",
+            "releasedCalendarRoots": 0,
+            "releasedCalendarViews": 0,
+            "upcomingRangeDays": 31,
+            "upcomingResultCount": 3,
+            "upcomingResultLimit": 10,
+            "upcomingScope": "This month",
+            "visibleGridDays": 35,
+            "visibleMonth": "2026-10"
+        }
+    },
+    "fixture": {
+        "campusFilter": "No campus IDs are attached to the fixture events",
+        "eventTypeFilters": [
+            "Vacation",
+            "Holiday",
+            "Workshop",
+            "CM",
+            "Meeting",
+            "Other"
+        ],
+        "events": [
+            {
+                "date": "2026-10-06",
+                "endTime": "10:30",
+                "startTime": "09:30",
+                "title": "Campus meeting",
+                "type": "Meeting"
+            },
+            {
+                "date": "2026-10-15",
+                "endTime": "10:30",
+                "startTime": "09:30",
+                "title": "Term planning",
+                "type": "Workshop"
+            },
+            {
+                "allDay": true,
+                "date": "2026-10-26",
+                "title": "School holiday",
+                "type": "Holiday"
+            }
+        ],
+        "firstWeekday": "Monday",
+        "upcomingScope": "This month",
+        "visibleMonth": "2026-10"
+    }
+}
