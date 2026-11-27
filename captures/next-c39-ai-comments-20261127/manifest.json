@@ -1,0 +1,200 @@
+{
+  "taskId": "C39",
+  "task": "Phase 10 Candidate39 Windows x64 Speaking Evaluation AI comments and batch workflow",
+  "sourceCommit": "0cc52f9cf27d3ba85b08589ead6969ba878ebad9",
+  "captureDate": "2026-11-27",
+  "fixture": "Synthetic Speaking Evaluation UI fixture with fictional names, observations, and pasted response text.",
+  "claim": "Synthetic fixture only: Windows x64 Qt offscreen presentation at the recorded widget dimensions. No native-window, physical-printer, or pixel-parity claim.",
+  "workflow": "Manual prompt handoff through injected clipboard and URL callbacks in tests; no hosted AI is called.",
+  "privacyBoundary": "Redaction matches literal case-insensitive spellings from known student names and supplied additional-name inputs. Nicknames or spelling variants absent from those inputs may remain; the UI copy that names are removed is not comprehensive de-identification.",
+  "sourceTest": {
+    "path": "tests/next/speaking_evaluation_page_tests.cpp",
+    "sha256": "1fa59538fb598e932eaaff58f981b23dadc208e96f29d3a7487a63d96ce1d1a0"
+  },
+  "testExecutable": {
+    "path": "build/windows-x64-debug/Debug/ClassMngrNextSpeakingEvaluationPageTests.exe",
+    "length": 12286464,
+    "sha256": "1657abe35839ec09ed4de01efbc6e7943c97e422935a9365470d7a4c1d8682e2"
+  },
+  "selectedCTest": {
+    "id": 332,
+    "name": "ClassMngrNextSpeakingEvaluationPageTests",
+    "command": "ctest --test-dir build/windows-x64-debug -C Debug -I 332,332 --output-on-failure -VV; generated CTest command temporarily passed -v1 and only the 11 listed slots",
+    "exitCode": 0,
+    "selectedSlots": [
+      "aiPromptRetriesGradeReadAndPreservesConfiguredWebsiteFlow",
+      "aiPromptDialogCopyAndOpenWritesBeforeSuccessfulOpen",
+      "aiPromptActionSupportsConfiguredRowThirty",
+      "aiBatchIsBoundedOrderedAndCancelDoesNotEdit",
+      "aiBatchCandidateAtRowThirtyCanBeAppliedWithinOnePrompt",
+      "aiBatchResponseRetryMapsCommentsToSourceRows",
+      "aiBatchAcceptsOneHundredCandidatesAndCapsEachPrompt",
+      "batchCheckIndicatorMouseAndKeyboardEventsToggleSelection",
+      "batchIncludeIndicatorsRenderCheckedAndUncheckedForAllThemes",
+      "workspaceStoreBatchApplySaveReopenPersistsComment",
+      "capturesEnglishKoreanLightAndDarkPresentation"
+    ]
+  },
+  "captures": [
+    {
+      "file": "page_en_US-light.png",
+      "kind": "page",
+      "locale": "en_US",
+      "theme": "light",
+      "width": 1440,
+      "height": 880,
+      "length": 128145,
+      "sha256": "0f6de28bc86a7587e3d0d32123731d0b62142afbeb455df85464557d10e49692"
+    },
+    {
+      "file": "ai-prompt_en_US-light.png",
+      "kind": "ai-prompt",
+      "locale": "en_US",
+      "theme": "light",
+      "width": 840,
+      "height": 600,
+      "length": 16859,
+      "sha256": "8d3ffe92a1987cdc2f53d7922d66f080371d24884ba2ac55aa2777e73edce5af"
+    },
+    {
+      "file": "ai-batch_en_US-light.png",
+      "kind": "ai-batch",
+      "locale": "en_US",
+      "theme": "light",
+      "width": 1080,
+      "height": 760,
+      "length": 75563,
+      "sha256": "292a90c1e5f44cbb9f40bb28e53cd27937da9adec644e48e392922a0b1003ffc"
+    },
+    {
+      "file": "ai-batch-review_en_US-light.png",
+      "kind": "ai-batch-review",
+      "locale": "en_US",
+      "theme": "light",
+      "width": 1080,
+      "height": 760,
+      "length": 30248,
+      "sha256": "09d8becffb2c69a9e42d126ba3899d56d360814e4997ef9f40cb39a4ef892371"
+    },
+    {
+      "file": "page_en_US-dark.png",
+      "kind": "page",
+      "locale": "en_US",
+      "theme": "dark",
+      "width": 1440,
+      "height": 880,
+      "length": 122291,
+      "sha256": "09cce05ba2125ab4e88c1f0e051827fdd08f0b6917b4e576f6d396da6a5ad187"
+    },
+    {
+      "file": "ai-prompt_en_US-dark.png",
+      "kind": "ai-prompt",
+      "locale": "en_US",
+      "theme": "dark",
+      "width": 840,
+      "height": 600,
+      "length": 16487,
+      "sha256": "06d80cae8e5acce05fe1530c170ffc1ceea87e2265c86e6b9ad20e0338e229ad"
+    },
+    {
+      "file": "ai-batch_en_US-dark.png",
+      "kind": "ai-batch",
+      "locale": "en_US",
+      "theme": "dark",
+      "width": 1080,
+      "height": 760,
+      "length": 72819,
+      "sha256": "fe45dd2cc2ddf330ecff7a5cb4367230ff2049b35b7fed0f84f03792555dbf0b"
+    },
+    {
+      "file": "ai-batch-review_en_US-dark.png",
+      "kind": "ai-batch-review",
+      "locale": "en_US",
+      "theme": "dark",
+      "width": 1080,
+      "height": 760,
+      "length": 29543,
+      "sha256": "6a705ebd28204d84f226893510df6a0b2dd85ae2d061b76615c68c6e016fb4ae"
+    },
+    {
+      "file": "page_ko_KR-light.png",
+      "kind": "page",
+      "locale": "ko_KR",
+      "theme": "light",
+      "width": 1440,
+      "height": 880,
+      "length": 134407,
+      "sha256": "850d31c5b90fabc65937f6dfc8caf734b2be3e16c3c72355a52dae71c240ce20"
+    },
+    {
+      "file": "ai-prompt_ko_KR-light.png",
+      "kind": "ai-prompt",
+      "locale": "ko_KR",
+      "theme": "light",
+      "width": 840,
+      "height": 600,
+      "length": 18191,
+      "sha256": "6ceb955e3cf32d90cbe8105e1f2f9990c18510546bf85f8e2b173ca23d80b751"
+    },
+    {
+      "file": "ai-batch_ko_KR-light.png",
+      "kind": "ai-batch",
+      "locale": "ko_KR",
+      "theme": "light",
+      "width": 1080,
+      "height": 760,
+      "length": 91434,
+      "sha256": "379df0adada795ccdabc2aed1b4184bfcf4ad1f2ff0ea8ca78fa6ff6fff67c01"
+    },
+    {
+      "file": "ai-batch-review_ko_KR-light.png",
+      "kind": "ai-batch-review",
+      "locale": "ko_KR",
+      "theme": "light",
+      "width": 1080,
+      "height": 760,
+      "length": 32899,
+      "sha256": "842552f0f9190939ecff3de38466a2a1409392d85ea9602b850744a53fca8a14"
+    },
+    {
+      "file": "page_ko_KR-dark.png",
+      "kind": "page",
+      "locale": "ko_KR",
+      "theme": "dark",
+      "width": 1440,
+      "height": 880,
+      "length": 128721,
+      "sha256": "469e377690da5dcb9ce9e5e6356cefc889f61c2043e6686ac2ad53ac34fa8931"
+    },
+    {
+      "file": "ai-prompt_ko_KR-dark.png",
+      "kind": "ai-prompt",
+      "locale": "ko_KR",
+      "theme": "dark",
+      "width": 840,
+      "height": 600,
+      "length": 17669,
+      "sha256": "c0feca4d331fe26a42c0fcb3e0faa1bc39e761730dc74afd1ee887a387a3133d"
+    },
+    {
+      "file": "ai-batch_ko_KR-dark.png",
+      "kind": "ai-batch",
+      "locale": "ko_KR",
+      "theme": "dark",
+      "width": 1080,
+      "height": 760,
+      "length": 86858,
+      "sha256": "fb6f99986770faf3969b7072e93018c01daa81fbecb3b2ea6347a07f682b0f01"
+    },
+    {
+      "file": "ai-batch-review_ko_KR-dark.png",
+      "kind": "ai-batch-review",
+      "locale": "ko_KR",
+      "theme": "dark",
+      "width": 1080,
+      "height": 760,
+      "length": 31958,
+      "sha256": "852b97538df854319cc107e51ef9bc6df7da76154f7658bfd506673f6d02174e"
+    }
+  ]
+}

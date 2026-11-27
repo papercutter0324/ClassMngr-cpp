@@ -4,6 +4,46 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-27 — Candidate 39 Windows x64 AI-assisted comments acceptance
+
+Accepted Candidate 39 for the supplemental Windows x64 slice at starting
+source HEAD `0cc52f9cf27d3ba85b08589ead6969ba878ebad9`; no production or test
+source changed. The focused standard `build/windows-x64-debug` Debug build
+passed. CTests #296, #297, #298, #301, and #302 (policy/behavior), #125, #126,
+and #127 (provider/voice), and CTest #332 passed. CTest #332 ran exactly these
+11 C39 slots:
+
+- `aiPromptRetriesGradeReadAndPreservesConfiguredWebsiteFlow`
+- `aiPromptDialogCopyAndOpenWritesBeforeSuccessfulOpen`
+- `aiPromptActionSupportsConfiguredRowThirty`
+- `aiBatchIsBoundedOrderedAndCancelDoesNotEdit`
+- `aiBatchCandidateAtRowThirtyCanBeAppliedWithinOnePrompt`
+- `aiBatchResponseRetryMapsCommentsToSourceRows`
+- `aiBatchAcceptsOneHundredCandidatesAndCapsEachPrompt`
+- `batchCheckIndicatorMouseAndKeyboardEventsToggleSelection`
+- `batchIncludeIndicatorsRenderCheckedAndUncheckedForAllThemes`
+- `workspaceStoreBatchApplySaveReopenPersistsComment`
+- `capturesEnglishKoreanLightAndDarkPresentation`
+
+The first sandboxed build failed in MSBuild FileTracker with `E_ACCESSDENIED`
+before compilation; reviewed access allowed the build to pass. The first
+sandboxed #332 attempt exited 1 without QtTest output; reviewed access allowed
+the focused run to pass. The package records 17 relevant input hashes and nine
+x64 executable hashes. Its 16 individually reviewed Qt offscreen captures
+cover English/Korean × light/dark page, prompt, selection, and review states.
+The shared-output baseline archived 29 files; restoration verified zero
+path/length/hash differences across all 30 final entries, including all 13
+`reports-c40` entries. Independent review passed every image, hash, provenance,
+test selection, and restoration check.
+
+This is synthetic offscreen evidence only: no native-window, physical-printer,
+or pixel-parity claim. The flow hands a prompt to the user and does not call
+hosted AI. Literal case-insensitive known-name matching does not cover absent
+spelling variants or nicknames. No C40 test or source change occurred. See the
+[run report](../../artifacts/phase10/p10-win-c39-ai-comments-20261127/run-report.md),
+[visual review](../../captures/next-c39-ai-comments-20261127/visual-review.md),
+and [capture package](../../captures/next-c39-ai-comments-20261127/).
+
 ### 2026-11-27 — Candidate 39 macOS AI-assisted comments follow-up
 
 Accepted focused current-source macOS evidence at pushed HEAD
