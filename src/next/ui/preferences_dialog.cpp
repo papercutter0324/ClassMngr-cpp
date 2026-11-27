@@ -98,7 +98,7 @@ PreferencesDialog::PreferencesDialog(
         powerPointPresentationCapabilities)
 {
     setObjectName(QStringLiteral("nextPreferencesDialog"));
-    resize(700, 570);
+    resize(700, 620);
     buildUi();
 
     const auto loaded = m_preferences.load();
@@ -175,8 +175,8 @@ void PreferencesDialog::buildUi()
     auto* generalPage = new QWidget(m_tabs);
     generalPage->setObjectName(QStringLiteral("preferencesGeneralTab"));
     auto* generalLayout = new QVBoxLayout(generalPage);
-    generalLayout->setContentsMargins(10, 12, 10, 10);
-    generalLayout->setSpacing(12);
+    generalLayout->setContentsMargins(10, 6, 10, 6);
+    generalLayout->setSpacing(2);
 
     auto* saveGroup = new QGroupBox(generalPage);
     saveGroup->setObjectName(QStringLiteral("preferencesSaveModeGroup"));

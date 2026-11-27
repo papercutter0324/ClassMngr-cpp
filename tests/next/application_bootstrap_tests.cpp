@@ -43,6 +43,7 @@
 #include "next/ui/shared_staff_directory_page.h"
 #include "next/ui/preferences_dialog.h"
 #include "next/application/startup_update_check_use_case.h"
+#include "next/application/roster_row_display_policy.h"
 #include "next/platform/settings_manager_preferences_port.h"
 #include "next/platform/settings_manager_save_mode_preferences_port.h"
 #include "next/platform/settings_manager_document_page_spacing_preferences_port.h"
@@ -1614,7 +1615,9 @@ public:
             QString::fromUtf8(SettingsManager::Keys::DOCUMENT_VIEWER_BACKGROUND_PREFERENCE),
             QString::fromUtf8(SettingsManager::Keys::AI_COMMENT_PROVIDER_PREFERENCE),
             QString::fromUtf8(SettingsManager::Keys::AI_COMMENT_VOICE_PREFERENCE),
-            QString::fromUtf8(SettingsManager::Keys::AI_COMMENT_CUSTOM_WEBSITE_URL_PREFERENCE)
+            QString::fromUtf8(SettingsManager::Keys::AI_COMMENT_CUSTOM_WEBSITE_URL_PREFERENCE),
+            QString::fromUtf8(SettingsManager::Keys::MAXIMUM_ROSTER_ROWS),
+            QString::fromUtf8(SettingsManager::Keys::ROSTER_ROW_DISPLAY_MODE)
         }
     {
         for (std::size_t index = 0; index < m_keys.size(); ++index)
@@ -1640,8 +1643,8 @@ public:
     }
 
 private:
-    std::array<QString, 14> m_keys;
-    std::array<QVariant, 14> m_values;
+    std::array<QString, 16> m_keys;
+    std::array<QVariant, 16> m_values;
 };
 
 class PreferencesSaveModeProbePage final : public Ui::Page
@@ -3403,6 +3406,10 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
     StartupPreferencesGuard startupPreferences(
         static_cast<int>(Application::LanguagePreference::English),
         static_cast<int>(Application::ThemePreference::Light), 0);
+    QVERIFY(SettingsManager::instance().writeMaximumRosterRowsPreference(
+        Application::DefaultMaximumRosterRows));
+    QVERIFY(SettingsManager::instance().writeRosterRowDisplayModePreference(
+        static_cast<int>(Application::RosterRowDisplayMode::AllRows)));
     QVERIFY(Platform::SettingsManagerAutomaticUpdatePreferencesPort().write(
         {.automaticChecksEnabled = false}));
 
@@ -3457,6 +3464,8 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
     QVERIFY(saveProbe);
 
     bool interacted = false;
+    bool rosterControlsVerified = false;
+    bool windowsPowerPointNoticeAbsent = true;
     QTimer::singleShot(0, [&] {
         auto* const dialog = qobject_cast<QDialog*>(
             QApplication::activeModalWidget());
@@ -3486,12 +3495,24 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
             QStringLiteral("preferencesTabs"));
         auto* const customWebsite = dialog->findChild<QLabel*>(
             QStringLiteral("preferencesCustomAiWebsiteUrl"));
+        auto* const maximumRosterRows = dialog->findChild<QSpinBox*>(
+            QStringLiteral("preferencesMaximumRosterRows"));
+        auto* const rosterRowDisplayMode = findCombo(
+            QStringLiteral("preferencesRosterRowDisplayMode"));
+        auto* const rosterRowsGroup = dialog->findChild<QGroupBox*>(
+            QStringLiteral("preferencesRosterRowsGroup"));
+        auto* const powerPointNotice = dialog->findChild<QCheckBox*>(
+            QStringLiteral("preferencesPowerPointNotice"));
         if (!theme || !language || !fontSize || !saveMode || !timeout
             || !spacing || !background || !provider || !voice || !updates
-            || !tooltips || !animation || !tabs || !customWebsite)
+            || !tooltips || !animation || !tabs || !customWebsite
+            || !maximumRosterRows || !rosterRowDisplayMode || !rosterRowsGroup)
         {
             return;
         }
+#if defined(Q_OS_WIN)
+        windowsPowerPointNoticeAbsent = powerPointNotice == nullptr;
+#endif
 
         const auto visibleLabelMatches = [](QWidget* field,
                                             const QString& expectedText) {
@@ -3504,6 +3525,55 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
             return field->isVisible() && label && label->isVisible()
                 && label->text() == expectedText;
         };
+
+        tabs->setCurrentIndex(0);
+        QCoreApplication::processEvents();
+        const bool englishRosterLabels =
+            visibleLabelMatches(maximumRosterRows, QStringLiteral("Maximum Rows:"))
+            && visibleLabelMatches(rosterRowDisplayMode,
+                QStringLiteral("Rows to Display:"));
+        const int expectedDisplayModes[]{0, 5, 10, 15, 20, 25};
+        bool rosterOptionsCorrect = rosterRowDisplayMode->count()
+            == static_cast<int>(std::size(expectedDisplayModes));
+        for (int index = 0; rosterOptionsCorrect
+             && index < rosterRowDisplayMode->count(); ++index)
+        {
+            rosterOptionsCorrect = rosterRowDisplayMode->itemData(index).toInt()
+                == expectedDisplayModes[index];
+        }
+        const bool rosterControlsVisible = maximumRosterRows->isVisible()
+            && rosterRowDisplayMode->isVisible() && rosterRowsGroup->isVisible()
+            && rosterRowsGroup->title()
+                == QStringLiteral("Roster and Speaking Evaluation");
+        const int maximumRowsTextHeight = maximumRosterRows->fontMetrics().height()
+            + 2 * maximumRosterRows->style()->pixelMetric(
+                QStyle::PM_SpinBoxFrameWidth, nullptr, maximumRosterRows);
+        const int displayModeTextHeight = rosterRowDisplayMode->fontMetrics().height()
+            + 2 * rosterRowDisplayMode->style()->pixelMetric(
+                QStyle::PM_ComboBoxFrameWidth, nullptr, rosterRowDisplayMode);
+        const bool rosterControlsFit = maximumRosterRows->height()
+                >= maximumRowsTextHeight
+            && rosterRowDisplayMode->height() >= displayModeTextHeight;
+        const bool rosterRangeCorrect = maximumRosterRows->minimum()
+                == Application::MinimumMaximumRosterRows
+            && maximumRosterRows->maximum() == Application::MaximumRosterRows;
+        const bool rosterDefaultsLoaded = maximumRosterRows->value()
+                == Application::DefaultMaximumRosterRows
+            && rosterRowDisplayMode->currentData().toInt()
+                == static_cast<int>(Application::RosterRowDisplayMode::AllRows);
+        maximumRosterRows->setValue(30);
+        const int extraTenIndex = rosterRowDisplayMode->findData(10);
+        if (extraTenIndex >= 0)
+        {
+            rosterRowDisplayMode->setCurrentIndex(extraTenIndex);
+        }
+        QCoreApplication::processEvents();
+        rosterControlsVerified = englishRosterLabels && rosterOptionsCorrect
+            && rosterControlsVisible && rosterControlsFit && rosterRangeCorrect
+            && rosterDefaultsLoaded
+            && extraTenIndex >= 0
+            && SettingsManager::instance().maximumRosterRows() == 30
+            && SettingsManager::instance().rosterRowDisplayMode() == 10;
 
         tabs->setCurrentIndex(1);
         QCoreApplication::processEvents();
@@ -3601,6 +3671,7 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
             && englishAiLabels && koreanAppearanceLabels && koreanDocumentLabels
             && koreanAiLabels && englishCustomWebsiteSummary
             && koreanCustomWebsiteSummary
+            && rosterControlsVerified && windowsPowerPointNoticeAbsent
             && action->text() == QStringLiteral("환경 설정…")
             && dialog->windowTitle() == QStringLiteral("환경 설정")
             && tooltipAppeared && tooltipCleared
@@ -3616,6 +3687,7 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
                        << englishAiLabels << koreanAppearanceLabels
                        << koreanDocumentLabels << koreanAiLabels
                        << englishCustomWebsiteSummary << koreanCustomWebsiteSummary
+                       << rosterControlsVerified << windowsPowerPointNoticeAbsent
                        << tooltipAppeared << tooltipCleared
                        << navigationTree->property("sidebarAnimationEnabled")
                        << application.styleSheet().contains(QStringLiteral("#2b2b2b"))
@@ -3626,6 +3698,8 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
     });
     action->trigger();
     QVERIFY(interacted);
+    QCOMPARE(SettingsManager::instance().maximumRosterRows(), 30);
+    QCOMPARE(SettingsManager::instance().rosterRowDisplayMode(), 10);
     QCOMPARE(saveProbe->mode, Application::SaveMode::Manual);
     QVERIFY(saveProbe->updates > 0);
     QCOMPARE(SettingsManager::instance().excelImportTimeoutSeconds(), 300);
@@ -3682,9 +3756,13 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
             QStringLiteral("preferencesSidebarTooltips"));
         auto* const animation = dialog->findChild<QCheckBox*>(
             QStringLiteral("preferencesSidebarAnimation"));
+        auto* const maximumRosterRows = dialog->findChild<QSpinBox*>(
+            QStringLiteral("preferencesMaximumRosterRows"));
+        auto* const rosterRowDisplayMode = findCombo(
+            QStringLiteral("preferencesRosterRowDisplayMode"));
         reopenedPersistedValues = theme && language && fontSize && saveMode
             && timeout && spacing && background && provider && voice && updates
-            && tooltips && animation
+            && tooltips && animation && maximumRosterRows && rosterRowDisplayMode
             && theme->currentData().toInt()
                 == static_cast<int>(Application::ThemePreference::Dark)
             && language->currentData().toInt()
@@ -3703,7 +3781,9 @@ void ApplicationBootstrapTests::preferencesMenuRoutePersistsAndReopensEveryPrefe
             && voice->currentData().toInt()
                 == static_cast<int>(Application::AiCommentVoice::ThirdPerson)
             && updates->isChecked() && !tooltips->isChecked()
-            && !animation->isChecked();
+            && !animation->isChecked()
+            && maximumRosterRows->value() == 30
+            && rosterRowDisplayMode->currentData().toInt() == 10;
         if (updates)
         {
             updates->setChecked(false);
@@ -4601,19 +4681,19 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture_data()
     QTest::addColumn<int>("storedLanguage");
     QTest::addColumn<QString>("theme");
     QTest::addColumn<int>("storedTheme");
-    QTest::addColumn<QString>("captureName");
+    QTest::addColumn<QString>("captureStem");
     QTest::newRow("english-light")
         << QStringLiteral("en_US") << 1 << QStringLiteral("light") << 1
-        << QStringLiteral("english-light.png");
+        << QStringLiteral("english-light");
     QTest::newRow("english-dark")
         << QStringLiteral("en_US") << 1 << QStringLiteral("dark") << 0
-        << QStringLiteral("english-dark.png");
+        << QStringLiteral("english-dark");
     QTest::newRow("korean-light")
         << QStringLiteral("ko_KR") << 5 << QStringLiteral("light") << 1
-        << QStringLiteral("korean-light.png");
+        << QStringLiteral("korean-light");
     QTest::newRow("korean-dark")
         << QStringLiteral("ko_KR") << 5 << QStringLiteral("dark") << 0
-        << QStringLiteral("korean-dark.png");
+        << QStringLiteral("korean-dark");
 }
 
 void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
@@ -4622,12 +4702,16 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
     QFETCH(int, storedLanguage);
     QFETCH(QString, theme);
     QFETCH(int, storedTheme);
-    QFETCH(QString, captureName);
+    QFETCH(QString, captureStem);
 
     QApplication& application = *qApp;
     const QString previousStyleSheet = application.styleSheet();
     GlobalPreferencesSettingsGuard globalPreferences;
     StartupPreferencesGuard startupPreferences(storedLanguage, storedTheme, 0);
+    QVERIFY(SettingsManager::instance().writeMaximumRosterRowsPreference(
+        Application::DefaultMaximumRosterRows));
+    QVERIFY(SettingsManager::instance().writeRosterRowDisplayModePreference(
+        static_cast<int>(Application::RosterRowDisplayMode::AllRows)));
     QVERIFY(Platform::SettingsManagerAutomaticUpdatePreferencesPort().write(
         {.automaticChecksEnabled = false}));
     StartupResourceFixture resources;
@@ -4666,8 +4750,18 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
         "CLASSMNGR_NEXT_PREFERENCES_CAPTURE_DIR",
         QDir::current().filePath(QStringLiteral("preferences_visual_captures")));
     QVERIFY(QDir().mkpath(outputDirectory));
-    const QString capturePath = QDir(outputDirectory).filePath(captureName);
-    bool captured = false;
+    const QString generalCapturePath = QDir(outputDirectory).filePath(
+        captureStem + QStringLiteral("-general.png"));
+    const QString appearanceCapturePath = QDir(outputDirectory).filePath(
+        captureStem + QStringLiteral("-appearance.png"));
+    bool generalCaptured = false;
+    bool appearanceCaptured = false;
+    bool generalDimensionsValid = false;
+    bool appearanceDimensionsValid = false;
+    bool generalTranslationValid = false;
+    bool appearanceTranslationValid = false;
+    bool generalRosterControlsFit = false;
+    bool windowsPowerPointNoticeAbsent = true;
     QTimer::singleShot(0, [&] {
         auto* const dialog = qobject_cast<QDialog*>(
             QApplication::activeModalWidget());
@@ -4675,21 +4769,113 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
         {
             return;
         }
-        if (auto* const tabs = dialog->findChild<QTabWidget*>(
-                QStringLiteral("preferencesTabs")))
+        auto* const tabs = dialog->findChild<QTabWidget*>(
+            QStringLiteral("preferencesTabs"));
+        auto* const maximumRosterRows = dialog->findChild<QSpinBox*>(
+            QStringLiteral("preferencesMaximumRosterRows"));
+        auto* const rosterRowDisplayMode = dialog->findChild<QComboBox*>(
+            QStringLiteral("preferencesRosterRowDisplayMode"));
+        auto* const rosterRowsGroup = dialog->findChild<QGroupBox*>(
+            QStringLiteral("preferencesRosterRowsGroup"));
+        auto* const theme = dialog->findChild<QComboBox*>(
+            QStringLiteral("preferencesTheme"));
+        auto* const language = dialog->findChild<QComboBox*>(
+            QStringLiteral("preferencesLanguage"));
+        auto* const fontSize = dialog->findChild<QComboBox*>(
+            QStringLiteral("preferencesFontSize"));
+        auto* const powerPointNotice = dialog->findChild<QCheckBox*>(
+            QStringLiteral("preferencesPowerPointNotice"));
+        if (!tabs || !maximumRosterRows || !rosterRowDisplayMode
+            || !rosterRowsGroup || !theme || !language || !fontSize)
         {
-            tabs->setCurrentIndex(1);
+            return;
         }
+#if defined(Q_OS_WIN)
+        windowsPowerPointNoticeAbsent = powerPointNotice == nullptr;
+#endif
+
+        const auto labelTextFor = [](QWidget* const field) {
+            if (!field || !field->parentWidget())
+            {
+                return QString{};
+            }
+            auto* const form = qobject_cast<QFormLayout*>(
+                field->parentWidget()->layout());
+            auto* const label = form
+                ? qobject_cast<QLabel*>(form->labelForField(field))
+                : nullptr;
+            return label ? label->text() : QString{};
+        };
         dialog->setFixedSize(680, 620);
         dialog->show();
         QCoreApplication::processEvents();
-        captured = dialog->grab().save(capturePath, "PNG");
+        const bool korean = locale == QStringLiteral("ko_KR");
+        tabs->setCurrentIndex(0);
+        QCoreApplication::processEvents();
+        generalTranslationValid = tabs->tabText(0)
+                == (korean ? QStringLiteral("일반") : QStringLiteral("General"))
+            && tabs->tabText(1)
+                == (korean ? QStringLiteral("모양") : QStringLiteral("Appearance"))
+            && rosterRowsGroup->title()
+                == (korean ? QStringLiteral("명단 및 말하기 평가")
+                           : QStringLiteral("Roster and Speaking Evaluation"))
+            && labelTextFor(maximumRosterRows)
+                == (korean ? QStringLiteral("최대 행 수:")
+                           : QStringLiteral("Maximum Rows:"))
+            && labelTextFor(rosterRowDisplayMode)
+                == (korean ? QStringLiteral("표시할 행:")
+                           : QStringLiteral("Rows to Display:"))
+            && maximumRosterRows->isVisible()
+            && rosterRowDisplayMode->isVisible() && rosterRowsGroup->isVisible();
+        const int maximumRowsTextHeight = maximumRosterRows->fontMetrics().height()
+            + 2 * maximumRosterRows->style()->pixelMetric(
+                QStyle::PM_SpinBoxFrameWidth, nullptr, maximumRosterRows);
+        const int displayModeTextHeight = rosterRowDisplayMode->fontMetrics().height()
+            + 2 * rosterRowDisplayMode->style()->pixelMetric(
+                QStyle::PM_ComboBoxFrameWidth, nullptr, rosterRowDisplayMode);
+        generalRosterControlsFit = maximumRosterRows->height()
+                >= maximumRowsTextHeight
+            && rosterRowDisplayMode->height() >= displayModeTextHeight;
+        const QPixmap generalPixmap = dialog->grab();
+        generalDimensionsValid = dialog->size() == QSize(680, 620)
+            && generalPixmap.size() == QSize(680, 620)
+            && generalPixmap.devicePixelRatioF() == 1.0;
+        generalCaptured = generalPixmap.save(generalCapturePath, "PNG");
+
+        tabs->setCurrentIndex(1);
+        QCoreApplication::processEvents();
+        appearanceTranslationValid = tabs->tabText(0)
+                == (korean ? QStringLiteral("일반") : QStringLiteral("General"))
+            && tabs->tabText(1)
+                == (korean ? QStringLiteral("모양") : QStringLiteral("Appearance"))
+            && labelTextFor(theme)
+                == (korean ? QStringLiteral("테마:") : QStringLiteral("Theme:"))
+            && labelTextFor(language)
+                == (korean ? QStringLiteral("언어:") : QStringLiteral("Language:"))
+            && labelTextFor(fontSize)
+                == (korean ? QStringLiteral("글꼴 크기:")
+                           : QStringLiteral("Font Size:"))
+            && theme->isVisible() && language->isVisible() && fontSize->isVisible();
+        const QPixmap appearancePixmap = dialog->grab();
+        appearanceDimensionsValid = dialog->size() == QSize(680, 620)
+            && appearancePixmap.size() == QSize(680, 620)
+            && appearancePixmap.devicePixelRatioF() == 1.0;
+        appearanceCaptured = appearancePixmap.save(appearanceCapturePath, "PNG");
         dialog->reject();
     });
     action->trigger();
-    QVERIFY2(captured, qPrintable(QStringLiteral("could not capture %1")
-        .arg(capturePath)));
-    QVERIFY(QFileInfo(capturePath).size() > 0);
+    QVERIFY2(generalCaptured, qPrintable(QStringLiteral("could not capture %1")
+        .arg(generalCapturePath)));
+    QVERIFY2(appearanceCaptured, qPrintable(QStringLiteral("could not capture %1")
+        .arg(appearanceCapturePath)));
+    QVERIFY(generalDimensionsValid);
+    QVERIFY(appearanceDimensionsValid);
+    QVERIFY(generalTranslationValid);
+    QVERIFY(generalRosterControlsFit);
+    QVERIFY(appearanceTranslationValid);
+    QVERIFY(windowsPowerPointNoticeAbsent);
+    QVERIFY(QFileInfo(generalCapturePath).size() > 0);
+    QVERIFY(QFileInfo(appearanceCapturePath).size() > 0);
     QVERIFY(bootstrap.shutdown().shutdownRequested);
     application.setStyleSheet(previousStyleSheet);
 }

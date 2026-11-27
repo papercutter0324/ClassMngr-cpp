@@ -1,0 +1,120 @@
+﻿{
+    "taskId":  "P10-C45-WIN64-PREFERENCES-GENERAL-LAYOUT-REPAIR",
+    "platform":  "Windows x64",
+    "captureTest":  "ClassMngrNextBootstrapTests::preferencesMenuRouteVisualCapture",
+    "environment":  {
+                        "QT_QPA_PLATFORM":  "offscreen",
+                        "QT_SCALE_FACTOR":  "1",
+                        "logicalSize":  {
+                                            "width":  680,
+                                            "height":  620
+                                        },
+                        "devicePixelRatio":  1
+                    },
+    "matrix":  [
+                   "en_US/light",
+                   "en_US/dark",
+                   "ko_KR/light",
+                   "ko_KR/dark"
+               ],
+    "tabs":  [
+                 "General",
+                 "Appearance"
+             ],
+    "windowsPowerPointNotice":  "Absent in General tab, asserted by Q_OS_WIN route and capture checks",
+    "controls":  {
+                     "maximumRosterRows":  "1-100; visible and at least font-line height plus spinbox frame metric",
+                     "rosterRowDisplayMode":  "All Rows, 5, 10, 15, 20, 25 extra rows; visible and at least font-line height plus combo frame metric"
+                 },
+    "visualReview":  "All eight PNGs inspected. General tab roster value and display text are fully readable in English/Korean and light/dark. Appearance controls and translations are intact. No clipping observed.",
+    "images":  [
+                   {
+                       "file":  "english-dark-appearance.png",
+                       "locale":  "en_US",
+                       "theme":  "dark",
+                       "tab":  "appearance",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  20021,
+                       "sha256":  "61230EE62307346944A7156765882F07BEE46779412CBA80F71766A163CE96D5"
+                   },
+                   {
+                       "file":  "english-dark-general.png",
+                       "locale":  "en_US",
+                       "theme":  "dark",
+                       "tab":  "general",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  51491,
+                       "sha256":  "7997E456E8DF9F08DCCE1F412776EE5F1742A82B74AAFD820C3874411AFBEEC7"
+                   },
+                   {
+                       "file":  "english-light-appearance.png",
+                       "locale":  "en_US",
+                       "theme":  "light",
+                       "tab":  "appearance",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  20158,
+                       "sha256":  "02BA168EF931B727036F886E5FD8493DBA02CE201D296AFB6628E8B59219C543"
+                   },
+                   {
+                       "file":  "english-light-general.png",
+                       "locale":  "en_US",
+                       "theme":  "light",
+                       "tab":  "general",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  53485,
+                       "sha256":  "0AAC52D2895C84B70A2837B9946B1B66A503B4B37112497FF81317C978499705"
+                   },
+                   {
+                       "file":  "korean-dark-appearance.png",
+                       "locale":  "ko_KR",
+                       "theme":  "dark",
+                       "tab":  "appearance",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  15136,
+                       "sha256":  "626171D3EA6869757DC4295E9F4ED028BFF644A8E5644C8BB4B1E661E2E7022E"
+                   },
+                   {
+                       "file":  "korean-dark-general.png",
+                       "locale":  "ko_KR",
+                       "theme":  "dark",
+                       "tab":  "general",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  37610,
+                       "sha256":  "49C5B8F1259D6FB53F92056F510E83C1D094F4CF3F27C75471149B8D41048EA5"
+                   },
+                   {
+                       "file":  "korean-light-appearance.png",
+                       "locale":  "ko_KR",
+                       "theme":  "light",
+                       "tab":  "appearance",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  15082,
+                       "sha256":  "E6B6C320B125EE9AA91BE4178F8F4B5DD7903C6F147A866DD8735BDA6682EDE3"
+                   },
+                   {
+                       "file":  "korean-light-general.png",
+                       "locale":  "ko_KR",
+                       "theme":  "light",
+                       "tab":  "general",
+                       "width":  680,
+                       "height":  620,
+                       "devicePixelRatio":  1,
+                       "bytes":  38915,
+                       "sha256":  "81A5886A4541563D59026A4D2EDB1C7CDDDA19B065B694AD0F5D3BEBA8DF9B3F"
+                   }
+               ]
+}

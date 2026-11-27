@@ -4,6 +4,40 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 45 Windows x64 app-wide Preferences acceptance
+
+Accepted C45 for the focused Windows x64 Debug slice after independent PASS.
+The only production change is `src/next/ui/preferences_dialog.cpp`: the dialog
+height increased to 620 px and General-tab spacing tightened to prevent the
+roster controls from clipping. No preference workflow or persistence semantics
+changed. The bootstrap test now checks roster control sizing, range/options,
+immediate readback and reopen persistence, restores both roster keys, verifies
+the Windows PowerPoint notice is absent, and captures General plus Appearance.
+
+The incremental standard `build/windows-x64-debug` Debug build passed. Focused
+CTests #168, #233, #251, #261, #309, #310, #470–#479, #483, #487, #613, and #620
+passed (20 total). Direct bootstrap slots for persistence/reopen, active-class
+locale refresh, document-catalog/viewer locale refresh, and four visual rows
+passed. Three direct fake-port dialog slots passed for untouched cancellation,
+load/save failure rollback, and invalid-boundary/AI-URL rollback. These direct
+slots were not the full #213 bootstrap or #205 document/dialog CTests; neither
+full test was run.
+
+Independent verification accepted the eight final 680×620 DPR 1 captures for
+English/Korean × light/dark, with General and Appearance readable and hashes
+matching. The initial clipped images remain at the capture-package root; only
+the `post-layout-repair` set is final evidence. The first sandboxed build and
+generated-resource test attempts hit access restrictions; reviewed reruns
+passed. The output-tree comparison found exactly nine additions (eight PNGs
+and a manifest) in the isolated final directory, with no removals or changes
+elsewhere. No native-window, full-suite, or Phase 9 gate is claimed.
+
+Preferences save as controls change. Untouched cancellation writes nothing;
+this does not establish rollback after edits. Schedule, Calendar, and
+Navigation preferences remain page-owned. See the [C45 run report](../../artifacts/phase10/p10-win-c45-preferences-20261128/run-report.md)
+and [final captures](../../captures/next-c45-preferences-windows-x64-20261128/post-layout-repair/).
+Candidate 46, Admin/permission gates, is next after the C45 commit.
+
 ### 2026-11-27 — Candidate 39 Windows x64 AI-assisted comments acceptance
 
 Accepted Candidate 39 for the supplemental Windows x64 slice at starting
