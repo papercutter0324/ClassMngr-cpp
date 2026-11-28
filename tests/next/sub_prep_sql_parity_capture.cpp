@@ -17,6 +17,8 @@
 #include <QFileInfo>
 #include <QFontDatabase>
 #include <QImage>
+#include <QPdfSearchModel>
+#include <QPdfSelection>
 #include <QLocale>
 #include <QPdfDocument>
 #include <QRegularExpression>
@@ -24,6 +26,9 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QHash>
+#include <QEventLoop>
+#include <QTimer>
 #include <QSaveFile>
 #include <QSet>
 
@@ -31,6 +36,7 @@
 #include <array>
 #include <limits>
 #include <string>
+#include <utility>
 #include <vector>
 
 namespace
@@ -143,6 +149,164 @@ bool loadPdfText(
         *text += QLatin1Char('\n');
     }
     return true;
+}
+
+QString normalizedPdfText(QString text)
+{
+    return text.simplified();
+}
+
+QString sourceTeacherLine(const ScheduleEntry& entry)
+{
+    return QStringLiteral("%1 %2")
+        .arg(entry.teacherEn.trimmed(), entry.roomNumber.trimmed())
+        .simplified();
+}
+
+QString sourceClassLine(const ScheduleEntry& entry)
+{
+    QStringList parts;
+    if (!entry.classGrade.trimmed().isEmpty())
+    {
+        parts.append(entry.classGrade.trimmed());
+    }
+    if (!entry.classLevel.trimmed().isEmpty())
+    {
+        parts.append(entry.classLevel.trimmed());
+    }
+    return parts.join(QStringLiteral(" - "));
+}
+
+QJsonObject subPrepSourceOracle(
+    const SubPrepPrintService::Request& request
+    )
+{
+    QJsonArray fixedStrings;
+    const QStringList headings{
+        QStringLiteral("Sub Prep"),
+        QStringLiteral("Thank you for subbing for me!"),
+        QStringLiteral("Important Information"),
+        QStringLiteral("Campus Information"),
+        QStringLiteral("Personal Zoom Information"),
+        QStringLiteral("Class Materials & Lesson Notes"),
+        QStringLiteral("Book Report Grading"),
+        QStringLiteral("Schedule"),
+        QStringLiteral("Office Number"),
+        QStringLiteral("Office WiFi"),
+        QStringLiteral("WiFi Password"),
+        QStringLiteral("Photocopier Code"),
+        QStringLiteral("Zoom Login ID"),
+        QStringLiteral("Zoom Password"),
+        QStringLiteral("Materials Location"),
+        QStringLiteral("Grading Instructions"),
+        QStringLiteral("Special Instructions"),
+        QStringLiteral("Classes"),
+        QStringLiteral("Sub Notes")
+    };
+    for (const QString& heading : headings)
+    {
+        fixedStrings.append(heading);
+    }
+    const QStringList values{
+        request.campus.officeNumber,
+        request.campus.officeWifi,
+        request.campus.officeWifiPassword,
+        request.campus.photocopierCode,
+        request.zoom.loginId,
+        request.zoom.password,
+        request.classMaterials,
+        request.gradingInstructions,
+        request.specialInstructions,
+        request.subNotes
+    };
+    for (const QString& value : values)
+    {
+        if (!value.trimmed().isEmpty())
+        {
+            fixedStrings.append(value);
+        }
+    }
+
+    QJsonArray scheduleRows;
+    QJsonArray scheduleRecords;
+    for (const ScheduleRowView& row : request.schedule.rows)
+    {
+        scheduleRows.append(row.timeRangeLabel);
+        for (const ScheduleCellView& cell : row.cells)
+        {
+            for (const ScheduleEntry& entry : cell.entries)
+            {
+                const QString teacher = sourceTeacherLine(entry);
+                const QString classLabel = sourceClassLine(entry);
+                scheduleRecords.append(QJsonObject{
+                    {QStringLiteral("day"), cell.day},
+                    {QStringLiteral("classId"), entry.classId},
+                    {QStringLiteral("teacherLine"), teacher},
+                    {QStringLiteral("classLine"), classLabel},
+                    {QStringLiteral("displayLine"),
+                        QStringLiteral("%1 %2").arg(teacher, classLabel)}
+                });
+            }
+        }
+    }
+
+    QJsonArray classInformationRows;
+    QJsonArray teacherFields;
+    for (const SubPrepClassInformation::TeacherGroup& group :
+         request.classInformation)
+    {
+        teacherFields.append(group.teacher.teacherEn);
+        teacherFields.append(group.teacher.roomNumber);
+        teacherFields.append(group.teacher.wifiName);
+        teacherFields.append(group.teacher.wifiPassword);
+        teacherFields.append(group.teacher.zoomId);
+        teacherFields.append(group.teacher.zoomPassword);
+        teacherFields.append(group.teacher.internetType);
+        teacherFields.append(group.teacher.projectionType);
+        teacherFields.append(group.teacher.notes);
+        for (const QString& field : {
+                 group.teacher.teacherEn,
+                 group.teacher.roomNumber,
+                 group.teacher.wifiName,
+                 group.teacher.wifiPassword,
+                 group.teacher.zoomId,
+                 group.teacher.zoomPassword,
+                 group.teacher.internetType,
+                 group.teacher.projectionType,
+                 group.teacher.notes})
+        {
+            if (!field.trimmed().isEmpty())
+            {
+                fixedStrings.append(field);
+            }
+        }
+        for (const SubPrepClassInformation::ClassDetails& details : group.classes)
+        {
+            const QString line = QStringLiteral("%1 (%2) - %3 Students")
+                .arg(details.classLabel.simplified(), details.timeText.simplified())
+                .arg(details.studentCount);
+            classInformationRows.append(QJsonObject{
+                {QStringLiteral("classId"), details.classId},
+                {QStringLiteral("teacher"), group.teacher.teacherEn},
+                {QStringLiteral("displayLine"), line},
+                {QStringLiteral("notes"), details.info.notes}
+            });
+            if (!details.info.notes.trimmed().isEmpty())
+            {
+                fixedStrings.append(details.info.notes);
+            }
+        }
+    }
+
+    return QJsonObject{
+        {QStringLiteral("schema"),
+            QStringLiteral("classmngr-c53-subprep-source-text-oracle-v1")},
+        {QStringLiteral("fixedStrings"), fixedStrings},
+        {QStringLiteral("scheduleRowLabels"), scheduleRows},
+        {QStringLiteral("scheduleRecords"), scheduleRecords},
+        {QStringLiteral("teacherCardFields"), teacherFields},
+        {QStringLiteral("classInformationRows"), classInformationRows}
+    };
 }
 
 int exactOccurrences(const QString& text, const QString& expected)
@@ -359,6 +523,7 @@ bool makeNextPackage(
     const QString& outputRoot,
     QString* nextSubPrepPdf,
     QString* nextRosterPdf,
+    QJsonObject* subPrepTextOracle,
     QJsonObject* output,
     QString* error
     )
@@ -583,6 +748,7 @@ bool makeNextPackage(
         subPrep.campus.photocopierCode = valueOrNotAvailable(fromUtf8(
             selectedCampus->photocopierCode));
     }
+    *subPrepTextOracle = subPrepSourceOracle(subPrep);
 
     auto rosterSource = gateway.createSubPrepRosterOutputSourceReadPort();
     if (!rosterSource)
@@ -735,7 +901,8 @@ bool makeNextPackage(
                 QStringLiteral(CLASSMNGR_SOURCE_DIR "/resources/assets/fonts/PretendardVariable.ttf"))},
             {QStringLiteral("loading"), QStringLiteral(
                 "Next explicit output font policy with registered resource families")}
-        }}
+        }},
+        {QStringLiteral("subPrepSourceTextOracle"), *subPrepTextOracle}
     };
     return true;
 }
@@ -862,6 +1029,514 @@ bool auditNextText(
     if (!success)
     {
         *error = QStringLiteral("Next PDF text did not match the SQL source oracle");
+    }
+    return success;
+}
+
+bool auditNextSubPrepText(
+    QPdfDocument& next,
+    const QJsonObject& sqlOracle,
+    const QJsonObject& sourceOracle,
+    const QString& outputRoot,
+    QJsonObject* report,
+    QString* extractedText,
+    QString* error
+    )
+{
+    QJsonArray pageTexts;
+    for (int page = 0; page < next.pageCount(); ++page)
+    {
+        const QString text = next.getAllText(page).text();
+        pageTexts.append(QJsonObject{
+            {QStringLiteral("page"), page + 1},
+            {QStringLiteral("text"), text}
+        });
+        *extractedText += text;
+        *extractedText += QLatin1Char('\n');
+    }
+    const QString normalized = normalizedPdfText(*extractedText);
+
+    bool sourceProjectionMatchesSql = true;
+    QJsonArray sqlRecordResults;
+    QHash<QString, QJsonObject> projectedRecords;
+    const QJsonArray projectedScheduleRecords = sourceOracle.value(
+        QStringLiteral("scheduleRecords")).toArray();
+    for (const QJsonValue& value : projectedScheduleRecords)
+    {
+        const QJsonObject record = value.toObject();
+        const QString key = QStringLiteral("%1|%2")
+            .arg(record.value(QStringLiteral("day")).toString())
+            .arg(record.value(QStringLiteral("classId")).toInt());
+        projectedRecords.insert(key, record);
+    }
+    const QJsonArray expectedSqlRecords = sqlOracle.value(
+        QStringLiteral("expectedHeaderRecords")).toArray();
+    sourceProjectionMatchesSql = expectedSqlRecords.size()
+            == sqlOracle.value(QStringLiteral("expectedHeaderRecordCount")).toInt()
+        && projectedScheduleRecords.size() == expectedSqlRecords.size();
+    for (const QJsonValue& value : expectedSqlRecords)
+    {
+        const QJsonObject expected = value.toObject();
+        const QString key = QStringLiteral("%1|%2")
+            .arg(expected.value(QStringLiteral("day")).toString())
+            .arg(expected.value(QStringLiteral("classId")).toInt());
+        const QJsonObject projected = projectedRecords.value(key);
+        const QString projectedClass = projected.value(
+            QStringLiteral("classLine")).toString()
+            .replace(QStringLiteral(" - "), QStringLiteral(" "));
+        const QString projectedTeacher = projected.value(
+            QStringLiteral("teacherLine")).toString();
+        const QString expectedTeacher = expected.value(
+            QStringLiteral("teacherRoomLabel")).toString()
+            .remove(QLatin1Char('(')).remove(QLatin1Char(')')).simplified();
+        const bool matches = !projected.isEmpty()
+            && projectedClass == expected.value(
+                QStringLiteral("classLabel")).toString().simplified()
+            && projectedTeacher == expectedTeacher;
+        sourceProjectionMatchesSql = sourceProjectionMatchesSql && matches;
+        sqlRecordResults.append(QJsonObject{
+            {QStringLiteral("day"), expected.value(QStringLiteral("day"))},
+            {QStringLiteral("classId"), expected.value(QStringLiteral("classId"))},
+            {QStringLiteral("expectedClassLabel"), expected.value(
+                QStringLiteral("classLabel"))},
+            {QStringLiteral("projectedClassLine"), projectedClass},
+            {QStringLiteral("expectedTeacherRoom"), expected.value(
+                QStringLiteral("teacherRoomLabel"))},
+            {QStringLiteral("projectedTeacherLine"), projectedTeacher},
+            {QStringLiteral("matches"), matches}
+        });
+    }
+
+    bool fixedStringsMatch = true;
+    QJsonArray fixedStringResults;
+    for (const QJsonValue& value : sourceOracle.value(
+             QStringLiteral("fixedStrings")).toArray())
+    {
+        const QString expected = normalizedPdfText(value.toString());
+        if (expected.isEmpty())
+        {
+            continue;
+        }
+        const bool matches = normalized.contains(expected);
+        fixedStringsMatch = fixedStringsMatch && matches;
+        fixedStringResults.append(QJsonObject{
+            {QStringLiteral("expected"), expected},
+            {QStringLiteral("occurrences"), normalized.count(expected)},
+            {QStringLiteral("present"), matches}
+        });
+    }
+
+    const int scheduleStart = normalized.indexOf(QStringLiteral("Schedule"));
+    const int classesStart = scheduleStart >= 0
+        ? normalized.indexOf(QStringLiteral("Classes"),
+            scheduleStart + QStringLiteral("Schedule").size())
+        : -1;
+    const bool scheduleSectionBoundsValid = scheduleStart >= 0
+        && classesStart > scheduleStart;
+    const QString scheduleSection = scheduleSectionBoundsValid
+        ? normalized.mid(scheduleStart, classesStart - scheduleStart)
+        : QString();
+
+    bool scheduleRowsMatch = scheduleSectionBoundsValid;
+    QJsonArray scheduleRowResults;
+    int previousScheduleRowPosition = 0;
+    for (const QJsonValue& value : sourceOracle.value(
+             QStringLiteral("scheduleRowLabels")).toArray())
+    {
+        const QString expected = normalizedPdfText(value.toString());
+        const int position = scheduleSection.indexOf(
+            expected, previousScheduleRowPosition);
+        const bool matches = !expected.isEmpty() && position >= previousScheduleRowPosition;
+        scheduleRowsMatch = scheduleRowsMatch && matches;
+        scheduleRowResults.append(QJsonObject{
+            {QStringLiteral("expected"), expected},
+            {QStringLiteral("position"), position},
+            {QStringLiteral("inOrder"), matches}
+        });
+        if (position >= 0)
+        {
+            previousScheduleRowPosition = position + expected.size();
+        }
+    }
+
+    QHash<QString, int> expectedScheduleRecordCounts;
+    for (const QJsonValue& value : projectedScheduleRecords)
+    {
+        const QString expected = normalizedPdfText(value.toObject().value(
+            QStringLiteral("displayLine")).toString());
+        ++expectedScheduleRecordCounts[expected];
+    }
+    bool scheduleRecordsMatch = scheduleSectionBoundsValid;
+    QJsonArray scheduleRecordResults;
+    int previousScheduleRecordPosition = 0;
+    for (const QJsonValue& value : projectedScheduleRecords)
+    {
+        const QJsonObject record = value.toObject();
+        const QString expected = normalizedPdfText(record.value(
+            QStringLiteral("displayLine")).toString());
+        const int occurrences = scheduleSection.count(expected);
+        const int expectedOccurrences = expectedScheduleRecordCounts.value(expected);
+        const int position = scheduleSection.indexOf(expected,
+            previousScheduleRecordPosition);
+        const bool matches = !expected.isEmpty()
+            && occurrences == expectedOccurrences
+            && position >= previousScheduleRecordPosition;
+        scheduleRecordsMatch = scheduleRecordsMatch && matches;
+        scheduleRecordResults.append(QJsonObject{
+            {QStringLiteral("day"), record.value(QStringLiteral("day"))},
+            {QStringLiteral("classId"), record.value(QStringLiteral("classId"))},
+            {QStringLiteral("expected"), expected},
+            {QStringLiteral("occurrences"), occurrences},
+            {QStringLiteral("expectedOccurrences"), expectedOccurrences},
+            {QStringLiteral("position"), position},
+            {QStringLiteral("inOrder"), matches}
+        });
+        if (position >= 0)
+        {
+            previousScheduleRecordPosition = position + expected.size();
+        }
+    }
+
+    bool classInformationMatches = true;
+    QJsonArray classInformationResults;
+    int previousClassInformationPosition = normalized.indexOf(
+        QStringLiteral("Classes"));
+    for (const QJsonValue& value : sourceOracle.value(
+             QStringLiteral("classInformationRows")).toArray())
+    {
+        const QJsonObject row = value.toObject();
+        const QString expected = normalizedPdfText(row.value(
+            QStringLiteral("displayLine")).toString());
+        const int occurrences = normalized.count(expected);
+        const int position = normalized.indexOf(expected,
+            previousClassInformationPosition);
+        const bool matches = !expected.isEmpty()
+            && occurrences == 1
+            && position >= previousClassInformationPosition;
+        classInformationMatches = classInformationMatches && matches;
+        classInformationResults.append(QJsonObject{
+            {QStringLiteral("classId"), row.value(QStringLiteral("classId"))},
+            {QStringLiteral("expected"), expected},
+            {QStringLiteral("occurrences"), occurrences},
+            {QStringLiteral("position"), position},
+            {QStringLiteral("inOrder"), matches}
+        });
+        if (position >= 0)
+        {
+            previousClassInformationPosition = position + expected.size();
+        }
+    }
+
+    bool privateUseOrControl = false;
+    QStringList unexpectedCharacters;
+    for (const QChar character : *extractedText)
+    {
+        const ushort code = character.unicode();
+        const bool privateUse = code >= 0xE000 && code <= 0xF8FF;
+        const bool control = (code < 32 && character != QLatin1Char('\n')
+                && character != QLatin1Char('\r'))
+            || (code >= 0x7F && code <= 0x9F);
+        if (privateUse || control)
+        {
+            privateUseOrControl = true;
+            unexpectedCharacters.append(QStringLiteral("U+%1")
+                .arg(code, 4, 16, QLatin1Char('0')).toUpper());
+        }
+    }
+    unexpectedCharacters.removeDuplicates();
+
+    QJsonArray searchResults;
+    bool searchesMatch = true;
+    QStringList queries{
+        QStringLiteral("Native Room_5G")
+    };
+    if (!projectedScheduleRecords.isEmpty())
+    {
+        queries.append(projectedScheduleRecords.first().toObject().value(
+            QStringLiteral("classLine")).toString());
+    }
+    const QJsonArray expectedClassRows = sourceOracle.value(
+        QStringLiteral("classInformationRows")).toArray();
+    if (!expectedClassRows.isEmpty())
+    {
+        queries.append(expectedClassRows.first().toObject().value(
+            QStringLiteral("displayLine")).toString());
+    }
+    for (const QString& query : std::as_const(queries))
+    {
+        const QString normalizedQuery = normalizedPdfText(query);
+        QList<int> expectedPages;
+        QHash<int, QList<int>> expectedPositionsByPage;
+        QHash<int, QList<int>> expectedNormalizedPositionsByPage;
+        for (int page = 0; page < pageTexts.size(); ++page)
+        {
+            const QString rawPageText = pageTexts.at(page).toObject().value(
+                QStringLiteral("text")).toString();
+            const QString pageText = normalizedPdfText(rawPageText);
+            int from = 0;
+            while (true)
+            {
+                const int found = pageText.indexOf(normalizedQuery, from);
+                if (found < 0)
+                {
+                    break;
+                }
+                expectedPages.append(page);
+                expectedNormalizedPositionsByPage[page].append(found);
+                from = found + qMax(1, normalizedQuery.size());
+            }
+            from = 0;
+            while (true)
+            {
+                const int found = rawPageText.indexOf(normalizedQuery, from);
+                if (found < 0)
+                {
+                    break;
+                }
+                expectedPositionsByPage[page].append(found);
+                from = found + qMax(1, normalizedQuery.size());
+            }
+        }
+
+        QPdfSearchModel search;
+        search.setDocument(&next);
+        QEventLoop eventLoop;
+        QTimer timeout;
+        timeout.setSingleShot(true);
+        bool queryStarted = false;
+        bool queryFinished = false;
+        QObject::connect(&search, &QPdfSearchModel::statusChanged,
+            &eventLoop, [&eventLoop, &queryStarted, &queryFinished](
+                QPdfSearchModel::Status status) {
+                if (status == QPdfSearchModel::Status::Searching)
+                {
+                    queryStarted = true;
+                }
+                else if (status == QPdfSearchModel::Status::Finished
+                    && queryStarted)
+                {
+                    queryFinished = true;
+                    eventLoop.quit();
+                }
+            });
+        QObject::connect(&timeout, &QTimer::timeout,
+            &eventLoop, &QEventLoop::quit);
+        search.setSearchString(normalizedQuery);
+        if (!queryFinished)
+        {
+            timeout.start(5000);
+            eventLoop.exec();
+        }
+
+        QList<int> actualPages;
+        QHash<int, int> expectedOrdinalByPage;
+        bool selectionsMatch = queryFinished;
+        QJsonArray actualResultOrdinals;
+        QJsonArray contextAudit;
+        QJsonArray hitAudit;
+        selectionsMatch = selectionsMatch
+            && search.count() == expectedPages.size();
+        for (int page = 0; page < pageTexts.size(); ++page)
+        {
+            selectionsMatch = selectionsMatch
+                && expectedPositionsByPage.value(page).size()
+                    == expectedNormalizedPositionsByPage.value(page).size();
+        }
+        if (queryFinished)
+        {
+            for (int index = 0; index < search.count(); ++index)
+            {
+                const QModelIndex resultIndex = search.index(index, 0);
+                bool pageOk = false;
+                bool ordinalOk = false;
+                const int page = search.data(resultIndex,
+                    static_cast<int>(QPdfSearchModel::Role::Page)).toInt(&pageOk);
+                const int resultOrdinal = search.data(resultIndex,
+                    static_cast<int>(QPdfSearchModel::Role::IndexOnPage))
+                    .toInt(&ordinalOk);
+                if (!pageOk || !ordinalOk || page < 0 || page >= next.pageCount())
+                {
+                    selectionsMatch = false;
+                    continue;
+                }
+                selectionsMatch = selectionsMatch
+                    && resultOrdinal == expectedOrdinalByPage.value(page, 0);
+                expectedOrdinalByPage[page] = resultOrdinal + 1;
+                actualResultOrdinals.append(resultOrdinal);
+                actualPages.append(page);
+                const QPdfLink link = search.resultAtIndex(index);
+                selectionsMatch = selectionsMatch && link.isValid()
+                    && link.page() == page && !link.rectangles().isEmpty();
+                const QList<int> pageOccurrences =
+                    expectedPositionsByPage.value(page);
+                const QList<int> normalizedOccurrences =
+                    expectedNormalizedPositionsByPage.value(page);
+                if (resultOrdinal < 0 || resultOrdinal >= pageOccurrences.size()
+                    || resultOrdinal >= normalizedOccurrences.size())
+                {
+                    selectionsMatch = false;
+                    continue;
+                }
+                const QPdfSelection selection = next.getSelectionAtIndex(
+                    page, pageOccurrences.at(resultOrdinal), normalizedQuery.size());
+                const QString copiedText = selection.isValid()
+                    ? selection.text() : QString();
+                const bool copiedTextMatches = selection.isValid()
+                    && copiedText == normalizedQuery;
+                selectionsMatch = selectionsMatch && copiedTextMatches;
+                const QString pageText = normalizedPdfText(
+                    pageTexts.at(page).toObject().value(
+                        QStringLiteral("text")).toString());
+                const int normalizedPosition =
+                    normalizedOccurrences.at(resultOrdinal);
+                const QString contextBefore = normalizedPdfText(
+                    link.contextBefore());
+                const QString contextAfter = normalizedPdfText(
+                    link.contextAfter());
+                bool contextMatches = true;
+                const auto contextTokens = [](const QString& text) {
+                    return text.toCaseFolded().split(
+                        QRegularExpression(
+                            QStringLiteral("[^\\p{L}\\p{N}]+")),
+                        Qt::SkipEmptyParts);
+                };
+                if (!contextBefore.isEmpty())
+                {
+                    const QStringList contextWords = contextTokens(contextBefore);
+                    const QStringList pageWords = contextTokens(
+                        pageText.left(normalizedPosition));
+                    const int wordCount = qMin(4, contextWords.size());
+                    const bool beforeMatches = wordCount >= 2
+                        && pageWords.mid(pageWords.size() - wordCount, wordCount)
+                            == contextWords.mid(
+                                contextWords.size() - wordCount, wordCount);
+                    contextMatches = contextMatches && beforeMatches;
+                }
+                if (!contextAfter.isEmpty())
+                {
+                    const QStringList contextWords = contextTokens(contextAfter);
+                    const QStringList pageWords = contextTokens(
+                        pageText.mid(normalizedPosition
+                            + normalizedQuery.size()));
+                    const int wordCount = qMin(4, contextWords.size());
+                    const bool afterMatches = wordCount >= 2
+                        && pageWords.mid(0, wordCount)
+                            == contextWords.mid(0, wordCount);
+                    contextMatches = contextMatches && afterMatches;
+                }
+                selectionsMatch = selectionsMatch && contextMatches;
+                hitAudit.append(QJsonObject{
+                    {QStringLiteral("page"), page + 1},
+                    {QStringLiteral("resultOrdinal"), resultOrdinal},
+                    {QStringLiteral("rawTextPosition"),
+                        pageOccurrences.at(resultOrdinal)},
+                    {QStringLiteral("copiedText"), copiedText},
+                    {QStringLiteral("copiedTextMatchesQuery"),
+                        copiedTextMatches},
+                    {QStringLiteral("contextMatchesPageOccurrence"),
+                        contextMatches}
+                });
+                contextAudit.append(QJsonObject{
+                    {QStringLiteral("page"), page + 1},
+                    {QStringLiteral("resultOrdinal"), resultOrdinal},
+                    {QStringLiteral("normalizedTextPosition"), normalizedPosition},
+                    {QStringLiteral("contextBefore"), contextBefore},
+                    {QStringLiteral("contextAfter"), contextAfter},
+                    {QStringLiteral("matchesPageTextAroundOccurrence"),
+                        contextMatches}
+                });
+            }
+        }
+        const bool expectedUniqueCampusWifiHit = normalizedQuery
+                != QStringLiteral("Native Room_5G")
+            || (expectedPages == QList<int>{0});
+        const bool matches = queryFinished
+            && actualPages == expectedPages
+            && selectionsMatch
+            && expectedUniqueCampusWifiHit;
+        searchesMatch = searchesMatch && matches;
+        QJsonArray expectedPageNumbers;
+        for (const int page : expectedPages)
+        {
+            expectedPageNumbers.append(page + 1);
+        }
+        QJsonArray actualPageNumbers;
+        for (const int page : actualPages)
+        {
+            actualPageNumbers.append(page + 1);
+        }
+        searchResults.append(QJsonObject{
+            {QStringLiteral("query"), normalizedQuery},
+            {QStringLiteral("status"), static_cast<int>(search.status())},
+            {QStringLiteral("completedAfterQuery"), queryFinished},
+            {QStringLiteral("expectedHits"), expectedPages.size()},
+            {QStringLiteral("actualHits"), search.count()},
+            {QStringLiteral("expectedPages"), expectedPageNumbers},
+            {QStringLiteral("actualPages"), actualPageNumbers},
+            {QStringLiteral("actualResultOrdinals"), actualResultOrdinals},
+            {QStringLiteral("hitAudit"), hitAudit},
+            {QStringLiteral("contextAudit"), contextAudit},
+            {QStringLiteral("selectionTextMatches"), selectionsMatch},
+            {QStringLiteral("matches"), matches}
+        });
+    }
+
+    const bool success = sourceProjectionMatchesSql
+        && fixedStringsMatch
+        && scheduleRowsMatch
+        && scheduleRecordsMatch
+        && scheduleSectionBoundsValid
+        && classInformationMatches
+        && !privateUseOrControl
+        && searchesMatch;
+    *report = QJsonObject{
+        {QStringLiteral("schema"),
+            QStringLiteral("classmngr-c53-subprep-text-audit-v1")},
+        {QStringLiteral("sourceOracleSchema"), sourceOracle.value(
+            QStringLiteral("schema"))},
+        {QStringLiteral("databaseSha256"), sqlOracle.value(
+            QStringLiteral("databaseSha256BeforeLegacyGeneration"))},
+        {QStringLiteral("pageCount"), next.pageCount()},
+        {QStringLiteral("pageTexts"), pageTexts},
+        {QStringLiteral("sourceScheduleRecordCount"),
+            projectedScheduleRecords.size()},
+        {QStringLiteral("sqlScheduleRecordsMatch"), sourceProjectionMatchesSql},
+        {QStringLiteral("sqlScheduleRecords"), sqlRecordResults},
+        {QStringLiteral("fixedSourceStringsMatch"), fixedStringsMatch},
+        {QStringLiteral("fixedSourceStrings"), fixedStringResults},
+        {QStringLiteral("scheduleRowsMatchInOrder"), scheduleRowsMatch},
+        {QStringLiteral("scheduleSectionBoundsValid"),
+            scheduleSectionBoundsValid},
+        {QStringLiteral("scheduleRows"), scheduleRowResults},
+        {QStringLiteral("scheduleRecordsMatchInOrder"), scheduleRecordsMatch},
+        {QStringLiteral("scheduleRecords"), scheduleRecordResults},
+        {QStringLiteral("classInformationRowsMatchInOrder"),
+            classInformationMatches},
+        {QStringLiteral("classInformationRows"), classInformationResults},
+        {QStringLiteral("unexpectedPrivateUseOrControlFound"),
+            privateUseOrControl},
+        {QStringLiteral("unexpectedCharacters"),
+            QJsonArray::fromStringList(unexpectedCharacters)},
+        {QStringLiteral("searchesMatchSourceText"), searchesMatch},
+        {QStringLiteral("searchResults"), searchResults},
+        {QStringLiteral("result"), success ? QStringLiteral("pass")
+            : QStringLiteral("fail")}
+    };
+    if (!saveText(
+            QDir(outputRoot).filePath(
+                QStringLiteral("next-subprep-extracted-text.txt")),
+            *extractedText, error)
+        || !saveJson(
+            QDir(outputRoot).filePath(
+                QStringLiteral("next-subprep-text-audit.json")),
+            *report, error))
+    {
+        return false;
+    }
+    if (!success)
+    {
+        *error = QStringLiteral(
+            "Next Sub Prep text did not match the SQL/source oracle or search results");
     }
     return success;
 }
@@ -1021,10 +1696,12 @@ int runMatchedSql(const QStringList& arguments)
     QString error;
     QString nextSubPrepPdf;
     QString nextRosterPdf;
+    QJsonObject nextSubPrepSourceOracle;
     QJsonObject nextGeneration;
     if (!makeNextPackage(
             databasePath, oracle, outputRoot,
-            &nextSubPrepPdf, &nextRosterPdf, &nextGeneration, &error))
+            &nextSubPrepPdf, &nextRosterPdf, &nextSubPrepSourceOracle,
+            &nextGeneration, &error))
     {
         qCritical().noquote() << error;
         return 1;
@@ -1077,6 +1754,25 @@ int runMatchedSql(const QStringList& arguments)
     if (!saveJson(
             QDir(outputRoot).filePath(QStringLiteral("sql-text-audit.json")),
             sqlTextAudit, &error))
+    {
+        qCritical().noquote() << error;
+        return 1;
+    }
+
+    QJsonObject subPrepTextAudit;
+    QString independentlyExtractedSubPrepText;
+    const bool subPrepTextPassed = auditNextSubPrepText(
+        nextSubPrep, oracle, nextSubPrepSourceOracle, outputRoot,
+        &subPrepTextAudit, &independentlyExtractedSubPrepText, &error);
+    const bool subPrepTextLoadMatchesAudit =
+        independentlyExtractedSubPrepText == nextSubPrepText;
+    subPrepTextAudit.insert(
+        QStringLiteral("loadPdfTextMatchesAuditedPages"),
+        subPrepTextLoadMatchesAudit);
+    if (!saveJson(
+            QDir(outputRoot).filePath(
+                QStringLiteral("next-subprep-text-audit.json")),
+            subPrepTextAudit, &error))
     {
         qCritical().noquote() << error;
         return 1;
@@ -1182,7 +1878,8 @@ int runMatchedSql(const QStringList& arguments)
             "phase7_c53_subprep_finalizer_implementation_02")},
         {QStringLiteral("schema"), QStringLiteral(
             "classmngr-sub-prep-c53-matched-sql-parity-v3")},
-        {QStringLiteral("result"), textPassed && pageCountsMatch
+        {QStringLiteral("result"), textPassed && subPrepTextPassed
+                && subPrepTextLoadMatchesAudit && pageCountsMatch
                 && pageDimensionsMatch && allPagesPixelIdentical
                 && sameFontResourceProvenance && legacyPdfHashMatchesManifest
             ? QStringLiteral("pass") : QStringLiteral("fail")},
@@ -1235,6 +1932,11 @@ int runMatchedSql(const QStringList& arguments)
                 QStringLiteral("fontResources"))}
         }},
         {QStringLiteral("sqlTextAuditPassed"), textPassed},
+        {QStringLiteral("subPrepTextAuditPassed"), subPrepTextPassed},
+        {QStringLiteral("subPrepTextLoadMatchesAudit"),
+            subPrepTextLoadMatchesAudit},
+        {QStringLiteral("subPrepTextAuditPath"), QStringLiteral(
+            "next-subprep-text-audit.json")},
         {QStringLiteral("pageCountsMatch"), pageCountsMatch},
         {QStringLiteral("pageDimensionsMatch"), pageDimensionsMatch},
         {QStringLiteral("allPagesPixelIdentical"), allPagesPixelIdentical},
@@ -1247,7 +1949,8 @@ int runMatchedSql(const QStringList& arguments)
         qCritical().noquote() << error;
         return 1;
     }
-    if (!textPassed || !pageCountsMatch || !pageDimensionsMatch
+    if (!textPassed || !subPrepTextPassed || !subPrepTextLoadMatchesAudit
+        || !pageCountsMatch || !pageDimensionsMatch
         || !allPagesPixelIdentical || !sameFontResourceProvenance
         || !legacyPdfHashMatchesManifest)
     {

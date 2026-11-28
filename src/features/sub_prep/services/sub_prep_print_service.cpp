@@ -59,7 +59,8 @@ Result saveSubPrepPdf(
     PdfGenerationPort& pdfGeneration,
     const Request& request,
     const QString& documentPath,
-    const QFont& outputFont
+    const QFont& outputFont,
+    const bool finalizeText
     )
 {
     if (documentPath.trimmed().isEmpty())
@@ -75,7 +76,8 @@ Result saveSubPrepPdf(
         pdfGeneration,
         document,
         documentPath,
-        outputFont
+        outputFont,
+        finalizeText
         );
 }
 

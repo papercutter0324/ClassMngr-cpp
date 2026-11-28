@@ -167,6 +167,14 @@ def main() -> int:
     run(
         [
             sys.executable, str(REPOSITORY / AUDITOR), "--require-valid",
+            "--output", str(output_root / "next-subprep-used-code-audit.json"),
+            str(next_package / "Sub Prep.pdf"),
+        ],
+        env,
+    )
+    run(
+        [
+            sys.executable, str(REPOSITORY / AUDITOR), "--require-valid",
             "--output", str(output_root / "next-used-code-audit.json"),
             str(next_package / "Rosters - By Day.pdf"),
         ],

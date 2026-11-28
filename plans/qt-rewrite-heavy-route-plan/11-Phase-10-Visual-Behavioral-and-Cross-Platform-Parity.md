@@ -38,11 +38,11 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-28
-- Current note: Phase 10 remains In progress. Candidate 52 (Document Catalog
-  live-locale behavior) is accepted for focused Windows x64 verification;
-  Candidate 53 is active following the C52 acceptance commit. Candidates
-  54–56 are discovered and queued until C53 completes. Page-owned preference
-  surfaces, macOS x86_64 runtime, and broader cross-platform gates remain open.
+- Current note: Phase 10 remains In progress. Candidates 52–53 are accepted
+  for focused Windows x64 verification. Candidate 54 (whole-profile file and
+  recovery workflow visuals) is active; Candidates 55–56 are discovered and
+  queued. Page-owned preference surfaces, macOS x86_64 runtime, and broader
+  cross-platform gates remain open.
   See the [current slice-batch tracker](Current-Slice-Batches.md) for live scope
   and the [Phase 10 progress log](11-Phase-10-Progress-Log.md) for accepted
   findings.

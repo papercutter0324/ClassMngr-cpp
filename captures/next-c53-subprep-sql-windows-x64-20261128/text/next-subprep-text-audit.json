@@ -1,0 +1,2397 @@
+{
+    "classInformationRows": [
+        {
+            "classId": 1,
+            "expected": "E4 Level 02 (Mon 4pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 1753
+        },
+        {
+            "classId": 25,
+            "expected": "E4 Level 02 (Fri 8pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 1835
+        },
+        {
+            "classId": 26,
+            "expected": "E5 Level 03 (Mon 9pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 2176
+        },
+        {
+            "classId": 2,
+            "expected": "E5 Level 03 (Tues 4pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 2258
+        },
+        {
+            "classId": 27,
+            "expected": "M1 Level 04 (Tues 9pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 2599
+        },
+        {
+            "classId": 3,
+            "expected": "M1 Level 04 (Wed 4pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 2682
+        },
+        {
+            "classId": 28,
+            "expected": "M2 Level 05 (Wed 9pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 3024
+        },
+        {
+            "classId": 4,
+            "expected": "M2 Level 05 (Thurs 4pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 3106
+        },
+        {
+            "classId": 29,
+            "expected": "E4 Level 06 (Thurs 9pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 3449
+        },
+        {
+            "classId": 5,
+            "expected": "E4 Level 06 (Fri 4pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 3533
+        },
+        {
+            "classId": 6,
+            "expected": "E5 Level 07 (Mon 5pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 3874
+        },
+        {
+            "classId": 30,
+            "expected": "E5 Level 07 (Fri 9pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 3956
+        },
+        {
+            "classId": 7,
+            "expected": "M1 Level 08 (Tues 5pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 4296
+        },
+        {
+            "classId": 8,
+            "expected": "M2 Level 01 (Wed 5pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 4639
+        },
+        {
+            "classId": 9,
+            "expected": "E4 Level 02 (Thurs 5pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 4980
+        },
+        {
+            "classId": 10,
+            "expected": "E5 Level 03 (Fri 5pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 5323
+        },
+        {
+            "classId": 11,
+            "expected": "M1 Level 04 (Mon 6pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 5663
+        },
+        {
+            "classId": 12,
+            "expected": "M2 Level 05 (Tues 6pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 6005
+        },
+        {
+            "classId": 13,
+            "expected": "E4 Level 06 (Wed 6pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 6347
+        },
+        {
+            "classId": 14,
+            "expected": "E5 Level 07 (Thurs 6pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 6688
+        },
+        {
+            "classId": 15,
+            "expected": "M1 Level 08 (Fri 6pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 7030
+        },
+        {
+            "classId": 16,
+            "expected": "M2 Level 01 (Mon 7pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 7372
+        },
+        {
+            "classId": 17,
+            "expected": "E4 Level 02 (Tues 7pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 7713
+        },
+        {
+            "classId": 18,
+            "expected": "E5 Level 03 (Wed 7pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 8055
+        },
+        {
+            "classId": 19,
+            "expected": "M1 Level 04 (Thurs 7pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 8395
+        },
+        {
+            "classId": 20,
+            "expected": "M2 Level 05 (Fri 7pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 8739
+        },
+        {
+            "classId": 21,
+            "expected": "E4 Level 06 (Mon 8pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 9080
+        },
+        {
+            "classId": 22,
+            "expected": "E5 Level 07 (Tues 8pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 9421
+        },
+        {
+            "classId": 23,
+            "expected": "M1 Level 08 (Wed 8pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 9762
+        },
+        {
+            "classId": 24,
+            "expected": "M2 Level 01 (Thurs 8pm) - 25 Students",
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 10104
+        }
+    ],
+    "classInformationRowsMatchInOrder": true,
+    "databaseSha256": "c036a9c86fc889d577bcf0374ef0e48b448f8b8dc03ba66eba6c3446830afb47",
+    "fixedSourceStrings": [
+        {
+            "expected": "Sub Prep",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Thank you for subbing for me!",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Important Information",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Campus Information",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Personal Zoom Information",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Class Materials & Lesson Notes",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Book Report Grading",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Schedule",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Office Number",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Office WiFi",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "WiFi Password",
+            "occurrences": 25,
+            "present": true
+        },
+        {
+            "expected": "Photocopier Code",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Zoom Login ID",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Zoom Password",
+            "occurrences": 25,
+            "present": true
+        },
+        {
+            "expected": "Materials Location",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Grading Instructions",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Special Instructions",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "Classes",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Sub Notes",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "418",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "Native Room_5G",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "dyb418000",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Scoring: 0 / 20 / 40 / 60 / 80 / 100 Comments: Please leave a comment about what the student did well and what they need to work on.",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Teacher 01",
+            "occurrences": 4,
+            "present": true
+        },
+        {
+            "expected": "301",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-01",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-01",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "LAN",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Zoom",
+            "occurrences": 57,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 02",
+            "occurrences": 4,
+            "present": true
+        },
+        {
+            "expected": "302",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-02",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-02",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Both",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Any",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 03",
+            "occurrences": 4,
+            "present": true
+        },
+        {
+            "expected": "303",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-03",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-03",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 04",
+            "occurrences": 4,
+            "present": true
+        },
+        {
+            "expected": "304",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-04",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-04",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "WiFi",
+            "occurrences": 80,
+            "present": true
+        },
+        {
+            "expected": "HDMI",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 05",
+            "occurrences": 4,
+            "present": true
+        },
+        {
+            "expected": "305",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-05",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-05",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "LAN",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Zoom",
+            "occurrences": 57,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 06",
+            "occurrences": 4,
+            "present": true
+        },
+        {
+            "expected": "306",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-06",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-06",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Both",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Any",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 07",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "307",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-07",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-07",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 08",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "308",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-08",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-08",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "WiFi",
+            "occurrences": 80,
+            "present": true
+        },
+        {
+            "expected": "HDMI",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 09",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "309",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-09",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-09",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "LAN",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Zoom",
+            "occurrences": 57,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 10",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "310",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-10",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-10",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Both",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Any",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 11",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "311",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-11",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-11",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 12",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "312",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-12",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-12",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "WiFi",
+            "occurrences": 80,
+            "present": true
+        },
+        {
+            "expected": "HDMI",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 13",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "313",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-13",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-13",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "LAN",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Zoom",
+            "occurrences": 57,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 14",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "314",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-14",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-14",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Both",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Any",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 15",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "315",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-15",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-15",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 16",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "316",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-16",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-16",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "WiFi",
+            "occurrences": 80,
+            "present": true
+        },
+        {
+            "expected": "HDMI",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 17",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "317",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-17",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-17",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "LAN",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Zoom",
+            "occurrences": 57,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 18",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "318",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-18",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-18",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Both",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Any",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 19",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "319",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-19",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-19",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 20",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "320",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-20",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-20",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "WiFi",
+            "occurrences": 80,
+            "present": true
+        },
+        {
+            "expected": "HDMI",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 21",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "321",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-21",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-21",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "LAN",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Zoom",
+            "occurrences": 57,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 22",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "322",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-22",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-22",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "Both",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Any",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 23",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "323",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-23",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-23",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "N/A",
+            "occurrences": 16,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        },
+        {
+            "expected": "Teacher 24",
+            "occurrences": 3,
+            "present": true
+        },
+        {
+            "expected": "324",
+            "occurrences": 2,
+            "present": true
+        },
+        {
+            "expected": "HeavyFixture-WiFi-24",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "heavy-fixture-24",
+            "occurrences": 1,
+            "present": true
+        },
+        {
+            "expected": "fixture-only",
+            "occurrences": 50,
+            "present": true
+        },
+        {
+            "expected": "WiFi",
+            "occurrences": 80,
+            "present": true
+        },
+        {
+            "expected": "HDMI",
+            "occurrences": 6,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture teacher.",
+            "occurrences": 24,
+            "present": true
+        },
+        {
+            "expected": "Synthetic large startup fixture class.",
+            "occurrences": 30,
+            "present": true
+        }
+    ],
+    "fixedSourceStringsMatch": true,
+    "loadPdfTextMatchesAuditedPages": true,
+    "pageCount": 12,
+    "pageTexts": [
+        {
+            "page": 1,
+            "text": "Sub Prep\r\nThank you for subbing for me!\r\nImportant Information\r\nCampus Information\r\nOffice Number\r\n418\r\nOffice WiFi\r\nNative Room_5G\r\nWiFi Password\r\ndyb418000\r\nPhotocopier Code\r\nN/A\r\nPersonal Zoom Information\r\nZoom Login ID\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClass Materials & Lesson Notes\r\nMaterials Location\r\nN/A\r\nDetailed Class & Lesson Notes\r\nN/A\r\nBook Report Grading\r\nGrading Instructions\r\nScoring: 0 / 20 / 40 / 60 / 80 / 100\r\nComments: Please leave a comment about what the student did well and what they need to work on. Special Instructions\r\nN/A\r\nSchedule\r\nTime Monday Tuesday Wednesday Thursday Friday\r\n4:00 - 4:50 PM\r\nTeacher 01 301\r\nE4 - Level 02\r\nTeacher 02 302\r\nE5 - Level 03\r\nTeacher 03 303\r\nM1 - Level 04\r\nTeacher 04 304\r\nM2 - Level 05\r\nTeacher 05 305\r\nE4 - Level 06\r\n5:00 - 5:50 PM\r\nTeacher 06 306\r\nE5 - Level 07\r\nTeacher 07 307\r\nM1 - Level 08\r\nTeacher 08 308\r\nM2 - Level 01\r\nTeacher 09 309\r\nE4 - Level 02\r\nTeacher 10 310\r\nE5 - Level 03\r\n6:00 - 6:50 PM\r\nTeacher 11 311\r\nM1 - Level 04\r\nTeacher 12 312\r\nM2 - Level 05\r\nTeacher 13 313\r\nE4 - Level 06\r\nTeacher 14 314\r\nE5 - Level 07\r\nTeacher 15 315\r\nM1 - Level 08\r\n7:00 - 7:50 PM\r\nTeacher 16 316\r\nM2 - Level 01\r\nTeacher 17 317\r\nE4 - Level 02\r\nTeacher 18 318\r\nE5 - Level 03\r\nTeacher 19 319\r\nM1 - Level 04\r\nTeacher 20 320\r\nM2 - Level 05\r\n8:00 - 8:50 PM\r\nTeacher 21 321\r\nE4 - Level 06\r\nTeacher 22 322\r\nE5 - Level 07\r\nTeacher 23 323\r\nM1 - Level 08\r\nTeacher 24 324\r\nM2 - Level 01\r\nTeacher 01 301\r\nE4 - Level 02\r\n9:00 - 9:50 PM\r\nTeacher 02 302\r\nE5 - Level 03\r\nTeacher 03 303\r\nM1 - Level 04\r\nTeacher 04 304\r\nM2 - Level 05\r\nTeacher 05 305\r\nE4 - Level 06\r\nTeacher 06 306\r\nE5 - Level 07"
+        },
+        {
+            "page": 2,
+            "text": "Teacher 01\r\nEnglish Name\r\nTeacher 01\r\nRoom\r\n301\r\nWiFi Name\r\nHeavyFixture-WiFi-01\r\nZoom ID\r\nheavy-fixture-01\r\nInternet Type\r\nLAN\r\nProjection Type\r\nZoom\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE4 Level 02 (Mon 4pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. E4 Level 02 (Fri 8pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 02\r\nEnglish Name\r\nTeacher 02\r\nRoom\r\n302\r\nWiFi Name\r\nHeavyFixture-WiFi-02\r\nZoom ID\r\nheavy-fixture-02\r\nInternet Type\r\nBoth\r\nProjection Type\r\nAny\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE5 Level 03 (Mon 9pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. E5 Level 03 (Tues 4pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 03\r\nEnglish Name\r\nTeacher 03\r\nRoom\r\n303\r\nWiFi Name\r\nHeavyFixture-WiFi-03\r\nZoom ID\r\nheavy-fixture-03\r\nInternet Type\r\nN/A\r\nProjection Type\r\nN/A\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM1 Level 04 (Tues 9pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. M1 Level 04 (Wed 4pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 3,
+            "text": "Teacher 04\r\nEnglish Name\r\nTeacher 04\r\nRoom\r\n304\r\nWiFi Name\r\nHeavyFixture-WiFi-04\r\nZoom ID\r\nheavy-fixture-04\r\nInternet Type\r\nWiFi\r\nProjection Type\r\nHDMI\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM2 Level 05 (Wed 9pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. M2 Level 05 (Thurs 4pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 05\r\nEnglish Name\r\nTeacher 05\r\nRoom\r\n305\r\nWiFi Name\r\nHeavyFixture-WiFi-05\r\nZoom ID\r\nheavy-fixture-05\r\nInternet Type\r\nLAN\r\nProjection Type\r\nZoom\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE4 Level 06 (Thurs 9pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. E4 Level 06 (Fri 4pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 06\r\nEnglish Name\r\nTeacher 06\r\nRoom\r\n306\r\nWiFi Name\r\nHeavyFixture-WiFi-06\r\nZoom ID\r\nheavy-fixture-06\r\nInternet Type\r\nBoth\r\nProjection Type\r\nAny\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE5 Level 07 (Mon 5pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. E5 Level 07 (Fri 9pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 4,
+            "text": "Teacher 07\r\nEnglish Name\r\nTeacher 07\r\nRoom\r\n307\r\nWiFi Name\r\nHeavyFixture-WiFi-07\r\nZoom ID\r\nheavy-fixture-07\r\nInternet Type\r\nN/A\r\nProjection Type\r\nN/A\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM1 Level 08 (Tues 5pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 08\r\nEnglish Name\r\nTeacher 08\r\nRoom\r\n308\r\nWiFi Name\r\nHeavyFixture-WiFi-08\r\nZoom ID\r\nheavy-fixture-08\r\nInternet Type\r\nWiFi\r\nProjection Type\r\nHDMI\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM2 Level 01 (Wed 5pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 09\r\nEnglish Name\r\nTeacher 09\r\nRoom\r\n309\r\nWiFi Name\r\nHeavyFixture-WiFi-09\r\nZoom ID\r\nheavy-fixture-09\r\nInternet Type\r\nLAN\r\nProjection Type\r\nZoom\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE4 Level 02 (Thurs 5pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 5,
+            "text": "Teacher 10\r\nEnglish Name\r\nTeacher 10\r\nRoom\r\n310\r\nWiFi Name\r\nHeavyFixture-WiFi-10\r\nZoom ID\r\nheavy-fixture-10\r\nInternet Type\r\nBoth\r\nProjection Type\r\nAny\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE5 Level 03 (Fri 5pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 6,
+            "text": "Teacher 11\r\nEnglish Name\r\nTeacher 11\r\nRoom\r\n311\r\nWiFi Name\r\nHeavyFixture-WiFi-11\r\nZoom ID\r\nheavy-fixture-11\r\nInternet Type\r\nN/A\r\nProjection Type\r\nN/A\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM1 Level 04 (Mon 6pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 12\r\nEnglish Name\r\nTeacher 12\r\nRoom\r\n312\r\nWiFi Name\r\nHeavyFixture-WiFi-12\r\nZoom ID\r\nheavy-fixture-12\r\nInternet Type\r\nWiFi\r\nProjection Type\r\nHDMI\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM2 Level 05 (Tues 6pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 13\r\nEnglish Name\r\nTeacher 13\r\nRoom\r\n313\r\nWiFi Name\r\nHeavyFixture-WiFi-13\r\nZoom ID\r\nheavy-fixture-13\r\nInternet Type\r\nLAN\r\nProjection Type\r\nZoom\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE4 Level 06 (Wed 6pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 7,
+            "text": "Teacher 14\r\nEnglish Name\r\nTeacher 14\r\nRoom\r\n314\r\nWiFi Name\r\nHeavyFixture-WiFi-14\r\nZoom ID\r\nheavy-fixture-14\r\nInternet Type\r\nBoth\r\nProjection Type\r\nAny\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE5 Level 07 (Thurs 6pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 8,
+            "text": "Teacher 15\r\nEnglish Name\r\nTeacher 15\r\nRoom\r\n315\r\nWiFi Name\r\nHeavyFixture-WiFi-15\r\nZoom ID\r\nheavy-fixture-15\r\nInternet Type\r\nN/A\r\nProjection Type\r\nN/A\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM1 Level 08 (Fri 6pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 16\r\nEnglish Name\r\nTeacher 16\r\nRoom\r\n316\r\nWiFi Name\r\nHeavyFixture-WiFi-16\r\nZoom ID\r\nheavy-fixture-16\r\nInternet Type\r\nWiFi\r\nProjection Type\r\nHDMI\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM2 Level 01 (Mon 7pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 17\r\nEnglish Name\r\nTeacher 17\r\nRoom\r\n317\r\nWiFi Name\r\nHeavyFixture-WiFi-17\r\nZoom ID\r\nheavy-fixture-17\r\nInternet Type\r\nLAN\r\nProjection Type\r\nZoom\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE4 Level 02 (Tues 7pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 9,
+            "text": "Teacher 18\r\nEnglish Name\r\nTeacher 18\r\nRoom\r\n318\r\nWiFi Name\r\nHeavyFixture-WiFi-18\r\nZoom ID\r\nheavy-fixture-18\r\nInternet Type\r\nBoth\r\nProjection Type\r\nAny\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE5 Level 03 (Wed 7pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 10,
+            "text": "Teacher 19\r\nEnglish Name\r\nTeacher 19\r\nRoom\r\n319\r\nWiFi Name\r\nHeavyFixture-WiFi-19\r\nZoom ID\r\nheavy-fixture-19\r\nInternet Type\r\nN/A\r\nProjection Type\r\nN/A\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM1 Level 04 (Thurs 7pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 20\r\nEnglish Name\r\nTeacher 20\r\nRoom\r\n320\r\nWiFi Name\r\nHeavyFixture-WiFi-20\r\nZoom ID\r\nheavy-fixture-20\r\nInternet Type\r\nWiFi\r\nProjection Type\r\nHDMI\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM2 Level 05 (Fri 7pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 21\r\nEnglish Name\r\nTeacher 21\r\nRoom\r\n321\r\nWiFi Name\r\nHeavyFixture-WiFi-21\r\nZoom ID\r\nheavy-fixture-21\r\nInternet Type\r\nLAN\r\nProjection Type\r\nZoom\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE4 Level 06 (Mon 8pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 11,
+            "text": "Teacher 22\r\nEnglish Name\r\nTeacher 22\r\nRoom\r\n322\r\nWiFi Name\r\nHeavyFixture-WiFi-22\r\nZoom ID\r\nheavy-fixture-22\r\nInternet Type\r\nBoth\r\nProjection Type\r\nAny\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nE5 Level 07 (Tues 8pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 23\r\nEnglish Name\r\nTeacher 23\r\nRoom\r\n323\r\nWiFi Name\r\nHeavyFixture-WiFi-23\r\nZoom ID\r\nheavy-fixture-23\r\nInternet Type\r\nN/A\r\nProjection Type\r\nN/A\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM1 Level 08 (Wed 8pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher.\r\nTeacher 24\r\nEnglish Name\r\nTeacher 24\r\nRoom\r\n324\r\nWiFi Name\r\nHeavyFixture-WiFi-24\r\nZoom ID\r\nheavy-fixture-24\r\nInternet Type\r\nWiFi\r\nProjection Type\r\nHDMI\r\nWiFi Password\r\nfixture-only\r\nZoom Password\r\nfixture-only\r\nClasses\r\nM2 Level 01 (Thurs 8pm) - 25 Students\r\nNotes: Synthetic large startup fixture class. Co-Teacher Notes\r\nSynthetic large startup fixture teacher."
+        },
+        {
+            "page": 12,
+            "text": "Sub Notes\r\nIf there is anything important that you want me to know, please leave me some notes."
+        }
+    ],
+    "result": "pass",
+    "scheduleRecords": [
+        {
+            "classId": 1,
+            "day": "Monday",
+            "expected": "Teacher 01 301 E4 - Level 02",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 70
+        },
+        {
+            "classId": 2,
+            "day": "Tuesday",
+            "expected": "Teacher 02 302 E5 - Level 03",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 99
+        },
+        {
+            "classId": 3,
+            "day": "Wednesday",
+            "expected": "Teacher 03 303 M1 - Level 04",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 128
+        },
+        {
+            "classId": 4,
+            "day": "Thursday",
+            "expected": "Teacher 04 304 M2 - Level 05",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 157
+        },
+        {
+            "classId": 5,
+            "day": "Friday",
+            "expected": "Teacher 05 305 E4 - Level 06",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 186
+        },
+        {
+            "classId": 6,
+            "day": "Monday",
+            "expected": "Teacher 06 306 E5 - Level 07",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 230
+        },
+        {
+            "classId": 7,
+            "day": "Tuesday",
+            "expected": "Teacher 07 307 M1 - Level 08",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 259
+        },
+        {
+            "classId": 8,
+            "day": "Wednesday",
+            "expected": "Teacher 08 308 M2 - Level 01",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 288
+        },
+        {
+            "classId": 9,
+            "day": "Thursday",
+            "expected": "Teacher 09 309 E4 - Level 02",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 317
+        },
+        {
+            "classId": 10,
+            "day": "Friday",
+            "expected": "Teacher 10 310 E5 - Level 03",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 346
+        },
+        {
+            "classId": 11,
+            "day": "Monday",
+            "expected": "Teacher 11 311 M1 - Level 04",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 390
+        },
+        {
+            "classId": 12,
+            "day": "Tuesday",
+            "expected": "Teacher 12 312 M2 - Level 05",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 419
+        },
+        {
+            "classId": 13,
+            "day": "Wednesday",
+            "expected": "Teacher 13 313 E4 - Level 06",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 448
+        },
+        {
+            "classId": 14,
+            "day": "Thursday",
+            "expected": "Teacher 14 314 E5 - Level 07",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 477
+        },
+        {
+            "classId": 15,
+            "day": "Friday",
+            "expected": "Teacher 15 315 M1 - Level 08",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 506
+        },
+        {
+            "classId": 16,
+            "day": "Monday",
+            "expected": "Teacher 16 316 M2 - Level 01",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 550
+        },
+        {
+            "classId": 17,
+            "day": "Tuesday",
+            "expected": "Teacher 17 317 E4 - Level 02",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 579
+        },
+        {
+            "classId": 18,
+            "day": "Wednesday",
+            "expected": "Teacher 18 318 E5 - Level 03",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 608
+        },
+        {
+            "classId": 19,
+            "day": "Thursday",
+            "expected": "Teacher 19 319 M1 - Level 04",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 637
+        },
+        {
+            "classId": 20,
+            "day": "Friday",
+            "expected": "Teacher 20 320 M2 - Level 05",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 666
+        },
+        {
+            "classId": 21,
+            "day": "Monday",
+            "expected": "Teacher 21 321 E4 - Level 06",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 710
+        },
+        {
+            "classId": 22,
+            "day": "Tuesday",
+            "expected": "Teacher 22 322 E5 - Level 07",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 739
+        },
+        {
+            "classId": 23,
+            "day": "Wednesday",
+            "expected": "Teacher 23 323 M1 - Level 08",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 768
+        },
+        {
+            "classId": 24,
+            "day": "Thursday",
+            "expected": "Teacher 24 324 M2 - Level 01",
+            "expectedOccurrences": 1,
+            "inOrder": true,
+            "occurrences": 1,
+            "position": 797
+        },
+        {
+            "classId": 25,
+            "day": "Friday",
+            "expected": "Teacher 01 301 E4 - Level 02",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 826
+        },
+        {
+            "classId": 26,
+            "day": "Monday",
+            "expected": "Teacher 02 302 E5 - Level 03",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 870
+        },
+        {
+            "classId": 27,
+            "day": "Tuesday",
+            "expected": "Teacher 03 303 M1 - Level 04",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 899
+        },
+        {
+            "classId": 28,
+            "day": "Wednesday",
+            "expected": "Teacher 04 304 M2 - Level 05",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 928
+        },
+        {
+            "classId": 29,
+            "day": "Thursday",
+            "expected": "Teacher 05 305 E4 - Level 06",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 957
+        },
+        {
+            "classId": 30,
+            "day": "Friday",
+            "expected": "Teacher 06 306 E5 - Level 07",
+            "expectedOccurrences": 2,
+            "inOrder": true,
+            "occurrences": 2,
+            "position": 986
+        }
+    ],
+    "scheduleRecordsMatchInOrder": true,
+    "scheduleRows": [
+        {
+            "expected": "4:00 - 4:50 PM",
+            "inOrder": true,
+            "position": 55
+        },
+        {
+            "expected": "5:00 - 5:50 PM",
+            "inOrder": true,
+            "position": 215
+        },
+        {
+            "expected": "6:00 - 6:50 PM",
+            "inOrder": true,
+            "position": 375
+        },
+        {
+            "expected": "7:00 - 7:50 PM",
+            "inOrder": true,
+            "position": 535
+        },
+        {
+            "expected": "8:00 - 8:50 PM",
+            "inOrder": true,
+            "position": 695
+        },
+        {
+            "expected": "9:00 - 9:50 PM",
+            "inOrder": true,
+            "position": 855
+        }
+    ],
+    "scheduleRowsMatchInOrder": true,
+    "scheduleSectionBoundsValid": true,
+    "schema": "classmngr-c53-subprep-text-audit-v1",
+    "searchResults": [
+        {
+            "actualHits": 1,
+            "actualPages": [
+                1
+            ],
+            "actualResultOrdinals": [
+                0
+            ],
+            "completedAfterQuery": true,
+            "contextAudit": [
+                {
+                    "contextAfter": "⏎WiFi Password⏎dyb418000⏎Photocopier Code⏎N/A⏎Personal Zoom",
+                    "contextBefore": "formation⏎Campus Information⏎Office Number⏎418⏎Office WiFi⏎",
+                    "matchesPageTextAroundOccurrence": true,
+                    "normalizedTextPosition": 110,
+                    "page": 1,
+                    "resultOrdinal": 0
+                }
+            ],
+            "expectedHits": 1,
+            "expectedPages": [
+                1
+            ],
+            "hitAudit": [
+                {
+                    "contextMatchesPageOccurrence": true,
+                    "copiedText": "Native Room_5G",
+                    "copiedTextMatchesQuery": true,
+                    "page": 1,
+                    "rawTextPosition": 117,
+                    "resultOrdinal": 0
+                }
+            ],
+            "matches": true,
+            "query": "Native Room_5G",
+            "selectionTextMatches": true,
+            "status": 2
+        },
+        {
+            "actualHits": 4,
+            "actualPages": [
+                1,
+                1,
+                1,
+                1
+            ],
+            "actualResultOrdinals": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "completedAfterQuery": true,
+            "contextAudit": [
+                {
+                    "contextAfter": "⏎Teacher 02 302⏎E5 - Level 03⏎Teacher 03 303⏎M1 - Level 04⏎",
+                    "contextBefore": "sday Wednesday Thursday Friday⏎4:00 - 4:50 PM⏎Teacher 01 301⏎",
+                    "matchesPageTextAroundOccurrence": true,
+                    "normalizedTextPosition": 622,
+                    "page": 1,
+                    "resultOrdinal": 0
+                },
+                {
+                    "contextAfter": "⏎Teacher 10 310⏎E5 - Level 03⏎6:00 - 6:50 PM⏎Teacher 11 311",
+                    "contextBefore": "⏎M1 - Level 08⏎Teacher 08 308⏎M2 - Level 01⏎Teacher 09 309⏎",
+                    "matchesPageTextAroundOccurrence": true,
+                    "normalizedTextPosition": 869,
+                    "page": 1,
+                    "resultOrdinal": 1
+                },
+                {
+                    "contextAfter": "⏎Teacher 18 318⏎E5 - Level 03⏎Teacher 19 319⏎M1 - Level 04⏎",
+                    "contextBefore": "⏎7:00 - 7:50 PM⏎Teacher 16 316⏎M2 - Level 01⏎Teacher 17 317⏎",
+                    "matchesPageTextAroundOccurrence": true,
+                    "normalizedTextPosition": 1131,
+                    "page": 1,
+                    "resultOrdinal": 2
+                },
+                {
+                    "contextAfter": "⏎9:00 - 9:50 PM⏎Teacher 02 302⏎E5 - Level 03⏎Teacher 03 303",
+                    "contextBefore": "⏎M1 - Level 08⏎Teacher 24 324⏎M2 - Level 01⏎Teacher 01 301⏎",
+                    "matchesPageTextAroundOccurrence": true,
+                    "normalizedTextPosition": 1378,
+                    "page": 1,
+                    "resultOrdinal": 3
+                }
+            ],
+            "expectedHits": 4,
+            "expectedPages": [
+                1,
+                1,
+                1,
+                1
+            ],
+            "hitAudit": [
+                {
+                    "contextMatchesPageOccurrence": true,
+                    "copiedText": "E4 - Level 02",
+                    "copiedTextMatchesQuery": true,
+                    "page": 1,
+                    "rawTextPosition": 653,
+                    "resultOrdinal": 0
+                },
+                {
+                    "contextMatchesPageOccurrence": true,
+                    "copiedText": "E4 - Level 02",
+                    "copiedTextMatchesQuery": true,
+                    "page": 1,
+                    "rawTextPosition": 917,
+                    "resultOrdinal": 1
+                },
+                {
+                    "contextMatchesPageOccurrence": true,
+                    "copiedText": "E4 - Level 02",
+                    "copiedTextMatchesQuery": true,
+                    "page": 1,
+                    "rawTextPosition": 1197,
+                    "resultOrdinal": 2
+                },
+                {
+                    "contextMatchesPageOccurrence": true,
+                    "copiedText": "E4 - Level 02",
+                    "copiedTextMatchesQuery": true,
+                    "page": 1,
+                    "rawTextPosition": 1461,
+                    "resultOrdinal": 3
+                }
+            ],
+            "matches": true,
+            "query": "E4 - Level 02",
+            "selectionTextMatches": true,
+            "status": 2
+        },
+        {
+            "actualHits": 1,
+            "actualPages": [
+                2
+            ],
+            "actualResultOrdinals": [
+                0
+            ],
+            "completedAfterQuery": true,
+            "contextAudit": [
+                {
+                    "contextAfter": "⏎Notes: Synthetic large startup fixture class. E4 Level 02 (Fri",
+                    "contextBefore": "i Password⏎fixture-only⏎Zoom Password⏎fixture-only⏎Classes⏎",
+                    "matchesPageTextAroundOccurrence": true,
+                    "normalizedTextPosition": 201,
+                    "page": 2,
+                    "resultOrdinal": 0
+                }
+            ],
+            "expectedHits": 1,
+            "expectedPages": [
+                2
+            ],
+            "hitAudit": [
+                {
+                    "contextMatchesPageOccurrence": true,
+                    "copiedText": "E4 Level 02 (Mon 4pm) - 25 Students",
+                    "copiedTextMatchesQuery": true,
+                    "page": 2,
+                    "rawTextPosition": 219,
+                    "resultOrdinal": 0
+                }
+            ],
+            "matches": true,
+            "query": "E4 Level 02 (Mon 4pm) - 25 Students",
+            "selectionTextMatches": true,
+            "status": 2
+        }
+    ],
+    "searchesMatchSourceText": true,
+    "sourceOracleSchema": "classmngr-c53-subprep-source-text-oracle-v1",
+    "sourceScheduleRecordCount": 30,
+    "sqlScheduleRecords": [
+        {
+            "classId": 1,
+            "day": "Monday",
+            "expectedClassLabel": "E4 Level 02",
+            "expectedTeacherRoom": "Teacher 01 (301)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 02",
+            "projectedTeacherLine": "Teacher 01 301"
+        },
+        {
+            "classId": 6,
+            "day": "Monday",
+            "expectedClassLabel": "E5 Level 07",
+            "expectedTeacherRoom": "Teacher 06 (306)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 07",
+            "projectedTeacherLine": "Teacher 06 306"
+        },
+        {
+            "classId": 11,
+            "day": "Monday",
+            "expectedClassLabel": "M1 Level 04",
+            "expectedTeacherRoom": "Teacher 11 (311)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 04",
+            "projectedTeacherLine": "Teacher 11 311"
+        },
+        {
+            "classId": 16,
+            "day": "Monday",
+            "expectedClassLabel": "M2 Level 01",
+            "expectedTeacherRoom": "Teacher 16 (316)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 01",
+            "projectedTeacherLine": "Teacher 16 316"
+        },
+        {
+            "classId": 21,
+            "day": "Monday",
+            "expectedClassLabel": "E4 Level 06",
+            "expectedTeacherRoom": "Teacher 21 (321)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 06",
+            "projectedTeacherLine": "Teacher 21 321"
+        },
+        {
+            "classId": 26,
+            "day": "Monday",
+            "expectedClassLabel": "E5 Level 03",
+            "expectedTeacherRoom": "Teacher 02 (302)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 03",
+            "projectedTeacherLine": "Teacher 02 302"
+        },
+        {
+            "classId": 2,
+            "day": "Tuesday",
+            "expectedClassLabel": "E5 Level 03",
+            "expectedTeacherRoom": "Teacher 02 (302)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 03",
+            "projectedTeacherLine": "Teacher 02 302"
+        },
+        {
+            "classId": 7,
+            "day": "Tuesday",
+            "expectedClassLabel": "M1 Level 08",
+            "expectedTeacherRoom": "Teacher 07 (307)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 08",
+            "projectedTeacherLine": "Teacher 07 307"
+        },
+        {
+            "classId": 12,
+            "day": "Tuesday",
+            "expectedClassLabel": "M2 Level 05",
+            "expectedTeacherRoom": "Teacher 12 (312)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 05",
+            "projectedTeacherLine": "Teacher 12 312"
+        },
+        {
+            "classId": 17,
+            "day": "Tuesday",
+            "expectedClassLabel": "E4 Level 02",
+            "expectedTeacherRoom": "Teacher 17 (317)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 02",
+            "projectedTeacherLine": "Teacher 17 317"
+        },
+        {
+            "classId": 22,
+            "day": "Tuesday",
+            "expectedClassLabel": "E5 Level 07",
+            "expectedTeacherRoom": "Teacher 22 (322)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 07",
+            "projectedTeacherLine": "Teacher 22 322"
+        },
+        {
+            "classId": 27,
+            "day": "Tuesday",
+            "expectedClassLabel": "M1 Level 04",
+            "expectedTeacherRoom": "Teacher 03 (303)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 04",
+            "projectedTeacherLine": "Teacher 03 303"
+        },
+        {
+            "classId": 3,
+            "day": "Wednesday",
+            "expectedClassLabel": "M1 Level 04",
+            "expectedTeacherRoom": "Teacher 03 (303)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 04",
+            "projectedTeacherLine": "Teacher 03 303"
+        },
+        {
+            "classId": 8,
+            "day": "Wednesday",
+            "expectedClassLabel": "M2 Level 01",
+            "expectedTeacherRoom": "Teacher 08 (308)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 01",
+            "projectedTeacherLine": "Teacher 08 308"
+        },
+        {
+            "classId": 13,
+            "day": "Wednesday",
+            "expectedClassLabel": "E4 Level 06",
+            "expectedTeacherRoom": "Teacher 13 (313)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 06",
+            "projectedTeacherLine": "Teacher 13 313"
+        },
+        {
+            "classId": 18,
+            "day": "Wednesday",
+            "expectedClassLabel": "E5 Level 03",
+            "expectedTeacherRoom": "Teacher 18 (318)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 03",
+            "projectedTeacherLine": "Teacher 18 318"
+        },
+        {
+            "classId": 23,
+            "day": "Wednesday",
+            "expectedClassLabel": "M1 Level 08",
+            "expectedTeacherRoom": "Teacher 23 (323)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 08",
+            "projectedTeacherLine": "Teacher 23 323"
+        },
+        {
+            "classId": 28,
+            "day": "Wednesday",
+            "expectedClassLabel": "M2 Level 05",
+            "expectedTeacherRoom": "Teacher 04 (304)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 05",
+            "projectedTeacherLine": "Teacher 04 304"
+        },
+        {
+            "classId": 4,
+            "day": "Thursday",
+            "expectedClassLabel": "M2 Level 05",
+            "expectedTeacherRoom": "Teacher 04 (304)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 05",
+            "projectedTeacherLine": "Teacher 04 304"
+        },
+        {
+            "classId": 9,
+            "day": "Thursday",
+            "expectedClassLabel": "E4 Level 02",
+            "expectedTeacherRoom": "Teacher 09 (309)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 02",
+            "projectedTeacherLine": "Teacher 09 309"
+        },
+        {
+            "classId": 14,
+            "day": "Thursday",
+            "expectedClassLabel": "E5 Level 07",
+            "expectedTeacherRoom": "Teacher 14 (314)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 07",
+            "projectedTeacherLine": "Teacher 14 314"
+        },
+        {
+            "classId": 19,
+            "day": "Thursday",
+            "expectedClassLabel": "M1 Level 04",
+            "expectedTeacherRoom": "Teacher 19 (319)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 04",
+            "projectedTeacherLine": "Teacher 19 319"
+        },
+        {
+            "classId": 24,
+            "day": "Thursday",
+            "expectedClassLabel": "M2 Level 01",
+            "expectedTeacherRoom": "Teacher 24 (324)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 01",
+            "projectedTeacherLine": "Teacher 24 324"
+        },
+        {
+            "classId": 29,
+            "day": "Thursday",
+            "expectedClassLabel": "E4 Level 06",
+            "expectedTeacherRoom": "Teacher 05 (305)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 06",
+            "projectedTeacherLine": "Teacher 05 305"
+        },
+        {
+            "classId": 5,
+            "day": "Friday",
+            "expectedClassLabel": "E4 Level 06",
+            "expectedTeacherRoom": "Teacher 05 (305)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 06",
+            "projectedTeacherLine": "Teacher 05 305"
+        },
+        {
+            "classId": 10,
+            "day": "Friday",
+            "expectedClassLabel": "E5 Level 03",
+            "expectedTeacherRoom": "Teacher 10 (310)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 03",
+            "projectedTeacherLine": "Teacher 10 310"
+        },
+        {
+            "classId": 15,
+            "day": "Friday",
+            "expectedClassLabel": "M1 Level 08",
+            "expectedTeacherRoom": "Teacher 15 (315)",
+            "matches": true,
+            "projectedClassLine": "M1 Level 08",
+            "projectedTeacherLine": "Teacher 15 315"
+        },
+        {
+            "classId": 20,
+            "day": "Friday",
+            "expectedClassLabel": "M2 Level 05",
+            "expectedTeacherRoom": "Teacher 20 (320)",
+            "matches": true,
+            "projectedClassLine": "M2 Level 05",
+            "projectedTeacherLine": "Teacher 20 320"
+        },
+        {
+            "classId": 25,
+            "day": "Friday",
+            "expectedClassLabel": "E4 Level 02",
+            "expectedTeacherRoom": "Teacher 01 (301)",
+            "matches": true,
+            "projectedClassLine": "E4 Level 02",
+            "projectedTeacherLine": "Teacher 01 301"
+        },
+        {
+            "classId": 30,
+            "day": "Friday",
+            "expectedClassLabel": "E5 Level 07",
+            "expectedTeacherRoom": "Teacher 06 (306)",
+            "matches": true,
+            "projectedClassLine": "E5 Level 07",
+            "projectedTeacherLine": "Teacher 06 306"
+        }
+    ],
+    "sqlScheduleRecordsMatch": true,
+    "unexpectedCharacters": [
+    ],
+    "unexpectedPrivateUseOrControlFound": false
+}

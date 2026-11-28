@@ -1,0 +1,349 @@
+{
+  "taskId": "phase7_c53_subprep_finalizer_implementation_02",
+  "documents": [
+    {
+      "path": "D:/Git/ClassMngr-cpp/artifacts/phase10/p10-win-c53-subprep-20261128/repair1/final-capture2/next-capture/next-output/Teacher 01 (14 - 18 Sep 2026)/Sub Prep.pdf",
+      "sha256": "e700ef26e1ce80c5e226177326ad3ae0db974841838eaf4f92af5e7cb7fa91a1",
+      "pageCount": 12,
+      "pageFonts": [
+        {
+          "page": 1,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 51,
+          "textCodeUses": 833,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 97,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 1,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 50,
+          "textCodeUses": 612,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 124,
+            "U+002D": 32,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 2,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 47,
+          "textCodeUses": 635,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 72,
+            "U+002D": 9,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 2,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 37,
+          "textCodeUses": 563,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 36,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 3,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 46,
+          "textCodeUses": 637,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 72,
+            "U+002D": 9,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 3,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 40,
+          "textCodeUses": 568,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 36,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 4,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 47,
+          "textCodeUses": 513,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 51,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 4,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 40,
+          "textCodeUses": 450,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 24,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 5,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 43,
+          "textCodeUses": 170,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 17,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 5,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 31,
+          "textCodeUses": 150,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 8,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 6,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 46,
+          "textCodeUses": 511,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 51,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 6,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 38,
+          "textCodeUses": 450,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 24,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 7,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 45,
+          "textCodeUses": 172,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 17,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 7,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 31,
+          "textCodeUses": 150,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 8,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 8,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 47,
+          "textCodeUses": 511,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 51,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 8,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 40,
+          "textCodeUses": 450,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 24,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 9,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 45,
+          "textCodeUses": 170,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 17,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 9,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 31,
+          "textCodeUses": 150,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 8,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 10,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 48,
+          "textCodeUses": 512,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 51,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 10,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 40,
+          "textCodeUses": 450,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 24,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 11,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 47,
+          "textCodeUses": 513,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 51,
+            "U+002D": 6,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 11,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 36,
+          "textCodeUses": 449,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 24,
+            "U+002D": 18,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 12,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 9,
+          "textCodeUses": 9,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 1,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 12,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 23,
+          "textCodeUses": 84,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 15,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        }
+      ],
+      "allUsedCodesMappedToNonControlUnicode": true
+    }
+  ]
+}

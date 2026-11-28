@@ -741,7 +741,7 @@ GeneratedPackage generateAt(
     Request& request,
     const ClassMngr::Next::Application::SubPrepGenerationPlan& plan,
     const QString& packageDirectory,
-    const bool finalizeRosterText
+    const bool finalizeText
     )
 {
     if (!QDir().mkpath(packageDirectory))
@@ -761,7 +761,8 @@ GeneratedPackage generateAt(
             pdfGeneration,
             request.subPrep,
             subPrepPath,
-            outputFonts.ui
+            outputFonts.ui,
+            finalizeText
             );
 
     if (subPrepResult.status != SubPrepPrintService::Status::Sent)
@@ -844,7 +845,7 @@ GeneratedPackage generateAt(
                     request.rosterTemplate,
                     selectedExtraColumns,
                 request.perClassOrientation,
-                finalizeRosterText
+                finalizeText
                     );
 
             if (rosterResult.status != DocumentOutputStatus::Sent)
@@ -867,7 +868,7 @@ GeneratedPackage generateAt(
                 request.rosterTemplate,
                 {},
                 QPageLayout::Portrait,
-                finalizeRosterText
+                finalizeText
                 );
 
         if (rosterResult.status != DocumentOutputStatus::Sent)
@@ -1189,7 +1190,7 @@ static Result generateWithPlan(
     Request request,
     const ClassMngr::Next::Application::SubPrepGenerationPlan& plan,
     const RosterTemplateRenderer::Fonts& outputFonts,
-    const bool finalizeRosterText
+    const bool finalizeText
     );
 
 Result generate(
@@ -1247,7 +1248,7 @@ static Result generateWithPlan(
     Request request,
     const ClassMngr::Next::Application::SubPrepGenerationPlan& plan,
     const RosterTemplateRenderer::Fonts& outputFonts,
-    const bool finalizeRosterText
+    const bool finalizeText
     )
 {
     const bool createFolder = plan.output.createFolder;
@@ -1320,7 +1321,7 @@ static Result generateWithPlan(
         const GeneratedPackage generated =
             generateAt(
                 pdfGeneration, outputFonts, request, plan,
-                stagingDirectory.path(), finalizeRosterText);
+                stagingDirectory.path(), finalizeText);
         if (!generated.success)
         {
             return failed(generated.message);
@@ -1387,7 +1388,7 @@ static Result generateWithPlan(
         const GeneratedPackage generated =
             generateAt(
                 pdfGeneration, outputFonts, request, plan,
-                printOnlyDirectory->path(), finalizeRosterText);
+                printOnlyDirectory->path(), finalizeText);
         if (!generated.success)
         {
             return failed(generated.message);
@@ -1410,7 +1411,7 @@ static Result generateWithPlan(
 
     if (printPaperCopies)
     {
-        if (finalizeRosterText)
+        if (finalizeText)
         {
             try
             {
@@ -1489,7 +1490,7 @@ static Result generateWithPlan(
     {
         const QUrl packageUrl = QUrl::fromLocalFile(packageDirectory);
         bool opened = false;
-        if (finalizeRosterText)
+        if (finalizeText)
         {
             try
             {

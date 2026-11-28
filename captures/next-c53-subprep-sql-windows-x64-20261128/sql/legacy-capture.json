@@ -1,0 +1,67 @@
+{
+    "fonts": {
+        "InterSha256": "ea4e3d9970b9b6b566110a1b0e13635fe235280b83dd2443dcb3faca1e2456ef",
+        "PretendardSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+        "source": "same ClassMngrSubPrepShared embedded qrc resources"
+    },
+    "pdfs": [
+        {
+            "bytes": 76896,
+            "name": "Rosters - By Day.pdf",
+            "pageCount": 5,
+            "relativePath": "output-target/Teacher 01 (14 - 18 Sep 2026)/Rosters - By Day.pdf",
+            "sha256": "01657dd489237b979f166083467649f51aee8f0427ff604abb3a07769e3020c1"
+        },
+        {
+            "bytes": 62754,
+            "name": "Sub Prep.pdf",
+            "pageCount": 12,
+            "relativePath": "output-target/Teacher 01 (14 - 18 Sep 2026)/Sub Prep.pdf",
+            "sha256": "333c2f2f15e886cbe77ffc4a09a21d3af38759e4eba69c625a95793264eb807e"
+        }
+    ],
+    "preparedDatabase": {
+        "classCounts": {
+            "classCount": 96,
+            "dayCounts": {
+                "Friday": 6,
+                "Monday": 6,
+                "Saturday": 66,
+                "Thursday": 6,
+                "Tuesday": 6,
+                "Wednesday": 6
+            },
+            "saturdayClassCount": 66,
+            "weekdayClassCount": 30
+        },
+        "legacyGenerationChangedWorkspaceBytes": true,
+        "path": "generated-large-sub-prep-output.tps",
+        "retainedSnapshotSha256": "c036a9c86fc889d577bcf0374ef0e48b448f8b8dc03ba66eba6c3446830afb47",
+        "sha256AfterLegacyGeneration": "4b190baa546508ec076158ac6f668c11a1fdff6884c77f909068247887431667",
+        "sha256BeforeLegacyGeneration": "c036a9c86fc889d577bcf0374ef0e48b448f8b8dc03ba66eba6c3446830afb47",
+        "workspaceAfterGenerationPath": "legacy-workspace-after-generation.tps"
+    },
+    "route": "startup-performance-sub-prep-output-lifecycle",
+    "schema": "classmngr-sub-prep-c53-legacy-sql-capture-v1",
+    "selection": {
+        "endDate": "2026-09-18",
+        "locale": "en_US",
+        "mode": "Regular",
+        "rosterTemplate": "By Day",
+        "startDate": "2026-09-14",
+        "teacherFolderName": "Teacher 01",
+        "weekdays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    },
+    "sourceFixture": {
+        "path": "tests/fixtures/workspaces/large_startup.sql",
+        "sha256": "1c5759f9df9f20849939aeb8a3f1932c95f256485cb5eb2bfd0f384a93dab8b4"
+    },
+    "taskId": "phase7_c53_subprep_finalizer_implementation_02",
+    "totalPages": 17
+}

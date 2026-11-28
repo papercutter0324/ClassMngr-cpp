@@ -22,6 +22,7 @@ using Result = DocumentOutputResult;
     PdfGenerationPort& pdfGeneration,
     const SubPrepDocumentModel::Document& document,
     const QString& documentPath,
-    const QFont& outputFont
+    const QFont& outputFont,
+    bool finalizeText = false
     );
 }

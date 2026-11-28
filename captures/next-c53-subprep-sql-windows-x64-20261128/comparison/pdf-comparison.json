@@ -1,0 +1,573 @@
+{
+    "allPagesPixelIdentical": true,
+    "changedPixelTotal": 0,
+    "database": {
+        "legacyWorkspaceAfterGeneration": {
+            "databasePath": "D:/Git/ClassMngr-cpp/artifacts/phase10/p10-win-c53-subprep-20261128/repair1/final-capture2/legacy-capture/legacy-workspace-after-generation.tps",
+            "databaseSha256": "4b190baa546508ec076158ac6f668c11a1fdff6884c77f909068247887431667",
+            "rosterSourceTablesUnchanged": true,
+            "tablesChecked": [
+                "classes",
+                "class_info",
+                "teachers",
+                "class_times",
+                "roster_columns",
+                "roster_data"
+            ],
+            "workspaceBytesChanged": true
+        },
+        "path": "generated-large-sub-prep-output.tps",
+        "samePreparedBytes": true,
+        "sha256AfterNextGeneration": "c036a9c86fc889d577bcf0374ef0e48b448f8b8dc03ba66eba6c3446830afb47",
+        "sha256BeforeLegacyGeneration": "c036a9c86fc889d577bcf0374ef0e48b448f8b8dc03ba66eba6c3446830afb47",
+        "sha256BeforeNextGeneration": "c036a9c86fc889d577bcf0374ef0e48b448f8b8dc03ba66eba6c3446830afb47",
+        "unchangedByNextGeneration": true
+    },
+    "documents": [
+        {
+            "allPagesPixelIdentical": true,
+            "changedPixels": 0,
+            "legacyPageCount": 12,
+            "legacyPath": "../legacy-capture/output-target/Teacher 01 (14 - 18 Sep 2026)/Sub Prep.pdf",
+            "legacySha256": "333c2f2f15e886cbe77ffc4a09a21d3af38759e4eba69c625a95793264eb807e",
+            "name": "Sub Prep.pdf",
+            "nextPageCount": 12,
+            "nextPath": "next-output/Teacher 01 (14 - 18 Sep 2026)/Sub Prep.pdf",
+            "nextSha256": "e700ef26e1ce80c5e226177326ad3ae0db974841838eaf4f92af5e7cb7fa91a1",
+            "pageCountsMatch": true,
+            "pageDimensionsMatch": true,
+            "pages": [
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-001.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "7aee63c6383fb776dacf9b3e1ef91373101d10b2c8a6ffcd06378439957033a0",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "7aee63c6383fb776dacf9b3e1ef91373101d10b2c8a6ffcd06378439957033a0",
+                    "page": 1,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-002.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "1b1ce5dbc04af26b48dc12943761682b78da1dcf155a0b4fe6eeca19cec6cd03",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "1b1ce5dbc04af26b48dc12943761682b78da1dcf155a0b4fe6eeca19cec6cd03",
+                    "page": 2,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-003.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "51bc302477856b47b654e21823581042889525628a67e658e358aa255345dc6f",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "51bc302477856b47b654e21823581042889525628a67e658e358aa255345dc6f",
+                    "page": 3,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-004.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "6e2a8f001606ebf79807574d683f18aa5c3788f83fad79790d19969ca13d3ee8",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "6e2a8f001606ebf79807574d683f18aa5c3788f83fad79790d19969ca13d3ee8",
+                    "page": 4,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-005.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "6e5468c73665c2825cc31391d8ef6ff97b2c0c04ccd5cce0aa52463ef3ecc469",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "6e5468c73665c2825cc31391d8ef6ff97b2c0c04ccd5cce0aa52463ef3ecc469",
+                    "page": 5,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-006.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "14e283a273ffa904850158e590a369c6442e2df07bdd1c84d03e5d07fb03d29c",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "14e283a273ffa904850158e590a369c6442e2df07bdd1c84d03e5d07fb03d29c",
+                    "page": 6,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-007.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "b6456172df8ea527e219407456c436a95374f79ddac0e640bca54a3ec8be652d",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "b6456172df8ea527e219407456c436a95374f79ddac0e640bca54a3ec8be652d",
+                    "page": 7,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-008.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "41290c3d6bdd4ea07e39bd47e61d0cbddec57c004b6957d0d02a5ed92b918787",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "41290c3d6bdd4ea07e39bd47e61d0cbddec57c004b6957d0d02a5ed92b918787",
+                    "page": 8,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-009.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "87233755609d64f96aa615df546d0a081f3a3714d46602feb54af19fd616e4a6",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "87233755609d64f96aa615df546d0a081f3a3714d46602feb54af19fd616e4a6",
+                    "page": 9,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-010.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "66422e07d0b67b0dc314cdf1c58a5b2edf4cc99436001245e36c554ec556c065",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "66422e07d0b67b0dc314cdf1c58a5b2edf4cc99436001245e36c554ec556c065",
+                    "page": 10,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-011.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "0cfacec3b47d203797088615131b124a77d7ba89167687f6e89513b5fde2c3be",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "0cfacec3b47d203797088615131b124a77d7ba89167687f6e89513b5fde2c3be",
+                    "page": 11,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/sub-prep/page-012.png",
+                    "legacyPagePoints": [
+                        595,
+                        842
+                    ],
+                    "legacyRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "legacyRasterSha256": "debd73d310ce4ae821996fdae2480d80101d9ea22975a676d86a781c82926996",
+                    "nextPagePoints": [
+                        595,
+                        842
+                    ],
+                    "nextRasterPixels": [
+                        1240,
+                        1754
+                    ],
+                    "nextRasterSha256": "debd73d310ce4ae821996fdae2480d80101d9ea22975a676d86a781c82926996",
+                    "page": 12,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                }
+            ]
+        },
+        {
+            "allPagesPixelIdentical": true,
+            "changedPixels": 0,
+            "legacyPageCount": 5,
+            "legacyPath": "../legacy-capture/output-target/Teacher 01 (14 - 18 Sep 2026)/Rosters - By Day.pdf",
+            "legacySha256": "01657dd489237b979f166083467649f51aee8f0427ff604abb3a07769e3020c1",
+            "name": "Rosters - By Day.pdf",
+            "nextPageCount": 5,
+            "nextPath": "next-output/Teacher 01 (14 - 18 Sep 2026)/Rosters - By Day.pdf",
+            "nextSha256": "a0671baa3271364f2ee09cbeba008249b3660e38b22007c51f02ac1b1cfe47a7",
+            "pageCountsMatch": true,
+            "pageDimensionsMatch": true,
+            "pages": [
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/roster/page-001.png",
+                    "legacyPagePoints": [
+                        842,
+                        595
+                    ],
+                    "legacyRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "legacyRasterSha256": "b650ee4436b3c30a3de9563b79a7958c3593c3c329b7864ba314b90f104e81ea",
+                    "nextPagePoints": [
+                        842,
+                        595
+                    ],
+                    "nextRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "nextRasterSha256": "b650ee4436b3c30a3de9563b79a7958c3593c3c329b7864ba314b90f104e81ea",
+                    "page": 1,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/roster/page-002.png",
+                    "legacyPagePoints": [
+                        842,
+                        595
+                    ],
+                    "legacyRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "legacyRasterSha256": "413707079f5db472347c2211e3561f6d0a20aa405f577aed01d5cf5031d8062e",
+                    "nextPagePoints": [
+                        842,
+                        595
+                    ],
+                    "nextRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "nextRasterSha256": "413707079f5db472347c2211e3561f6d0a20aa405f577aed01d5cf5031d8062e",
+                    "page": 2,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/roster/page-003.png",
+                    "legacyPagePoints": [
+                        842,
+                        595
+                    ],
+                    "legacyRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "legacyRasterSha256": "7e1ab18d42fdf6e2f28735134e748bc85a7c3f7ebcbeb44d9564f3f9e9841fc8",
+                    "nextPagePoints": [
+                        842,
+                        595
+                    ],
+                    "nextRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "nextRasterSha256": "7e1ab18d42fdf6e2f28735134e748bc85a7c3f7ebcbeb44d9564f3f9e9841fc8",
+                    "page": 3,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/roster/page-004.png",
+                    "legacyPagePoints": [
+                        842,
+                        595
+                    ],
+                    "legacyRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "legacyRasterSha256": "e050e86ee0fa0279291032b4f94bea2ef94bd86f1d662f765c589ed2efb992ed",
+                    "nextPagePoints": [
+                        842,
+                        595
+                    ],
+                    "nextRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "nextRasterSha256": "e050e86ee0fa0279291032b4f94bea2ef94bd86f1d662f765c589ed2efb992ed",
+                    "page": 4,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                },
+                {
+                    "changedPixels": 0,
+                    "differenceRaster": "diff/roster/page-005.png",
+                    "legacyPagePoints": [
+                        842,
+                        595
+                    ],
+                    "legacyRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "legacyRasterSha256": "1dcf7c016a0fac68ba1d09293f21e11af9416cd30d171bc038507be3f337913b",
+                    "nextPagePoints": [
+                        842,
+                        595
+                    ],
+                    "nextRasterPixels": [
+                        1754,
+                        1240
+                    ],
+                    "nextRasterSha256": "1dcf7c016a0fac68ba1d09293f21e11af9416cd30d171bc038507be3f337913b",
+                    "page": 5,
+                    "pixelDimensionsMatch": true,
+                    "pointDimensionsMatch": true
+                }
+            ]
+        }
+    ],
+    "fontAndResourceProvenance": {
+        "fontEmbedding": "same ClassMngrSubPrepShared embedded qrc resources in both runtime paths",
+        "interFile": "resources/assets/fonts/Inter.ttc",
+        "interSha256": "ea4e3d9970b9b6b566110a1b0e13635fe235280b83dd2443dcb3faca1e2456ef",
+        "legacyCapture": {
+            "InterSha256": "ea4e3d9970b9b6b566110a1b0e13635fe235280b83dd2443dcb3faca1e2456ef",
+            "PretendardSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+            "source": "same ClassMngrSubPrepShared embedded qrc resources"
+        },
+        "nextGeneration": {
+            "koreanFamily": "Pretendard Variable",
+            "koreanFontSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+            "koreanStyle": "Regular",
+            "loading": "Next explicit output font policy with registered resource families",
+            "uiFamily": "Inter",
+            "uiFontSha256": "ea4e3d9970b9b6b566110a1b0e13635fe235280b83dd2443dcb3faca1e2456ef",
+            "uiStyle": ""
+        },
+        "pretendardFile": "resources/assets/fonts/PretendardVariable.ttf",
+        "pretendardSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+        "sameFontResourceProvenance": true
+    },
+    "legacyCaptureManifest": "legacy-capture.json",
+    "legacyPdfHashMatchesManifest": true,
+    "nextEntryPoint": "SubPrepPackageService::generateForNext",
+    "pageCountsMatch": true,
+    "pageDimensionsMatch": true,
+    "renderer": {
+        "architecture": "x86_64",
+        "dpi": 150,
+        "engine": "Qt QPdfDocument",
+        "os": "Windows 11 Version 26H2",
+        "qtVersion": "6.12.0",
+        "strictChangedPixelTolerance": 0
+    },
+    "result": "pass",
+    "sameFontResourceProvenance": true,
+    "schema": "classmngr-sub-prep-c53-matched-sql-parity-v3",
+    "selection": {
+        "endDate": "2026-09-18",
+        "locale": "en_US",
+        "mode": "Regular",
+        "rosterTemplate": "By Day",
+        "selectedClassIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+        ],
+        "startDate": "2026-09-14",
+        "teacherFolderName": "Teacher 01",
+        "weekdays": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ]
+    },
+    "sqlTextAuditPassed": true,
+    "subPrepTextAuditPassed": true,
+    "subPrepTextAuditPath": "next-subprep-text-audit.json",
+    "subPrepTextLoadMatchesAudit": true,
+    "taskId": "phase7_c53_subprep_finalizer_implementation_02"
+}

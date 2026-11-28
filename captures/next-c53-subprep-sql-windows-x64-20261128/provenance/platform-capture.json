@@ -1,0 +1,17 @@
+{
+  "schema": "classmngr-phase8-sub-prep-c53-platform-capture-v1",
+  "report": "p10-win-c53-subprep-20261128-repair1b",
+  "host": "win32",
+  "buildDirectory": "build/windows-x64-debug",
+  "nextCapture": "next-capture/pdf-comparison.json",
+  "legacyCapture": "legacy-capture/legacy-capture.json",
+  "sqlOracle": "sql-oracle.json",
+  "comparisonResult": "pass",
+  "documentPageCounts": {
+    "Sub Prep.pdf": 12,
+    "Rosters - By Day.pdf": 5
+  },
+  "changedPixelTotal": 0,
+  "allPagesPixelIdentical": true,
+  "sameFontResourceProvenance": true
+}

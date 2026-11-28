@@ -4,6 +4,43 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 53 Windows x64 Sub Prep PDF text and raster acceptance
+
+Accepted C53 for focused Windows x64 Debug verification. The Next package
+finalizes source-aware text mappings for the Sub Prep information sheet while
+the delivered PDF keeps the original direct-render raster; Legacy and direct
+print rendering remain on their existing path. The incremental build used
+standard `build/windows-x64-debug` for `ClassMngrSubPrepPackageServiceTests`,
+`ClassMngrNextSubPrepSqlParityCapture`, and
+`ClassMngrStartupPerformanceTests`. Focused CTests #162 and #165 passed 2/2;
+the direct C53 startup capture slot passed 3/3, and the fresh SQL capture passed.
+
+The [C53 Windows package](../../captures/next-c53-subprep-sql-windows-x64-20261128/)
+contains four PDFs, the SQL fixture/oracle, text and used-code audits with
+contexts, 17 rendered pages per route, 17 pixel-diff images, a manifest, and
+SHA256SUMS. It validates 74 payload hashes and 75 checksum entries; 11 C44
+files remain unchanged. The manifest records 12 Sub Prep and 5 roster pages,
+matching dimensions and font provenance, and zero changed pixels.
+
+The Next source audit matched 30 ordered SQL schedule records, 30 ordered
+class-information rows, 750 roster names, and 273 fixed-source strings. Three
+representative searches returned the expected page hits and exact copied
+selection text. Both Next used-code audits pass with no unmapped or mapped
+control codes; the Sub Prep audit maps all 118 used CMap entries. Next
+extracted Sub Prep text has no private-use or control characters. Legacy has
+903 U+0009 font-map uses: Inter-Bold code
+`0004` (548) and Inter-Regular code `0006` (355), distributed across pages as
+221, 108, 108, 75, 25, 75, 25, 75, 25, 75, 75, and 16. These mappings are
+absent from Next's map and extracted text.
+
+Independent review passed. Its one evidence-format limitation is that
+`next-subprep-extracted-text.txt` has doubled blank-line separators; its
+whitespace-normalized contents agree with the 607 logical-line JSON page-text
+records, and `loadPdfTextMatchesAudit` passes. Use the JSON page records when
+exact line structure matters. This is focused Windows x64 evidence, not a full
+suite, native-window, physical-print, or external-PDF-reader result. See the
+[C53 capture package](../../captures/next-c53-subprep-sql-windows-x64-20261128/).
+
 ### 2026-11-28 — Candidate 52 Windows x64 Document Catalog live-locale acceptance
 
 Accepted C52 for focused Windows x64 verification. The incremental

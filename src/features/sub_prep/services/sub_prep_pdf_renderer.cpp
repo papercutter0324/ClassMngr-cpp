@@ -1,15 +1,18 @@
 #include "sub_prep_pdf_renderer.h"
 
 #include "core/pdf_generation_port.h"
+#include "shared/roster/sub_prep_pdf_text_finalizer.h"
 
 #include "core/startup_profiler.h"
 #include "ui/shared/printing/pdf_print_service.h"
 
 #include <algorithm>
 #include <cmath>
+#include <memory>
 #include <optional>
 
 #include <QAbstractTextDocumentLayout>
+#include <QBuffer>
 #include <QColor>
 #include <QCoreApplication>
 #include <QFileInfo>
@@ -19,6 +22,7 @@
 #include <QPageLayout>
 #include <QPageSize>
 #include <QPainter>
+#include <QSaveFile>
 #include <QRectF>
 #include <QSet>
 #include <QTextBlock>
@@ -26,6 +30,7 @@
 #include <QTextDocument>
 #include <QTextFrame>
 #include <QTextTable>
+#include <QTemporaryDir>
 
 namespace SubPrepPdfRenderer
 {
@@ -1506,7 +1511,8 @@ Result renderPdf(
     PdfGenerationPort& pdfGeneration,
     const SubPrepDocumentModel::Document& documentModel,
     const QString& documentPath,
-    const QFont& outputFont
+    const QFont& outputFont,
+    const bool finalizeText
     )
 {
     const bool profiling = StartupProfiler::isActive();
@@ -1548,69 +1554,177 @@ Result renderPdf(
             );
     }
 
-    auto session = pdfGeneration.create(documentPath, {
+    QByteArray generatedPdf;
+    std::unique_ptr<QTemporaryDir> rawRenderDirectory;
+    QString renderPath = documentPath;
+    if (finalizeText)
+    {
+        rawRenderDirectory = std::make_unique<QTemporaryDir>(
+            QDir(QFileInfo(documentPath).absolutePath()).filePath(
+                QStringLiteral(".sub-prep-render-XXXXXX")));
+        if (!rawRenderDirectory->isValid())
+        {
+            return failed(
+                QObject::tr("Unable to create the sub prep print file.")
+                );
+        }
+        renderPath = rawRenderDirectory->filePath(
+            QStringLiteral("Sub Prep.pdf"));
+    }
+
+    const PdfGenerationSpec spec{
         .creator = QStringLiteral("ClassMngr"),
         .title = translate("Sub Prep"),
         .resolutionDpi = PdfPrintService::GeneratedPdfResolutionDpi,
         .pageLayout = pageLayout()
-    });
-    if (!session)
+    };
+    SubPrepPdfText::SourceJournal source;
+    int outputPageCount = 0;
+    int writerWidthPixels = 0;
+    int writerHeightPixels = 0;
+    for (int pass = 0; pass < (finalizeText ? 2 : 1); ++pass)
     {
-        return failed(
-            QObject::tr("Unable to configure the sub prep print file.")
-            );
-    }
+        const bool capturePass = finalizeText && pass == 1;
+        QByteArray capturePdf;
+        QBuffer captureBuffer(&capturePdf);
+        std::unique_ptr<PdfGenerationSession> session;
+        if (capturePass)
+        {
+            if (!captureBuffer.open(QIODevice::WriteOnly))
+            {
+                return failed(
+                    QObject::tr("Unable to create the sub prep print file.")
+                    );
+            }
+            session = pdfGeneration.create(captureBuffer, spec);
+        }
+        else
+        {
+            session = pdfGeneration.create(renderPath, spec);
+        }
+        if (!session)
+        {
+            return failed(
+                QObject::tr("Unable to configure the sub prep print file.")
+                );
+        }
 
-    auto& writer = *session;
-    QPainter painter;
-    if (!painter.begin(&writer.paintDevice()))
-    {
-        return failed(
-            QObject::tr("Unable to create the sub prep print file.")
-            );
-    }
+        auto& writer = *session;
+        const int passWriterWidth = writer.paintDevice().width();
+        const int passWriterHeight = writer.paintDevice().height();
+        if (pass == 0)
+        {
+            writerWidthPixels = passWriterWidth;
+            writerHeightPixels = passWriterHeight;
+        }
+        else if (passWriterWidth != writerWidthPixels
+            || passWriterHeight != writerHeightPixels)
+        {
+            return failed(
+                QObject::tr("The sub prep print area changed during text capture.")
+                );
+        }
+        std::unique_ptr<SubPrepPdfText::CaptureDevice> capture;
+        QPaintDevice* paintDevice = &writer.paintDevice();
+        if (capturePass)
+        {
+            capture = std::make_unique<SubPrepPdfText::CaptureDevice>(
+                writer,
+                source
+                );
+            paintDevice = capture.get();
+        }
 
-    const QRectF page = pageRect(writer);
-    const QRectF content = contentRect(page, writer.resolution());
-    const QRectF body = content;
+        QPainter painter;
+        if (!painter.begin(paintDevice))
+        {
+            return failed(
+                QObject::tr("Unable to create the sub prep print file.")
+                );
+        }
 
-    if (
-        page.isEmpty()
-        || content.isEmpty()
-        || body.width() <= 0.0
-        || body.height() <= 0.0
-        )
-    {
-        painter.end();
-        return failed(
-            QObject::tr("Unable to determine the sub prep print area.")
-            );
-    }
+        const QRectF page = pageRect(writer);
+        const QRectF content = contentRect(page, writer.resolution());
+        const QRectF body = content;
 
-    QTextDocument document;
-    document.documentLayout()->setPaintDevice(&writer.paintDevice());
-    QFont documentFont = outputFont;
-    documentFont.setPointSizeF(10.5);
-    document.setDefaultFont(documentFont);
-    document.setDefaultStyleSheet(documentStyleSheet(outputFont));
-    document.setDocumentMargin(0.0);
-    document.setPageSize(body.size());
-    const ScheduleTableLayout scheduleLayout =
-        scheduleTableLayout(
-            body.width(),
-            writer.resolution(),
-            documentModel.schedule
-            );
+        if (
+            page.isEmpty()
+            || content.isEmpty()
+            || body.width() <= 0.0
+            || body.height() <= 0.0
+            )
+        {
+            painter.end();
+            return failed(
+                QObject::tr("Unable to determine the sub prep print area.")
+                );
+        }
 
-    QSet<int> pageBreakBeforeTeacherGroups;
-    bool startSubNotesOnNewPage = false;
+        QTextDocument document;
+        document.documentLayout()->setPaintDevice(&writer.paintDevice());
+        QFont documentFont = outputFont;
+        documentFont.setPointSizeF(10.5);
+        document.setDefaultFont(documentFont);
+        document.setDefaultStyleSheet(documentStyleSheet(outputFont));
+        document.setDocumentMargin(0.0);
+        document.setPageSize(body.size());
+        const ScheduleTableLayout scheduleLayout =
+            scheduleTableLayout(
+                body.width(),
+                writer.resolution(),
+                documentModel.schedule
+                );
 
-    for (
-        int pass = 0;
-        pass <= documentModel.classInformation.get().size();
-        ++pass
-        )
-    {
+        QSet<int> pageBreakBeforeTeacherGroups;
+        bool startSubNotesOnNewPage = false;
+
+        for (
+            int pass = 0;
+            pass <= documentModel.classInformation.get().size();
+            ++pass
+            )
+        {
+            document.setHtml(
+                documentHtml(
+                    documentModel,
+                    pageBreakBeforeTeacherGroups,
+                    startSubNotesOnNewPage
+                    )
+                );
+            applyScheduleTableLayout(
+                document,
+                documentModel.schedule,
+                scheduleLayout
+                );
+
+            const QSet<int> groupsRequiringPageBreak =
+                teacherSectionsRequiringPageBreak(
+                    document,
+                    body.height(),
+                    writer.resolution()
+                    );
+            const QSet<int> newPageBreaks =
+                groupsRequiringPageBreak - pageBreakBeforeTeacherGroups;
+            const bool moveSubNotesToNewPage =
+                !startSubNotesOnNewPage
+                && shouldStartSubNotesOnNewPage(
+                    document,
+                    body.height()
+                    );
+
+            if (
+                newPageBreaks.isEmpty()
+                && !moveSubNotesToNewPage
+                )
+            {
+                break;
+            }
+
+            pageBreakBeforeTeacherGroups.unite(newPageBreaks);
+            startSubNotesOnNewPage =
+                startSubNotesOnNewPage || moveSubNotesToNewPage;
+        }
+
         document.setHtml(
             documentHtml(
                 documentModel,
@@ -1623,316 +1737,326 @@ Result renderPdf(
             documentModel.schedule,
             scheduleLayout
             );
-
-        const QSet<int> groupsRequiringPageBreak =
-            teacherSectionsRequiringPageBreak(
-                document,
-                body.height(),
-                writer.resolution()
-                );
-        const QSet<int> newPageBreaks =
-            groupsRequiringPageBreak - pageBreakBeforeTeacherGroups;
-        const bool moveSubNotesToNewPage =
-            !startSubNotesOnNewPage
-            && shouldStartSubNotesOnNewPage(
-                document,
-                body.height()
-                );
-
-        if (
-            newPageBreaks.isEmpty()
-            && !moveSubNotesToNewPage
-            )
+        const qsizetype scheduleEntryPageBreakPassLimit =
+            documentModel.schedule.rows.size()
+            * std::max<qsizetype>(1, documentModel.schedule.days.size())
+            + 1;
+        for (qsizetype pass = 0; pass < scheduleEntryPageBreakPassLimit; ++pass)
         {
-            break;
-        }
-
-        pageBreakBeforeTeacherGroups.unite(newPageBreaks);
-        startSubNotesOnNewPage =
-            startSubNotesOnNewPage || moveSubNotesToNewPage;
-    }
-
-    document.setHtml(
-        documentHtml(
-            documentModel,
-            pageBreakBeforeTeacherGroups,
-            startSubNotesOnNewPage
-            )
-        );
-    applyScheduleTableLayout(
-        document,
-        documentModel.schedule,
-        scheduleLayout
-        );
-    const qsizetype scheduleEntryPageBreakPassLimit =
-        documentModel.schedule.rows.size()
-        * std::max<qsizetype>(1, documentModel.schedule.days.size())
-        + 1;
-    for (qsizetype pass = 0; pass < scheduleEntryPageBreakPassLimit; ++pass)
-    {
-        if (!applyPageBreaksBeforeScheduleEntries(
-                document,
-                documentModel.schedule,
-                body.height()
-                ))
-        {
-            break;
-        }
-    }
-    const std::optional<qreal> subNotesLineStart =
-        subNotesWritingStart(
-            document,
-            writer.resolution()
-            );
-    const qreal subNotesLineSpacing =
-        pixelsForPoints(
-            SubNotesLineSpacingPoints,
-            writer.resolution()
-            );
-
-    QTextDocument fallbackSubNotesDocument;
-    std::optional<qreal> fallbackSubNotesLineStart;
-    const bool appendFallbackSubNotesPage =
-        !subNotesLineStart.has_value();
-
-    if (appendFallbackSubNotesPage)
-    {
-        fallbackSubNotesDocument.documentLayout()->setPaintDevice(
-            &writer.paintDevice()
-            );
-        fallbackSubNotesDocument.setDefaultFont(documentFont);
-        fallbackSubNotesDocument.setDefaultStyleSheet(
-            documentStyleSheet(outputFont)
-            );
-        fallbackSubNotesDocument.setDocumentMargin(0.0);
-        fallbackSubNotesDocument.setPageSize(body.size());
-        fallbackSubNotesDocument.setHtml(
-            QStringLiteral("<html><body>")
-            + sectionHtml(
-                translate("Sub Notes"),
-                subNotesHtml()
-                )
-            + QStringLiteral("</body></html>")
-            );
-        fallbackSubNotesLineStart =
-            subNotesWritingStart(
-                fallbackSubNotesDocument,
-                writer.resolution()
-                );
-    }
-
-    const QSizeF documentSize =
-        document.documentLayout()->documentSize();
-    const int subNotesPageCount =
-        subNotesLineStart
-            ? static_cast<int>(
-                  std::floor(*subNotesLineStart / body.height())
-                  ) + 1
-            : 1;
-    const int documentPageCount =
-        std::max(
-            document.pageCount(),
-            std::max(
-                subNotesPageCount,
-                std::max(
-                    1,
-                    static_cast<int>(
-                        std::ceil(documentSize.height() / body.height())
-                        )
-                    )
-                )
-            );
-    bool placeFallbackSubNotesOnLastPage = false;
-    qreal fallbackSubNotesTop = 0.0;
-
-    if (appendFallbackSubNotesPage)
-    {
-        const std::optional<qreal> contentBottom =
-            contentBottomBeforeText(
-                document,
-                translate("Sub Notes")
-                );
-
-        if (contentBottom)
-        {
-            const int contentPageIndex =
-                std::max(
-                    0,
-                    static_cast<int>(std::floor(
-                        (*contentBottom - 0.01) / body.height()
-                        ))
-                    );
-            const qreal contentBottomOnPage =
-                *contentBottom
-                - (contentPageIndex * body.height());
-            const qreal availableHeight =
-                body.height() - contentBottomOnPage;
-
-            if (
-                contentPageIndex == documentPageCount - 1
-                && availableHeight >= (body.height() / 2.0)
-                )
+            if (!applyPageBreaksBeforeScheduleEntries(
+                    document,
+                    documentModel.schedule,
+                    body.height()
+                    ))
             {
-                placeFallbackSubNotesOnLastPage = true;
-                fallbackSubNotesTop =
-                    contentBottomOnPage
-                    + pixelsForPoints(
-                        MajorSectionSpacingPoints,
-                        writer.resolution()
-                        );
+                break;
             }
         }
-    }
+        const std::optional<qreal> subNotesLineStart =
+            subNotesWritingStart(
+                document,
+                writer.resolution()
+                );
+        const qreal subNotesLineSpacing =
+            pixelsForPoints(
+                SubNotesLineSpacingPoints,
+                writer.resolution()
+                );
 
-    const int pageCount =
-        documentPageCount
-        + (
-            appendFallbackSubNotesPage
-            && !placeFallbackSubNotesOnLastPage
-                ? 1
-                : 0
-            );
+        QTextDocument fallbackSubNotesDocument;
+        std::optional<qreal> fallbackSubNotesLineStart;
+        const bool appendFallbackSubNotesPage =
+            !subNotesLineStart.has_value();
 
-    if (profiling)
-    {
-        QJsonObject operation = informationSheetOperation;
-        operation.insert(QStringLiteral("pageCount"), pageCount);
-        operation.insert(
-            QStringLiteral("writerWidthPixels"),
-            writer.paintDevice().width()
-            );
-        operation.insert(
-            QStringLiteral("writerHeightPixels"),
-            writer.paintDevice().height()
-            );
-        operation.insert(
-            QStringLiteral("layoutWidth"),
-            body.width()
-            );
-        operation.insert(
-            QStringLiteral("layoutHeight"),
-            body.height()
-            );
-        operation.insert(QStringLiteral("documentWidth"), documentSize.width());
-        operation.insert(QStringLiteral("documentHeight"), documentSize.height());
-        StartupProfiler::recordSubPrepRenderSample(
-            QStringLiteral("sub-prep-information-sheet-layout-complete"),
-            operation
-            );
-    }
-
-    for (int pageIndex = 0; pageIndex < pageCount; ++pageIndex)
-    {
-        const bool isFallbackSubNotesPage =
-            appendFallbackSubNotesPage
-            && !placeFallbackSubNotesOnLastPage
-            && pageIndex == documentPageCount;
-        const bool drawsFallbackSubNotesOnThisPage =
-            placeFallbackSubNotesOnLastPage
-            && pageIndex == documentPageCount - 1;
-        QTextDocument& pageDocument =
-            isFallbackSubNotesPage
-                ? fallbackSubNotesDocument
-                : document;
-        const int documentPageIndex =
-            isFallbackSubNotesPage
-                ? 0
-                : pageIndex;
-        const std::optional<qreal>& writingLineStart =
-            isFallbackSubNotesPage
-                ? fallbackSubNotesLineStart
-                : subNotesLineStart;
-
-        painter.fillRect(page, Qt::white);
-
-        painter.save();
-        painter.setClipRect(body);
-        painter.translate(
-            body.left(),
-            body.top() - (documentPageIndex * body.height())
-            );
-        pageDocument.drawContents(
-            &painter,
-            QRectF(
-                0.0,
-                documentPageIndex * body.height(),
-                body.width(),
-                body.height()
-                )
-            );
-        painter.restore();
-
-        if (writingLineStart)
+        if (appendFallbackSubNotesPage)
         {
-            drawSubNotesWritingLines(
-                painter,
-                body,
-                *writingLineStart,
-                subNotesLineSpacing,
-                documentPageIndex
+            fallbackSubNotesDocument.documentLayout()->setPaintDevice(
+                &writer.paintDevice()
+                );
+            fallbackSubNotesDocument.setDefaultFont(documentFont);
+            fallbackSubNotesDocument.setDefaultStyleSheet(
+                documentStyleSheet(outputFont)
+                );
+            fallbackSubNotesDocument.setDocumentMargin(0.0);
+            fallbackSubNotesDocument.setPageSize(body.size());
+            fallbackSubNotesDocument.setHtml(
+                QStringLiteral("<html><body>")
+                + sectionHtml(
+                    translate("Sub Notes"),
+                    subNotesHtml()
+                    )
+                + QStringLiteral("</body></html>")
+                );
+            fallbackSubNotesLineStart =
+                subNotesWritingStart(
+                    fallbackSubNotesDocument,
+                    writer.resolution()
+                    );
+        }
+
+        const QSizeF documentSize =
+            document.documentLayout()->documentSize();
+        const int subNotesPageCount =
+            subNotesLineStart
+                ? static_cast<int>(
+                      std::floor(*subNotesLineStart / body.height())
+                      ) + 1
+                : 1;
+        const int documentPageCount =
+            std::max(
+                document.pageCount(),
+                std::max(
+                    subNotesPageCount,
+                    std::max(
+                        1,
+                        static_cast<int>(
+                            std::ceil(documentSize.height() / body.height())
+                            )
+                        )
+                    )
+                );
+        bool placeFallbackSubNotesOnLastPage = false;
+        qreal fallbackSubNotesTop = 0.0;
+
+        if (appendFallbackSubNotesPage)
+        {
+            const std::optional<qreal> contentBottom =
+                contentBottomBeforeText(
+                    document,
+                    translate("Sub Notes")
+                    );
+
+            if (contentBottom)
+            {
+                const int contentPageIndex =
+                    std::max(
+                        0,
+                        static_cast<int>(std::floor(
+                            (*contentBottom - 0.01) / body.height()
+                            ))
+                        );
+                const qreal contentBottomOnPage =
+                    *contentBottom
+                    - (contentPageIndex * body.height());
+                const qreal availableHeight =
+                    body.height() - contentBottomOnPage;
+
+                if (
+                    contentPageIndex == documentPageCount - 1
+                    && availableHeight >= (body.height() / 2.0)
+                    )
+                {
+                    placeFallbackSubNotesOnLastPage = true;
+                    fallbackSubNotesTop =
+                        contentBottomOnPage
+                        + pixelsForPoints(
+                            MajorSectionSpacingPoints,
+                            writer.resolution()
+                            );
+                }
+            }
+        }
+
+        const int pageCount =
+            documentPageCount
+            + (
+                appendFallbackSubNotesPage
+                && !placeFallbackSubNotesOnLastPage
+                    ? 1
+                    : 0
+                );
+        if (pass == 0)
+        {
+            outputPageCount = pageCount;
+        }
+        else if (pageCount != outputPageCount)
+        {
+            return failed(
+                QObject::tr("The sub prep page count changed during text capture.")
                 );
         }
 
-        if (drawsFallbackSubNotesOnThisPage)
+        if (profiling && !capturePass)
         {
+            QJsonObject operation = informationSheetOperation;
+            operation.insert(QStringLiteral("pageCount"), pageCount);
+            operation.insert(
+                QStringLiteral("writerWidthPixels"),
+                writer.paintDevice().width()
+                );
+            operation.insert(
+                QStringLiteral("writerHeightPixels"),
+                writer.paintDevice().height()
+                );
+            operation.insert(
+                QStringLiteral("layoutWidth"),
+                body.width()
+                );
+            operation.insert(
+                QStringLiteral("layoutHeight"),
+                body.height()
+                );
+            operation.insert(QStringLiteral("documentWidth"), documentSize.width());
+            operation.insert(QStringLiteral("documentHeight"), documentSize.height());
+            StartupProfiler::recordSubPrepRenderSample(
+                QStringLiteral("sub-prep-information-sheet-layout-complete"),
+                operation
+                );
+        }
+
+        for (int pageIndex = 0; pageIndex < pageCount; ++pageIndex)
+        {
+            const bool isFallbackSubNotesPage =
+                appendFallbackSubNotesPage
+                && !placeFallbackSubNotesOnLastPage
+                && pageIndex == documentPageCount;
+            const bool drawsFallbackSubNotesOnThisPage =
+                placeFallbackSubNotesOnLastPage
+                && pageIndex == documentPageCount - 1;
+            QTextDocument& pageDocument =
+                isFallbackSubNotesPage
+                    ? fallbackSubNotesDocument
+                    : document;
+            const int documentPageIndex =
+                isFallbackSubNotesPage
+                    ? 0
+                    : pageIndex;
+            const std::optional<qreal>& writingLineStart =
+                isFallbackSubNotesPage
+                    ? fallbackSubNotesLineStart
+                    : subNotesLineStart;
+
+            painter.fillRect(page, Qt::white);
+
             painter.save();
             painter.setClipRect(body);
             painter.translate(
                 body.left(),
-                body.top() + fallbackSubNotesTop
+                body.top() - (documentPageIndex * body.height())
                 );
-            fallbackSubNotesDocument.drawContents(
+            pageDocument.drawContents(
                 &painter,
                 QRectF(
                     0.0,
-                    0.0,
+                    documentPageIndex * body.height(),
                     body.width(),
-                    body.height() - fallbackSubNotesTop
+                    body.height()
                     )
                 );
             painter.restore();
 
-            if (fallbackSubNotesLineStart)
+            if (writingLineStart)
             {
                 drawSubNotesWritingLines(
                     painter,
                     body,
-                    fallbackSubNotesTop
-                        + *fallbackSubNotesLineStart,
+                    *writingLineStart,
                     subNotesLineSpacing,
-                    0
+                    documentPageIndex
+                    );
+            }
+
+            if (drawsFallbackSubNotesOnThisPage)
+            {
+                painter.save();
+                painter.setClipRect(body);
+                painter.translate(
+                    body.left(),
+                    body.top() + fallbackSubNotesTop
+                    );
+                fallbackSubNotesDocument.drawContents(
+                    &painter,
+                    QRectF(
+                        0.0,
+                        0.0,
+                        body.width(),
+                        body.height() - fallbackSubNotesTop
+                        )
+                    );
+                painter.restore();
+
+                if (fallbackSubNotesLineStart)
+                {
+                    drawSubNotesWritingLines(
+                        painter,
+                        body,
+                        fallbackSubNotesTop
+                            + *fallbackSubNotesLineStart,
+                        subNotesLineSpacing,
+                        0
+                        );
+                }
+            }
+
+            if (pageIndex + 1 < pageCount
+                && !(capture ? capture->newPage() : writer.newPage()))
+            {
+                painter.end();
+                return failed(
+                    QObject::tr("Unable to add a page to the sub prep print file.")
                     );
             }
         }
 
-        if (pageIndex + 1 < pageCount && !writer.newPage())
+        if (!painter.end())
         {
-            painter.end();
             return failed(
-                QObject::tr("Unable to add a page to the sub prep print file.")
+                QObject::tr("The sub prep print file could not be completed.")
                 );
+        }
+        if (capture && !capture->finish())
+        {
+            return failed(
+                QObject::tr("The sub prep print file could not be completed.")
+                );
+        }
+
+        capture.reset();
+        session.reset();
+
+        if (finalizeText && pass == 0)
+        {
+            QFile rawPdf(renderPath);
+            if (!rawPdf.open(QIODevice::ReadOnly))
+            {
+                return failed(
+                    QObject::tr("The sub prep print file could not be completed.")
+                    );
+            }
+            generatedPdf = rawPdf.readAll();
+            if (generatedPdf.isEmpty())
+            {
+                return failed(
+                    QObject::tr("The sub prep print file could not be completed.")
+                    );
+            }
         }
     }
 
-    if (!painter.end())
+    if (finalizeText)
     {
-        return failed(
-            QObject::tr("The sub prep print file could not be completed.")
-            );
+        const auto finalized = SubPrepPdfText::finalize(generatedPdf, source);
+        if (!finalized)
+        {
+            return failed(finalized.error());
+        }
+        QSaveFile outputFile(documentPath);
+        if (!outputFile.open(QIODevice::WriteOnly)
+            || outputFile.write(*finalized) != finalized->size()
+            || !outputFile.commit())
+        {
+            return failed(
+                QObject::tr("The sub prep print file could not be completed.")
+                );
+        }
     }
 
     if (profiling)
     {
         QJsonObject operation = informationSheetOperation;
-        operation.insert(QStringLiteral("pageCount"), pageCount);
-        operation.insert(
-            QStringLiteral("writerWidthPixels"),
-            writer.paintDevice().width()
-            );
-        operation.insert(
-            QStringLiteral("writerHeightPixels"),
-            writer.paintDevice().height()
-            );
+        operation.insert(QStringLiteral("pageCount"), outputPageCount);
+        operation.insert(QStringLiteral("writerWidthPixels"), writerWidthPixels);
+        operation.insert(QStringLiteral("writerHeightPixels"), writerHeightPixels);
         operation.insert(
             QStringLiteral("pdfBytes"),
             static_cast<double>(QFileInfo(documentPath).size())

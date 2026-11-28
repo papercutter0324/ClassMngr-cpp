@@ -5,6 +5,7 @@
 #include "domain/models/roster.h"
 #include "domain/models/teacher.h"
 #include "features/roster/services/roster_template_print_service.h"
+#include "features/sub_prep/services/sub_prep_print_service.h"
 #include "next/application/sub_prep_roster_output_source_query.h"
 #include "ui/shared/printing/pdf_print_service.h"
 
@@ -21,6 +22,8 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QPdfDocument>
+#include <QPdfSearchModel>
+#include <QPdfSelection>
 #include <QTemporaryDir>
 #include <QRegularExpression>
 
@@ -2103,13 +2106,208 @@ void SubPrepPackageServiceTests
 
     const QString packageRoot = QDir(temporaryRoot.path()).filePath(QStringLiteral("next-package"));
     const auto pdfGeneration = makeQtPdfGenerationPort();
+    const auto subPrepRequest = heavySubPrepRequest();
+    const QString legacySubPrepPath = temporaryRoot.filePath(
+        QStringLiteral("Legacy Sub Prep.pdf"));
+    const auto legacySubPrepResult = SubPrepPrintService::saveSubPrepPdf(
+        *pdfGeneration, subPrepRequest, legacySubPrepPath, fonts.ui);
+    QVERIFY2(legacySubPrepResult.status == SubPrepPrintService::Status::Sent,
+        qPrintable(legacySubPrepResult.message));
     const auto generated = SubPrepPackageService::generateForNext(
         *pdfGeneration, heavyPackageRequest(packageRoot), fonts);
     QVERIFY2(generated.status == SubPrepPackageService::Status::Completed,
         qPrintable(generated.message));
+    const QString evidenceRoot = qEnvironmentVariable(
+        "CLASSMNGR_SUB_PREP_C53_EVIDENCE_DIR").trimmed();
+    if (!evidenceRoot.isEmpty())
+    {
+        QVERIFY(QDir().mkpath(evidenceRoot));
+        QVERIFY(QFile::copy(legacySubPrepPath,
+            QDir(evidenceRoot).filePath(QStringLiteral("subprep-before.pdf"))));
+        QVERIFY(QFile::copy(generated.documentPaths.first(),
+            QDir(evidenceRoot).filePath(QStringLiteral("subprep-after.pdf"))));
+    }
     QCOMPARE(generated.documentPaths.size(), 2);
+    QCOMPARE(QFileInfo(generated.documentPaths.first()).fileName(),
+        QStringLiteral("Sub Prep.pdf"));
     QCOMPARE(QFileInfo(generated.documentPaths.last()).fileName(),
         QStringLiteral("Rosters - Daily.pdf"));
+
+    QPdfDocument legacySubPrep, nextSubPrep;
+    QCOMPARE(legacySubPrep.load(legacySubPrepPath), QPdfDocument::Error::None);
+    QCOMPARE(nextSubPrep.load(generated.documentPaths.first()), QPdfDocument::Error::None);
+    QCOMPARE(nextSubPrep.pageCount(), legacySubPrep.pageCount());
+    QString subPrepExtracted;
+    QStringList subPrepPageTexts;
+    for (int page = 0; page < nextSubPrep.pageCount(); ++page)
+    {
+        const QSizeF points = legacySubPrep.pagePointSize(page);
+        QCOMPARE(points, nextSubPrep.pagePointSize(page));
+        const QSize size(qRound(points.width() * 150.0 / 72.0),
+            qRound(points.height() * 150.0 / 72.0));
+        const QImage original = legacySubPrep.render(page, size);
+        const QImage finalized = nextSubPrep.render(page, size);
+        QVERIFY(!original.isNull());
+        QVERIFY(!finalized.isNull());
+        if (page == 0 && !evidenceRoot.isEmpty())
+        {
+            QVERIFY(original.save(QDir(evidenceRoot).filePath(
+                QStringLiteral("subprep-before-page-001.png")), "PNG"));
+            QVERIFY(finalized.save(QDir(evidenceRoot).filePath(
+                QStringLiteral("subprep-after-page-001.png")), "PNG"));
+        }
+        if (original != finalized)
+        {
+            qInfo().noquote()
+                << QStringLiteral("Sub Prep page %1 raster mismatch: before=%2 after=%3")
+                    .arg(page + 1)
+                    .arg(imageSha256(original), imageSha256(finalized));
+        }
+        QVERIFY2(original == finalized,
+            qPrintable(QStringLiteral(
+                "Sub Prep raster differs from Legacy on page %1.")
+                .arg(page + 1)));
+        const QString pageText = nextSubPrep.getAllText(page).text();
+        subPrepPageTexts.append(pageText);
+        subPrepExtracted += pageText;
+        subPrepExtracted += QLatin1Char('\n');
+    }
+    QVERIFY(subPrepExtracted.contains(QStringLiteral("4:00")));
+    QVERIFY(subPrepExtracted.contains(QStringLiteral("E1 - Level 1")));
+    QVERIFY(subPrepExtracted.contains(
+        QStringLiteral("E1 Level 1 (Tues 4:00 PM) - 25 Students")));
+    for (const QChar character : subPrepExtracted)
+    {
+        const ushort code = character.unicode();
+        QVERIFY2(!(code >= 0xE000 && code <= 0xF8FF),
+            "Finalized Sub Prep text contains a private-use code point.");
+        if (character.category() == QChar::Other_Control)
+        {
+            QVERIFY2(character == QLatin1Char('\n')
+                    || character == QLatin1Char('\r'),
+                "Finalized Sub Prep text contains an unexpected control code.");
+        }
+    }
+
+    for (const QString& query : {
+             QStringLiteral("4:00"), QStringLiteral("E1 - Level 1")})
+    {
+        QPdfSearchModel search;
+        search.setDocument(&nextSubPrep);
+        bool queryStarted = false;
+        bool queryFinished = false;
+        QObject::connect(&search, &QPdfSearchModel::statusChanged,
+            &search, [&queryStarted, &queryFinished](QPdfSearchModel::Status status) {
+                if (status == QPdfSearchModel::Status::Searching)
+                {
+                    queryStarted = true;
+                }
+                else if (status == QPdfSearchModel::Status::Finished
+                    && queryStarted)
+                {
+                    queryFinished = true;
+                }
+            });
+        search.setSearchString(query);
+        QTRY_VERIFY_WITH_TIMEOUT(
+            queryStarted && queryFinished
+                && search.status() == QPdfSearchModel::Status::Finished,
+            5000);
+        QVERIFY2(search.count() > 0, qPrintable(query));
+        QHash<int, QList<int>> expectedPositionsByPage;
+        QHash<int, QList<int>> expectedNormalizedPositionsByPage;
+        int expectedHitCount = 0;
+        int expectedNormalizedHitCount = 0;
+        for (int page = 0; page < subPrepPageTexts.size(); ++page)
+        {
+            const QString& pageText = subPrepPageTexts.at(page);
+            const QString normalizedPageText = pageText.simplified();
+            int from = 0;
+            while (true)
+            {
+                const int position = pageText.indexOf(query, from);
+                if (position < 0)
+                {
+                    break;
+                }
+                expectedPositionsByPage[page].append(position);
+                ++expectedHitCount;
+                from = position + qMax(1, query.size());
+            }
+            from = 0;
+            while (true)
+            {
+                const int position = normalizedPageText.indexOf(query, from);
+                if (position < 0)
+                {
+                    break;
+                }
+                expectedNormalizedPositionsByPage[page].append(position);
+                ++expectedNormalizedHitCount;
+                from = position + qMax(1, query.size());
+            }
+        }
+        QCOMPARE(expectedNormalizedHitCount, expectedHitCount);
+        QCOMPARE(search.count(), expectedHitCount);
+        QHash<int, int> expectedOrdinalByPage;
+        for (int resultNumber = 0; resultNumber < search.count(); ++resultNumber)
+        {
+            const QModelIndex resultIndex = search.index(resultNumber, 0);
+            const int page = search.data(resultIndex,
+                static_cast<int>(QPdfSearchModel::Role::Page)).toInt();
+            const int resultOrdinal = search.data(resultIndex,
+                static_cast<int>(QPdfSearchModel::Role::IndexOnPage)).toInt();
+            QVERIFY(page >= 0 && page < nextSubPrep.pageCount());
+            QCOMPARE(resultOrdinal, expectedOrdinalByPage.value(page, 0));
+            expectedOrdinalByPage[page] = resultOrdinal + 1;
+
+            const QPdfLink link = search.resultAtIndex(resultNumber);
+            QVERIFY(link.isValid());
+            QCOMPARE(link.page(), page);
+            QVERIFY(!link.rectangles().isEmpty());
+            const QList<int> pageOccurrences = expectedPositionsByPage.value(page);
+            QVERIFY(resultOrdinal >= 0 && resultOrdinal < pageOccurrences.size());
+            const QList<int> normalizedOccurrences =
+                expectedNormalizedPositionsByPage.value(page);
+            QVERIFY(resultOrdinal >= 0
+                && resultOrdinal < normalizedOccurrences.size());
+            const QPdfSelection selection = nextSubPrep.getSelectionAtIndex(
+                page, pageOccurrences.at(resultOrdinal), query.size());
+            QVERIFY(selection.isValid());
+            QCOMPARE(selection.text(), query);
+
+            const QString normalizedPageText =
+                subPrepPageTexts.at(page).simplified();
+            const int normalizedPosition = normalizedOccurrences.at(resultOrdinal);
+            const QString contextBefore = link.contextBefore().simplified();
+            const QString contextAfter = link.contextAfter().simplified();
+            const auto contextTokens = [](const QString& text) {
+                return text.toCaseFolded().split(
+                    QRegularExpression(QStringLiteral("[^\\p{L}\\p{N}]+")),
+                    Qt::SkipEmptyParts);
+            };
+            if (!contextBefore.isEmpty())
+            {
+                const QStringList contextWords = contextTokens(contextBefore);
+                const QStringList pageWords = contextTokens(
+                    normalizedPageText.left(normalizedPosition));
+                const int wordCount = qMin(4, contextWords.size());
+                QVERIFY(wordCount >= 2);
+                QCOMPARE(pageWords.mid(pageWords.size() - wordCount, wordCount),
+                    contextWords.mid(contextWords.size() - wordCount, wordCount));
+            }
+            if (!contextAfter.isEmpty())
+            {
+                const QStringList contextWords = contextTokens(contextAfter);
+                const QStringList pageWords = contextTokens(
+                    normalizedPageText.mid(normalizedPosition + query.size()));
+                const int wordCount = qMin(4, contextWords.size());
+                QVERIFY(wordCount >= 2);
+                QCOMPARE(pageWords.mid(0, wordCount),
+                    contextWords.mid(0, wordCount));
+            }
+        }
+    }
 
     QPdfDocument before, after;
     QCOMPARE(before.load(beforePath), QPdfDocument::Error::None);
@@ -2182,7 +2380,6 @@ void SubPrepPackageServiceTests
     for (const QChar forbidden : {QChar(0x0009), QChar(0x001f), QChar(0x0015), QChar(0x000c)})
         QVERIFY(!extracted.contains(forbidden));
 
-    const QString evidenceRoot = qEnvironmentVariable("CLASSMNGR_SUB_PREP_C53_EVIDENCE_DIR").trimmed();
     if (!evidenceRoot.isEmpty())
     {
         QVERIFY(QDir().mkpath(evidenceRoot));

@@ -1,0 +1,5411 @@
+{
+  "schema": "classmngr-c53-used-code-context-summary-v1",
+  "auditMethod": "PDF text-show operators decoded against each embedded font ToUnicode CMap; contexts include up to 32 Unicode characters on each side within the same text block",
+  "documents": [
+    {
+      "route": "legacy",
+      "fileName": "Sub Prep.pdf",
+      "sha256": "333c2f2f15e886cbe77ffc4a09a21d3af38759e4eba69c625a95793264eb807e",
+      "pageCount": 12,
+      "fontMaps": [
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "cmapEntryCount": 58,
+          "usedCodes": [
+            "0001",
+            "0002",
+            "0003",
+            "0004",
+            "0005",
+            "0006",
+            "0007",
+            "0008",
+            "0009",
+            "000A",
+            "000B",
+            "000C",
+            "000D",
+            "000E",
+            "000F",
+            "0010",
+            "0011",
+            "0012",
+            "0013",
+            "0014",
+            "0015",
+            "0016",
+            "0017",
+            "0018",
+            "0019",
+            "001A",
+            "001B",
+            "001C",
+            "001D",
+            "001E",
+            "001F",
+            "0020",
+            "0021",
+            "0022",
+            "0023",
+            "0024",
+            "0025",
+            "0026",
+            "0027",
+            "0028",
+            "0029",
+            "002A",
+            "002B",
+            "002C",
+            "002D",
+            "002E",
+            "002F",
+            "0030",
+            "0031",
+            "0032",
+            "0033",
+            "0034",
+            "0035",
+            "0036",
+            "0037",
+            "0038",
+            "0039"
+          ],
+          "textCodeUses": 5186,
+          "unmappedUsedCodeUses": 0,
+          "usedCodeUnionCount": 57,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mappedControlUses": {
+            "U+0009": 548
+          },
+          "mappedControlUseTotal": 548
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "cmapEntryCount": 62,
+          "usedCodes": [
+            "0001",
+            "0002",
+            "0003",
+            "0004",
+            "0005",
+            "0006",
+            "0007",
+            "0008",
+            "0009",
+            "000A",
+            "000B",
+            "000C",
+            "000D",
+            "000E",
+            "000F",
+            "0010",
+            "0011",
+            "0012",
+            "0013",
+            "0014",
+            "0015",
+            "0016",
+            "0017",
+            "0018",
+            "0019",
+            "001A",
+            "001B",
+            "001C",
+            "001D",
+            "001E",
+            "001F",
+            "0020",
+            "0021",
+            "0022",
+            "0023",
+            "0024",
+            "0025",
+            "0026",
+            "0027",
+            "0028",
+            "0029",
+            "002A",
+            "002B",
+            "002C",
+            "002D",
+            "002E",
+            "002F",
+            "0030",
+            "0031",
+            "0032",
+            "0033",
+            "0034",
+            "0035",
+            "0036",
+            "0037",
+            "0038",
+            "0039",
+            "003A",
+            "003B",
+            "003C",
+            "003D"
+          ],
+          "textCodeUses": 4526,
+          "unmappedUsedCodeUses": 0,
+          "usedCodeUnionCount": 61,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mappedControlUses": {
+            "U+0009": 355
+          },
+          "mappedControlUseTotal": 355
+        }
+      ],
+      "uniqueCMapEntryTotal": 120,
+      "uniqueUsedCodeUnionTotal": 118,
+      "textCodeUsesAcrossAllPages": 9712,
+      "mappedControlUseTotal": 903,
+      "allUsedCodesMapped": true,
+      "allUsedCodesMapToNonControlUnicode": false,
+      "mappedControlContexts": [
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "400",
+          "after": "-",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "450",
+          "after": "PM",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "500",
+          "after": "-",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "550",
+          "after": "PM",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "600",
+          "after": "-",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "650",
+          "after": "PM",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "700",
+          "after": "-",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "750",
+          "after": "PM",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "800",
+          "after": "-",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "850",
+          "after": "PM",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "900",
+          "after": "-",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "950",
+          "after": "PM",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Book",
+          "after": "Report\tGrading",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Book\tReport",
+          "after": "Grading",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Campus",
+          "after": "Information",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Class",
+          "after": "Materials\t&\tLesson\tNotes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Class\tMaterials",
+          "after": "&\tLesson\tNotes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Class\tMaterials\t&",
+          "after": "Lesson\tNotes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Class\tMaterials\t&\tLesson",
+          "after": "Notes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Co-Teacher",
+          "after": "Notes",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Detailed",
+          "after": "Class\t&\tLesson\tNotes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Detailed\tClass",
+          "after": "&\tLesson\tNotes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Detailed\tClass\t&",
+          "after": "Lesson\tNotes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Detailed\tClass\t&\tLesson",
+          "after": "Notes",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t02\tFri\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t02\tMon\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t02\tThurs\t5pm)\t-\t25\tStuden",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t02\tTues\t7pm)\t-\t25\tStudent",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t06\tFri\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t06\tMon\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t06\tThurs\t9pm)\t-\t25\tStuden",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "Level\t06\tWed\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "02\tFri\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "02\tMon\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "02\tThurs\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "02\tTues\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "06\tFri\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "06\tMon\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "06\tThurs\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel",
+          "after": "06\tWed\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02",
+          "after": "Fri\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02",
+          "after": "Mon\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02",
+          "after": "Thurs\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02",
+          "after": "Tues\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tFri",
+          "after": "8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tFri\t8pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tFri\t8pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tFri\t8pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tMon",
+          "after": "4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tMon\t4pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tMon\t4pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tMon\t4pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tThurs",
+          "after": "5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tThurs\t5pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tThurs\t5pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tThurs\t5pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tTues",
+          "after": "7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tTues\t7pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tTues\t7pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t02\tTues\t7pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06",
+          "after": "Fri\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06",
+          "after": "Mon\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06",
+          "after": "Thurs\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06",
+          "after": "Wed\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tFri",
+          "after": "4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tFri\t4pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tFri\t4pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tFri\t4pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tMon",
+          "after": "8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tMon\t8pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tMon\t8pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tMon\t8pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tThurs",
+          "after": "9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tThurs\t9pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tThurs\t9pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tThurs\t9pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tWed",
+          "after": "6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tWed\t6pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tWed\t6pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E4\tLevel\t06\tWed\t6pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t03\tFri\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t03\tMon\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t03\tTues\t4pm)\t-\t25\tStudent",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t03\tWed\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t07\tFri\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t07\tMon\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t07\tThurs\t6pm)\t-\t25\tStuden",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "Level\t07\tTues\t8pm)\t-\t25\tStudent",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "03\tFri\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "03\tMon\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "03\tTues\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "03\tWed\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "07\tFri\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "07\tMon\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "07\tThurs\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel",
+          "after": "07\tTues\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03",
+          "after": "Fri\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03",
+          "after": "Mon\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03",
+          "after": "Tues\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03",
+          "after": "Wed\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tFri",
+          "after": "5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tFri\t5pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tFri\t5pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tFri\t5pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tMon",
+          "after": "9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tMon\t9pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tMon\t9pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tMon\t9pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tTues",
+          "after": "4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tTues\t4pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tTues\t4pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tTues\t4pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tWed",
+          "after": "7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tWed\t7pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tWed\t7pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t03\tWed\t7pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07",
+          "after": "Fri\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07",
+          "after": "Mon\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07",
+          "after": "Thurs\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07",
+          "after": "Tues\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tFri",
+          "after": "9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tFri\t9pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tFri\t9pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tFri\t9pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tMon",
+          "after": "5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tMon\t5pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tMon\t5pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tMon\t5pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tThurs",
+          "after": "6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tThurs\t6pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tThurs\t6pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tThurs\t6pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tTues",
+          "after": "8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tTues\t8pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tTues\t8pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "E5\tLevel\t07\tTues\t8pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "English",
+          "after": "Name",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Grading",
+          "after": "Instructions",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Important",
+          "after": "Information",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Internet",
+          "after": "Type",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t04\tMon\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t04\tThurs\t7pm)\t-\t25\tStuden",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t04\tTues\t9pm)\t-\t25\tStudent",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t04\tWed\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t08\tFri\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t08\tTues\t5pm)\t-\t25\tStudent",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "Level\t08\tWed\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "04\tMon\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "04\tThurs\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "04\tTues\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "04\tWed\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "08\tFri\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "08\tTues\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel",
+          "after": "08\tWed\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04",
+          "after": "Mon\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04",
+          "after": "Thurs\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04",
+          "after": "Tues\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04",
+          "after": "Wed\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tMon",
+          "after": "6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tMon\t6pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tMon\t6pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tMon\t6pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tThurs",
+          "after": "7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tThurs\t7pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tThurs\t7pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tThurs\t7pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tTues",
+          "after": "9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tTues\t9pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tTues\t9pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tTues\t9pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tWed",
+          "after": "4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tWed\t4pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tWed\t4pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t04\tWed\t4pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08",
+          "after": "Fri\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08",
+          "after": "Tues\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08",
+          "after": "Wed\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tFri",
+          "after": "6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tFri\t6pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tFri\t6pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tFri\t6pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tTues",
+          "after": "5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tTues\t5pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tTues\t5pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tTues\t5pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tWed",
+          "after": "8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tWed\t8pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tWed\t8pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M1\tLevel\t08\tWed\t8pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t01\tMon\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t01\tThurs\t8pm)\t-\t25\tStuden",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t01\tWed\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t05\tFri\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t05\tThurs\t4pm)\t-\t25\tStuden",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t05\tTues\t6pm)\t-\t25\tStudent",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "Level\t05\tWed\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "01\tMon\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "01\tThurs\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "01\tWed\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "05\tFri\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "05\tThurs\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "05\tTues\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel",
+          "after": "05\tWed\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01",
+          "after": "Mon\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01",
+          "after": "Thurs\t8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01",
+          "after": "Wed\t5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tMon",
+          "after": "7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tMon\t7pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tMon\t7pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tMon\t7pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tThurs",
+          "after": "8pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tThurs\t8pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tThurs\t8pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tThurs\t8pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tWed",
+          "after": "5pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tWed\t5pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tWed\t5pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t01\tWed\t5pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05",
+          "after": "Fri\t7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05",
+          "after": "Thurs\t4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05",
+          "after": "Tues\t6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05",
+          "after": "Wed\t9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tFri",
+          "after": "7pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tFri\t7pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tFri\t7pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tFri\t7pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tThurs",
+          "after": "4pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tThurs\t4pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tThurs\t4pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tThurs\t4pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tTues",
+          "after": "6pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tTues\t6pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tTues\t6pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tTues\t6pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tWed",
+          "after": "9pm)\t-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tWed\t9pm)",
+          "after": "-\t25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tWed\t9pm)\t-",
+          "after": "25\tStudents",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "M2\tLevel\t05\tWed\t9pm)\t-\t25",
+          "after": "Students",
+          "uses": 1,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Materials",
+          "after": "Location",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Office",
+          "after": "Number",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Office",
+          "after": "WiFi",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Personal",
+          "after": "Zoom\tInformation",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Personal\tZoom",
+          "after": "Information",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Photocopier",
+          "after": "Code",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Projection",
+          "after": "Type",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Special",
+          "after": "Instructions",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Sub",
+          "after": "Notes",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Sub",
+          "after": "Prep",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "01",
+          "uses": 2,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "01\t301",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "02",
+          "uses": 2,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "02\t302",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "03",
+          "uses": 2,
+          "pages": [
+            2
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "03\t303",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "04",
+          "uses": 2,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "04\t304",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "05",
+          "uses": 2,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "05\t305",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "06",
+          "uses": 2,
+          "pages": [
+            3
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "06\t306",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "07",
+          "uses": 2,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "07\t307",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "08",
+          "uses": 2,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "08\t308",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "09",
+          "uses": 2,
+          "pages": [
+            4
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "09\t309",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "10",
+          "uses": 2,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "10\t310",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "11",
+          "uses": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "11\t311",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "12",
+          "uses": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "12\t312",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "13",
+          "uses": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "13\t313",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "14",
+          "uses": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "14\t314",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "15",
+          "uses": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "15\t315",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "16",
+          "uses": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "16\t316",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "17",
+          "uses": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "17\t317",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "18",
+          "uses": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "18\t318",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "19",
+          "uses": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "19\t319",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "20",
+          "uses": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "20\t320",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "21",
+          "uses": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "21\t321",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "22",
+          "uses": 2,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "22\t322",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "23",
+          "uses": 2,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "23\t323",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "24",
+          "uses": 2,
+          "pages": [
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher",
+          "after": "24\t324",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t01",
+          "after": "301",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t02",
+          "after": "302",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t03",
+          "after": "303",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t04",
+          "after": "304",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t05",
+          "after": "305",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t06",
+          "after": "306",
+          "uses": 2,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t07",
+          "after": "307",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t08",
+          "after": "308",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t09",
+          "after": "309",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t10",
+          "after": "310",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t11",
+          "after": "311",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t12",
+          "after": "312",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t13",
+          "after": "313",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t14",
+          "after": "314",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t15",
+          "after": "315",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t16",
+          "after": "316",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t17",
+          "after": "317",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t18",
+          "after": "318",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t19",
+          "after": "319",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t20",
+          "after": "320",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t21",
+          "after": "321",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t22",
+          "after": "322",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t23",
+          "after": "323",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Teacher\t24",
+          "after": "324",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "WiFi",
+          "after": "Name",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "WiFi",
+          "after": "Password",
+          "uses": 25,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Zoom",
+          "after": "ID",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Zoom",
+          "after": "Login\tID",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Zoom",
+          "after": "Password",
+          "uses": 25,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "codeHex": "0004",
+          "unicode": "U+0009",
+          "before": "Zoom\tLogin",
+          "after": "ID",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "\tabout\twhat\tthe\tstudent\tdid\twell",
+          "after": "and\twhat\tthey\tneed\tto\twork\ton.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "\twell\tand\twhat\tthey\tneed\tto\twork",
+          "after": "on.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Comments:",
+          "after": "Please\tleave\ta\tcomment\tabout\twha",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Comments:\tPlease",
+          "after": "leave\ta\tcomment\tabout\twhat\tthe\ts",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Comments:\tPlease\tleave",
+          "after": "a\tcomment\tabout\twhat\tthe\tstudent",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Comments:\tPlease\tleave\ta",
+          "after": "comment\tabout\twhat\tthe\tstudent\td",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Comments:\tPlease\tleave\ta\tcomment",
+          "after": "about\twhat\tthe\tstudent\tdid\twell\t",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "\tLevel\t02",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E4",
+          "after": "\tLevel\t06",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E4\t",
+          "after": "Level\t02",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E4\t",
+          "after": "Level\t06",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E4\t\tLevel",
+          "after": "02",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E4\t\tLevel",
+          "after": "06",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "\tLevel\t03",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E5",
+          "after": "\tLevel\t07",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E5\t",
+          "after": "Level\t03",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E5\t",
+          "after": "Level\t07",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E5\t\tLevel",
+          "after": "03",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "E5\t\tLevel",
+          "after": "07",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "If",
+          "after": "there\tis\tanything\timportant\tthat",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "If\tthere",
+          "after": "is\tanything\timportant\tthat\tyou\tw",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "If\tthere\tis",
+          "after": "anything\timportant\tthat\tyou\twant",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "If\tthere\tis\tanything",
+          "after": "important\tthat\tyou\twant\tme\tto\tkn",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "If\tthere\tis\tanything\timportant",
+          "after": "that\tyou\twant\tme\tto\tknow,\tplease",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "\tLevel\t04",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M1",
+          "after": "\tLevel\t08",
+          "uses": 3,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M1\t",
+          "after": "Level\t04",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M1\t",
+          "after": "Level\t08",
+          "uses": 3,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M1\t\tLevel",
+          "after": "04",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M1\t\tLevel",
+          "after": "08",
+          "uses": 3,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "\tLevel\t01",
+          "uses": 3,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M2",
+          "after": "\tLevel\t05",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M2\t",
+          "after": "Level\t01",
+          "uses": 3,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M2\t",
+          "after": "Level\t05",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M2\t\tLevel",
+          "after": "01",
+          "uses": 3,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "M2\t\tLevel",
+          "after": "05",
+          "uses": 4,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Native",
+          "after": "Room_5G",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:",
+          "after": "0\t/\t20\t/\t40\t/\t60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0",
+          "after": "/\t20\t/\t40\t/\t60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/",
+          "after": "20\t/\t40\t/\t60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20",
+          "after": "/\t40\t/\t60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/",
+          "after": "40\t/\t60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/\t40",
+          "after": "/\t60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/\t40\t/",
+          "after": "60\t/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/\t40\t/\t60",
+          "after": "/\t80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/\t40\t/\t60\t/",
+          "after": "80\t/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/\t40\t/\t60\t/\t80",
+          "after": "/\t100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Scoring:\t0\t/\t20\t/\t40\t/\t60\t/\t80\t/",
+          "after": "100",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Synthetic",
+          "after": "large\tstartup\tfixture\tteacher.",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Synthetic\tlarge",
+          "after": "startup\tfixture\tteacher.",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Synthetic\tlarge\tstartup",
+          "after": "fixture\tteacher.",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Synthetic\tlarge\tstartup\tfixture",
+          "after": "teacher.",
+          "uses": 24,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Thank",
+          "after": "you\tfor\tsubbing\tfor\tme!",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Thank\tyou",
+          "after": "for\tsubbing\tfor\tme!",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Thank\tyou\tfor",
+          "after": "subbing\tfor\tme!",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Thank\tyou\tfor\tsubbing",
+          "after": "for\tme!",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "Thank\tyou\tfor\tsubbing\tfor",
+          "after": "me!",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "a\tcomment\tabout\twhat\tthe\tstudent",
+          "after": "did\twell\tand\twhat\tthey\tneed\tto\tw",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "anything\timportant\tthat\tyou\twant",
+          "after": "me\tto\tknow,\tplease\tleave\tme\tsome",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "at\tthe\tstudent\tdid\twell\tand\twhat",
+          "after": "they\tneed\tto\twork\ton.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "dent\tdid\twell\tand\twhat\tthey\tneed",
+          "after": "to\twork\ton.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "e\tis\tanything\timportant\tthat\tyou",
+          "after": "want\tme\tto\tknow,\tplease\tleave\tme",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "e\tleave\ta\tcomment\tabout\twhat\tthe",
+          "after": "student\tdid\twell\tand\twhat\tthey\tn",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "e\tstudent\tdid\twell\tand\twhat\tthey",
+          "after": "need\tto\twork\ton.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "lease\tleave\ta\tcomment\tabout\twhat",
+          "after": "the\tstudent\tdid\twell\tand\twhat\tth",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "me\tto\tknow,\tplease\tleave\tme\tsome",
+          "after": "notes.",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "mment\tabout\twhat\tthe\tstudent\tdid",
+          "after": "well\tand\twhat\tthey\tneed\tto\twork\t",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "ng\timportant\tthat\tyou\twant\tme\tto",
+          "after": "know,\tplease\tleave\tme\tsome\tnotes",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "ortant\tthat\tyou\twant\tme\tto\tknow,",
+          "after": "please\tleave\tme\tsome\tnotes.",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "ou\twant\tme\tto\tknow,\tplease\tleave",
+          "after": "me\tsome\tnotes.",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "t\tdid\twell\tand\twhat\tthey\tneed\tto",
+          "after": "work\ton.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "that\tyou\twant\tme\tto\tknow,\tplease",
+          "after": "leave\tme\tsome\tnotes.",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "there\tis\tanything\timportant\tthat",
+          "after": "you\twant\tme\tto\tknow,\tplease\tleav",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "thing\timportant\tthat\tyou\twant\tme",
+          "after": "to\tknow,\tplease\tleave\tme\tsome\tno",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "ts:\tPlease\tleave\ta\tcomment\tabout",
+          "after": "what\tthe\tstudent\tdid\twell\tand\twh",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "ut\twhat\tthe\tstudent\tdid\twell\tand",
+          "after": "what\tthey\tneed\tto\twork\ton.",
+          "uses": 1,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": "want\tme\tto\tknow,\tplease\tleave\tme",
+          "after": "some\tnotes.",
+          "uses": 1,
+          "pages": [
+            12
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": " Synthetic",
+          "after": "large\tstartup\tfixture\tclass.",
+          "uses": 30,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": " Synthetic\tlarge",
+          "after": "startup\tfixture\tclass.",
+          "uses": 30,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": " Synthetic\tlarge\tstartup",
+          "after": "fixture\tclass.",
+          "uses": 30,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "codeHex": "0006",
+          "unicode": "U+0009",
+          "before": " Synthetic\tlarge\tstartup\tfixture",
+          "after": "class.",
+          "uses": 30,
+          "pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "route": "next",
+      "fileName": "Sub Prep.pdf",
+      "sha256": "e700ef26e1ce80c5e226177326ad3ae0db974841838eaf4f92af5e7cb7fa91a1",
+      "pageCount": 12,
+      "fontMaps": [
+        {
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "cmapEntryCount": 57,
+          "usedCodes": [
+            "0001",
+            "0002",
+            "0003",
+            "0004",
+            "0005",
+            "0006",
+            "0007",
+            "0008",
+            "0009",
+            "000A",
+            "000B",
+            "000C",
+            "000D",
+            "000E",
+            "000F",
+            "0010",
+            "0011",
+            "0012",
+            "0013",
+            "0014",
+            "0015",
+            "0016",
+            "0017",
+            "0018",
+            "0019",
+            "001A",
+            "001B",
+            "001C",
+            "001D",
+            "001E",
+            "001F",
+            "0020",
+            "0021",
+            "0022",
+            "0023",
+            "0024",
+            "0025",
+            "0026",
+            "0027",
+            "0028",
+            "0029",
+            "002A",
+            "002B",
+            "002C",
+            "002D",
+            "002E",
+            "002F",
+            "0030",
+            "0031",
+            "0032",
+            "0033",
+            "0034",
+            "0035",
+            "0036",
+            "0037",
+            "0038",
+            "0039"
+          ],
+          "textCodeUses": 5186,
+          "unmappedUsedCodeUses": 0,
+          "usedCodeUnionCount": 57,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mappedControlUses": {},
+          "mappedControlUseTotal": 0
+        },
+        {
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "cmapEntryCount": 61,
+          "usedCodes": [
+            "0001",
+            "0002",
+            "0003",
+            "0004",
+            "0005",
+            "0006",
+            "0007",
+            "0008",
+            "0009",
+            "000A",
+            "000B",
+            "000C",
+            "000D",
+            "000E",
+            "000F",
+            "0010",
+            "0011",
+            "0012",
+            "0013",
+            "0014",
+            "0015",
+            "0016",
+            "0017",
+            "0018",
+            "0019",
+            "001A",
+            "001B",
+            "001C",
+            "001D",
+            "001E",
+            "001F",
+            "0020",
+            "0021",
+            "0022",
+            "0023",
+            "0024",
+            "0025",
+            "0026",
+            "0027",
+            "0028",
+            "0029",
+            "002A",
+            "002B",
+            "002C",
+            "002D",
+            "002E",
+            "002F",
+            "0030",
+            "0031",
+            "0032",
+            "0033",
+            "0034",
+            "0035",
+            "0036",
+            "0037",
+            "0038",
+            "0039",
+            "003A",
+            "003B",
+            "003C",
+            "003D"
+          ],
+          "textCodeUses": 4526,
+          "unmappedUsedCodeUses": 0,
+          "usedCodeUnionCount": 61,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "mappedControlUses": {},
+          "mappedControlUseTotal": 0
+        }
+      ],
+      "uniqueCMapEntryTotal": 118,
+      "uniqueUsedCodeUnionTotal": 118,
+      "textCodeUsesAcrossAllPages": 9712,
+      "mappedControlUseTotal": 0,
+      "allUsedCodesMapped": true,
+      "allUsedCodesMapToNonControlUnicode": true,
+      "mappedControlContexts": []
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+Sub Prep
+Thank you for subbing for me!
+Important Information
+Campus Information
+Office Number
+418
+Office WiFi
+Native Room_5G
+WiFi Password
+dyb418000
+Photocopier Code
+N/A
+Personal Zoom Information
+Zoom Login ID
+fixture-only
+Zoom Password
+fixture-only
+Class Materials & Lesson Notes
+Materials Location
+N/A
+Detailed Class & Lesson Notes
+N/A
+Book Report Grading
+Grading Instructions
+Scoring: 0 / 20 / 40 / 60 / 80 / 100
+Comments: Please leave a comment about what the student did well and what they need to work on. Special Instructions
+N/A
+Schedule
+Time Monday Tuesday Wednesday Thursday Friday
+4:00 - 4:50 PM
+Teacher 01 301
+E4 - Level 02
+Teacher 02 302
+E5 - Level 03
+Teacher 03 303
+M1 - Level 04
+Teacher 04 304
+M2 - Level 05
+Teacher 05 305
+E4 - Level 06
+5:00 - 5:50 PM
+Teacher 06 306
+E5 - Level 07
+Teacher 07 307
+M1 - Level 08
+Teacher 08 308
+M2 - Level 01
+Teacher 09 309
+E4 - Level 02
+Teacher 10 310
+E5 - Level 03
+6:00 - 6:50 PM
+Teacher 11 311
+M1 - Level 04
+Teacher 12 312
+M2 - Level 05
+Teacher 13 313
+E4 - Level 06
+Teacher 14 314
+E5 - Level 07
+Teacher 15 315
+M1 - Level 08
+7:00 - 7:50 PM
+Teacher 16 316
+M2 - Level 01
+Teacher 17 317
+E4 - Level 02
+Teacher 18 318
+E5 - Level 03
+Teacher 19 319
+M1 - Level 04
+Teacher 20 320
+M2 - Level 05
+8:00 - 8:50 PM
+Teacher 21 321
+E4 - Level 06
+Teacher 22 322
+E5 - Level 07
+Teacher 23 323
+M1 - Level 08
+Teacher 24 324
+M2 - Level 01
+Teacher 01 301
+E4 - Level 02
+9:00 - 9:50 PM
+Teacher 02 302
+E5 - Level 03
+Teacher 03 303
+M1 - Level 04
+Teacher 04 304
+M2 - Level 05
+Teacher 05 305
+E4 - Level 06
+Teacher 06 306
+E5 - Level 07
+Teacher 01
+English Name
+Teacher 01
+Room
+301
+WiFi Name
+HeavyFixture-WiFi-01
+Zoom ID
+heavy-fixture-01
+Internet Type
+LAN
+Projection Type
+Zoom
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E4 Level 02 (Mon 4pm) - 25 Students
+Notes: Synthetic large startup fixture class. E4 Level 02 (Fri 8pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 02
+English Name
+Teacher 02
+Room
+302
+WiFi Name
+HeavyFixture-WiFi-02
+Zoom ID
+heavy-fixture-02
+Internet Type
+Both
+Projection Type
+Any
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E5 Level 03 (Mon 9pm) - 25 Students
+Notes: Synthetic large startup fixture class. E5 Level 03 (Tues 4pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 03
+English Name
+Teacher 03
+Room
+303
+WiFi Name
+HeavyFixture-WiFi-03
+Zoom ID
+heavy-fixture-03
+Internet Type
+N/A
+Projection Type
+N/A
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M1 Level 04 (Tues 9pm) - 25 Students
+Notes: Synthetic large startup fixture class. M1 Level 04 (Wed 4pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 04
+English Name
+Teacher 04
+Room
+304
+WiFi Name
+HeavyFixture-WiFi-04
+Zoom ID
+heavy-fixture-04
+Internet Type
+WiFi
+Projection Type
+HDMI
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M2 Level 05 (Wed 9pm) - 25 Students
+Notes: Synthetic large startup fixture class. M2 Level 05 (Thurs 4pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 05
+English Name
+Teacher 05
+Room
+305
+WiFi Name
+HeavyFixture-WiFi-05
+Zoom ID
+heavy-fixture-05
+Internet Type
+LAN
+Projection Type
+Zoom
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E4 Level 06 (Thurs 9pm) - 25 Students
+Notes: Synthetic large startup fixture class. E4 Level 06 (Fri 4pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 06
+English Name
+Teacher 06
+Room
+306
+WiFi Name
+HeavyFixture-WiFi-06
+Zoom ID
+heavy-fixture-06
+Internet Type
+Both
+Projection Type
+Any
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E5 Level 07 (Mon 5pm) - 25 Students
+Notes: Synthetic large startup fixture class. E5 Level 07 (Fri 9pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 07
+English Name
+Teacher 07
+Room
+307
+WiFi Name
+HeavyFixture-WiFi-07
+Zoom ID
+heavy-fixture-07
+Internet Type
+N/A
+Projection Type
+N/A
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M1 Level 08 (Tues 5pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 08
+English Name
+Teacher 08
+Room
+308
+WiFi Name
+HeavyFixture-WiFi-08
+Zoom ID
+heavy-fixture-08
+Internet Type
+WiFi
+Projection Type
+HDMI
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M2 Level 01 (Wed 5pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 09
+English Name
+Teacher 09
+Room
+309
+WiFi Name
+HeavyFixture-WiFi-09
+Zoom ID
+heavy-fixture-09
+Internet Type
+LAN
+Projection Type
+Zoom
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E4 Level 02 (Thurs 5pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 10
+English Name
+Teacher 10
+Room
+310
+WiFi Name
+HeavyFixture-WiFi-10
+Zoom ID
+heavy-fixture-10
+Internet Type
+Both
+Projection Type
+Any
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E5 Level 03 (Fri 5pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 11
+English Name
+Teacher 11
+Room
+311
+WiFi Name
+HeavyFixture-WiFi-11
+Zoom ID
+heavy-fixture-11
+Internet Type
+N/A
+Projection Type
+N/A
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M1 Level 04 (Mon 6pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 12
+English Name
+Teacher 12
+Room
+312
+WiFi Name
+HeavyFixture-WiFi-12
+Zoom ID
+heavy-fixture-12
+Internet Type
+WiFi
+Projection Type
+HDMI
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M2 Level 05 (Tues 6pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 13
+English Name
+Teacher 13
+Room
+313
+WiFi Name
+HeavyFixture-WiFi-13
+Zoom ID
+heavy-fixture-13
+Internet Type
+LAN
+Projection Type
+Zoom
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E4 Level 06 (Wed 6pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 14
+English Name
+Teacher 14
+Room
+314
+WiFi Name
+HeavyFixture-WiFi-14
+Zoom ID
+heavy-fixture-14
+Internet Type
+Both
+Projection Type
+Any
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E5 Level 07 (Thurs 6pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 15
+English Name
+Teacher 15
+Room
+315
+WiFi Name
+HeavyFixture-WiFi-15
+Zoom ID
+heavy-fixture-15
+Internet Type
+N/A
+Projection Type
+N/A
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M1 Level 08 (Fri 6pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 16
+English Name
+Teacher 16
+Room
+316
+WiFi Name
+HeavyFixture-WiFi-16
+Zoom ID
+heavy-fixture-16
+Internet Type
+WiFi
+Projection Type
+HDMI
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M2 Level 01 (Mon 7pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 17
+English Name
+Teacher 17
+Room
+317
+WiFi Name
+HeavyFixture-WiFi-17
+Zoom ID
+heavy-fixture-17
+Internet Type
+LAN
+Projection Type
+Zoom
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E4 Level 02 (Tues 7pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 18
+English Name
+Teacher 18
+Room
+318
+WiFi Name
+HeavyFixture-WiFi-18
+Zoom ID
+heavy-fixture-18
+Internet Type
+Both
+Projection Type
+Any
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E5 Level 03 (Wed 7pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 19
+English Name
+Teacher 19
+Room
+319
+WiFi Name
+HeavyFixture-WiFi-19
+Zoom ID
+heavy-fixture-19
+Internet Type
+N/A
+Projection Type
+N/A
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M1 Level 04 (Thurs 7pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 20
+English Name
+Teacher 20
+Room
+320
+WiFi Name
+HeavyFixture-WiFi-20
+Zoom ID
+heavy-fixture-20
+Internet Type
+WiFi
+Projection Type
+HDMI
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M2 Level 05 (Fri 7pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 21
+English Name
+Teacher 21
+Room
+321
+WiFi Name
+HeavyFixture-WiFi-21
+Zoom ID
+heavy-fixture-21
+Internet Type
+LAN
+Projection Type
+Zoom
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E4 Level 06 (Mon 8pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 22
+English Name
+Teacher 22
+Room
+322
+WiFi Name
+HeavyFixture-WiFi-22
+Zoom ID
+heavy-fixture-22
+Internet Type
+Both
+Projection Type
+Any
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+E5 Level 07 (Tues 8pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 23
+English Name
+Teacher 23
+Room
+323
+WiFi Name
+HeavyFixture-WiFi-23
+Zoom ID
+heavy-fixture-23
+Internet Type
+N/A
+Projection Type
+N/A
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M1 Level 08 (Wed 8pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Teacher 24
+English Name
+Teacher 24
+Room
+324
+WiFi Name
+HeavyFixture-WiFi-24
+Zoom ID
+heavy-fixture-24
+Internet Type
+WiFi
+Projection Type
+HDMI
+WiFi Password
+fixture-only
+Zoom Password
+fixture-only
+Classes
+M2 Level 01 (Thurs 8pm) - 25 Students
+Notes: Synthetic large startup fixture class. Co-Teacher Notes
+Synthetic large startup fixture teacher.
+Sub Notes
+If there is anything important that you want me to know, please leave me some notes.

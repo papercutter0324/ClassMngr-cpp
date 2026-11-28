@@ -1,0 +1,223 @@
+{
+  "taskId": "phase7_c53_subprep_finalizer_implementation_02",
+  "documents": [
+    {
+      "path": "D:/Git/ClassMngr-cpp/artifacts/phase10/p10-win-c53-subprep-20261128/repair1/final-capture2/next-capture/next-output/Teacher 01 (14 - 18 Sep 2026)/Rosters - By Day.pdf",
+      "sha256": "a0671baa3271364f2ee09cbeba008249b3660e38b22007c51f02ac1b1cfe47a7",
+      "pageCount": 5,
+      "pageFonts": [
+        {
+          "page": 1,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 39,
+          "textCodeUses": 226,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 28,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 1,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 32,
+          "textCodeUses": 2501,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 186,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 1,
+          "fontObject": 13,
+          "baseFont": "PretendardVariable-Regular",
+          "usedCodeCount": 12,
+          "textCodeUses": 1350,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 2,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 40,
+          "textCodeUses": 227,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 28,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 2,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 32,
+          "textCodeUses": 2501,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 186,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 2,
+          "fontObject": 13,
+          "baseFont": "PretendardVariable-Regular",
+          "usedCodeCount": 12,
+          "textCodeUses": 1350,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 3,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 40,
+          "textCodeUses": 229,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 28,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 3,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 32,
+          "textCodeUses": 2501,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 186,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 3,
+          "fontObject": 13,
+          "baseFont": "PretendardVariable-Regular",
+          "usedCodeCount": 13,
+          "textCodeUses": 1350,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 4,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 40,
+          "textCodeUses": 228,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 28,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 4,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 32,
+          "textCodeUses": 2501,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 186,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 4,
+          "fontObject": 13,
+          "baseFont": "PretendardVariable-Regular",
+          "usedCodeCount": 12,
+          "textCodeUses": 1350,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 5,
+          "fontObject": 11,
+          "baseFont": "Inter-Bold",
+          "usedCodeCount": 38,
+          "textCodeUses": 226,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 28,
+            "U+002D": 2,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 5,
+          "fontObject": 12,
+          "baseFont": "Inter-Regular",
+          "usedCodeCount": 32,
+          "textCodeUses": 2501,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 186,
+            "U+2022": 0
+          }
+        },
+        {
+          "page": 5,
+          "fontObject": 13,
+          "baseFont": "PretendardVariable-Regular",
+          "usedCodeCount": 13,
+          "textCodeUses": 1350,
+          "unmappedUsedCodes": [],
+          "mappedControlCodes": [],
+          "punctuationAndSpaceUses": {
+            "U+0020": 150,
+            "U+002D": 0,
+            "U+2022": 0
+          }
+        }
+      ],
+      "allUsedCodesMappedToNonControlUnicode": true
+    }
+  ]
+}

@@ -52,7 +52,8 @@ struct Request
     PdfGenerationPort& pdfGeneration,
     const Request& request,
     const QString& documentPath,
-    const QFont& outputFont);
+    const QFont& outputFont,
+    bool finalizeText = false);
 
 [[nodiscard]] Result printSubPrep(
     PdfGenerationPort& pdfGeneration,
