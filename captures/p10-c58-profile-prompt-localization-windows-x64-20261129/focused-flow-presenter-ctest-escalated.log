@@ -1,0 +1,13 @@
+Test project D:/Git/ClassMngr-cpp/build/windows-x64-debug
+    Start 214: ClassMngrNextProfileClosePromptFlowTests
+1/4 Test #214: ClassMngrNextProfileClosePromptFlowTests ..........   Passed    1.03 sec
+    Start 215: ClassMngrNextInterruptedRecoveryPromptFlowTests
+2/4 Test #215: ClassMngrNextInterruptedRecoveryPromptFlowTests ...   Passed    0.94 sec
+    Start 254: ClassMngrNextUnsavedChangesResolutionTests
+3/4 Test #254: ClassMngrNextUnsavedChangesResolutionTests ........   Passed    0.01 sec
+    Start 262: ClassMngrNextPromptPresenterTests
+4/4 Test #262: ClassMngrNextPromptPresenterTests .................   Passed    0.16 sec
+
+100% tests passed out of 4
+
+Total Test time (real) =   2.56 sec

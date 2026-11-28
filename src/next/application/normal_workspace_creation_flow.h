@@ -91,13 +91,17 @@ public:
 
         const Domain::Result<ConfirmationResponse> confirmation =
             m_userPrompt.confirm(ConfirmationPromptRequest{
-                .title = "New Teacher Profile",
-                .message = "Leave the current page and create a new Teacher Profile?",
                 .severity = PromptSeverity::Information,
-                .acceptText = "Continue",
-                .declineText = "Cancel",
                 .defaultAction = ConfirmationAction::Decline,
-                .escapeAction = ConfirmationAction::Decline
+                .escapeAction = ConfirmationAction::Decline,
+                .titleSourceText = PromptText{
+                    .source = "New Teacher Profile"
+                },
+                .messageSourceText = PromptText{
+                    .source = "Leave the current page and create a new Teacher Profile?"
+                },
+                .acceptSourceText = PromptText{.source = "Continue"},
+                .declineSourceText = PromptText{.source = "Cancel"}
             });
         if (!confirmation)
         {

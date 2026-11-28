@@ -1,0 +1,271 @@
+{
+  "task_id": "P10-C58-WIN64-CANDIDATE",
+  "base_commit": "5a5c30cb086e30cd0e74c83ca556dad95b2b69f5",
+  "tracked_worktree_change_count": 13,
+  "tracked_worktree_changes": [
+    {
+      "path": "cmake/tests/next.cmake",
+      "bytes": 300449,
+      "sha256": "2eebf00f286f387247d954e8a4e878648d7f0ea3604d967383dd59b3b244c9fd"
+    },
+    {
+      "path": "docs/qt-rewrite/phase-4-resource-inventory.json",
+      "bytes": 357073,
+      "sha256": "b5be6d24f60948ed1cd4a8c7789c88387b62ac11e8f42cc803e8bcfe9b8e71f1"
+    },
+    {
+      "path": "docs/qt-rewrite/phase-4-resource-inventory.md",
+      "bytes": 6400,
+      "sha256": "615c61d8a401eef53bba6614abf3d0d11d530495963669fc092c15e10d0a72c4"
+    },
+    {
+      "path": "resources/assets/translations/ClassMngr_ko_KR.ts",
+      "bytes": 552608,
+      "sha256": "9a5f0d14f6e5ba71123403c2544d167b95a5ea759196eec291815234cce2f37d"
+    },
+    {
+      "path": "scripts/phase4/generate_resource_inventory.py",
+      "bytes": 41962,
+      "sha256": "5a1027c736330ce3b78524d5b8fd4e2b3972d5ececaca1b5e00f8e25b1842a0e"
+    },
+    {
+      "path": "src/next/application/interrupted_workspace_recovery_flow.h",
+      "bytes": 19379,
+      "sha256": "ccb144c3f12ec3c0f733e7c28f79e947c87b29c6da37b55b24d8769510ae57db"
+    },
+    {
+      "path": "src/next/application/normal_workspace_creation_flow.h",
+      "bytes": 12515,
+      "sha256": "a032c209e9034ec9353ac3b69e7028e4d57af8419d15f32b2f7abb533fefd5b4"
+    },
+    {
+      "path": "src/next/application/user_prompt_port.h",
+      "bytes": 6736,
+      "sha256": "768caf581b0f019c3ac8e764e7e8ae2a4b59d437fa0cbdd32176b5b4d5297046"
+    },
+    {
+      "path": "src/next/bootstrap/application_bootstrap.cpp",
+      "bytes": 319372,
+      "sha256": "d7380cf6d2928dd7d4239acde684f5671f52b82ac096836422743c8c8e6a690c"
+    },
+    {
+      "path": "src/next/ui/qt_user_prompt_presenter.cpp",
+      "bytes": 30241,
+      "sha256": "0d30078394b42f2e5b91303bd998fb92438460e4c6dd6d9be3555c113f3d479d"
+    },
+    {
+      "path": "tests/next/application_bootstrap_tests.cpp",
+      "bytes": 628380,
+      "sha256": "4654e0a008773a10da676c5f0fd489516034e1857f88fbfc8fc1e76dac8bd59e"
+    },
+    {
+      "path": "tests/next/qt_user_prompt_presenter_tests.cpp",
+      "bytes": 31169,
+      "sha256": "54e650b330dec3ed5aef2d02b6cdcc9c45db1f1f09c007decc3a7e2818493e92"
+    },
+    {
+      "path": "tests/next/unsaved_changes_resolution_flow_tests.cpp",
+      "bytes": 18446,
+      "sha256": "bfb51d4e07c8779208f0dcbc1b7d862c33969c50f3973a9cdfa06144ed995f6a"
+    }
+  ],
+  "source_diff": {
+    "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/source.diff",
+    "bytes": 61314,
+    "sha256": "29259576b927ce04b76990e0026a2f48a4b0a2c689e82af8f4f79c938509b4d9"
+  },
+  "inventory_wording_correction": {
+    "generator_path": "scripts/phase4/generate_resource_inventory.py",
+    "change": "Replaced the fixed ?226-file resources/assets baseline? phrase with count-neutral ?resources/assets baseline? wording.",
+    "resource_record_count_unchanged": true,
+    "tracked_files_under_resources_assets": 232,
+    "resource_asset_source_bytes_exact": 68665334,
+    "json_regenerated": true,
+    "generator_check": "passed",
+    "build_or_capture_rerun_required": false
+  },
+  "verification": {
+    "build_configuration": "build/windows-x64-debug; Debug; Windows x64",
+    "build_command": "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNextPromptPresenterTests ClassMngrNextUnsavedChangesResolutionTests ClassMngrNextBootstrapTests ClassMngrProfileFileWorkflowVisualCapture --parallel 4",
+    "final_build_result": "passed before the narrative-only inventory note correction; the corrected inventory records and resource inputs are unchanged",
+    "ctests": [
+      {
+        "registration": 215,
+        "name": "ClassMngrNextInterruptedRecoveryPromptFlowTests",
+        "result": "passed",
+        "log": "spacing-fix-recovery-presenter-ctest.log"
+      },
+      {
+        "registration": 262,
+        "name": "ClassMngrNextPromptPresenterTests",
+        "result": "passed",
+        "log": "spacing-fix-recovery-presenter-ctest.log"
+      },
+      {
+        "registration": 630,
+        "name": "ClassMngrProfileFileWorkflowVisualCapture",
+        "result": "passed",
+        "log": "spacing-fix-capture-ctest.log"
+      }
+    ],
+    "inventory_check": "passed after regeneration; spacing-fix-inventory-check-final.log",
+    "git_diff_check": "passed (exit 0; generated JSON LF/CRLF warning only)",
+    "preservation_verification": "passed; all preexisting C54 files, pre-spacing C58 files, final capture outputs, and selected images match recorded hashes"
+  },
+  "generated_resource_stage_preservation": {
+    "path": "build/windows-x64-debug/generated/ClassMngrNext/Resources.pre-spacing-fix-preserved-20261129",
+    "manifest_path": "build/windows-x64-debug/generated/ClassMngrNext/Resources.pre-spacing-fix-preserved-20261129/resource-manifest.json",
+    "manifest_bytes": 106905,
+    "manifest_sha256": "b92f80592c3c1a20639c1f227f634bd0c7c388feb3b8c07aee971feefd2919c6",
+    "validated_against_own_manifest": true
+  },
+  "captures": {
+    "reference": "captures/next-profile-file-workflows-windows-x64-20261128",
+    "raw_c58_output": "build/windows-x64-debug/artifacts/next/profile-file-workflows",
+    "raw_c58_evidence_copy": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/captured-output",
+    "image_count": 76,
+    "state_count": 9,
+    "appearance_context_count": 4,
+    "viewport": {
+      "height": 720,
+      "width": 1024
+    },
+    "scope": "Synthetic Qt offscreen captures; no native Windows dialog or pixel-parity claim.",
+    "changed_image_count": 60,
+    "expected_korean_next_changes": [
+      "next-dirty-close-resolution-ko_KR-dark.png",
+      "next-dirty-close-resolution-ko_KR-light.png",
+      "next-new-profile-confirmation-ko_KR-dark.png",
+      "next-new-profile-confirmation-ko_KR-light.png",
+      "next-recovery-selection-ko_KR-dark.png",
+      "next-recovery-selection-ko_KR-light.png"
+    ],
+    "nonlocalized_path_sensitive_count": 54,
+    "nonlocalized_path_only_visual_review_confirmed": true,
+    "pixel_difference_audit": {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/pixel-diff-audit.json",
+      "bytes": 30280,
+      "sha256": "8a090295e7a82110b4b52037e57e5d347f026b6c8bbbe2d56e08fe5f8e093a46"
+    },
+    "pixel_classification": {
+      "file_picker_location_path_images": 40,
+      "recent_file_path_images": 8,
+      "recovery_directory_candidate_and_selection_path_images": 6
+    },
+    "raw_english_byte_identical_to_c54": false,
+    "raw_legacy_byte_identical_to_c54": false,
+    "unclassified_differences": 0,
+    "cropping_or_path_suppression_used": false,
+    "selected_review_set_count": 20,
+    "selected_review_set_english_and_legacy_copied_from_c54": true,
+    "preexisting_destination_file_count": 77,
+    "pre_spacing_c58_destination_file_count": 77
+  },
+  "resource_inventory": {
+    "assets": 232,
+    "asset_source_bytes": 68665334,
+    "tracked_paths_under_resources": 236,
+    "all_resource_source_bytes": 68666666,
+    "phase4_markdown_aggregate_refreshed": true
+  },
+  "limitations": [
+    "Raw English and Legacy image hashes differ because per-run QTemporaryDir path text differs; no raw byte-identity claim is made.",
+    "Captures are synthetic Qt offscreen; no native Windows dialog or pixel-parity claim."
+  ],
+  "package_checksum_manifest": {
+    "path": "SHA256SUMS.txt",
+    "coverage": "All files under this evidence package except SHA256SUMS.txt itself; the prior package entry count remains 386."
+  },
+  "key_artifacts": [
+    {
+      "path": "resources/assets/translations/ClassMngr_ko_KR.ts",
+      "bytes": 552608,
+      "sha256": "9a5f0d14f6e5ba71123403c2544d167b95a5ea759196eec291815234cce2f37d"
+    },
+    {
+      "path": "scripts/phase4/generate_resource_inventory.py",
+      "bytes": 41962,
+      "sha256": "5a1027c736330ce3b78524d5b8fd4e2b3972d5ececaca1b5e00f8e25b1842a0e"
+    },
+    {
+      "path": "build/windows-x64-debug/generated/ClassMngrNext/assets/translations/ClassMngr_ko_KR.qm",
+      "bytes": 296366,
+      "sha256": "89a06d02db8cf8af7a39e2bbfe76535c7d3477a650889890c0687a14cee8d63d"
+    },
+    {
+      "path": "docs/qt-rewrite/phase-4-resource-inventory.json",
+      "bytes": 357073,
+      "sha256": "b5be6d24f60948ed1cd4a8c7789c88387b62ac11e8f42cc803e8bcfe9b8e71f1"
+    },
+    {
+      "path": "docs/qt-rewrite/phase-4-resource-inventory.md",
+      "bytes": 6400,
+      "sha256": "615c61d8a401eef53bba6614abf3d0d11d530495963669fc092c15e10d0a72c4"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/README.md",
+      "bytes": 7972,
+      "sha256": "05b6e0908613c3981686a327c55e55d785f9b36123072779387f21d436c405fd"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/source.diff",
+      "bytes": 61314,
+      "sha256": "29259576b927ce04b76990e0026a2f48a4b0a2c689e82af8f4f79c938509b4d9"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/capture-comparison.json",
+      "bytes": 43587,
+      "sha256": "dfc03501c3069d58dc476680efb4a039bf84a0cfd5a490ec9ce1a7ad673b49f6"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/pixel-diff-audit.json",
+      "bytes": 30280,
+      "sha256": "8a090295e7a82110b4b52037e57e5d347f026b6c8bbbe2d56e08fe5f8e093a46"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/selected-capture-provenance.json",
+      "bytes": 13731,
+      "sha256": "37d600a167a63ec61ec24e2a7ce690b282abfce83f1e0722e3ad03235c27f21a"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/captured-output/capture-manifest.json",
+      "bytes": 29133,
+      "sha256": "c25fc6473feb15f6c2b799cacf6a74693b338f8265b1ae97fbb31bbf83e1cdaf"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/preexisting-capture-destination-sha256.json",
+      "bytes": 33102,
+      "sha256": "fa8e0313cd2d5043067928cbe00309f2f2a0487b950acbd1823cdfa82d8e04af"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/pre-spacing-fix-c58-output-sha256.json",
+      "bytes": 14018,
+      "sha256": "499e26583a5d6b9ddecef476d4dfdb9c86fdd777954d9deb8caab3c7aae480aa"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/spacing-fix-preservation-verification.log",
+      "bytes": 710,
+      "sha256": "2d41ecd0e4f3bd4de332000cc2cc2d955bea9efa11be6a2f5fc1e3052e9e2409"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/spacing-fix-recovery-presenter-ctest.log",
+      "bytes": 420,
+      "sha256": "119dd835e9072bab622dbbaae7ee68720c54b1ea9addc942c61b4ee896eff4c9"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/spacing-fix-capture-ctest.log",
+      "bytes": 269,
+      "sha256": "b7f04ba989e62cdd4a30f40776b36629aacf2a41ee2246bd258f0e6733b49cda"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/spacing-fix-inventory-check-final.log",
+      "bytes": 338,
+      "sha256": "7daf2ea13975d1a12a42a2e04d7679e96928af6e3d67a0ed14f61bd19b793095"
+    },
+    {
+      "path": "captures/p10-c58-profile-prompt-localization-windows-x64-20261129/windows-x64-debug-spacing-fix-build-retry.log",
+      "bytes": 15726,
+      "sha256": "98d6f147041eb0e43b8e149381fe14678b1d414b60a33e49846c6c5004e61415"
+    }
+  ]
+}

@@ -27,6 +27,9 @@ using Application::NamedActionPromptRequest;
 using Application::PromptAction;
 using Application::PromptActionId;
 using Application::PromptActionRole;
+using Application::PromptText;
+using Application::PromptTextArgument;
+using Application::PromptTextArgumentKind;
 using Application::PromptSeverity;
 using Application::UnsavedChangesAction;
 using Application::UnsavedChangesPromptRequest;
@@ -42,6 +45,7 @@ constexpr auto DeclineCommand = "decline";
 constexpr auto SaveCommand = "save";
 constexpr auto DiscardCommand = "discard";
 constexpr auto CancelCommand = "cancel";
+constexpr auto NextPromptTranslationContext = "NextUserPromptPresenter";
 
 QString qString(const std::string& value)
 {
@@ -232,6 +236,68 @@ QPushButton* addButton(
 std::string translatedText(const char* context, const char* source)
 {
     return utf8(QCoreApplication::translate(context, source));
+}
+
+QString translatePromptText(const PromptText& sourceText)
+{
+    QString translated = QCoreApplication::translate(
+        NextPromptTranslationContext,
+        sourceText.source.c_str()
+        );
+    std::vector<QString> arguments;
+    arguments.reserve(sourceText.arguments.size());
+    for (const PromptTextArgument& argument : sourceText.arguments)
+    {
+        arguments.push_back(
+            argument.kind == PromptTextArgumentKind::SourceText
+                ? QCoreApplication::translate(
+                    NextPromptTranslationContext,
+                    argument.value.c_str()
+                    )
+                : qString(argument.value)
+            );
+    }
+
+    QString resolved;
+    for (qsizetype index = 0; index < translated.size();)
+    {
+        if (translated.at(index) == QLatin1Char('%'))
+        {
+            qsizetype end = index + 1;
+            while (end < translated.size()
+                   && translated.at(end) >= QLatin1Char('0')
+                   && translated.at(end) <= QLatin1Char('9'))
+            {
+                ++end;
+            }
+            if (end > index + 1)
+            {
+                bool validIndex = false;
+                const uint argumentIndex = translated.mid(
+                    index + 1,
+                    end - index - 1
+                    ).toUInt(&validIndex);
+                if (validIndex && argumentIndex > 0
+                    && argumentIndex <= arguments.size())
+                {
+                    resolved += arguments.at(argumentIndex - 1);
+                    index = end;
+                    continue;
+                }
+            }
+        }
+        resolved += translated.at(index);
+        ++index;
+    }
+    return resolved;
+}
+
+std::string promptTextValue(
+    const std::optional<PromptText>& sourceText,
+    const std::string& fallback
+    )
+{
+    return sourceText ? utf8(translatePromptText(*sourceText)) : fallback;
 }
 
 template <typename Value>
@@ -443,16 +509,21 @@ Domain::Result<void> QtUserPromptPresenter::showMessage(
         dialog,
         automationIdFor(PromptKind::Message),
         PromptKind::Message,
-        request.title,
-        request.message,
-        request.details,
+        promptTextValue(request.titleSourceText, request.title),
+        promptTextValue(request.messageSourceText, request.message),
+        promptTextValue(request.detailsSourceText, request.details),
         request.severity
         );
     QPushButton* acknowledge = addButton(
         dialog,
-        request.acknowledgeText.empty()
-            ? translatedText("QtUserPromptPresenter", "OK")
-            : request.acknowledgeText,
+        request.acknowledgeSourceText
+            ? promptTextValue(
+                request.acknowledgeSourceText,
+                request.acknowledgeText
+                )
+            : request.acknowledgeText.empty()
+                ? translatedText("QtUserPromptPresenter", "OK")
+                : request.acknowledgeText,
         QMessageBox::AcceptRole,
         AcknowledgeCommand
         );
@@ -492,27 +563,31 @@ Domain::Result<ConfirmationResponse> QtUserPromptPresenter::confirm(
         dialog,
         automationIdFor(PromptKind::Confirmation),
         PromptKind::Confirmation,
-        request.title,
-        request.message,
+        promptTextValue(request.titleSourceText, request.title),
+        promptTextValue(request.messageSourceText, request.message),
         {},
         request.severity
         );
     QPushButton* accept = addButton(
         dialog,
-        request.acceptText.empty()
-            ? translatedText(
-                "QtUserPromptPresenter",
-                destructive ? "Delete" : "Continue"
-                )
-            : request.acceptText,
+        request.acceptSourceText
+            ? promptTextValue(request.acceptSourceText, request.acceptText)
+            : request.acceptText.empty()
+                ? translatedText(
+                    "QtUserPromptPresenter",
+                    destructive ? "Delete" : "Continue"
+                    )
+                : request.acceptText,
         destructive ? QMessageBox::DestructiveRole : QMessageBox::AcceptRole,
         AcceptCommand
         );
     QPushButton* decline = addButton(
         dialog,
-        request.declineText.empty()
-            ? translatedText("QtUserPromptPresenter", "Cancel")
-            : request.declineText,
+        request.declineSourceText
+            ? promptTextValue(request.declineSourceText, request.declineText)
+            : request.declineText.empty()
+                ? translatedText("QtUserPromptPresenter", "Cancel")
+                : request.declineText,
         QMessageBox::RejectRole,
         DeclineCommand
         );
@@ -563,41 +638,52 @@ QtUserPromptPresenter::confirmUnsavedChanges(
         dialog,
         automationIdFor(PromptKind::UnsavedChanges),
         PromptKind::UnsavedChanges,
-        request.title,
-        request.message,
+        promptTextValue(request.titleSourceText, request.title),
+        promptTextValue(request.messageSourceText, request.message),
         {},
         PromptSeverity::Warning
         );
     dialog.setInformativeText(
-        request.question.empty()
-            ? qString(translatedText(
-                "QObject",
-                "Save your changes before leaving?"
+        request.questionSourceText
+            ? qString(promptTextValue(
+                request.questionSourceText,
+                request.question
                 ))
-            : qString(request.question)
+            : request.question.empty()
+                ? qString(translatedText(
+                    "QObject",
+                    "Save your changes before leaving?"
+                    ))
+                : qString(request.question)
         );
 
     QPushButton* save = addButton(
         dialog,
-        request.saveText.empty()
-            ? translatedText("QObject", "Save")
-            : request.saveText,
+        request.saveSourceText
+            ? promptTextValue(request.saveSourceText, request.saveText)
+            : request.saveText.empty()
+                ? translatedText("QObject", "Save")
+                : request.saveText,
         QMessageBox::AcceptRole,
         SaveCommand
         );
     QPushButton* discard = addButton(
         dialog,
-        request.discardText.empty()
-            ? translatedText("QObject", "Discard Changes")
-            : request.discardText,
+        request.discardSourceText
+            ? promptTextValue(request.discardSourceText, request.discardText)
+            : request.discardText.empty()
+                ? translatedText("QObject", "Discard Changes")
+                : request.discardText,
         QMessageBox::DestructiveRole,
         DiscardCommand
         );
     QPushButton* cancel = addButton(
         dialog,
-        request.cancelText.empty()
-            ? translatedText("QObject", "Cancel")
-            : request.cancelText,
+        request.cancelSourceText
+            ? promptTextValue(request.cancelSourceText, request.cancelText)
+            : request.cancelText.empty()
+                ? translatedText("QObject", "Cancel")
+                : request.cancelText,
         QMessageBox::RejectRole,
         CancelCommand
         );
@@ -655,7 +741,8 @@ QtUserPromptPresenter::chooseAction(const NamedActionPromptRequest& request)
     std::set<std::string> actionIds;
     for (const PromptAction& action : request.actions)
     {
-        if (action.text.empty() || !actionIds.insert(action.id.value()).second
+        if ((action.text.empty() && !action.sourceText)
+            || !actionIds.insert(action.id.value()).second
             || (action.role != PromptActionRole::Accept
                 && action.role != PromptActionRole::Reject
                 && action.role != PromptActionRole::Destructive
@@ -697,12 +784,15 @@ QtUserPromptPresenter::chooseAction(const NamedActionPromptRequest& request)
         dialog,
         automationIdFor(PromptKind::NamedAction),
         PromptKind::NamedAction,
-        request.title,
-        request.message,
+        promptTextValue(request.titleSourceText, request.title),
+        promptTextValue(request.messageSourceText, request.message),
         {},
         request.severity
         );
-    dialog.setInformativeText(qString(request.informativeText));
+    dialog.setInformativeText(qString(promptTextValue(
+        request.informativeTextSourceText,
+        request.informativeText
+        )));
 
     std::vector<std::pair<PromptActionId, QPushButton*>> buttons;
     buttons.reserve(request.actions.size());
@@ -710,7 +800,7 @@ QtUserPromptPresenter::chooseAction(const NamedActionPromptRequest& request)
     {
         QPushButton* button = addButton(
             dialog,
-            action.text,
+            promptTextValue(action.sourceText, action.text),
             buttonRole(action.role),
             "named-action",
             action.id

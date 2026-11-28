@@ -4524,16 +4524,46 @@ bool ApplicationBootstrap::resolveActivePageChangesBeforeLeaving(
         workspaceCoordinator,
         *userPrompt
         );
-    const Application::UnsavedChangesResolution resolution = flow.resolve(
-        Application::UnsavedChangesPromptRequest{
-            .title = "Unsaved Changes",
-            .message = "The current page or profile has unsaved changes.",
-            .question = "Save changes before " + destination + "?",
-            .saveText = "Save",
-            .discardText = "Discard",
-            .cancelText = "Cancel"
-        }
-        );
+    Application::UnsavedChangesPromptRequest promptRequest{
+        .title = "Unsaved Changes",
+        .message = "The current page or profile has unsaved changes.",
+        .question = "Save changes before " + destination + "?",
+        .saveText = "Save",
+        .discardText = "Discard",
+        .cancelText = "Cancel"
+    };
+    if (destination == "closing this Teacher Profile")
+    {
+        promptRequest.title.clear();
+        promptRequest.message.clear();
+        promptRequest.saveText.clear();
+        promptRequest.discardText.clear();
+        promptRequest.cancelText.clear();
+        promptRequest.titleSourceText = Application::PromptText{
+            .source = "Unsaved Changes"
+        };
+        promptRequest.messageSourceText = Application::PromptText{
+            .source = "The current page or profile has unsaved changes."
+        };
+        promptRequest.question.clear();
+        promptRequest.questionSourceText = Application::PromptText{
+            .source = "Save changes before %1?",
+            .arguments = {
+                Application::PromptTextArgument::sourceText(destination)
+            }
+        };
+        promptRequest.saveSourceText = Application::PromptText{
+            .source = "Save"
+        };
+        promptRequest.discardSourceText = Application::PromptText{
+            .source = "Discard"
+        };
+        promptRequest.cancelSourceText = Application::PromptText{
+            .source = "Cancel"
+        };
+    }
+    const Application::UnsavedChangesResolution resolution =
+        flow.resolve(promptRequest);
     switch (resolution.status)
     {
     case Application::UnsavedChangesResolutionStatus::Ready:

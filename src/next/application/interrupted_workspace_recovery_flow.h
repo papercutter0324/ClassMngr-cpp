@@ -302,13 +302,16 @@ private:
         )
     {
         NamedActionPromptRequest request{
-            .title = "Recover Interrupted Teacher Profile",
-            .message = "Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged.",
-            .informativeText = "Candidates were found in:\n" + directory.value()
-                + "\n\nTarget and recovery-copy paths:",
-            .severity = PromptSeverity::Information
+            .severity = PromptSeverity::Information,
+            .titleSourceText = PromptText{
+                .source = "Recover Interrupted Teacher Profile"
+            },
+            .messageSourceText = PromptText{
+                .source = "Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged."
+            }
         };
         request.actions.reserve(candidates.size() + 1);
+        std::string candidatePaths;
         for (std::size_t index = 0; index < candidates.size(); ++index)
         {
             const InterruptedWorkspaceRecoveryCandidate& candidate =
@@ -324,7 +327,11 @@ private:
                     .recoverable = false
                 });
             }
-            request.informativeText += "\n\n" + candidate.targetFileName
+            if (!candidatePaths.empty())
+            {
+                candidatePaths += "\n\n";
+            }
+            candidatePaths += candidate.targetFileName
                 + "\n" + candidate.targetPath.value() + "\n"
                 + candidate.sourcePath.value();
             request.actions.push_back(PromptAction{
@@ -338,12 +345,19 @@ private:
         const PromptActionId cancelId = *PromptActionId::create("cancel");
         request.actions.push_back(PromptAction{
             .id = cancelId,
-            .text = "Cancel",
             .role = PromptActionRole::Reject,
-            .enabled = true
+            .enabled = true,
+            .sourceText = PromptText{.source = "Cancel"}
         });
         request.defaultActionId = cancelId;
         request.escapeActionId = cancelId;
+        request.informativeTextSourceText = PromptText{
+            .source = "Candidates were found in:\n%1\n\nTarget and recovery-copy paths:\n\n%2",
+            .arguments = {
+                PromptTextArgument::literal(directory.value()),
+                PromptTextArgument::literal(std::move(candidatePaths))
+            }
+        };
 
         const Domain::Result<std::optional<PromptActionId>> selected =
             m_userPrompt.chooseAction(request);

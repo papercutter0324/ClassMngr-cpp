@@ -1,0 +1,1472 @@
+{
+  "task_id": "P10-C58-WIN64-CANDIDATE",
+  "method": "Exact per-pixel RGBA/RGB comparison after PNG decompression and filter reversal; raw images remain unchanged. Row bands describe where C54 and C58 pixel values differ.",
+  "nonlocalized_pair_count": 54,
+  "localized_korean_pair_count": 6,
+  "images": [
+    {
+      "file": "legacy-export-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "legacy-export-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 889,
+      "changed_pixel_bbox": {
+        "x_min": 372,
+        "y_min": 156,
+        "x_max": 504,
+        "y_max": 168
+      },
+      "changed_row_bands": [
+        [
+          156,
+          168,
+          372,
+          504
+        ]
+      ]
+    },
+    {
+      "file": "legacy-export-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "legacy-export-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "legacy-new-replacement-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "legacy-new-replacement-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 889,
+      "changed_pixel_bbox": {
+        "x_min": 372,
+        "y_min": 156,
+        "x_max": 504,
+        "y_max": 168
+      },
+      "changed_row_bands": [
+        [
+          156,
+          168,
+          372,
+          504
+        ]
+      ]
+    },
+    {
+      "file": "legacy-new-replacement-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "legacy-new-replacement-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "legacy-open-profile-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "legacy-open-profile-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 889,
+      "changed_pixel_bbox": {
+        "x_min": 372,
+        "y_min": 156,
+        "x_max": 504,
+        "y_max": 168
+      },
+      "changed_row_bands": [
+        [
+          156,
+          168,
+          372,
+          504
+        ]
+      ]
+    },
+    {
+      "file": "legacy-open-profile-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "legacy-open-profile-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recent-populated-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 15829,
+      "changed_pixel_bbox": {
+        "x_min": 109,
+        "y_min": 131,
+        "x_max": 599,
+        "y_max": 273
+      },
+      "changed_row_bands": [
+        [
+          131,
+          273,
+          109,
+          599
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recent-populated-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 7181,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 102,
+        "x_max": 661,
+        "y_max": 205
+      },
+      "changed_row_bands": [
+        [
+          102,
+          205,
+          348,
+          661
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recent-populated-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 15560,
+      "changed_pixel_bbox": {
+        "x_min": 99,
+        "y_min": 135,
+        "x_max": 595,
+        "y_max": 281
+      },
+      "changed_row_bands": [
+        [
+          135,
+          281,
+          99,
+          595
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recent-populated-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 16288,
+      "changed_pixel_bbox": {
+        "x_min": 109,
+        "y_min": 131,
+        "x_max": 599,
+        "y_max": 266
+      },
+      "changed_row_bands": [
+        [
+          131,
+          266,
+          109,
+          599
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recovery-selection-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 4867,
+      "changed_pixel_bbox": {
+        "x_min": 468,
+        "y_min": 285,
+        "x_max": 745,
+        "y_max": 442
+      },
+      "changed_row_bands": [
+        [
+          285,
+          304,
+          468,
+          530
+        ],
+        [
+          400,
+          419,
+          468,
+          629
+        ],
+        [
+          423,
+          442,
+          468,
+          745
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recovery-selection-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 2215,
+      "changed_pixel_bbox": {
+        "x_min": 451,
+        "y_min": 298,
+        "x_max": 624,
+        "y_max": 399
+      },
+      "changed_row_bands": [
+        [
+          298,
+          309,
+          451,
+          490
+        ],
+        [
+          372,
+          384,
+          451,
+          550
+        ],
+        [
+          387,
+          399,
+          451,
+          624
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recovery-selection-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 4619,
+      "changed_pixel_bbox": {
+        "x_min": 471,
+        "y_min": 284,
+        "x_max": 752,
+        "y_max": 446
+      },
+      "changed_row_bands": [
+        [
+          284,
+          302,
+          471,
+          535
+        ],
+        [
+          403,
+          422,
+          471,
+          634
+        ],
+        [
+          427,
+          446,
+          471,
+          752
+        ]
+      ]
+    },
+    {
+      "file": "legacy-recovery-selection-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 4867,
+      "changed_pixel_bbox": {
+        "x_min": 468,
+        "y_min": 285,
+        "x_max": 745,
+        "y_max": 442
+      },
+      "changed_row_bands": [
+        [
+          285,
+          304,
+          468,
+          530
+        ],
+        [
+          400,
+          419,
+          468,
+          629
+        ],
+        [
+          423,
+          442,
+          468,
+          745
+        ]
+      ]
+    },
+    {
+      "file": "legacy-save-as-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "legacy-save-as-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 889,
+      "changed_pixel_bbox": {
+        "x_min": 372,
+        "y_min": 156,
+        "x_max": 504,
+        "y_max": 168
+      },
+      "changed_row_bands": [
+        [
+          156,
+          168,
+          372,
+          504
+        ]
+      ]
+    },
+    {
+      "file": "legacy-save-as-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "legacy-save-as-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "legacy-schema-v6-db-open-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "legacy-schema-v6-db-open-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 889,
+      "changed_pixel_bbox": {
+        "x_min": 372,
+        "y_min": 156,
+        "x_max": 504,
+        "y_max": 168
+      },
+      "changed_row_bands": [
+        [
+          156,
+          168,
+          372,
+          504
+        ]
+      ]
+    },
+    {
+      "file": "legacy-schema-v6-db-open-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "legacy-schema-v6-db-open-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "next-dirty-close-resolution-ko_KR-dark.png",
+      "class": "localized_korean_next",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 14199,
+      "changed_pixel_bbox": {
+        "x_min": 390,
+        "y_min": 281,
+        "x_max": 691,
+        "y_max": 440
+      },
+      "changed_row_bands": [
+        [
+          281,
+          301,
+          390,
+          671
+        ],
+        [
+          305,
+          325,
+          391,
+          595
+        ],
+        [
+          342,
+          362,
+          390,
+          691
+        ],
+        [
+          367,
+          384,
+          390,
+          537
+        ],
+        [
+          401,
+          440,
+          408,
+          686
+        ]
+      ]
+    },
+    {
+      "file": "next-dirty-close-resolution-ko_KR-light.png",
+      "class": "localized_korean_next",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 14202,
+      "changed_pixel_bbox": {
+        "x_min": 390,
+        "y_min": 281,
+        "x_max": 691,
+        "y_max": 440
+      },
+      "changed_row_bands": [
+        [
+          281,
+          301,
+          390,
+          671
+        ],
+        [
+          305,
+          325,
+          391,
+          595
+        ],
+        [
+          342,
+          362,
+          390,
+          691
+        ],
+        [
+          367,
+          384,
+          390,
+          537
+        ],
+        [
+          401,
+          440,
+          408,
+          686
+        ]
+      ]
+    },
+    {
+      "file": "next-export-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "next-export-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "next-export-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "next-export-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 582,
+      "changed_pixel_bbox": {
+        "x_min": 395,
+        "y_min": 153,
+        "x_max": 458,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          153,
+          171,
+          395,
+          458
+        ]
+      ]
+    },
+    {
+      "file": "next-new-profile-confirmation-ko_KR-dark.png",
+      "class": "localized_korean_next",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 9708,
+      "changed_pixel_bbox": {
+        "x_min": 390,
+        "y_min": 312,
+        "x_max": 686,
+        "y_max": 409
+      },
+      "changed_row_bands": [
+        [
+          312,
+          332,
+          390,
+          686
+        ],
+        [
+          337,
+          354,
+          391,
+          662
+        ],
+        [
+          370,
+          409,
+          494,
+          686
+        ]
+      ]
+    },
+    {
+      "file": "next-new-profile-confirmation-ko_KR-light.png",
+      "class": "localized_korean_next",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 9708,
+      "changed_pixel_bbox": {
+        "x_min": 390,
+        "y_min": 312,
+        "x_max": 686,
+        "y_max": 409
+      },
+      "changed_row_bands": [
+        [
+          312,
+          332,
+          390,
+          686
+        ],
+        [
+          337,
+          354,
+          391,
+          662
+        ],
+        [
+          370,
+          409,
+          494,
+          686
+        ]
+      ]
+    },
+    {
+      "file": "next-new-replacement-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "next-new-replacement-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "next-new-replacement-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "next-new-replacement-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 582,
+      "changed_pixel_bbox": {
+        "x_min": 395,
+        "y_min": 153,
+        "x_max": 458,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          153,
+          171,
+          395,
+          458
+        ]
+      ]
+    },
+    {
+      "file": "next-open-profile-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "next-open-profile-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "next-open-profile-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "next-open-profile-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 582,
+      "changed_pixel_bbox": {
+        "x_min": 395,
+        "y_min": 153,
+        "x_max": 458,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          153,
+          171,
+          395,
+          458
+        ]
+      ]
+    },
+    {
+      "file": "next-recent-populated-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 15838,
+      "changed_pixel_bbox": {
+        "x_min": 109,
+        "y_min": 131,
+        "x_max": 599,
+        "y_max": 273
+      },
+      "changed_row_bands": [
+        [
+          131,
+          273,
+          109,
+          599
+        ]
+      ]
+    },
+    {
+      "file": "next-recent-populated-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 15855,
+      "changed_pixel_bbox": {
+        "x_min": 109,
+        "y_min": 131,
+        "x_max": 599,
+        "y_max": 266
+      },
+      "changed_row_bands": [
+        [
+          131,
+          266,
+          109,
+          599
+        ]
+      ]
+    },
+    {
+      "file": "next-recent-populated-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 15317,
+      "changed_pixel_bbox": {
+        "x_min": 99,
+        "y_min": 135,
+        "x_max": 595,
+        "y_max": 281
+      },
+      "changed_row_bands": [
+        [
+          135,
+          281,
+          99,
+          595
+        ]
+      ]
+    },
+    {
+      "file": "next-recent-populated-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 15342,
+      "changed_pixel_bbox": {
+        "x_min": 99,
+        "y_min": 135,
+        "x_max": 595,
+        "y_max": 274
+      },
+      "changed_row_bands": [
+        [
+          135,
+          274,
+          99,
+          595
+        ]
+      ]
+    },
+    {
+      "file": "next-recovery-selection-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 11337,
+      "changed_pixel_bbox": {
+        "x_min": 25,
+        "y_min": 285,
+        "x_max": 745,
+        "y_max": 510
+      },
+      "changed_row_bands": [
+        [
+          285,
+          304,
+          468,
+          530
+        ],
+        [
+          400,
+          419,
+          468,
+          629
+        ],
+        [
+          423,
+          442,
+          468,
+          745
+        ],
+        [
+          491,
+          510,
+          25,
+          677
+        ]
+      ]
+    },
+    {
+      "file": "next-recovery-selection-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 11337,
+      "changed_pixel_bbox": {
+        "x_min": 25,
+        "y_min": 285,
+        "x_max": 745,
+        "y_max": 510
+      },
+      "changed_row_bands": [
+        [
+          285,
+          304,
+          468,
+          530
+        ],
+        [
+          400,
+          419,
+          468,
+          629
+        ],
+        [
+          423,
+          442,
+          468,
+          745
+        ],
+        [
+          491,
+          510,
+          25,
+          677
+        ]
+      ]
+    },
+    {
+      "file": "next-recovery-selection-ko_KR-dark.png",
+      "class": "localized_korean_next",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 80771,
+      "changed_pixel_bbox": {
+        "x_min": 8,
+        "y_min": 184,
+        "x_max": 799,
+        "y_max": 535
+      },
+      "changed_row_bands": [
+        [
+          184,
+          195,
+          8,
+          770
+        ],
+        [
+          199,
+          302,
+          17,
+          753
+        ],
+        [
+          318,
+          350,
+          79,
+          379
+        ],
+        [
+          368,
+          470,
+          79,
+          752
+        ],
+        [
+          473,
+          535,
+          8,
+          799
+        ]
+      ]
+    },
+    {
+      "file": "next-recovery-selection-ko_KR-light.png",
+      "class": "localized_korean_next",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 80765,
+      "changed_pixel_bbox": {
+        "x_min": 8,
+        "y_min": 184,
+        "x_max": 799,
+        "y_max": 535
+      },
+      "changed_row_bands": [
+        [
+          184,
+          195,
+          8,
+          770
+        ],
+        [
+          199,
+          302,
+          17,
+          753
+        ],
+        [
+          318,
+          350,
+          79,
+          379
+        ],
+        [
+          368,
+          470,
+          79,
+          752
+        ],
+        [
+          473,
+          535,
+          8,
+          799
+        ]
+      ]
+    },
+    {
+      "file": "next-save-as-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "next-save-as-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "next-save-as-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "next-save-as-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 582,
+      "changed_pixel_bbox": {
+        "x_min": 395,
+        "y_min": 153,
+        "x_max": 458,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          153,
+          171,
+          395,
+          458
+        ]
+      ]
+    },
+    {
+      "file": "next-schema-v6-db-open-en_US-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 868,
+      "changed_pixel_bbox": {
+        "x_min": 345,
+        "y_min": 152,
+        "x_max": 441,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          345,
+          441
+        ]
+      ]
+    },
+    {
+      "file": "next-schema-v6-db-open-en_US-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 650,
+      "changed_pixel_bbox": {
+        "x_min": 393,
+        "y_min": 152,
+        "x_max": 455,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          393,
+          455
+        ]
+      ]
+    },
+    {
+      "file": "next-schema-v6-db-open-ko_KR-dark.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 802,
+      "changed_pixel_bbox": {
+        "x_min": 348,
+        "y_min": 152,
+        "x_max": 442,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          152,
+          171,
+          348,
+          442
+        ]
+      ]
+    },
+    {
+      "file": "next-schema-v6-db-open-ko_KR-light.png",
+      "class": "nonlocalized_path_sensitive",
+      "width": 1024,
+      "height": 720,
+      "changed_pixel_count": 582,
+      "changed_pixel_bbox": {
+        "x_min": 395,
+        "y_min": 153,
+        "x_max": 458,
+        "y_max": 171
+      },
+      "changed_row_bands": [
+        [
+          153,
+          171,
+          395,
+          458
+        ]
+      ]
+    }
+  ]
+}

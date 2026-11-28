@@ -12413,4 +12413,59 @@ GS 팀원: %8명 추가, %9명 업데이트, %10명 변경 없음.</translation>
         <translation>행 표시 설정을 저장할 수 없습니다.</translation>
     </message>
 </context>
+<context>
+    <name>NextUserPromptPresenter</name>
+    <message>
+        <source>New Teacher Profile</source>
+        <translation>새 교사 프로필</translation>
+    </message>
+    <message>
+        <source>Leave the current page and create a new Teacher Profile?</source>
+        <translation>현재 페이지를 나가고 새 교사 프로필을 만들까요?</translation>
+    </message>
+    <message>
+        <source>Continue</source>
+        <translation>계속</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <source>Unsaved Changes</source>
+        <translation>저장되지 않은 변경 사항</translation>
+    </message>
+    <message>
+        <source>The current page or profile has unsaved changes.</source>
+        <translation>현재 페이지 또는 프로필에 저장되지 않은 변경 사항이 있습니다.</translation>
+    </message>
+    <message>
+        <source>Save changes before %1?</source>
+        <translation>%1 전에 변경 사항을 저장할까요?</translation>
+    </message>
+    <message>
+        <source>closing this Teacher Profile</source>
+        <translation>이 교사 프로필을 닫기</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>저장</translation>
+    </message>
+    <message>
+        <source>Discard</source>
+        <translation>변경 사항 버리기</translation>
+    </message>
+    <message>
+        <source>Recover Interrupted Teacher Profile</source>
+        <translation>중단된 교사 프로필 복구</translation>
+    </message>
+    <message>
+        <source>Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged.</source>
+        <translation>교사 프로필 파일에 복사할 복구 사본을 선택하세요. 원본 복구 사본은 변경되지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Candidates were found in:&#10;%1&#10;&#10;Target and recovery-copy paths:&#10;&#10;%2</source>
+        <translation>복구 후보를 찾은 위치:&#10;%1&#10;&#10;대상 및 복구 사본 경로:&#10;&#10;%2</translation>
+    </message>
+</context>
 </TS>

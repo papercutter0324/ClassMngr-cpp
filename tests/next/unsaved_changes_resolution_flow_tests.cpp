@@ -1,4 +1,5 @@
 #include "next/application/application_runtime.h"
+#include "next/application/normal_workspace_creation_flow.h"
 #include "next/application/unsaved_changes_resolution_flow.h"
 
 #include <iostream>
@@ -154,9 +155,9 @@ public:
         const ConfirmationPromptRequest& request
         ) override
     {
-        static_cast<void>(request);
+        confirmationRequests.push_back(request);
         return Domain::Result<ConfirmationResponse>::success(
-            ConfirmationResponse::Accepted
+            confirmationResponse
             );
     }
 
@@ -184,9 +185,171 @@ public:
     }
 
     UnsavedChangesAction action = UnsavedChangesAction::Cancel;
+    ConfirmationResponse confirmationResponse = ConfirmationResponse::Accepted;
     bool promptFailure = false;
     int promptCount = 0;
+    std::vector<ConfirmationPromptRequest> confirmationRequests;
     UnsavedChangesPromptRequest lastRequest;
+};
+
+class NeverCalledCreationFileDialog final : public FileDialogPort
+{
+public:
+    Domain::Result<FileDialogResponse<FileDialogPath>> openOneFile(
+        const OpenFileDialogRequest& request
+        ) override
+    {
+        static_cast<void>(request);
+        return Domain::Result<FileDialogResponse<FileDialogPath>>::failure(
+            testError("Unexpected open-file dialog call.")
+            );
+    }
+
+    Domain::Result<FileDialogResponse<std::vector<FileDialogPath>>> openManyFiles(
+        const OpenFileDialogRequest& request
+        ) override
+    {
+        static_cast<void>(request);
+        return Domain::Result<
+            FileDialogResponse<std::vector<FileDialogPath>>>::failure(
+                testError("Unexpected open-many-files dialog call.")
+                );
+    }
+
+    Domain::Result<FileDialogResponse<SavedFileDialogSelection>> saveFile(
+        const SaveFileDialogRequest& request
+        ) override
+    {
+        static_cast<void>(request);
+        ++saveCalls;
+        return Domain::Result<
+            FileDialogResponse<SavedFileDialogSelection>>::failure(
+                testError("Unexpected save-file dialog call.")
+                );
+    }
+
+    Domain::Result<FileDialogResponse<FileDialogPath>> selectDirectory(
+        const SelectDirectoryDialogRequest& request
+        ) override
+    {
+        static_cast<void>(request);
+        return Domain::Result<FileDialogResponse<FileDialogPath>>::failure(
+            testError("Unexpected select-directory dialog call.")
+            );
+    }
+
+    int saveCalls = 0;
+};
+
+class NeverCalledProfilePathPolicy final
+    : public WorkspaceProfilePathPolicyPort
+{
+public:
+    Domain::Result<WorkspaceLocation> normalizeNewProfilePath(
+        const FileDialogPath& path
+        ) const override
+    {
+        static_cast<void>(path);
+        return Domain::Result<WorkspaceLocation>::failure(
+            testError("Unexpected profile path normalization call.")
+            );
+    }
+
+    bool sameLocation(
+        const WorkspaceLocation& left,
+        const WorkspaceLocation& right
+        ) const override
+    {
+        static_cast<void>(left);
+        static_cast<void>(right);
+        return false;
+    }
+};
+
+class NeverCalledWorkspaceCreationLifecyclePort final
+    : public WorkspaceCreationLifecyclePort
+{
+public:
+    bool profileExists(const WorkspaceLocation& location) const override
+    {
+        static_cast<void>(location);
+        return false;
+    }
+
+    WorkspaceLocation recoveryLocationFor(
+        const WorkspaceLocation& profile
+        ) override
+    {
+        static_cast<void>(profile);
+        return {};
+    }
+
+    bool moveProfile(
+        const WorkspaceLocation& source,
+        const WorkspaceLocation& destination
+        ) override
+    {
+        static_cast<void>(source);
+        static_cast<void>(destination);
+        return false;
+    }
+
+    bool removeProfile(const WorkspaceLocation& location) override
+    {
+        static_cast<void>(location);
+        return false;
+    }
+
+    Domain::Result<void> closeActiveWorkspace() override
+    {
+        return Domain::Result<void>::failure(
+            testError("Unexpected active-workspace close call.")
+            );
+    }
+
+    Domain::Result<WorkspaceSession> createWorkspace(
+        const CreateWorkspaceRequest& request
+        ) override
+    {
+        static_cast<void>(request);
+        return Domain::Result<WorkspaceSession>::failure(
+            testError("Unexpected workspace creation call.")
+            );
+    }
+};
+
+class EmptyRecentWorkspaceHistory final : public RecentWorkspaceHistoryPort
+{
+public:
+    RecentWorkspaceHistory load() const override { return {}; }
+
+    Domain::Result<void> save(
+        const RecentWorkspaceHistory& history
+        ) const override
+    {
+        static_cast<void>(history);
+        return Domain::Result<void>::success();
+    }
+
+    Domain::Result<void> clear() const override
+    {
+        return Domain::Result<void>::success();
+    }
+};
+
+class IgnoreNotifications final : public NotificationPort
+{
+public:
+    Domain::Result<void> show(const NotificationRequest& request) override
+    {
+        static_cast<void>(request);
+        return Domain::Result<void>::success();
+    }
+
+    Domain::Result<void> clear() override
+    {
+        return Domain::Result<void>::success();
+    }
 };
 
 struct FlowFixture final
@@ -356,6 +519,60 @@ bool discardCanRollbackWorkspaceOnlyWhenTheStoreAcceptsIt()
         && !fixture.runtime.workspaceCoordinator().hasUnsavedChanges();
 }
 
+bool newProfileConfirmationCarriesToolkitNeutralSourceTextAndDeclines()
+{
+    FlowFixture fixture;
+    NeverCalledCreationFileDialog fileDialog;
+    NeverCalledProfilePathPolicy pathPolicy;
+    NeverCalledWorkspaceCreationLifecyclePort lifecyclePort;
+    WorkspaceCreationLifecycle lifecycle(lifecyclePort);
+    EmptyRecentWorkspaceHistory recentHistory;
+    IgnoreNotifications notifications;
+    fixture.prompt.confirmationResponse = ConfirmationResponse::Declined;
+
+    NormalWorkspaceCreationFlow flow(
+        fileDialog,
+        fixture.prompt,
+        pathPolicy,
+        lifecyclePort,
+        lifecycle,
+        fixture.runtime.workspaceCoordinator(),
+        fixture.runtime.workspaceState(),
+        recentHistory,
+        notifications,
+        [] { return false; }
+        );
+    const WorkspaceStateSnapshot before =
+        fixture.runtime.workspaceState().snapshot();
+    const NormalWorkspaceCreationOutcome outcome = flow.run();
+    if (outcome.status != NormalWorkspaceCreationStatus::Canceled
+        || fixture.prompt.confirmationRequests.size() != 1
+        || fileDialog.saveCalls != 0
+        || fixture.runtime.workspaceState().snapshot() != before)
+    {
+        return false;
+    }
+
+    const ConfirmationPromptRequest& request =
+        fixture.prompt.confirmationRequests.front();
+    return request.title.empty()
+        && request.message.empty()
+        && request.titleSourceText.has_value()
+        && request.titleSourceText->source == "New Teacher Profile"
+        && request.titleSourceText->arguments.empty()
+        && request.messageSourceText.has_value()
+        && request.messageSourceText->source
+            == "Leave the current page and create a new Teacher Profile?"
+        && request.messageSourceText->arguments.empty()
+        && request.acceptSourceText.has_value()
+        && request.acceptSourceText->source == "Continue"
+        && request.declineSourceText.has_value()
+        && request.declineSourceText->source == "Cancel"
+        && request.acceptButtonRole == ConfirmationButtonRole::Accept
+        && request.defaultAction == ConfirmationAction::Decline
+        && request.escapeAction == ConfirmationAction::Decline;
+}
+
 } // namespace
 
 int main()
@@ -365,7 +582,8 @@ int main()
         || !discardRevertsPageDraftBeforeWorkspaceRollback()
         || !cancelAndPromptFailurePreserveDirtyDraft()
         || !saveAndDiscardFailuresDoNotClearDirtyState()
-        || !discardCanRollbackWorkspaceOnlyWhenTheStoreAcceptsIt())
+        || !discardCanRollbackWorkspaceOnlyWhenTheStoreAcceptsIt()
+        || !newProfileConfirmationCarriesToolkitNeutralSourceTextAndDeclines())
     {
         std::cerr << "Next unsaved-changes resolution tests failed.\n";
         return 1;

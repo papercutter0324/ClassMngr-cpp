@@ -10,57 +10,55 @@ size measurement method.
 
 ## Refreshed source baseline
 
-At source revision `d9b94aa3`, plus the five working-tree translation updates
-listed in the machine-readable inventory, the tree has 226 tracked
-`resources/assets` files totaling **66,092,516 exact source bytes**. The total
-includes the 28 speaking-evaluation source inputs under
-`templates/speaking-eval/sources/`; those inputs total 1,351,379 bytes and
-remain build-only. There are three additional tracked Windows packaging
-templates under `resources/windows/` totaling 1,225 bytes, so 229 tracked paths
-are recorded under `resources/`; all 229 total **66,093,741 exact source
+At the recorded `resources` source tree ID `b2d4c3cd`, plus the one working-tree
+Korean translation catalog update listed in the machine-readable inventory,
+the tree has 232 tracked `resources/assets` files totaling **68,665,334 exact
+source bytes**. The total includes the 28 speaking-evaluation source inputs
+under `templates/speaking-eval/sources/`; those inputs total 1,350,937 bytes
+and remain build-only. There are four additional tracked Windows packaging
+templates under `resources/windows/` totaling 1,332 bytes, so 236 tracked paths
+are recorded under `resources/`; all 236 total **68,666,666 exact source
 bytes**. The two Calendar QML module sources are outside that tree and are
-listed separately (two files, 36,137 bytes). F1482 changed four packaging
-dispositions without changing any source path, size, or hash.
+listed separately (two files, 35,154 bytes).
 
 | Asset group | Files | Exact source bytes |
 | --- | ---: | ---: |
-| Campuses | 17 | 5,121,304 |
-| Documents, including catalog metadata and one Office lock file | 53 | 34,484,918 |
+| Campuses | 17 | 5,119,172 |
+| Documents, including catalog metadata and one Office lock file | 53 | 34,484,308 |
 | Roster workflow files | 3 | 38,903 |
-| Fonts | 6 | 21,098,232 |
-| Icons | 83 | 313,958 |
+| Fonts | 12 | 23,612,608 |
+| Icons | 83 | 313,845 |
 | Images | 1 | 9,861 |
 | Legacy splash | 1 | 130,586 |
 | Styles | 2 | 31,337 |
-| Translations (`.ts` sources) | 5 | 2,112,636 |
-| Templates, including excluded speaking-art sources | 55 | 2,750,781 |
-| **Total `resources/assets`** | **226** | **66,092,516** |
+| Translations (`.ts` sources) | 5 | 2,121,360 |
+| Templates, including excluded speaking-art sources | 55 | 2,803,354 |
+| **Total `resources/assets`** | **232** | **68,665,334** |
 
 These are exact tracked source-file sizes, not an installed-package or decoded
 memory measurement. The earlier Phase 0 inventory is an older snapshot; use
-this Phase 4 inventory for the refreshed source baseline. The 66,092,516-byte
+this Phase 4 inventory for the refreshed source baseline. The 68,665,334-byte
 figure is for `resources/assets`; the all-tracked-resources total also includes
-the three Windows templates. Calendar QML source bytes are counted separately.
+the four Windows templates. Calendar QML source bytes are counted separately.
 
 ## Packaging and loading disposition
 
-Among the 226 tracked asset files, 192 are intended for v2 runtime delivery
-(187 direct payloads and five generated translation outputs), 28 speaking-art
-inputs are build-only, and six assets are `excluded_v2`: the splash image, the
-Office lock file, `dyb.png`, and three callerless roster workflow files. The
-three Windows templates are additional build-only inputs under `resources/`;
-the two Calendar QML sources are separate generated runtime inputs outside it.
-The JSON contains 231 source records: 187 direct runtime resources, seven
-generated runtime resources (five translations and two Calendar QML
-components), six v2 exclusions, and 31 build-only inputs. The runtime catalog
-has 194 entries: 187 direct files, five generated QMs, and two compiled QML
-keys.
+Among the 232 tracked asset files, 192 are intended for direct v2 runtime
+delivery, 28 speaking-art inputs are build-only, and seven assets are
+`excluded_v2`: the splash image, the Office lock file, `Inter.ttc`, `dyb.png`,
+and three callerless roster workflow files. The four Windows templates are
+additional build-only inputs under `resources/`; the two Calendar QML sources
+are separate generated runtime inputs outside it. The JSON contains 238 source
+records: 192 direct runtime resources, seven generated runtime resources (five
+translations and two Calendar QML components), seven v2 exclusions, and 32
+build-only inputs. The runtime catalog has 199 entries: 192 direct files, five
+generated QMs, and two compiled QML keys.
 
 - `resources/assets/documents/documents.json` is recorded in
   `document_catalog_metadata`, separate from the 51 `document_bodies` records.
   Catalog startup reads metadata only; a selected body opens for a viewer or
   operation request.
-- The 28 files under `templates/speaking-eval/sources/` and three files under
+- The 28 files under `templates/speaking-eval/sources/` and four files under
   `resources/windows/` are recorded as build inputs, with reasons for their
   non-loader status. The 165-byte tracked Office lock file is included by the
   legacy documents RCC glob and appears with `installedPayloadBytes: 165` in
@@ -80,8 +78,8 @@ keys.
   `excluded_v2`. Their exact IDs, source paths, sizes, and hashes remain in the
   inventory for provenance; the files remain in the legacy resource-pack
   oracle and are omitted from the v2 runtime package and catalog. These records
-  do not invent feature owners. The splash image and Office lock file remain
-  the other two `excluded_v2` assets.
+  do not invent feature owners. `Inter.ttc`, the splash image, and Office lock
+  file are the other three `excluded_v2` assets.
 
 ## Size and streamability method
 

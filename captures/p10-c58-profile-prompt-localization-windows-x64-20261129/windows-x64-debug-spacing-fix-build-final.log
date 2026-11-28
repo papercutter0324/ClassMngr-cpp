@@ -1,0 +1,77 @@
+CMake is re-running because D:/Git/ClassMngr-cpp/build/windows-x64-debug/CMakeFiles/generate.stamp is out-of-date.
+  the file 'D:/Git/ClassMngr-cpp/docs/qt-rewrite/phase-4-resource-inventory.json'
+  is newer than 'D:/Git/ClassMngr-cpp/build/windows-x64-debug/CMakeFiles/generate.stamp.depend'
+  result='-1'
+-- Selecting Windows SDK version 10.0.28000.0 to target Windows 10.0.26300.
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Using Qt bundled zlib fallback
+CMake Warning at C:/Qt/6.12.0/msvc2022_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:339 (message):
+  This project is using headers of the GuiPrivate module and will therefore
+  be tied to this specific Qt module build version.  Running this project
+  against other versions of the Qt modules may crash at any arbitrary point.
+  This is not a bug, but a result of using Qt internals.  You have been
+  warned!
+
+  You can disable this warning by setting QT_NO_PRIVATE_MODULE_WARNING to ON.
+Call Stack (most recent call first):
+  C:/Qt/6.12.0/msvc2022_64/lib/cmake/Qt6GuiPrivate/Qt6GuiPrivateConfig.cmake:48 (_qt_internal_show_private_module_warning)
+  cmake/phase9/font_allocation_probe.cmake:8 (find_package)
+  CMakeLists.txt:271 (include)
+
+
+-- Validated one explicit target owner for 2055 handwritten source files.
+-- Configuring done (41.2s)
+-- Generating done (111.3s)
+-- Build files have been written to: D:/Git/ClassMngr-cpp/build/windows-x64-debug
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  1>Automatic MOC for target ClassMngrNextPromptPresenterTests
+  ClassMngrNextPromptPresenterTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextPromptPresenterTests.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  ClassMngrNextUnsavedChangesResolutionTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUnsavedChangesResolutionTests.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  Baking ClassMngrNext direct resources
+  1>Automatic MOC and UIC for target ClassMngrUpdater
+  1>Automatic MOC and UIC for target ClassMngrOnScreenKeyboard
+  1>Automatic MOC and UIC for target ClassMngrNextWorkspaceProfilerCompat
+  resource bake failed: refusing to replace output whose manifest differs from the current verified inventory: D:\Git\ClassMngr-cpp\build\windows-x64-debug\generated\ClassMngrNext\Resources
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(254,5): error MSB8066: Custom build for 'D:\Git\ClassMngr-cpp\build\windows-x64-debug\CMakeFiles\4902ba4b3839982bdf6e25015edaa8aa\resource-manifest.json.rule;D:\Git\ClassMngr-cpp\build\windows-x64-debug\CMakeFiles\64dc24eb575a21d4d87b3736a92c6591\ClassMngrNextResourceCatalog.rule' exited with code 2. [D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextResourceCatalog.vcxproj]
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  1>Automatic MOC and UIC for target ClassMngrSettings
+  update_configuration.cpp
+  ClassMngrNextWorkspaceProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspaceProfilerCompat.dir\Debug\ClassMngrNextWorkspaceProfilerCompat.lib
+  1>Automatic MOC and UIC for target ClassMngrNextSubPrepProfilerCompat
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  ClassMngrNextSubPrepProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextSubPrepProfilerCompat.dir\Debug\ClassMngrNextSubPrepProfilerCompat.lib
+  1>Automatic MOC and UIC for target ClassMngrSignature
+  1>Automatic MOC and UIC for target ClassMngrDomain
+  1>Automatic MOC and UIC for target ClassMngrStudentName
+  1>Automatic MOC and UIC for target ClassMngrColorValidation
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  1>Automatic MOC and UIC for target ClassMngrFileNameUtils
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  1>Automatic MOC for target ClassMngrQtPdfPrint
+  1>Automatic MOC and UIC for target ClassMngrDomainArchive
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  1>Automatic MOC and UIC for target ClassMngrNextWorkspaceDomain
+  1>Automatic MOC and UIC for target ClassMngrWorkspaceStore
+  ClassMngrNextWorkspaceDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextWorkspaceDomain.lib
+  1>Automatic MOC and UIC for target ClassMngrUpdatePresentation
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  1>Automatic MOC and UIC for target ClassMngrNextWorkspace
+  ClassMngrNextWorkspace.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspace.dir\Debug\ClassMngrNextWorkspace.lib

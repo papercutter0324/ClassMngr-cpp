@@ -887,7 +887,7 @@ def build_inventory(
                 "note": (
                     "These build/package resource inputs live under src/, not "
                     "resources/, so they are reported in calendar_qml_sources "
-                    "without changing the 226-file resources/assets baseline."
+                    "without changing the resources/assets baseline."
                 ),
             },
         },

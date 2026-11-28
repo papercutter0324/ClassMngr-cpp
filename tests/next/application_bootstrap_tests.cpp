@@ -9703,6 +9703,7 @@ interruptedProfileRecoveryMenuActionOpensCopyOnlyAfterSuccessfulOpen()
 
     // Cancel the candidate chooser. Nothing is copied, opened, recorded, or
     // navigated away from the initial page.
+    promptProbe->selectedAction = *Application::PromptActionId::create("cancel");
     recoveryAction->trigger();
     QCOMPARE(recoveryProbe->scanCalls, 1);
     QCOMPARE(recoveryProbe->lastScannedDirectory.value(),
@@ -9711,12 +9712,46 @@ interruptedProfileRecoveryMenuActionOpensCopyOnlyAfterSuccessfulOpen()
     QVERIFY(promptProbe->candidateRequests.front().defaultActionId.has_value());
     QCOMPARE(promptProbe->candidateRequests.front().defaultActionId->value(),
              std::string("cancel"));
-    QVERIFY(promptProbe->candidateRequests.front().informativeText.find(
-                sourcePath.toUtf8().toStdString()
-                ) != std::string::npos);
-    QVERIFY(promptProbe->candidateRequests.front().informativeText.find(
-                targetPath.toUtf8().toStdString()
-                ) != std::string::npos);
+    const Application::NamedActionPromptRequest& candidateRequest =
+        promptProbe->candidateRequests.front();
+    QVERIFY(candidateRequest.titleSourceText.has_value());
+    QCOMPARE(candidateRequest.titleSourceText->source,
+             std::string("Recover Interrupted Teacher Profile"));
+    QVERIFY(candidateRequest.messageSourceText.has_value());
+    QCOMPARE(candidateRequest.messageSourceText->source,
+             std::string("Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged."));
+    QVERIFY(candidateRequest.informativeText.empty());
+    QVERIFY(candidateRequest.informativeTextSourceText.has_value());
+    QCOMPARE(candidateRequest.informativeTextSourceText->source,
+             std::string("Candidates were found in:\n%1\n\nTarget and recovery-copy paths:\n\n%2"));
+    QCOMPARE(candidateRequest.informativeTextSourceText->arguments.size(),
+             std::size_t(2));
+    QVERIFY(candidateRequest.informativeTextSourceText->arguments.at(0).kind
+            == Application::PromptTextArgumentKind::Literal);
+    QCOMPARE(candidateRequest.informativeTextSourceText->arguments.at(0).value,
+             temporaryDirectory.path().toUtf8().toStdString());
+    QVERIFY(candidateRequest.informativeTextSourceText->arguments.at(1).kind
+            == Application::PromptTextArgumentKind::Literal);
+    QCOMPARE(candidateRequest.informativeTextSourceText->arguments.at(1).value,
+             std::string("Original.tps\n")
+                 + targetPath.toUtf8().toStdString() + "\n"
+                 + sourcePath.toUtf8().toStdString());
+    QCOMPARE(candidateRequest.actions.size(), std::size_t(2));
+    QCOMPARE(candidateRequest.actions.at(0).id.value(),
+             std::string("candidate-0"));
+    QCOMPARE(candidateRequest.actions.at(0).text,
+             std::string("Original.tps — ")
+                 + sourcePath.toUtf8().toStdString());
+    QVERIFY(!candidateRequest.actions.at(0).sourceText.has_value());
+    QCOMPARE(candidateRequest.actions.at(1).id.value(), std::string("cancel"));
+    QVERIFY(candidateRequest.actions.at(1).text.empty());
+    QVERIFY(candidateRequest.actions.at(1).sourceText.has_value());
+    QCOMPARE(candidateRequest.actions.at(1).sourceText->source,
+             std::string("Cancel"));
+    QCOMPARE(candidateRequest.actions.at(1).role,
+             Application::PromptActionRole::Reject);
+    QVERIFY(candidateRequest.escapeActionId.has_value());
+    QCOMPARE(candidateRequest.escapeActionId->value(), std::string("cancel"));
     QCOMPARE(fileDialogProbe->saveCount, 0);
     QCOMPARE(recoveryProbe->copyCalls, 0);
     QCOMPARE(gatewayProbe->openCalls, 0);
@@ -11061,6 +11096,35 @@ void ApplicationBootstrapTests::saveAndCloseProfileActionsUseNextGateway()
     closeAction->trigger();
     QCOMPARE(gatewayProbe->closeCalls, 1);
     QCOMPARE(promptProbe->requests.size(), std::size_t(1));
+    const Application::UnsavedChangesPromptRequest& closePromptRequest =
+        promptProbe->requests.front();
+    QVERIFY(closePromptRequest.titleSourceText.has_value());
+    QCOMPARE(closePromptRequest.titleSourceText->source,
+             std::string("Unsaved Changes"));
+    QVERIFY(closePromptRequest.messageSourceText.has_value());
+    QCOMPARE(closePromptRequest.messageSourceText->source,
+             std::string("The current page or profile has unsaved changes."));
+    QVERIFY(closePromptRequest.questionSourceText.has_value());
+    QCOMPARE(closePromptRequest.questionSourceText->source,
+             std::string("Save changes before %1?"));
+    QCOMPARE(closePromptRequest.questionSourceText->arguments.size(),
+             std::size_t(1));
+    QVERIFY(closePromptRequest.questionSourceText->arguments.front().kind
+            == Application::PromptTextArgumentKind::SourceText);
+    QCOMPARE(closePromptRequest.questionSourceText->arguments.front().value,
+             std::string("closing this Teacher Profile"));
+    QVERIFY(closePromptRequest.saveSourceText.has_value());
+    QCOMPARE(closePromptRequest.saveSourceText->source, std::string("Save"));
+    QVERIFY(closePromptRequest.discardSourceText.has_value());
+    QCOMPARE(closePromptRequest.discardSourceText->source,
+             std::string("Discard"));
+    QVERIFY(closePromptRequest.cancelSourceText.has_value());
+    QCOMPARE(closePromptRequest.cancelSourceText->source,
+             std::string("Cancel"));
+    QCOMPARE(closePromptRequest.defaultAction,
+             Application::UnsavedChangesAction::Cancel);
+    QCOMPARE(closePromptRequest.escapeAction,
+             Application::UnsavedChangesAction::Cancel);
     QVERIFY(!page->hasUnsavedChanges());
     QVERIFY(bootstrap.workspaceStateSnapshot().session().has_value());
     QCOMPARE(shell->navigationModel()->currentPageId()->value(),

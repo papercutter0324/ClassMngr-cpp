@@ -1,0 +1,1454 @@
+diff --git a/cmake/tests/next.cmake b/cmake/tests/next.cmake
+index 7b8501c0..ee6b60e5 100644
+--- a/cmake/tests/next.cmake
++++ b/cmake/tests/next.cmake
+@@ -545,6 +545,22 @@ set_tests_properties(ClassMngrNextBootstrapTests
+     PROPERTIES
+         ENVIRONMENT "QT_QPA_PLATFORM=offscreen"
+ )
++add_test(
++    NAME ClassMngrNextProfileClosePromptFlowTests
++    COMMAND ClassMngrNextBootstrapTests
++        saveAndCloseProfileActionsUseNextGateway
++)
++add_test(
++    NAME ClassMngrNextInterruptedRecoveryPromptFlowTests
++    COMMAND ClassMngrNextBootstrapTests
++        interruptedProfileRecoveryMenuActionOpensCopyOnlyAfterSuccessfulOpen
++)
++set_tests_properties(
++    ClassMngrNextProfileClosePromptFlowTests
++    ClassMngrNextInterruptedRecoveryPromptFlowTests
++    PROPERTIES
++        ENVIRONMENT "QT_QPA_PLATFORM=offscreen"
++)
+ add_test(
+     NAME ClassMngrNextApplicationIconTests
+     COMMAND ClassMngrNextBootstrapTests
+@@ -1686,6 +1702,10 @@ target_include_directories(ClassMngrNextPromptPresenterTests
+     PRIVATE
+         "${PROJECT_SOURCE_DIR}/src"
+ )
++target_compile_definitions(ClassMngrNextPromptPresenterTests
++    PRIVATE
++        CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY="${_classmngr_next_translation_output_directory}"
++)
+ target_link_libraries(ClassMngrNextPromptPresenterTests
+     PRIVATE
+         ClassMngrNext::Application
+@@ -1701,6 +1721,9 @@ set_target_properties(ClassMngrNextPromptPresenterTests
+ set_property(TARGET ClassMngrNextPromptPresenterTests
+     PROPERTY CLASSMNGR_STANDALONE_CPP_TEST TRUE
+ )
++add_dependencies(ClassMngrNextPromptPresenterTests
++    ClassMngrNextTranslationOutputs
++)
+ add_test(
+     NAME ClassMngrNextPromptPresenterTests
+     COMMAND ClassMngrNextPromptPresenterTests
+diff --git a/docs/qt-rewrite/phase-4-resource-inventory.json b/docs/qt-rewrite/phase-4-resource-inventory.json
+index 8e851906..b88c1bfe 100644
+--- a/docs/qt-rewrite/phase-4-resource-inventory.json
++++ b/docs/qt-rewrite/phase-4-resource-inventory.json
+@@ -6,7 +6,9 @@
+       "resources": "b2d4c3cd272263080180281dfeb44aac04498d3b",
+       "calendar_qml": "b75d01f27817b205ad63deca347be0506e3b9796"
+     },
+-    "tracked_input_worktree_changes": [],
++    "tracked_input_worktree_changes": [
++      "resources/assets/translations/ClassMngr_ko_KR.ts"
++    ],
+     "effective_baseline": "Tracked source content at the recorded Git tree IDs plus the exact working-tree bytes recorded below. No installed resource-pack overrides were available in the checked application-owned resource-pack directory."
+   },
+   "scope": {
+@@ -14,8 +16,8 @@
+     "tracked_files_under_resources_assets": 232,
+     "tracked_files_under_resources_windows": 4,
+     "tracked_calendar_qml_sources_outside_resources": 2,
+-    "resource_asset_source_bytes_exact": 68663088,
+-    "all_tracked_resources_source_bytes_exact": 68664420,
++    "resource_asset_source_bytes_exact": 68665334,
++    "all_tracked_resources_source_bytes_exact": 68666666,
+     "calendar_qml_source_bytes_exact": 35154,
+     "disposition_record_counts": {
+       "build_only_excluded": 32,
+@@ -62,7 +64,7 @@
+       },
+       "translations": {
+         "files": 5,
+-        "source_bytes": 2119114
++        "source_bytes": 2121360
+       }
+     },
+     "resource_categories": {
+@@ -112,7 +114,7 @@
+       },
+       "translations": {
+         "files": 5,
+-        "source_bytes": 2119114
++        "source_bytes": 2121360
+       }
+     }
+   },
+@@ -155,7 +157,7 @@
+         "src/features/calendar/ui/qml/EventCalendar.qml",
+         "src/features/calendar/ui/qml/MonthGridDelegate.qml"
+       ],
+-      "note": "These build/package resource inputs live under src/, not resources/, so they are reported in calendar_qml_sources without changing the 226-file resources/assets baseline."
++      "note": "These build/package resource inputs live under src/, not resources/, so they are reported in calendar_qml_sources without changing the resources/assets baseline."
+     }
+   },
+   "document_catalog_metadata": [
+@@ -6444,8 +6446,8 @@
+       "package_disposition": "runtime_packaged_generated",
+       "disposition_reason": "Qt Linguist produces the runtime .qm from this tracked TS source; only the selected locale is loaded.",
+       "source_file": {
+-        "bytes": 550362,
+-        "sha256": "b9de22c32c4754d752fe13d260aa35742ea32def0a12c48b73713e4c2e2290bd"
++        "bytes": 552608,
++        "sha256": "9a5f0d14f6e5ba71123403c2544d167b95a5ea759196eec291815234cce2f37d"
+       },
+       "installed_size": {
+         "bytes": null,
+diff --git a/docs/qt-rewrite/phase-4-resource-inventory.md b/docs/qt-rewrite/phase-4-resource-inventory.md
+index d6940747..55180a4f 100644
+--- a/docs/qt-rewrite/phase-4-resource-inventory.md
++++ b/docs/qt-rewrite/phase-4-resource-inventory.md
+@@ -10,57 +10,55 @@ size measurement method.
+ 
+ ## Refreshed source baseline
+ 
+-At source revision `d9b94aa3`, plus the five working-tree translation updates
+-listed in the machine-readable inventory, the tree has 226 tracked
+-`resources/assets` files totaling **66,092,516 exact source bytes**. The total
+-includes the 28 speaking-evaluation source inputs under
+-`templates/speaking-eval/sources/`; those inputs total 1,351,379 bytes and
+-remain build-only. There are three additional tracked Windows packaging
+-templates under `resources/windows/` totaling 1,225 bytes, so 229 tracked paths
+-are recorded under `resources/`; all 229 total **66,093,741 exact source
++At the recorded `resources` source tree ID `b2d4c3cd`, plus the one working-tree
++Korean translation catalog update listed in the machine-readable inventory,
++the tree has 232 tracked `resources/assets` files totaling **68,665,334 exact
++source bytes**. The total includes the 28 speaking-evaluation source inputs
++under `templates/speaking-eval/sources/`; those inputs total 1,350,937 bytes
++and remain build-only. There are four additional tracked Windows packaging
++templates under `resources/windows/` totaling 1,332 bytes, so 236 tracked paths
++are recorded under `resources/`; all 236 total **68,666,666 exact source
+ bytes**. The two Calendar QML module sources are outside that tree and are
+-listed separately (two files, 36,137 bytes). F1482 changed four packaging
+-dispositions without changing any source path, size, or hash.
++listed separately (two files, 35,154 bytes).
+ 
+ | Asset group | Files | Exact source bytes |
+ | --- | ---: | ---: |
+-| Campuses | 17 | 5,121,304 |
+-| Documents, including catalog metadata and one Office lock file | 53 | 34,484,918 |
++| Campuses | 17 | 5,119,172 |
++| Documents, including catalog metadata and one Office lock file | 53 | 34,484,308 |
+ | Roster workflow files | 3 | 38,903 |
+-| Fonts | 6 | 21,098,232 |
+-| Icons | 83 | 313,958 |
++| Fonts | 12 | 23,612,608 |
++| Icons | 83 | 313,845 |
+ | Images | 1 | 9,861 |
+ | Legacy splash | 1 | 130,586 |
+ | Styles | 2 | 31,337 |
+-| Translations (`.ts` sources) | 5 | 2,112,636 |
+-| Templates, including excluded speaking-art sources | 55 | 2,750,781 |
+-| **Total `resources/assets`** | **226** | **66,092,516** |
++| Translations (`.ts` sources) | 5 | 2,121,360 |
++| Templates, including excluded speaking-art sources | 55 | 2,803,354 |
++| **Total `resources/assets`** | **232** | **68,665,334** |
+ 
+ These are exact tracked source-file sizes, not an installed-package or decoded
+ memory measurement. The earlier Phase 0 inventory is an older snapshot; use
+-this Phase 4 inventory for the refreshed source baseline. The 66,092,516-byte
++this Phase 4 inventory for the refreshed source baseline. The 68,665,334-byte
+ figure is for `resources/assets`; the all-tracked-resources total also includes
+-the three Windows templates. Calendar QML source bytes are counted separately.
++the four Windows templates. Calendar QML source bytes are counted separately.
+ 
+ ## Packaging and loading disposition
+ 
+-Among the 226 tracked asset files, 192 are intended for v2 runtime delivery
+-(187 direct payloads and five generated translation outputs), 28 speaking-art
+-inputs are build-only, and six assets are `excluded_v2`: the splash image, the
+-Office lock file, `dyb.png`, and three callerless roster workflow files. The
+-three Windows templates are additional build-only inputs under `resources/`;
+-the two Calendar QML sources are separate generated runtime inputs outside it.
+-The JSON contains 231 source records: 187 direct runtime resources, seven
+-generated runtime resources (five translations and two Calendar QML
+-components), six v2 exclusions, and 31 build-only inputs. The runtime catalog
+-has 194 entries: 187 direct files, five generated QMs, and two compiled QML
+-keys.
++Among the 232 tracked asset files, 192 are intended for direct v2 runtime
++delivery, 28 speaking-art inputs are build-only, and seven assets are
++`excluded_v2`: the splash image, the Office lock file, `Inter.ttc`, `dyb.png`,
++and three callerless roster workflow files. The four Windows templates are
++additional build-only inputs under `resources/`; the two Calendar QML sources
++are separate generated runtime inputs outside it. The JSON contains 238 source
++records: 192 direct runtime resources, seven generated runtime resources (five
++translations and two Calendar QML components), seven v2 exclusions, and 32
++build-only inputs. The runtime catalog has 199 entries: 192 direct files, five
++generated QMs, and two compiled QML keys.
+ 
+ - `resources/assets/documents/documents.json` is recorded in
+   `document_catalog_metadata`, separate from the 51 `document_bodies` records.
+   Catalog startup reads metadata only; a selected body opens for a viewer or
+   operation request.
+-- The 28 files under `templates/speaking-eval/sources/` and three files under
++- The 28 files under `templates/speaking-eval/sources/` and four files under
+   `resources/windows/` are recorded as build inputs, with reasons for their
+   non-loader status. The 165-byte tracked Office lock file is included by the
+   legacy documents RCC glob and appears with `installedPayloadBytes: 165` in
+@@ -80,8 +78,8 @@ keys.
+   `excluded_v2`. Their exact IDs, source paths, sizes, and hashes remain in the
+   inventory for provenance; the files remain in the legacy resource-pack
+   oracle and are omitted from the v2 runtime package and catalog. These records
+-  do not invent feature owners. The splash image and Office lock file remain
+-  the other two `excluded_v2` assets.
++  do not invent feature owners. `Inter.ttc`, the splash image, and Office lock
++  file are the other three `excluded_v2` assets.
+ 
+ ## Size and streamability method
+ 
+diff --git a/resources/assets/translations/ClassMngr_ko_KR.ts b/resources/assets/translations/ClassMngr_ko_KR.ts
+index 6b4f0d72..3eb124ee 100644
+--- a/resources/assets/translations/ClassMngr_ko_KR.ts
++++ b/resources/assets/translations/ClassMngr_ko_KR.ts
+@@ -12413,4 +12413,59 @@ GS 팀원: %8명 추가, %9명 업데이트, %10명 변경 없음.</translation>
+         <translation>행 표시 설정을 저장할 수 없습니다.</translation>
+     </message>
+ </context>
++<context>
++    <name>NextUserPromptPresenter</name>
++    <message>
++        <source>New Teacher Profile</source>
++        <translation>새 교사 프로필</translation>
++    </message>
++    <message>
++        <source>Leave the current page and create a new Teacher Profile?</source>
++        <translation>현재 페이지를 나가고 새 교사 프로필을 만들까요?</translation>
++    </message>
++    <message>
++        <source>Continue</source>
++        <translation>계속</translation>
++    </message>
++    <message>
++        <source>Cancel</source>
++        <translation>취소</translation>
++    </message>
++    <message>
++        <source>Unsaved Changes</source>
++        <translation>저장되지 않은 변경 사항</translation>
++    </message>
++    <message>
++        <source>The current page or profile has unsaved changes.</source>
++        <translation>현재 페이지 또는 프로필에 저장되지 않은 변경 사항이 있습니다.</translation>
++    </message>
++    <message>
++        <source>Save changes before %1?</source>
++        <translation>%1 전에 변경 사항을 저장할까요?</translation>
++    </message>
++    <message>
++        <source>closing this Teacher Profile</source>
++        <translation>이 교사 프로필을 닫기</translation>
++    </message>
++    <message>
++        <source>Save</source>
++        <translation>저장</translation>
++    </message>
++    <message>
++        <source>Discard</source>
++        <translation>변경 사항 버리기</translation>
++    </message>
++    <message>
++        <source>Recover Interrupted Teacher Profile</source>
++        <translation>중단된 교사 프로필 복구</translation>
++    </message>
++    <message>
++        <source>Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged.</source>
++        <translation>교사 프로필 파일에 복사할 복구 사본을 선택하세요. 원본 복구 사본은 변경되지 않습니다.</translation>
++    </message>
++    <message>
++        <source>Candidates were found in:&#10;%1&#10;&#10;Target and recovery-copy paths:&#10;&#10;%2</source>
++        <translation>복구 후보를 찾은 위치:&#10;%1&#10;&#10;대상 및 복구 사본 경로:&#10;&#10;%2</translation>
++    </message>
++</context>
+ </TS>
+diff --git a/scripts/phase4/generate_resource_inventory.py b/scripts/phase4/generate_resource_inventory.py
+index 68efd76a..9e58c51b 100644
+--- a/scripts/phase4/generate_resource_inventory.py
++++ b/scripts/phase4/generate_resource_inventory.py
+@@ -887,7 +887,7 @@ def build_inventory(
+                 "note": (
+                     "These build/package resource inputs live under src/, not "
+                     "resources/, so they are reported in calendar_qml_sources "
+-                    "without changing the 226-file resources/assets baseline."
++                    "without changing the resources/assets baseline."
+                 ),
+             },
+         },
+diff --git a/src/next/application/interrupted_workspace_recovery_flow.h b/src/next/application/interrupted_workspace_recovery_flow.h
+index 04aa53a9..543b4931 100644
+--- a/src/next/application/interrupted_workspace_recovery_flow.h
++++ b/src/next/application/interrupted_workspace_recovery_flow.h
+@@ -302,13 +302,16 @@ private:
+         )
+     {
+         NamedActionPromptRequest request{
+-            .title = "Recover Interrupted Teacher Profile",
+-            .message = "Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged.",
+-            .informativeText = "Candidates were found in:\n" + directory.value()
+-                + "\n\nTarget and recovery-copy paths:",
+-            .severity = PromptSeverity::Information
++            .severity = PromptSeverity::Information,
++            .titleSourceText = PromptText{
++                .source = "Recover Interrupted Teacher Profile"
++            },
++            .messageSourceText = PromptText{
++                .source = "Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged."
++            }
+         };
+         request.actions.reserve(candidates.size() + 1);
++        std::string candidatePaths;
+         for (std::size_t index = 0; index < candidates.size(); ++index)
+         {
+             const InterruptedWorkspaceRecoveryCandidate& candidate =
+@@ -324,7 +327,11 @@ private:
+                     .recoverable = false
+                 });
+             }
+-            request.informativeText += "\n\n" + candidate.targetFileName
++            if (!candidatePaths.empty())
++            {
++                candidatePaths += "\n\n";
++            }
++            candidatePaths += candidate.targetFileName
+                 + "\n" + candidate.targetPath.value() + "\n"
+                 + candidate.sourcePath.value();
+             request.actions.push_back(PromptAction{
+@@ -338,12 +345,19 @@ private:
+         const PromptActionId cancelId = *PromptActionId::create("cancel");
+         request.actions.push_back(PromptAction{
+             .id = cancelId,
+-            .text = "Cancel",
+             .role = PromptActionRole::Reject,
+-            .enabled = true
++            .enabled = true,
++            .sourceText = PromptText{.source = "Cancel"}
+         });
+         request.defaultActionId = cancelId;
+         request.escapeActionId = cancelId;
++        request.informativeTextSourceText = PromptText{
++            .source = "Candidates were found in:\n%1\n\nTarget and recovery-copy paths:\n\n%2",
++            .arguments = {
++                PromptTextArgument::literal(directory.value()),
++                PromptTextArgument::literal(std::move(candidatePaths))
++            }
++        };
+ 
+         const Domain::Result<std::optional<PromptActionId>> selected =
+             m_userPrompt.chooseAction(request);
+diff --git a/src/next/application/normal_workspace_creation_flow.h b/src/next/application/normal_workspace_creation_flow.h
+index c122990e..6018f299 100644
+--- a/src/next/application/normal_workspace_creation_flow.h
++++ b/src/next/application/normal_workspace_creation_flow.h
+@@ -91,13 +91,17 @@ public:
+ 
+         const Domain::Result<ConfirmationResponse> confirmation =
+             m_userPrompt.confirm(ConfirmationPromptRequest{
+-                .title = "New Teacher Profile",
+-                .message = "Leave the current page and create a new Teacher Profile?",
+                 .severity = PromptSeverity::Information,
+-                .acceptText = "Continue",
+-                .declineText = "Cancel",
+                 .defaultAction = ConfirmationAction::Decline,
+-                .escapeAction = ConfirmationAction::Decline
++                .escapeAction = ConfirmationAction::Decline,
++                .titleSourceText = PromptText{
++                    .source = "New Teacher Profile"
++                },
++                .messageSourceText = PromptText{
++                    .source = "Leave the current page and create a new Teacher Profile?"
++                },
++                .acceptSourceText = PromptText{.source = "Continue"},
++                .declineSourceText = PromptText{.source = "Cancel"}
+             });
+         if (!confirmation)
+         {
+diff --git a/src/next/application/user_prompt_port.h b/src/next/application/user_prompt_port.h
+index 2920ff1b..423dbbe1 100644
+--- a/src/next/application/user_prompt_port.h
++++ b/src/next/application/user_prompt_port.h
+@@ -53,6 +53,38 @@ enum class PromptActionRole
+     Action
+ };
+ 
++enum class PromptTextArgumentKind
++{
++    Literal,
++    SourceText
++};
++
++// A literal argument is inserted verbatim. A source-text argument is looked
++// up in the presenter's prompt translation context before insertion.
++struct PromptTextArgument final
++{
++    std::string value;
++    PromptTextArgumentKind kind = PromptTextArgumentKind::Literal;
++
++    [[nodiscard]] static PromptTextArgument literal(std::string value)
++    {
++        return {std::move(value), PromptTextArgumentKind::Literal};
++    }
++
++    [[nodiscard]] static PromptTextArgument sourceText(std::string value)
++    {
++        return {std::move(value), PromptTextArgumentKind::SourceText};
++    }
++};
++
++// Toolkit-neutral source text and arguments for presentation-boundary
++// translation. Dynamic values such as paths should be literal arguments.
++struct PromptText final
++{
++    std::string source;
++    std::vector<PromptTextArgument> arguments;
++};
++
+ // Stable semantic IDs are lowercase ASCII tokens. They identify an action in
+ // application data and are deliberately separate from UI prompt automation
+ // IDs.
+@@ -119,6 +151,10 @@ struct MessagePromptRequest final
+     PromptSeverity severity = PromptSeverity::Information;
+     // The presenter's sole acknowledge action is its default and Escape action.
+     std::string acknowledgeText;
++    std::optional<PromptText> titleSourceText;
++    std::optional<PromptText> messageSourceText;
++    std::optional<PromptText> detailsSourceText;
++    std::optional<PromptText> acknowledgeSourceText;
+ };
+ 
+ struct ConfirmationPromptRequest final
+@@ -133,6 +169,10 @@ struct ConfirmationPromptRequest final
+     // destructive accept button keeps the legacy safe default of Decline.
+     std::optional<ConfirmationAction> defaultAction;
+     ConfirmationAction escapeAction = ConfirmationAction::Decline;
++    std::optional<PromptText> titleSourceText;
++    std::optional<PromptText> messageSourceText;
++    std::optional<PromptText> acceptSourceText;
++    std::optional<PromptText> declineSourceText;
+ };
+ 
+ struct UnsavedChangesPromptRequest final
+@@ -145,6 +185,12 @@ struct UnsavedChangesPromptRequest final
+     std::string cancelText;
+     UnsavedChangesAction defaultAction = UnsavedChangesAction::Cancel;
+     UnsavedChangesAction escapeAction = UnsavedChangesAction::Cancel;
++    std::optional<PromptText> titleSourceText;
++    std::optional<PromptText> messageSourceText;
++    std::optional<PromptText> questionSourceText;
++    std::optional<PromptText> saveSourceText;
++    std::optional<PromptText> discardSourceText;
++    std::optional<PromptText> cancelSourceText;
+ };
+ 
+ struct PromptAction final
+@@ -153,6 +199,7 @@ struct PromptAction final
+     std::string text;
+     PromptActionRole role = PromptActionRole::Action;
+     bool enabled = true;
++    std::optional<PromptText> sourceText;
+ };
+ 
+ struct NamedActionPromptRequest final
+@@ -165,6 +212,9 @@ struct NamedActionPromptRequest final
+     // An absent ID leaves that key behavior to the presentation toolkit.
+     std::optional<PromptActionId> defaultActionId;
+     std::optional<PromptActionId> escapeActionId;
++    std::optional<PromptText> titleSourceText;
++    std::optional<PromptText> messageSourceText;
++    std::optional<PromptText> informativeTextSourceText;
+ };
+ 
+ // Prompt cancellation and dismissal are values returned by a successful
+diff --git a/src/next/bootstrap/application_bootstrap.cpp b/src/next/bootstrap/application_bootstrap.cpp
+index 9f729b6f..45515146 100644
+--- a/src/next/bootstrap/application_bootstrap.cpp
++++ b/src/next/bootstrap/application_bootstrap.cpp
+@@ -4524,16 +4524,46 @@ bool ApplicationBootstrap::resolveActivePageChangesBeforeLeaving(
+         workspaceCoordinator,
+         *userPrompt
+         );
+-    const Application::UnsavedChangesResolution resolution = flow.resolve(
+-        Application::UnsavedChangesPromptRequest{
+-            .title = "Unsaved Changes",
+-            .message = "The current page or profile has unsaved changes.",
+-            .question = "Save changes before " + destination + "?",
+-            .saveText = "Save",
+-            .discardText = "Discard",
+-            .cancelText = "Cancel"
+-        }
+-        );
++    Application::UnsavedChangesPromptRequest promptRequest{
++        .title = "Unsaved Changes",
++        .message = "The current page or profile has unsaved changes.",
++        .question = "Save changes before " + destination + "?",
++        .saveText = "Save",
++        .discardText = "Discard",
++        .cancelText = "Cancel"
++    };
++    if (destination == "closing this Teacher Profile")
++    {
++        promptRequest.title.clear();
++        promptRequest.message.clear();
++        promptRequest.saveText.clear();
++        promptRequest.discardText.clear();
++        promptRequest.cancelText.clear();
++        promptRequest.titleSourceText = Application::PromptText{
++            .source = "Unsaved Changes"
++        };
++        promptRequest.messageSourceText = Application::PromptText{
++            .source = "The current page or profile has unsaved changes."
++        };
++        promptRequest.question.clear();
++        promptRequest.questionSourceText = Application::PromptText{
++            .source = "Save changes before %1?",
++            .arguments = {
++                Application::PromptTextArgument::sourceText(destination)
++            }
++        };
++        promptRequest.saveSourceText = Application::PromptText{
++            .source = "Save"
++        };
++        promptRequest.discardSourceText = Application::PromptText{
++            .source = "Discard"
++        };
++        promptRequest.cancelSourceText = Application::PromptText{
++            .source = "Cancel"
++        };
++    }
++    const Application::UnsavedChangesResolution resolution =
++        flow.resolve(promptRequest);
+     switch (resolution.status)
+     {
+     case Application::UnsavedChangesResolutionStatus::Ready:
+diff --git a/src/next/ui/qt_user_prompt_presenter.cpp b/src/next/ui/qt_user_prompt_presenter.cpp
+index 493b4a76..dc5df85b 100644
+--- a/src/next/ui/qt_user_prompt_presenter.cpp
++++ b/src/next/ui/qt_user_prompt_presenter.cpp
+@@ -27,6 +27,9 @@ using Application::NamedActionPromptRequest;
+ using Application::PromptAction;
+ using Application::PromptActionId;
+ using Application::PromptActionRole;
++using Application::PromptText;
++using Application::PromptTextArgument;
++using Application::PromptTextArgumentKind;
+ using Application::PromptSeverity;
+ using Application::UnsavedChangesAction;
+ using Application::UnsavedChangesPromptRequest;
+@@ -42,6 +45,7 @@ constexpr auto DeclineCommand = "decline";
+ constexpr auto SaveCommand = "save";
+ constexpr auto DiscardCommand = "discard";
+ constexpr auto CancelCommand = "cancel";
++constexpr auto NextPromptTranslationContext = "NextUserPromptPresenter";
+ 
+ QString qString(const std::string& value)
+ {
+@@ -234,6 +238,68 @@ std::string translatedText(const char* context, const char* source)
+     return utf8(QCoreApplication::translate(context, source));
+ }
+ 
++QString translatePromptText(const PromptText& sourceText)
++{
++    QString translated = QCoreApplication::translate(
++        NextPromptTranslationContext,
++        sourceText.source.c_str()
++        );
++    std::vector<QString> arguments;
++    arguments.reserve(sourceText.arguments.size());
++    for (const PromptTextArgument& argument : sourceText.arguments)
++    {
++        arguments.push_back(
++            argument.kind == PromptTextArgumentKind::SourceText
++                ? QCoreApplication::translate(
++                    NextPromptTranslationContext,
++                    argument.value.c_str()
++                    )
++                : qString(argument.value)
++            );
++    }
++
++    QString resolved;
++    for (qsizetype index = 0; index < translated.size();)
++    {
++        if (translated.at(index) == QLatin1Char('%'))
++        {
++            qsizetype end = index + 1;
++            while (end < translated.size()
++                   && translated.at(end) >= QLatin1Char('0')
++                   && translated.at(end) <= QLatin1Char('9'))
++            {
++                ++end;
++            }
++            if (end > index + 1)
++            {
++                bool validIndex = false;
++                const uint argumentIndex = translated.mid(
++                    index + 1,
++                    end - index - 1
++                    ).toUInt(&validIndex);
++                if (validIndex && argumentIndex > 0
++                    && argumentIndex <= arguments.size())
++                {
++                    resolved += arguments.at(argumentIndex - 1);
++                    index = end;
++                    continue;
++                }
++            }
++        }
++        resolved += translated.at(index);
++        ++index;
++    }
++    return resolved;
++}
++
++std::string promptTextValue(
++    const std::optional<PromptText>& sourceText,
++    const std::string& fallback
++    )
++{
++    return sourceText ? utf8(translatePromptText(*sourceText)) : fallback;
++}
++
+ template <typename Value>
+ Domain::Result<Value> invalidRequest(const std::string& message)
+ {
+@@ -443,16 +509,21 @@ Domain::Result<void> QtUserPromptPresenter::showMessage(
+         dialog,
+         automationIdFor(PromptKind::Message),
+         PromptKind::Message,
+-        request.title,
+-        request.message,
+-        request.details,
++        promptTextValue(request.titleSourceText, request.title),
++        promptTextValue(request.messageSourceText, request.message),
++        promptTextValue(request.detailsSourceText, request.details),
+         request.severity
+         );
+     QPushButton* acknowledge = addButton(
+         dialog,
+-        request.acknowledgeText.empty()
+-            ? translatedText("QtUserPromptPresenter", "OK")
+-            : request.acknowledgeText,
++        request.acknowledgeSourceText
++            ? promptTextValue(
++                request.acknowledgeSourceText,
++                request.acknowledgeText
++                )
++            : request.acknowledgeText.empty()
++                ? translatedText("QtUserPromptPresenter", "OK")
++                : request.acknowledgeText,
+         QMessageBox::AcceptRole,
+         AcknowledgeCommand
+         );
+@@ -492,27 +563,31 @@ Domain::Result<ConfirmationResponse> QtUserPromptPresenter::confirm(
+         dialog,
+         automationIdFor(PromptKind::Confirmation),
+         PromptKind::Confirmation,
+-        request.title,
+-        request.message,
++        promptTextValue(request.titleSourceText, request.title),
++        promptTextValue(request.messageSourceText, request.message),
+         {},
+         request.severity
+         );
+     QPushButton* accept = addButton(
+         dialog,
+-        request.acceptText.empty()
+-            ? translatedText(
+-                "QtUserPromptPresenter",
+-                destructive ? "Delete" : "Continue"
+-                )
+-            : request.acceptText,
++        request.acceptSourceText
++            ? promptTextValue(request.acceptSourceText, request.acceptText)
++            : request.acceptText.empty()
++                ? translatedText(
++                    "QtUserPromptPresenter",
++                    destructive ? "Delete" : "Continue"
++                    )
++                : request.acceptText,
+         destructive ? QMessageBox::DestructiveRole : QMessageBox::AcceptRole,
+         AcceptCommand
+         );
+     QPushButton* decline = addButton(
+         dialog,
+-        request.declineText.empty()
+-            ? translatedText("QtUserPromptPresenter", "Cancel")
+-            : request.declineText,
++        request.declineSourceText
++            ? promptTextValue(request.declineSourceText, request.declineText)
++            : request.declineText.empty()
++                ? translatedText("QtUserPromptPresenter", "Cancel")
++                : request.declineText,
+         QMessageBox::RejectRole,
+         DeclineCommand
+         );
+@@ -563,41 +638,52 @@ QtUserPromptPresenter::confirmUnsavedChanges(
+         dialog,
+         automationIdFor(PromptKind::UnsavedChanges),
+         PromptKind::UnsavedChanges,
+-        request.title,
+-        request.message,
++        promptTextValue(request.titleSourceText, request.title),
++        promptTextValue(request.messageSourceText, request.message),
+         {},
+         PromptSeverity::Warning
+         );
+     dialog.setInformativeText(
+-        request.question.empty()
+-            ? qString(translatedText(
+-                "QObject",
+-                "Save your changes before leaving?"
++        request.questionSourceText
++            ? qString(promptTextValue(
++                request.questionSourceText,
++                request.question
+                 ))
+-            : qString(request.question)
++            : request.question.empty()
++                ? qString(translatedText(
++                    "QObject",
++                    "Save your changes before leaving?"
++                    ))
++                : qString(request.question)
+         );
+ 
+     QPushButton* save = addButton(
+         dialog,
+-        request.saveText.empty()
+-            ? translatedText("QObject", "Save")
+-            : request.saveText,
++        request.saveSourceText
++            ? promptTextValue(request.saveSourceText, request.saveText)
++            : request.saveText.empty()
++                ? translatedText("QObject", "Save")
++                : request.saveText,
+         QMessageBox::AcceptRole,
+         SaveCommand
+         );
+     QPushButton* discard = addButton(
+         dialog,
+-        request.discardText.empty()
+-            ? translatedText("QObject", "Discard Changes")
+-            : request.discardText,
++        request.discardSourceText
++            ? promptTextValue(request.discardSourceText, request.discardText)
++            : request.discardText.empty()
++                ? translatedText("QObject", "Discard Changes")
++                : request.discardText,
+         QMessageBox::DestructiveRole,
+         DiscardCommand
+         );
+     QPushButton* cancel = addButton(
+         dialog,
+-        request.cancelText.empty()
+-            ? translatedText("QObject", "Cancel")
+-            : request.cancelText,
++        request.cancelSourceText
++            ? promptTextValue(request.cancelSourceText, request.cancelText)
++            : request.cancelText.empty()
++                ? translatedText("QObject", "Cancel")
++                : request.cancelText,
+         QMessageBox::RejectRole,
+         CancelCommand
+         );
+@@ -655,7 +741,8 @@ QtUserPromptPresenter::chooseAction(const NamedActionPromptRequest& request)
+     std::set<std::string> actionIds;
+     for (const PromptAction& action : request.actions)
+     {
+-        if (action.text.empty() || !actionIds.insert(action.id.value()).second
++        if ((action.text.empty() && !action.sourceText)
++            || !actionIds.insert(action.id.value()).second
+             || (action.role != PromptActionRole::Accept
+                 && action.role != PromptActionRole::Reject
+                 && action.role != PromptActionRole::Destructive
+@@ -697,12 +784,15 @@ QtUserPromptPresenter::chooseAction(const NamedActionPromptRequest& request)
+         dialog,
+         automationIdFor(PromptKind::NamedAction),
+         PromptKind::NamedAction,
+-        request.title,
+-        request.message,
++        promptTextValue(request.titleSourceText, request.title),
++        promptTextValue(request.messageSourceText, request.message),
+         {},
+         request.severity
+         );
+-    dialog.setInformativeText(qString(request.informativeText));
++    dialog.setInformativeText(qString(promptTextValue(
++        request.informativeTextSourceText,
++        request.informativeText
++        )));
+ 
+     std::vector<std::pair<PromptActionId, QPushButton*>> buttons;
+     buttons.reserve(request.actions.size());
+@@ -710,7 +800,7 @@ QtUserPromptPresenter::chooseAction(const NamedActionPromptRequest& request)
+     {
+         QPushButton* button = addButton(
+             dialog,
+-            action.text,
++            promptTextValue(action.sourceText, action.text),
+             buttonRole(action.role),
+             "named-action",
+             action.id
+diff --git a/tests/next/application_bootstrap_tests.cpp b/tests/next/application_bootstrap_tests.cpp
+index bb4a05b3..d25ec9fe 100644
+--- a/tests/next/application_bootstrap_tests.cpp
++++ b/tests/next/application_bootstrap_tests.cpp
+@@ -9703,6 +9703,7 @@ interruptedProfileRecoveryMenuActionOpensCopyOnlyAfterSuccessfulOpen()
+ 
+     // Cancel the candidate chooser. Nothing is copied, opened, recorded, or
+     // navigated away from the initial page.
++    promptProbe->selectedAction = *Application::PromptActionId::create("cancel");
+     recoveryAction->trigger();
+     QCOMPARE(recoveryProbe->scanCalls, 1);
+     QCOMPARE(recoveryProbe->lastScannedDirectory.value(),
+@@ -9711,12 +9712,46 @@ interruptedProfileRecoveryMenuActionOpensCopyOnlyAfterSuccessfulOpen()
+     QVERIFY(promptProbe->candidateRequests.front().defaultActionId.has_value());
+     QCOMPARE(promptProbe->candidateRequests.front().defaultActionId->value(),
+              std::string("cancel"));
+-    QVERIFY(promptProbe->candidateRequests.front().informativeText.find(
+-                sourcePath.toUtf8().toStdString()
+-                ) != std::string::npos);
+-    QVERIFY(promptProbe->candidateRequests.front().informativeText.find(
+-                targetPath.toUtf8().toStdString()
+-                ) != std::string::npos);
++    const Application::NamedActionPromptRequest& candidateRequest =
++        promptProbe->candidateRequests.front();
++    QVERIFY(candidateRequest.titleSourceText.has_value());
++    QCOMPARE(candidateRequest.titleSourceText->source,
++             std::string("Recover Interrupted Teacher Profile"));
++    QVERIFY(candidateRequest.messageSourceText.has_value());
++    QCOMPARE(candidateRequest.messageSourceText->source,
++             std::string("Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged."));
++    QVERIFY(candidateRequest.informativeText.empty());
++    QVERIFY(candidateRequest.informativeTextSourceText.has_value());
++    QCOMPARE(candidateRequest.informativeTextSourceText->source,
++             std::string("Candidates were found in:\n%1\n\nTarget and recovery-copy paths:\n\n%2"));
++    QCOMPARE(candidateRequest.informativeTextSourceText->arguments.size(),
++             std::size_t(2));
++    QVERIFY(candidateRequest.informativeTextSourceText->arguments.at(0).kind
++            == Application::PromptTextArgumentKind::Literal);
++    QCOMPARE(candidateRequest.informativeTextSourceText->arguments.at(0).value,
++             temporaryDirectory.path().toUtf8().toStdString());
++    QVERIFY(candidateRequest.informativeTextSourceText->arguments.at(1).kind
++            == Application::PromptTextArgumentKind::Literal);
++    QCOMPARE(candidateRequest.informativeTextSourceText->arguments.at(1).value,
++             std::string("Original.tps\n")
++                 + targetPath.toUtf8().toStdString() + "\n"
++                 + sourcePath.toUtf8().toStdString());
++    QCOMPARE(candidateRequest.actions.size(), std::size_t(2));
++    QCOMPARE(candidateRequest.actions.at(0).id.value(),
++             std::string("candidate-0"));
++    QCOMPARE(candidateRequest.actions.at(0).text,
++             std::string("Original.tps — ")
++                 + sourcePath.toUtf8().toStdString());
++    QVERIFY(!candidateRequest.actions.at(0).sourceText.has_value());
++    QCOMPARE(candidateRequest.actions.at(1).id.value(), std::string("cancel"));
++    QVERIFY(candidateRequest.actions.at(1).text.empty());
++    QVERIFY(candidateRequest.actions.at(1).sourceText.has_value());
++    QCOMPARE(candidateRequest.actions.at(1).sourceText->source,
++             std::string("Cancel"));
++    QCOMPARE(candidateRequest.actions.at(1).role,
++             Application::PromptActionRole::Reject);
++    QVERIFY(candidateRequest.escapeActionId.has_value());
++    QCOMPARE(candidateRequest.escapeActionId->value(), std::string("cancel"));
+     QCOMPARE(fileDialogProbe->saveCount, 0);
+     QCOMPARE(recoveryProbe->copyCalls, 0);
+     QCOMPARE(gatewayProbe->openCalls, 0);
+@@ -11061,6 +11096,35 @@ void ApplicationBootstrapTests::saveAndCloseProfileActionsUseNextGateway()
+     closeAction->trigger();
+     QCOMPARE(gatewayProbe->closeCalls, 1);
+     QCOMPARE(promptProbe->requests.size(), std::size_t(1));
++    const Application::UnsavedChangesPromptRequest& closePromptRequest =
++        promptProbe->requests.front();
++    QVERIFY(closePromptRequest.titleSourceText.has_value());
++    QCOMPARE(closePromptRequest.titleSourceText->source,
++             std::string("Unsaved Changes"));
++    QVERIFY(closePromptRequest.messageSourceText.has_value());
++    QCOMPARE(closePromptRequest.messageSourceText->source,
++             std::string("The current page or profile has unsaved changes."));
++    QVERIFY(closePromptRequest.questionSourceText.has_value());
++    QCOMPARE(closePromptRequest.questionSourceText->source,
++             std::string("Save changes before %1?"));
++    QCOMPARE(closePromptRequest.questionSourceText->arguments.size(),
++             std::size_t(1));
++    QVERIFY(closePromptRequest.questionSourceText->arguments.front().kind
++            == Application::PromptTextArgumentKind::SourceText);
++    QCOMPARE(closePromptRequest.questionSourceText->arguments.front().value,
++             std::string("closing this Teacher Profile"));
++    QVERIFY(closePromptRequest.saveSourceText.has_value());
++    QCOMPARE(closePromptRequest.saveSourceText->source, std::string("Save"));
++    QVERIFY(closePromptRequest.discardSourceText.has_value());
++    QCOMPARE(closePromptRequest.discardSourceText->source,
++             std::string("Discard"));
++    QVERIFY(closePromptRequest.cancelSourceText.has_value());
++    QCOMPARE(closePromptRequest.cancelSourceText->source,
++             std::string("Cancel"));
++    QCOMPARE(closePromptRequest.defaultAction,
++             Application::UnsavedChangesAction::Cancel);
++    QCOMPARE(closePromptRequest.escapeAction,
++             Application::UnsavedChangesAction::Cancel);
+     QVERIFY(!page->hasUnsavedChanges());
+     QVERIFY(bootstrap.workspaceStateSnapshot().session().has_value());
+     QCOMPARE(shell->navigationModel()->currentPageId()->value(),
+diff --git a/tests/next/qt_user_prompt_presenter_tests.cpp b/tests/next/qt_user_prompt_presenter_tests.cpp
+index 25a2d57f..d1060edd 100644
+--- a/tests/next/qt_user_prompt_presenter_tests.cpp
++++ b/tests/next/qt_user_prompt_presenter_tests.cpp
+@@ -7,6 +7,7 @@
+ #include <QTemporaryDir>
+ #include <QTest>
+ #include <QTimer>
++#include <QTranslator>
+ 
+ #include <optional>
+ #include <thread>
+@@ -76,6 +77,15 @@ void closePromptIfCommandFailed(const bool commandSucceeded)
+         );
+ }
+ 
++std::string utf8(const QString& value)
++{
++    const QByteArray bytes = value.toUtf8();
++    return std::string(
++        bytes.constData(),
++        static_cast<std::size_t>(bytes.size())
++        );
++}
++
+ }
+ 
+ class QtUserPromptPresenterTests final : public QObject
+@@ -90,6 +100,7 @@ private slots:
+     void unsavedChangesMapsTypedChoices();
+     void namedActionsMapStableIdsAndRoles_data();
+     void namedActionsMapStableIdsAndRoles();
++    void koreanProfileFlowPromptsRenderTemplatesAndLiteralArguments();
+     void invalidNamedActionRequestsFailBeforePresentation();
+     void automationIdsAreStableValues();
+     void presenterReportsWrongThreadAsTechnicalFailure();
+@@ -520,6 +531,244 @@ void QtUserPromptPresenterTests::namedActionsMapStableIdsAndRoles()
+     }
+ }
+ 
++void QtUserPromptPresenterTests::
++koreanProfileFlowPromptsRenderTemplatesAndLiteralArguments()
++{
++    QTranslator koreanTranslator;
++    const QString translationPath = QStringLiteral(
++        CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY)
++        + QStringLiteral("/ClassMngr_ko_KR.qm");
++    QVERIFY2(koreanTranslator.load(translationPath), qPrintable(translationPath));
++    QVERIFY(qApp->installTranslator(&koreanTranslator));
++
++    QtUserPromptPresenter presenter;
++    QtPromptAutomationAdapter automation;
++
++    const PromptAutomationId confirmationId =
++        automationId("next.prompt.confirmation");
++    std::optional<PromptSnapshot> confirmationSnapshot;
++    bool confirmationInspected = false;
++    bool confirmationCanceled = false;
++    QTimer::singleShot(
++        0,
++        [&]()
++        {
++            confirmationSnapshot = automation.activePrompt(confirmationId);
++            if (confirmationSnapshot)
++            {
++                const auto* accept = actionWithText(
++                    *confirmationSnapshot,
++                    utf8(QStringLiteral("계속"))
++                    );
++                const auto* cancel = actionWithText(
++                    *confirmationSnapshot,
++                    utf8(QStringLiteral("취소"))
++                    );
++                confirmationInspected =
++                    confirmationSnapshot->title
++                        == utf8(QStringLiteral("새 교사 프로필"))
++                    && confirmationSnapshot->text
++                        == utf8(QStringLiteral("현재 페이지를 나가고 새 교사 프로필을 만들까요?"))
++                    && accept && cancel
++                    && accept->role == PromptActionRole::Accept
++                    && cancel->role == PromptActionRole::Reject
++                    && cancel->isDefault && cancel->isEscape;
++            }
++            confirmationCanceled = automation.chooseConfirmation(
++                confirmationId,
++                ConfirmationAction::Decline
++                );
++            closePromptIfCommandFailed(confirmationCanceled);
++        }
++        );
++
++    const auto confirmation = presenter.confirm(ConfirmationPromptRequest{
++        .severity = PromptSeverity::Information,
++        .defaultAction = ConfirmationAction::Decline,
++        .escapeAction = ConfirmationAction::Decline,
++        .titleSourceText = PromptText{.source = "New Teacher Profile"},
++        .messageSourceText = PromptText{
++            .source = "Leave the current page and create a new Teacher Profile?"
++        },
++        .acceptSourceText = PromptText{.source = "Continue"},
++        .declineSourceText = PromptText{.source = "Cancel"}
++    });
++    QVERIFY(confirmation.hasValue());
++    QVERIFY(confirmationSnapshot);
++    QVERIFY(confirmationInspected);
++    QVERIFY(confirmationCanceled);
++    QCOMPARE(confirmation.value(), ConfirmationResponse::Declined);
++
++    const PromptAutomationId unsavedId =
++        automationId("next.prompt.unsaved-changes");
++    std::optional<PromptSnapshot> unsavedSnapshot;
++    bool unsavedInspected = false;
++    bool unsavedCanceled = false;
++    QTimer::singleShot(
++        0,
++        [&]()
++        {
++            unsavedSnapshot = automation.activePrompt(unsavedId);
++            if (unsavedSnapshot)
++            {
++                const auto* save = actionWithText(
++                    *unsavedSnapshot,
++                    utf8(QStringLiteral("저장"))
++                    );
++                const auto* discard = actionWithText(
++                    *unsavedSnapshot,
++                    utf8(QStringLiteral("변경 사항 버리기"))
++                    );
++                const auto* cancel = actionWithText(
++                    *unsavedSnapshot,
++                    utf8(QStringLiteral("취소"))
++                    );
++                unsavedInspected =
++                    unsavedSnapshot->title
++                        == utf8(QStringLiteral("저장되지 않은 변경 사항"))
++                    && unsavedSnapshot->text
++                        == utf8(QStringLiteral("현재 페이지 또는 프로필에 저장되지 않은 변경 사항이 있습니다."))
++                    && unsavedSnapshot->informativeText
++                        == utf8(QStringLiteral("이 교사 프로필을 닫기 전에 변경 사항을 저장할까요?"))
++                    && save && discard && cancel
++                    && save->role == PromptActionRole::Accept
++                    && discard->role == PromptActionRole::Destructive
++                    && cancel->role == PromptActionRole::Reject
++                    && cancel->isDefault && cancel->isEscape;
++            }
++            unsavedCanceled = automation.chooseUnsavedChanges(
++                unsavedId,
++                UnsavedChangesAction::Cancel
++                );
++            closePromptIfCommandFailed(unsavedCanceled);
++        }
++        );
++
++    const auto unsaved = presenter.confirmUnsavedChanges(
++        UnsavedChangesPromptRequest{
++            .defaultAction = UnsavedChangesAction::Cancel,
++            .escapeAction = UnsavedChangesAction::Cancel,
++            .titleSourceText = PromptText{.source = "Unsaved Changes"},
++            .messageSourceText = PromptText{
++                .source = "The current page or profile has unsaved changes."
++            },
++            .questionSourceText = PromptText{
++                .source = "Save changes before %1?",
++                .arguments = {
++                    PromptTextArgument::sourceText(
++                        "closing this Teacher Profile"
++                        )
++                }
++            },
++            .saveSourceText = PromptText{.source = "Save"},
++            .discardSourceText = PromptText{.source = "Discard"},
++            .cancelSourceText = PromptText{.source = "Cancel"}
++        }
++        );
++    QVERIFY(unsaved.hasValue());
++    QVERIFY(unsavedSnapshot);
++    QVERIFY(unsavedInspected);
++    QVERIFY(unsavedCanceled);
++    QCOMPARE(unsaved.value(), UnsavedChangesAction::Cancel);
++
++    const PromptAutomationId recoveryId =
++        automationId("next.prompt.named-action");
++    const PromptActionId candidateId = actionId("candidate-0");
++    const PromptActionId cancelId = actionId("cancel");
++    const std::string recoveryDirectory = "C:/profiles/Teacher %1";
++    const std::string candidateFileName = "Teacher%2.tps";
++    const std::string candidatePath = "C:/profiles/Teacher%2.tps";
++    const std::string recoveryCopyPath =
++        "C:/profiles/.Teacher%2.tps.recovery";
++    const std::string candidatePaths = candidateFileName + "\n"
++        + candidatePath + "\n" + recoveryCopyPath;
++    std::optional<PromptSnapshot> recoverySnapshot;
++    bool recoveryInspected = false;
++    bool recoveryCancelSelected = false;
++    QTimer::singleShot(
++        0,
++        [&]()
++        {
++            recoverySnapshot = automation.activePrompt(recoveryId);
++            if (recoverySnapshot)
++            {
++                const auto* candidate = actionWithText(
++                    *recoverySnapshot,
++                    candidateFileName + " — " + recoveryCopyPath
++                    );
++                const auto* cancel = actionWithText(
++                    *recoverySnapshot,
++                    utf8(QStringLiteral("취소"))
++                    );
++                recoveryInspected =
++                    recoverySnapshot->title
++                        == utf8(QStringLiteral("중단된 교사 프로필 복구"))
++                    && recoverySnapshot->text
++                        == utf8(QStringLiteral("교사 프로필 파일에 복사할 복구 사본을 선택하세요. 원본 복구 사본은 변경되지 않습니다."))
++                    && recoverySnapshot->informativeText
++                        == utf8(QStringLiteral(
++                            "복구 후보를 찾은 위치:\n%1\n\n대상 및 복구 사본 경로:\n\n%2"
++                            ).replace(QStringLiteral("%1"), QString::fromStdString(
++                                recoveryDirectory
++                                )).replace(QStringLiteral("%2"), QString::fromStdString(
++                                    candidatePaths
++                                    )))
++                    && candidate && cancel
++                    && candidate->id == candidateId
++                    && candidate->text
++                        == candidateFileName + " — " + recoveryCopyPath
++                    && candidate->role == PromptActionRole::Action
++                    && cancel->id == cancelId
++                    && cancel->role == PromptActionRole::Reject
++                    && cancel->isDefault && cancel->isEscape;
++            }
++            recoveryCancelSelected = automation.chooseAction(
++                recoveryId,
++                cancelId
++                );
++            closePromptIfCommandFailed(recoveryCancelSelected);
++        }
++        );
++
++    const auto recovery = presenter.chooseAction(NamedActionPromptRequest{
++        .severity = PromptSeverity::Information,
++        .actions = {
++            PromptAction{
++                .id = candidateId,
++                .text = candidateFileName + " — " + recoveryCopyPath
++            },
++            PromptAction{
++                .id = cancelId,
++                .role = PromptActionRole::Reject,
++                .sourceText = PromptText{.source = "Cancel"}
++            }
++        },
++        .defaultActionId = cancelId,
++        .escapeActionId = cancelId,
++        .titleSourceText = PromptText{
++            .source = "Recover Interrupted Teacher Profile"
++        },
++        .messageSourceText = PromptText{
++            .source = "Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged."
++        },
++        .informativeTextSourceText = PromptText{
++            .source = "Candidates were found in:\n%1\n\nTarget and recovery-copy paths:\n\n%2",
++            .arguments = {
++                PromptTextArgument::literal(recoveryDirectory),
++                PromptTextArgument::literal(candidatePaths)
++            }
++        }
++    });
++    QVERIFY(recovery.hasValue());
++    QVERIFY(recoverySnapshot);
++    QVERIFY(recoveryInspected);
++    QVERIFY(recoveryCancelSelected);
++    QVERIFY(recovery.value());
++    QCOMPARE(recovery.value()->value(), cancelId.value());
++
++    qApp->removeTranslator(&koreanTranslator);
++}
++
+ void QtUserPromptPresenterTests::invalidNamedActionRequestsFailBeforePresentation()
+ {
+     QtUserPromptPresenter presenter;
+diff --git a/tests/next/unsaved_changes_resolution_flow_tests.cpp b/tests/next/unsaved_changes_resolution_flow_tests.cpp
+index bf41b98e..880f5b3a 100644
+--- a/tests/next/unsaved_changes_resolution_flow_tests.cpp
++++ b/tests/next/unsaved_changes_resolution_flow_tests.cpp
+@@ -1,4 +1,5 @@
+ #include "next/application/application_runtime.h"
++#include "next/application/normal_workspace_creation_flow.h"
+ #include "next/application/unsaved_changes_resolution_flow.h"
+ 
+ #include <iostream>
+@@ -154,9 +155,9 @@ public:
+         const ConfirmationPromptRequest& request
+         ) override
+     {
+-        static_cast<void>(request);
++        confirmationRequests.push_back(request);
+         return Domain::Result<ConfirmationResponse>::success(
+-            ConfirmationResponse::Accepted
++            confirmationResponse
+             );
+     }
+ 
+@@ -184,11 +185,173 @@ public:
+     }
+ 
+     UnsavedChangesAction action = UnsavedChangesAction::Cancel;
++    ConfirmationResponse confirmationResponse = ConfirmationResponse::Accepted;
+     bool promptFailure = false;
+     int promptCount = 0;
++    std::vector<ConfirmationPromptRequest> confirmationRequests;
+     UnsavedChangesPromptRequest lastRequest;
+ };
+ 
++class NeverCalledCreationFileDialog final : public FileDialogPort
++{
++public:
++    Domain::Result<FileDialogResponse<FileDialogPath>> openOneFile(
++        const OpenFileDialogRequest& request
++        ) override
++    {
++        static_cast<void>(request);
++        return Domain::Result<FileDialogResponse<FileDialogPath>>::failure(
++            testError("Unexpected open-file dialog call.")
++            );
++    }
++
++    Domain::Result<FileDialogResponse<std::vector<FileDialogPath>>> openManyFiles(
++        const OpenFileDialogRequest& request
++        ) override
++    {
++        static_cast<void>(request);
++        return Domain::Result<
++            FileDialogResponse<std::vector<FileDialogPath>>>::failure(
++                testError("Unexpected open-many-files dialog call.")
++                );
++    }
++
++    Domain::Result<FileDialogResponse<SavedFileDialogSelection>> saveFile(
++        const SaveFileDialogRequest& request
++        ) override
++    {
++        static_cast<void>(request);
++        ++saveCalls;
++        return Domain::Result<
++            FileDialogResponse<SavedFileDialogSelection>>::failure(
++                testError("Unexpected save-file dialog call.")
++                );
++    }
++
++    Domain::Result<FileDialogResponse<FileDialogPath>> selectDirectory(
++        const SelectDirectoryDialogRequest& request
++        ) override
++    {
++        static_cast<void>(request);
++        return Domain::Result<FileDialogResponse<FileDialogPath>>::failure(
++            testError("Unexpected select-directory dialog call.")
++            );
++    }
++
++    int saveCalls = 0;
++};
++
++class NeverCalledProfilePathPolicy final
++    : public WorkspaceProfilePathPolicyPort
++{
++public:
++    Domain::Result<WorkspaceLocation> normalizeNewProfilePath(
++        const FileDialogPath& path
++        ) const override
++    {
++        static_cast<void>(path);
++        return Domain::Result<WorkspaceLocation>::failure(
++            testError("Unexpected profile path normalization call.")
++            );
++    }
++
++    bool sameLocation(
++        const WorkspaceLocation& left,
++        const WorkspaceLocation& right
++        ) const override
++    {
++        static_cast<void>(left);
++        static_cast<void>(right);
++        return false;
++    }
++};
++
++class NeverCalledWorkspaceCreationLifecyclePort final
++    : public WorkspaceCreationLifecyclePort
++{
++public:
++    bool profileExists(const WorkspaceLocation& location) const override
++    {
++        static_cast<void>(location);
++        return false;
++    }
++
++    WorkspaceLocation recoveryLocationFor(
++        const WorkspaceLocation& profile
++        ) override
++    {
++        static_cast<void>(profile);
++        return {};
++    }
++
++    bool moveProfile(
++        const WorkspaceLocation& source,
++        const WorkspaceLocation& destination
++        ) override
++    {
++        static_cast<void>(source);
++        static_cast<void>(destination);
++        return false;
++    }
++
++    bool removeProfile(const WorkspaceLocation& location) override
++    {
++        static_cast<void>(location);
++        return false;
++    }
++
++    Domain::Result<void> closeActiveWorkspace() override
++    {
++        return Domain::Result<void>::failure(
++            testError("Unexpected active-workspace close call.")
++            );
++    }
++
++    Domain::Result<WorkspaceSession> createWorkspace(
++        const CreateWorkspaceRequest& request
++        ) override
++    {
++        static_cast<void>(request);
++        return Domain::Result<WorkspaceSession>::failure(
++            testError("Unexpected workspace creation call.")
++            );
++    }
++};
++
++class EmptyRecentWorkspaceHistory final : public RecentWorkspaceHistoryPort
++{
++public:
++    RecentWorkspaceHistory load() const override { return {}; }
++
++    Domain::Result<void> save(
++        const RecentWorkspaceHistory& history
++        ) const override
++    {
++        static_cast<void>(history);
++        return Domain::Result<void>::success();
++    }
++
++    Domain::Result<void> clear() const override
++    {
++        return Domain::Result<void>::success();
++    }
++};
++
++class IgnoreNotifications final : public NotificationPort
++{
++public:
++    Domain::Result<void> show(const NotificationRequest& request) override
++    {
++        static_cast<void>(request);
++        return Domain::Result<void>::success();
++    }
++
++    Domain::Result<void> clear() override
++    {
++        return Domain::Result<void>::success();
++    }
++};
++
+ struct FlowFixture final
+ {
+     WorkspaceGatewayProbe gateway;
+@@ -356,6 +519,60 @@ bool discardCanRollbackWorkspaceOnlyWhenTheStoreAcceptsIt()
+         && !fixture.runtime.workspaceCoordinator().hasUnsavedChanges();
+ }
+ 
++bool newProfileConfirmationCarriesToolkitNeutralSourceTextAndDeclines()
++{
++    FlowFixture fixture;
++    NeverCalledCreationFileDialog fileDialog;
++    NeverCalledProfilePathPolicy pathPolicy;
++    NeverCalledWorkspaceCreationLifecyclePort lifecyclePort;
++    WorkspaceCreationLifecycle lifecycle(lifecyclePort);
++    EmptyRecentWorkspaceHistory recentHistory;
++    IgnoreNotifications notifications;
++    fixture.prompt.confirmationResponse = ConfirmationResponse::Declined;
++
++    NormalWorkspaceCreationFlow flow(
++        fileDialog,
++        fixture.prompt,
++        pathPolicy,
++        lifecyclePort,
++        lifecycle,
++        fixture.runtime.workspaceCoordinator(),
++        fixture.runtime.workspaceState(),
++        recentHistory,
++        notifications,
++        [] { return false; }
++        );
++    const WorkspaceStateSnapshot before =
++        fixture.runtime.workspaceState().snapshot();
++    const NormalWorkspaceCreationOutcome outcome = flow.run();
++    if (outcome.status != NormalWorkspaceCreationStatus::Canceled
++        || fixture.prompt.confirmationRequests.size() != 1
++        || fileDialog.saveCalls != 0
++        || fixture.runtime.workspaceState().snapshot() != before)
++    {
++        return false;
++    }
++
++    const ConfirmationPromptRequest& request =
++        fixture.prompt.confirmationRequests.front();
++    return request.title.empty()
++        && request.message.empty()
++        && request.titleSourceText.has_value()
++        && request.titleSourceText->source == "New Teacher Profile"
++        && request.titleSourceText->arguments.empty()
++        && request.messageSourceText.has_value()
++        && request.messageSourceText->source
++            == "Leave the current page and create a new Teacher Profile?"
++        && request.messageSourceText->arguments.empty()
++        && request.acceptSourceText.has_value()
++        && request.acceptSourceText->source == "Continue"
++        && request.declineSourceText.has_value()
++        && request.declineSourceText->source == "Cancel"
++        && request.acceptButtonRole == ConfirmationButtonRole::Accept
++        && request.defaultAction == ConfirmationAction::Decline
++        && request.escapeAction == ConfirmationAction::Decline;
++}
++
+ } // namespace
+ 
+ int main()
+@@ -365,7 +582,8 @@ int main()
+         || !discardRevertsPageDraftBeforeWorkspaceRollback()
+         || !cancelAndPromptFailurePreserveDirtyDraft()
+         || !saveAndDiscardFailuresDoNotClearDirtyState()
+-        || !discardCanRollbackWorkspaceOnlyWhenTheStoreAcceptsIt())
++        || !discardCanRollbackWorkspaceOnlyWhenTheStoreAcceptsIt()
++        || !newProfileConfirmationCarriesToolkitNeutralSourceTextAndDeclines())
+     {
+         std::cerr << "Next unsaved-changes resolution tests failed.\n";
+         return 1;

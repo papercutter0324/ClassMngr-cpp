@@ -4,6 +4,35 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-29 - Candidate 58 Windows x64 Korean Next profile-flow prompts
+
+Accepted C58 after independent review for the focused Windows x64 slice. The
+New Teacher Profile confirmation, dirty profile-close prompt, and interrupted
+recovery selection are now localized in Korean. `UserPromptRequest` carries a
+toolkit-neutral source template and arguments; `QtUserPromptPresenter`
+translates them with a Next-specific context. Dynamic paths and filenames stay
+literal, and typed responses, roles, defaults, and Escape behavior are
+preserved. Korean TS and the Phase 4 resource inventory generator, JSON, and
+Markdown were updated. The inventory check passed at 232 assets and
+68,665,334 bytes; stale "226-file" wording was removed in count-neutral form.
+
+The standard Windows x64 Debug build passed in reused
+`build/windows-x64-debug`, preserving the prior generated resource stage.
+Focused CTests #215, #262, and capture #630 passed after the final spacing-only
+correction; #214 and #254 had passed before that correction. This was focused
+verification, not a full-suite run.
+
+The [387-file evidence package](../../captures/p10-c58-profile-prompt-localization-windows-x64-20261129/)
+contains 76 images across nine states and four en_US/ko_KR x light/dark
+contexts at 1024x720. Six Korean Next prompt images changed as expected. Pixel
+audit attributed the other 54 raw image changes to run-specific temporary
+paths; no other prompt, action, control, or layout difference was found. C54
+English spacing now matches. All 77 pre-run C54 files and all 77 pre-spacing
+C58 files were preserved and hash-verified. The package has 386 checksum
+entries with no missing, unlisted, or mismatched files; 13 tracked paths
+changed. Independent review found no product defects. This is synthetic Qt
+offscreen evidence: no native-dialog or pixel-parity claim is made.
+
 ### 2026-11-29 — Candidate 57 Windows x64 My Classes narrow-width behavior
 
 Accepted C57 after independent review for the focused Windows x64 slice. The

@@ -546,6 +546,22 @@ set_tests_properties(ClassMngrNextBootstrapTests
         ENVIRONMENT "QT_QPA_PLATFORM=offscreen"
 )
 add_test(
+    NAME ClassMngrNextProfileClosePromptFlowTests
+    COMMAND ClassMngrNextBootstrapTests
+        saveAndCloseProfileActionsUseNextGateway
+)
+add_test(
+    NAME ClassMngrNextInterruptedRecoveryPromptFlowTests
+    COMMAND ClassMngrNextBootstrapTests
+        interruptedProfileRecoveryMenuActionOpensCopyOnlyAfterSuccessfulOpen
+)
+set_tests_properties(
+    ClassMngrNextProfileClosePromptFlowTests
+    ClassMngrNextInterruptedRecoveryPromptFlowTests
+    PROPERTIES
+        ENVIRONMENT "QT_QPA_PLATFORM=offscreen"
+)
+add_test(
     NAME ClassMngrNextApplicationIconTests
     COMMAND ClassMngrNextBootstrapTests
         createsVisibleShellAndReportsOnlyCompletedStartupStage
@@ -1686,6 +1702,10 @@ target_include_directories(ClassMngrNextPromptPresenterTests
     PRIVATE
         "${PROJECT_SOURCE_DIR}/src"
 )
+target_compile_definitions(ClassMngrNextPromptPresenterTests
+    PRIVATE
+        CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY="${_classmngr_next_translation_output_directory}"
+)
 target_link_libraries(ClassMngrNextPromptPresenterTests
     PRIVATE
         ClassMngrNext::Application
@@ -1700,6 +1720,9 @@ set_target_properties(ClassMngrNextPromptPresenterTests
 )
 set_property(TARGET ClassMngrNextPromptPresenterTests
     PROPERTY CLASSMNGR_STANDALONE_CPP_TEST TRUE
+)
+add_dependencies(ClassMngrNextPromptPresenterTests
+    ClassMngrNextTranslationOutputs
 )
 add_test(
     NAME ClassMngrNextPromptPresenterTests

@@ -7,6 +7,7 @@
 #include <QTemporaryDir>
 #include <QTest>
 #include <QTimer>
+#include <QTranslator>
 
 #include <optional>
 #include <thread>
@@ -76,6 +77,15 @@ void closePromptIfCommandFailed(const bool commandSucceeded)
         );
 }
 
+std::string utf8(const QString& value)
+{
+    const QByteArray bytes = value.toUtf8();
+    return std::string(
+        bytes.constData(),
+        static_cast<std::size_t>(bytes.size())
+        );
+}
+
 }
 
 class QtUserPromptPresenterTests final : public QObject
@@ -90,6 +100,7 @@ private slots:
     void unsavedChangesMapsTypedChoices();
     void namedActionsMapStableIdsAndRoles_data();
     void namedActionsMapStableIdsAndRoles();
+    void koreanProfileFlowPromptsRenderTemplatesAndLiteralArguments();
     void invalidNamedActionRequestsFailBeforePresentation();
     void automationIdsAreStableValues();
     void presenterReportsWrongThreadAsTechnicalFailure();
@@ -518,6 +529,244 @@ void QtUserPromptPresenterTests::namedActionsMapStableIdsAndRoles()
         QVERIFY(result.value());
         QCOMPARE(QString::fromStdString(result.value()->value()), expected);
     }
+}
+
+void QtUserPromptPresenterTests::
+koreanProfileFlowPromptsRenderTemplatesAndLiteralArguments()
+{
+    QTranslator koreanTranslator;
+    const QString translationPath = QStringLiteral(
+        CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY)
+        + QStringLiteral("/ClassMngr_ko_KR.qm");
+    QVERIFY2(koreanTranslator.load(translationPath), qPrintable(translationPath));
+    QVERIFY(qApp->installTranslator(&koreanTranslator));
+
+    QtUserPromptPresenter presenter;
+    QtPromptAutomationAdapter automation;
+
+    const PromptAutomationId confirmationId =
+        automationId("next.prompt.confirmation");
+    std::optional<PromptSnapshot> confirmationSnapshot;
+    bool confirmationInspected = false;
+    bool confirmationCanceled = false;
+    QTimer::singleShot(
+        0,
+        [&]()
+        {
+            confirmationSnapshot = automation.activePrompt(confirmationId);
+            if (confirmationSnapshot)
+            {
+                const auto* accept = actionWithText(
+                    *confirmationSnapshot,
+                    utf8(QStringLiteral("계속"))
+                    );
+                const auto* cancel = actionWithText(
+                    *confirmationSnapshot,
+                    utf8(QStringLiteral("취소"))
+                    );
+                confirmationInspected =
+                    confirmationSnapshot->title
+                        == utf8(QStringLiteral("새 교사 프로필"))
+                    && confirmationSnapshot->text
+                        == utf8(QStringLiteral("현재 페이지를 나가고 새 교사 프로필을 만들까요?"))
+                    && accept && cancel
+                    && accept->role == PromptActionRole::Accept
+                    && cancel->role == PromptActionRole::Reject
+                    && cancel->isDefault && cancel->isEscape;
+            }
+            confirmationCanceled = automation.chooseConfirmation(
+                confirmationId,
+                ConfirmationAction::Decline
+                );
+            closePromptIfCommandFailed(confirmationCanceled);
+        }
+        );
+
+    const auto confirmation = presenter.confirm(ConfirmationPromptRequest{
+        .severity = PromptSeverity::Information,
+        .defaultAction = ConfirmationAction::Decline,
+        .escapeAction = ConfirmationAction::Decline,
+        .titleSourceText = PromptText{.source = "New Teacher Profile"},
+        .messageSourceText = PromptText{
+            .source = "Leave the current page and create a new Teacher Profile?"
+        },
+        .acceptSourceText = PromptText{.source = "Continue"},
+        .declineSourceText = PromptText{.source = "Cancel"}
+    });
+    QVERIFY(confirmation.hasValue());
+    QVERIFY(confirmationSnapshot);
+    QVERIFY(confirmationInspected);
+    QVERIFY(confirmationCanceled);
+    QCOMPARE(confirmation.value(), ConfirmationResponse::Declined);
+
+    const PromptAutomationId unsavedId =
+        automationId("next.prompt.unsaved-changes");
+    std::optional<PromptSnapshot> unsavedSnapshot;
+    bool unsavedInspected = false;
+    bool unsavedCanceled = false;
+    QTimer::singleShot(
+        0,
+        [&]()
+        {
+            unsavedSnapshot = automation.activePrompt(unsavedId);
+            if (unsavedSnapshot)
+            {
+                const auto* save = actionWithText(
+                    *unsavedSnapshot,
+                    utf8(QStringLiteral("저장"))
+                    );
+                const auto* discard = actionWithText(
+                    *unsavedSnapshot,
+                    utf8(QStringLiteral("변경 사항 버리기"))
+                    );
+                const auto* cancel = actionWithText(
+                    *unsavedSnapshot,
+                    utf8(QStringLiteral("취소"))
+                    );
+                unsavedInspected =
+                    unsavedSnapshot->title
+                        == utf8(QStringLiteral("저장되지 않은 변경 사항"))
+                    && unsavedSnapshot->text
+                        == utf8(QStringLiteral("현재 페이지 또는 프로필에 저장되지 않은 변경 사항이 있습니다."))
+                    && unsavedSnapshot->informativeText
+                        == utf8(QStringLiteral("이 교사 프로필을 닫기 전에 변경 사항을 저장할까요?"))
+                    && save && discard && cancel
+                    && save->role == PromptActionRole::Accept
+                    && discard->role == PromptActionRole::Destructive
+                    && cancel->role == PromptActionRole::Reject
+                    && cancel->isDefault && cancel->isEscape;
+            }
+            unsavedCanceled = automation.chooseUnsavedChanges(
+                unsavedId,
+                UnsavedChangesAction::Cancel
+                );
+            closePromptIfCommandFailed(unsavedCanceled);
+        }
+        );
+
+    const auto unsaved = presenter.confirmUnsavedChanges(
+        UnsavedChangesPromptRequest{
+            .defaultAction = UnsavedChangesAction::Cancel,
+            .escapeAction = UnsavedChangesAction::Cancel,
+            .titleSourceText = PromptText{.source = "Unsaved Changes"},
+            .messageSourceText = PromptText{
+                .source = "The current page or profile has unsaved changes."
+            },
+            .questionSourceText = PromptText{
+                .source = "Save changes before %1?",
+                .arguments = {
+                    PromptTextArgument::sourceText(
+                        "closing this Teacher Profile"
+                        )
+                }
+            },
+            .saveSourceText = PromptText{.source = "Save"},
+            .discardSourceText = PromptText{.source = "Discard"},
+            .cancelSourceText = PromptText{.source = "Cancel"}
+        }
+        );
+    QVERIFY(unsaved.hasValue());
+    QVERIFY(unsavedSnapshot);
+    QVERIFY(unsavedInspected);
+    QVERIFY(unsavedCanceled);
+    QCOMPARE(unsaved.value(), UnsavedChangesAction::Cancel);
+
+    const PromptAutomationId recoveryId =
+        automationId("next.prompt.named-action");
+    const PromptActionId candidateId = actionId("candidate-0");
+    const PromptActionId cancelId = actionId("cancel");
+    const std::string recoveryDirectory = "C:/profiles/Teacher %1";
+    const std::string candidateFileName = "Teacher%2.tps";
+    const std::string candidatePath = "C:/profiles/Teacher%2.tps";
+    const std::string recoveryCopyPath =
+        "C:/profiles/.Teacher%2.tps.recovery";
+    const std::string candidatePaths = candidateFileName + "\n"
+        + candidatePath + "\n" + recoveryCopyPath;
+    std::optional<PromptSnapshot> recoverySnapshot;
+    bool recoveryInspected = false;
+    bool recoveryCancelSelected = false;
+    QTimer::singleShot(
+        0,
+        [&]()
+        {
+            recoverySnapshot = automation.activePrompt(recoveryId);
+            if (recoverySnapshot)
+            {
+                const auto* candidate = actionWithText(
+                    *recoverySnapshot,
+                    candidateFileName + " — " + recoveryCopyPath
+                    );
+                const auto* cancel = actionWithText(
+                    *recoverySnapshot,
+                    utf8(QStringLiteral("취소"))
+                    );
+                recoveryInspected =
+                    recoverySnapshot->title
+                        == utf8(QStringLiteral("중단된 교사 프로필 복구"))
+                    && recoverySnapshot->text
+                        == utf8(QStringLiteral("교사 프로필 파일에 복사할 복구 사본을 선택하세요. 원본 복구 사본은 변경되지 않습니다."))
+                    && recoverySnapshot->informativeText
+                        == utf8(QStringLiteral(
+                            "복구 후보를 찾은 위치:\n%1\n\n대상 및 복구 사본 경로:\n\n%2"
+                            ).replace(QStringLiteral("%1"), QString::fromStdString(
+                                recoveryDirectory
+                                )).replace(QStringLiteral("%2"), QString::fromStdString(
+                                    candidatePaths
+                                    )))
+                    && candidate && cancel
+                    && candidate->id == candidateId
+                    && candidate->text
+                        == candidateFileName + " — " + recoveryCopyPath
+                    && candidate->role == PromptActionRole::Action
+                    && cancel->id == cancelId
+                    && cancel->role == PromptActionRole::Reject
+                    && cancel->isDefault && cancel->isEscape;
+            }
+            recoveryCancelSelected = automation.chooseAction(
+                recoveryId,
+                cancelId
+                );
+            closePromptIfCommandFailed(recoveryCancelSelected);
+        }
+        );
+
+    const auto recovery = presenter.chooseAction(NamedActionPromptRequest{
+        .severity = PromptSeverity::Information,
+        .actions = {
+            PromptAction{
+                .id = candidateId,
+                .text = candidateFileName + " — " + recoveryCopyPath
+            },
+            PromptAction{
+                .id = cancelId,
+                .role = PromptActionRole::Reject,
+                .sourceText = PromptText{.source = "Cancel"}
+            }
+        },
+        .defaultActionId = cancelId,
+        .escapeActionId = cancelId,
+        .titleSourceText = PromptText{
+            .source = "Recover Interrupted Teacher Profile"
+        },
+        .messageSourceText = PromptText{
+            .source = "Choose a recovery copy to copy into a Teacher Profile file. The recovery copy will remain unchanged."
+        },
+        .informativeTextSourceText = PromptText{
+            .source = "Candidates were found in:\n%1\n\nTarget and recovery-copy paths:\n\n%2",
+            .arguments = {
+                PromptTextArgument::literal(recoveryDirectory),
+                PromptTextArgument::literal(candidatePaths)
+            }
+        }
+    });
+    QVERIFY(recovery.hasValue());
+    QVERIFY(recoverySnapshot);
+    QVERIFY(recoveryInspected);
+    QVERIFY(recoveryCancelSelected);
+    QVERIFY(recovery.value());
+    QCOMPARE(recovery.value()->value(), cancelId.value());
+
+    qApp->removeTranslator(&koreanTranslator);
 }
 
 void QtUserPromptPresenterTests::invalidNamedActionRequestsFailBeforePresentation()
