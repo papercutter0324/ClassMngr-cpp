@@ -1,11 +1,10 @@
 # Current Slice Batches
 
-## Active batch - Phase 10 supplemental Windows x64 (Candidates 47-53)
+## Active batch - Phase 10 supplemental Windows x64 (Candidates 48-53)
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 47 - User-initiated updates | Queued - Next after the C46 commit: verify coordinator, shared presentation, and manual Help routes; produce the 36-state capture matrix. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1526)) |
-| Candidate 48 - Useful Links external navigation | Queued - Run focused selection and locale-label tests, then produce four captures. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1565)) |
+| Candidate 48 - Useful Links external navigation | Queued - Next after the C47 commit: run focused selection and locale-label tests, then produce four captures. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1565)) |
 | Candidate 49 - Workspace Calendar | Queued - Check current inputs, run My Workspace page/calendar tests, and refresh captures if needed. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1601)) |
 | Candidate 50 - Classes parity/transfer boundary | Queued - Run navigator and transfer workflow tests, capture full-window states, and refresh captures when current inputs require it. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1630)) |
 | Candidate 51 - Schedule import/output follow-up | Queued - Run the current normal-schedule integration target, then cover Schedule page/output and five-block comparisons. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1669)) |

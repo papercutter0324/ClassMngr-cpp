@@ -20,6 +20,11 @@
 
 #include <type_traits>
 
+namespace
+{
+constexpr int UpdateDialogBaseMinimumWidth = 560;
+}
+
 namespace ClassMngr::Next::UiShared::Details
 {
 
@@ -607,7 +612,7 @@ void UpdateDialog::buildUi(ResourcePackPlaceholder resourcePackPlaceholder)
     setWindowTitle(
         tr("Updates")
         );
-    setMinimumWidth(560);
+    setMinimumWidth(UpdateDialogBaseMinimumWidth);
 
     auto* rootLayout =
         contentLayout();
@@ -1081,6 +1086,7 @@ void UpdateDialog::showFailure(
             );
         m_checkButton->setVisible(true);
         m_checkButton->setEnabled(true);
+        resizeToFitActionLayout();
         return;
     }
 
@@ -1244,6 +1250,28 @@ void UpdateDialog::configureSecondaryAction(
         action != SecondaryAction::None
         );
     m_secondaryButton->setEnabled(enabled);
+    resizeToFitActionLayout();
+}
+
+void UpdateDialog::resizeToFitActionLayout()
+{
+    QVBoxLayout* layout = contentLayout();
+    if (!layout)
+    {
+        return;
+    }
+
+    layout->invalidate();
+    layout->activate();
+    const int requiredWidth = qMax(
+        UpdateDialogBaseMinimumWidth,
+        layout->minimumSize().width()
+        );
+    setMinimumWidth(requiredWidth);
+    if (width() < requiredWidth)
+    {
+        resize(requiredWidth, height());
+    }
 }
 
 QString UpdateDialog::resultDetails(

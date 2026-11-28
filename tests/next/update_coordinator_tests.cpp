@@ -1,5 +1,6 @@
 #include "next/bootstrap/update_coordinator.h"
 #include "next/platform/settings_manager_skipped_update_version_port.h"
+#include "next/ui/font_size_presenter.h"
 #include "core/settingsmanager.h"
 #include "ui/shared/dialogs/update_dialog.h"
 #include "ui/shared/dialogs/user_prompt_service.h"
@@ -8,6 +9,7 @@
 #include <QDir>
 #include <QCryptographicHash>
 #include <QFile>
+#include <QFontDatabase>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
@@ -15,6 +17,8 @@
 #include <QProgressBar>
 #include <QPushButton>
 #include <QStandardPaths>
+#include <QStyle>
+#include <QStyleOptionButton>
 #include <QTemporaryDir>
 #include <QTranslator>
 #include <QtTest>
@@ -294,6 +298,7 @@ private slots:
     void packageActionsRemainInjectedAndResultBearing();
     void completedPackageWaitsForStartupCompletion();
     void cancelDestroysDialogAndSuppressesLateCompletion();
+    void skippedUpdateActionFitsProductionFont();
     void bilingualThemeCaptures();
 private:
     QTemporaryDir m_settings;
@@ -736,12 +741,168 @@ void UpdateCoordinatorTests::cancelDestroysDialogAndSuppressesLateCompletion()
     }
 }
 
+void UpdateCoordinatorTests::skippedUpdateActionFitsProductionFont()
+{
+    qApp->setStyle("Fusion");
+
+    struct FontRegistrationGuard final
+    {
+        std::vector<int> ids;
+        ~FontRegistrationGuard()
+        {
+            for (const int id : ids)
+                QFontDatabase::removeApplicationFont(id);
+        }
+    } fontRegistrationGuard;
+
+    QString interFamily;
+    QString pretendardFamily;
+    for (const QString& fontFile : {
+             QStringLiteral("Inter-Regular.ttf"),
+             QStringLiteral("Inter-Medium.ttf"),
+             QStringLiteral("Inter-SemiBold.ttf"),
+             QStringLiteral("Inter-Bold.ttf"),
+             QStringLiteral("Inter-BoldItalic.ttf"),
+             QStringLiteral("Inter-Black.ttf"),
+             QStringLiteral("PretendardVariable.ttf")})
+    {
+        const QString fontPath = QDir(QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT))
+            .filePath(QStringLiteral("assets/fonts/%1").arg(fontFile));
+        const int registrationId = QFontDatabase::addApplicationFont(fontPath);
+        QVERIFY2(registrationId >= 0, qPrintable(fontPath));
+        const QStringList families = QFontDatabase::applicationFontFamilies(registrationId);
+        QVERIFY(!families.isEmpty());
+        if (fontFile == QStringLiteral("PretendardVariable.ttf"))
+            pretendardFamily = families.first();
+        else if (interFamily.isEmpty())
+            interFamily = families.first();
+        fontRegistrationGuard.ids.push_back(registrationId);
+    }
+    QVERIFY(interFamily.contains(QStringLiteral("Inter"), Qt::CaseInsensitive));
+    QVERIFY(pretendardFamily.contains(QStringLiteral("Pretendard"), Qt::CaseInsensitive));
+
+    class ProductionFontPresentationPort final : public Application::FontPresentationPort
+    {
+    public:
+        int applicationBaseFontPointSize() const override { return 14; }
+        int teacherProfileKoreanFontPointSize() const override { return 15; }
+    } fontPresentationPort;
+
+    QTranslator translator;
+    QVERIFY(translator.load(QDir(QStringLiteral(CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY))
+        .filePath(QStringLiteral("ClassMngr_en_US.qm"))));
+    qApp->installTranslator(&translator);
+    Ui::FontSizePresenter fontSizePresenter(*qApp, fontPresentationPort);
+    fontSizePresenter.applyStartupPreference(
+        Application::FontSize::Normal, QStringLiteral("en_US"), interFamily, pretendardFamily);
+
+    QFile stylesheet(QDir(QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT))
+        .filePath(QStringLiteral("assets/styles/light.qss")));
+    QVERIFY(stylesheet.open(QIODevice::ReadOnly));
+    qApp->setStyleSheet(QString::fromUtf8(stylesheet.readAll()));
+
+    SharedChecks checks;
+    AutomaticPreferences automatic;
+    Platform::SettingsManagerSkippedUpdateVersionPort skipped;
+    QVERIFY(skipped.clear());
+    UpdatePorts updatePorts;
+    QWidget parent;
+    Bootstrap::UpdateCoordinator coordinator(checks, checks,
+        updatePorts.downloads, updatePorts.packageActions,
+        automatic, skipped, true, true, &parent);
+    coordinator.openManual();
+    checks.succeed();
+    QVERIFY(skipped.write({Application::SkippedUpdateVersionText("2.0.0")}));
+    coordinator.openManual();
+
+    auto* const dialog = dialogFor(parent);
+    auto* const secondary = button(dialog, "updateSecondaryButton");
+    QVERIFY(dialog && secondary);
+    QCoreApplication::processEvents();
+    QVERIFY(secondary->isVisible());
+    QCOMPARE(secondary->text(), QStringLiteral("Notify Me About This Version"));
+    QCOMPARE(secondary->font().pointSize(), 14);
+    const int actionMinimumWidth = dialog->minimumWidth();
+    QVERIFY(actionMinimumWidth > 560);
+    dialog->resize(560, dialog->height());
+    QCoreApplication::processEvents();
+    QCOMPARE(dialog->minimumWidth(), actionMinimumWidth);
+    QVERIFY(dialog->width() >= actionMinimumWidth);
+    QVERIFY(secondary->width() >= secondary->sizeHint().width());
+
+    QStyleOptionButton styleOption;
+    styleOption.initFrom(secondary);
+    styleOption.text = secondary->text();
+    const QRect contents = secondary->style()->subElementRect(
+        QStyle::SE_PushButtonContents, &styleOption, secondary);
+    QVERIFY(contents.isValid());
+    QVERIFY2(secondary->fontMetrics().horizontalAdvance(secondary->text()) <= contents.width(),
+        "The complete skipped-version action label must fit inside its button.");
+
+    const QRect buttonInDialog(
+        dialog->mapFrom(secondary->parentWidget(), secondary->pos()), secondary->size());
+    QVERIFY2(dialog->rect().contains(buttonInDialog),
+        "The skipped-version action must remain inside the dialog bounds.");
+
+    checks.state.resultFresh = false;
+    coordinator.openManual();
+    checks.succeed(false);
+    QCoreApplication::processEvents();
+    auto* const upToDateDialog = dialogFor(parent);
+    QVERIFY(upToDateDialog);
+    QCOMPARE(title(upToDateDialog)->text(), QStringLiteral("You're Up to Date"));
+    QCOMPARE(upToDateDialog->minimumWidth(), 560);
+
+    qApp->removeTranslator(&translator);
+    qApp->setStyleSheet({});
+}
+
 void UpdateCoordinatorTests::bilingualThemeCaptures()
 {
     const QString output = qEnvironmentVariable("CLASSMNGR_C47_CAPTURE_DIR");
     if (output.isEmpty()) QSKIP("Set CLASSMNGR_C47_CAPTURE_DIR to regenerate the review package.");
     QVERIFY(QDir().mkpath(output));
     qApp->setStyle("Fusion");
+    struct FontRegistrationGuard final
+    {
+        std::vector<int> ids;
+        ~FontRegistrationGuard()
+        {
+            for (const int id : ids)
+                QFontDatabase::removeApplicationFont(id);
+        }
+    } fontRegistrationGuard;
+    QString interFamily;
+    QString pretendardFamily;
+    for (const QString& fontFile : {
+             QStringLiteral("Inter-Regular.ttf"),
+             QStringLiteral("Inter-Medium.ttf"),
+             QStringLiteral("Inter-SemiBold.ttf"),
+             QStringLiteral("Inter-Bold.ttf"),
+             QStringLiteral("Inter-BoldItalic.ttf"),
+             QStringLiteral("Inter-Black.ttf"),
+             QStringLiteral("PretendardVariable.ttf")})
+    {
+        const QString fontPath = QDir(QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT))
+            .filePath(QStringLiteral("assets/fonts/%1").arg(fontFile));
+        const int registrationId = QFontDatabase::addApplicationFont(fontPath);
+        QVERIFY2(registrationId >= 0, qPrintable(fontPath));
+        const QStringList families = QFontDatabase::applicationFontFamilies(registrationId);
+        QVERIFY(!families.isEmpty());
+        if (fontFile == QStringLiteral("PretendardVariable.ttf"))
+            pretendardFamily = families.first();
+        else if (interFamily.isEmpty())
+            interFamily = families.first();
+        fontRegistrationGuard.ids.push_back(registrationId);
+    }
+    QVERIFY(interFamily.contains(QStringLiteral("Inter"), Qt::CaseInsensitive));
+    QVERIFY(pretendardFamily.contains(QStringLiteral("Pretendard"), Qt::CaseInsensitive));
+    class CaptureFontPresentationPort final : public Application::FontPresentationPort
+    {
+    public:
+        int applicationBaseFontPointSize() const override { return 14; }
+        int teacherProfileKoreanFontPointSize() const override { return 15; }
+    } fontPresentationPort;
     QJsonArray captures;
     for (const QString& locale : {QStringLiteral("en_US"), QStringLiteral("ko_KR")})
     {
@@ -749,6 +910,9 @@ void UpdateCoordinatorTests::bilingualThemeCaptures()
         QVERIFY(translator.load(QDir(QStringLiteral(CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY))
             .filePath(QStringLiteral("ClassMngr_%1.qm").arg(locale))));
         qApp->installTranslator(&translator);
+        Ui::FontSizePresenter fontSizePresenter(*qApp, fontPresentationPort);
+        fontSizePresenter.applyStartupPreference(
+            Application::FontSize::Normal, locale, interFamily, pretendardFamily);
         for (const QString& theme : {QStringLiteral("light"), QStringLiteral("dark")})
         {
             QFile stylesheet(QDir(QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT))
@@ -799,14 +963,38 @@ void UpdateCoordinatorTests::bilingualThemeCaptures()
             capture("paused");
             updatePorts.downloads.complete("/fixture/verified.dmg");
             capture("install");
-            button(dialog, "updateCheckButton")->click();
-            // A new fixture completion supplies deterministic terminal states.
-            checks.state.resultFresh = false;
-            coordinator.openManual();
-            checks.fail(Application::ManualUpdateCheckErrorCode::Network);
+
+            // Refresh failure is rendered over an available result without a
+            // completed download, matching the production manual-check state.
+            SharedChecks refreshChecks;
+            AutomaticPreferences refreshAutomatic;
+            Platform::SettingsManagerSkippedUpdateVersionPort refreshSkipped;
+            QVERIFY(refreshSkipped.clear());
+            UpdatePorts refreshUpdatePorts;
+            QWidget refreshParent;
+            Bootstrap::UpdateCoordinator refreshCoordinator(
+                refreshChecks, refreshChecks, refreshUpdatePorts.downloads,
+                refreshUpdatePorts.packageActions, refreshAutomatic, refreshSkipped,
+                true, true, &refreshParent);
+            refreshCoordinator.openManual();
+            refreshChecks.succeed();
+            refreshChecks.state.resultFresh = false;
+            refreshCoordinator.openManual();
+            refreshChecks.fail(Application::ManualUpdateCheckErrorCode::Network);
+            dialog = dialogFor(refreshParent);
+            const auto updateDialogTranslation = [](const char* source) {
+                return QCoreApplication::translate("UpdateDialog", source);
+            };
+            QCOMPARE(title(dialog)->text(), updateDialogTranslation("Update Available"));
+            QVERIFY(dialog->findChild<QLabel*>("programUpdateDetails")->text()
+                .contains(QStringLiteral("Fixture update failure")));
+            QCOMPARE(button(dialog, "updateCheckButton")->text(), updateDialogTranslation("Check Again"));
+            QCOMPARE(button(dialog, "updateSecondaryButton")->text(), updateDialogTranslation("Skip This Version"));
+            QCOMPARE(button(dialog, "updatePrimaryButton")->text(), updateDialogTranslation("Download Update"));
+            QCOMPARE(button(dialog, "updateCloseButton")->text(), updateDialogTranslation("Not Now"));
             capture("error");
             button(dialog, "updateCheckButton")->click();
-            checks.succeed(false);
+            refreshChecks.succeed(false);
             capture("up_to_date");
             if (locale == "ko_KR")
                 QVERIFY(dialog->findChild<QLabel*>("programUpdateDetails")->text()

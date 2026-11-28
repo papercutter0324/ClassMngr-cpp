@@ -183,6 +183,7 @@ private:
         const QString& text,
         bool enabled = true
         );
+    void resizeToFitActionLayout();
     QString resultDetails(
         const UpdateCheckResult& result
         ) const;

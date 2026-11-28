@@ -4,6 +4,40 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 47 Windows x64 user-initiated updates acceptance
+
+Accepted C47 for focused Windows x64 after final independent PASS. The original
+Windows capture fixture bypassed production font startup, causing missing-glyph
+boxes. It now registers packaged Inter/Pretendard assets directly with
+`QFontDatabase` and applies production `FontSizePresenter`; refresh-error
+captures use a fresh coordinator so they show Update Available with the refresh
+failure and normal actions. The default 560 px width clipped the long 14 pt
+action, and the old fixed minimum also allowed resizing below its required
+width. Production `UpdateDialog`
+now sets the active action-layout minimum to
+`max(560, layout minimum)` and grows the dialog when needed. The 14 pt
+`skippedUpdateActionFitsProductionFont` regression verifies the long label fits,
+the dialog cannot shrink to 560 px while that action is visible, and the
+up-to-date state restores the 560 px minimum.
+
+Seven focused Windows x64 Debug CTests (#261, #310, #311, #312, #485, #624,
+#625) passed 7/7 on reviewed rerun with the capture variable unset. Direct
+`manualUpdateActionSharesCoordinatorBeforeStartupDispatch` and
+`skippedUpdateActionFitsProductionFont` passed 3/3 each. The capture slot
+generated 36 images plus a manifest for nine states × English/Korean ×
+light/dark. Independent review accepted every image; hashes match the repair3
+diagnostic and reviewed package. No missing glyphs, clipped or missing controls
+remained. Platform differences are limited to date formatting and
+checking-indicator rendering. The font fixture bypasses ResourceLoader's
+catalog/hash validation. C45/C34/C33 and Phase 7 capture baselines remained
+unchanged.
+
+Initial sandbox builds/resource reads hit `E_ACCESSDENIED`; reviewed focused
+reruns passed. The evidence is offscreen and uses fake ports: no live network,
+installer process, native-window behavior, full #213 suite, or broad Phase 10
+parity was tested. See the [repair3 verification report](../../artifacts/phase10/p10-win-c47-updates-20261128/repair3/verification/verification-report.md)
+and [final capture set](../../captures/next-c47-user-initiated-updates-windows-x64-20261128-repaired/).
+
 ### 2026-11-28 — Candidate 45 Windows x64 app-wide Preferences acceptance
 
 Accepted C45 for the focused Windows x64 Debug slice after independent PASS.
