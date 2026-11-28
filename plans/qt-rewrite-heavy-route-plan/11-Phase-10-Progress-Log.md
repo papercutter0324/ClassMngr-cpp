@@ -4,6 +4,31 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 48 Windows x64 Useful Links acceptance
+
+Accepted C48 for focused Windows x64 after independent PASS at HEAD
+`2209520d67c2aaff1c5bed34162aec412522f717`. No source or test changes were
+needed; the incremental `build/windows-x64-debug` Debug build rebuilt
+`ClassMngrNextBootstrapTests`. Focused CTests #219–#221 and #224–#227 passed
+7/7 on reviewed-access rerun. The selection behavior checks all seven exact
+URLs, one opener call per selection, false opener results, cleared
+selection/current item, unchanged page/history, and empty status text. The
+initial sandbox run failed all seven without test output.
+
+Independent review accepted four 1024×720 Windows captures for English/Korean
+× Light/Dark, comparing all four with Phase 7 references. All seven Useful Links
+rows are readable and visible; minor font rasterization and text wrapping did
+not clip content. Image hashes match the corrected manifest, preserved
+pre-build snapshots, and standard build outputs. The corrected manifest records
+Initial Setup as selected and no Useful Links row selected; capture pixels did
+not change. C45/C47/C34/C33 and Phase 7 capture baselines remained unchanged.
+
+This evidence uses an injected fake opener only: it does not exercise
+`QDesktopServices`, a real browser or URL association, network behavior, or
+thrown opener exceptions. No installer behavior, broad/full suite, or broader
+Phase 10 parity was tested. See the [C48 verification report](../../artifacts/phase10/p10-win-c48-useful-links-20261128/verification/verification-report.md)
+and [final capture package](../../captures/next-c48-useful-links-windows-x64-20261128/).
+
 ### 2026-11-28 — Candidate 47 Windows x64 user-initiated updates acceptance
 
 Accepted C47 for focused Windows x64 after final independent PASS. The original

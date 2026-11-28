@@ -1,0 +1,55 @@
+﻿{
+    "task_id":  "P10-C48-WIN64-CAPTURE-PRODUCTION",
+    "platform":  "windows-x64",
+    "configuration":  "Debug",
+    "source_head":  "2209520d67c2aaff1c5bed34162aec412522f717",
+    "capture_route":  "Initial ClassMngrNext application shell; no content route selected",
+    "capture_scope":  "Useful Links is expanded with all seven external-link rows visible; Initial Setup remains selected, and no Useful Links row is selected; viewport 1024x720",
+    "external_navigation":  "Links were not activated during capture; CTest uses the test opener seam and no browser or network was launched",
+    "captures":  [
+                     {
+                         "test_name":  "ClassMngrNextUsefulLinksVisualCapture_english-light",
+                         "file":  "english-light.png",
+                         "locale":  "en_US",
+                         "theme":  "light",
+                         "width":  1024,
+                         "height":  720,
+                         "sha256":  "243bb312a663e724e77e1490d07327f7b5daaa3e6bae59d382a879e1c070d1ee",
+                         "prior_build_sha256":  "243bb312a663e724e77e1490d07327f7b5daaa3e6bae59d382a879e1c070d1ee",
+                         "source_output_last_write_time":  "2026-11-28T10:23:35.3858985+09:00"
+                     },
+                     {
+                         "test_name":  "ClassMngrNextUsefulLinksVisualCapture_english-dark",
+                         "file":  "english-dark.png",
+                         "locale":  "en_US",
+                         "theme":  "dark",
+                         "width":  1024,
+                         "height":  720,
+                         "sha256":  "69326cba9c7638a95afcfb51293728a52e35655545b6682cb45c297009cebfc8",
+                         "prior_build_sha256":  "69326cba9c7638a95afcfb51293728a52e35655545b6682cb45c297009cebfc8",
+                         "source_output_last_write_time":  "2026-11-28T10:23:36.1180783+09:00"
+                     },
+                     {
+                         "test_name":  "ClassMngrNextUsefulLinksVisualCapture_korean-light",
+                         "file":  "korean-light.png",
+                         "locale":  "ko_KR",
+                         "theme":  "light",
+                         "width":  1024,
+                         "height":  720,
+                         "sha256":  "9f21eca0406b19855e108f1fc15f6fa08c8925906030548ccc0b417c222f5028",
+                         "prior_build_sha256":  "9f21eca0406b19855e108f1fc15f6fa08c8925906030548ccc0b417c222f5028",
+                         "source_output_last_write_time":  "2026-11-28T10:23:36.7759513+09:00"
+                     },
+                     {
+                         "test_name":  "ClassMngrNextUsefulLinksVisualCapture_korean-dark",
+                         "file":  "korean-dark.png",
+                         "locale":  "ko_KR",
+                         "theme":  "dark",
+                         "width":  1024,
+                         "height":  720,
+                         "sha256":  "6a108150d7bf9b17b8c5e574599686737a036d17c01b2d07356c23b78930acc6",
+                         "prior_build_sha256":  "6a108150d7bf9b17b8c5e574599686737a036d17c01b2d07356c23b78930acc6",
+                         "source_output_last_write_time":  "2026-11-28T10:23:37.5126971+09:00"
+                     }
+                 ]
+}
