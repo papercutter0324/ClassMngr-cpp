@@ -15,6 +15,9 @@ literal, and typed responses, roles, defaults, and Escape behavior are
 preserved. Korean TS and the Phase 4 resource inventory generator, JSON, and
 Markdown were updated. The inventory check passed at 232 assets and
 68,665,334 bytes; stale "226-file" wording was removed in count-neutral form.
+After the C58 catalog commit, the Phase 4 inventory source snapshot was
+regenerated to record the committed resource tree and an empty tracked-input
+worktree list.
 
 The standard Windows x64 Debug build passed in reused
 `build/windows-x64-debug`, preserving the prior generated resource stage.

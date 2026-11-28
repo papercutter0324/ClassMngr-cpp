@@ -3,12 +3,10 @@
   "title": "Phase 4 effective resource inventory",
   "source_snapshot": {
     "tracked_source_tree_ids": {
-      "resources": "b2d4c3cd272263080180281dfeb44aac04498d3b",
+      "resources": "8b9744399a127affa870a12a849a663bf565be33",
       "calendar_qml": "b75d01f27817b205ad63deca347be0506e3b9796"
     },
-    "tracked_input_worktree_changes": [
-      "resources/assets/translations/ClassMngr_ko_KR.ts"
-    ],
+    "tracked_input_worktree_changes": [],
     "effective_baseline": "Tracked source content at the recorded Git tree IDs plus the exact working-tree bytes recorded below. No installed resource-pack overrides were available in the checked application-owned resource-pack directory."
   },
   "scope": {
