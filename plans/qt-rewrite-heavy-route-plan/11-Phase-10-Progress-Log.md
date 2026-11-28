@@ -4,6 +4,33 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 55 Legacy class-transfer fallback
+
+Accepted C55 for focused Legacy fallback slot evidence. The incremental
+standard `build/windows-x64-debug` Debug build of
+`ClassMngrClassTransferTests` succeeded with reviewed access after FileTracker
+`E_ACCESSDENIED`; the Qt 6.12 missing-font-directory warning was non-fatal.
+Directly ran only
+`ClassMngrClassTransferTests.exe importDialogFallsBackToIndividualTeacherProfilesAfterBatchFailure`.
+QtTest `ClassMngrTests::importDialogFallsBackToIndividualTeacherProfilesAfterBatchFailure()`
+passed init, slot, and cleanup: 3 passed, 0 failed, 0 skipped/blacklisted,
+525 ms. CTest #30 registers the whole class and was not run. Independent
+read-only review verified logs, hashes, and source context. No source/test
+changes, capture, or full-suite claim. See the [run report](../../artifacts/phase10/p10-win-c55-class-transfer-fallback-20261128/report.md).
+
+### 2026-11-28 — Phase 10 next-batch discovery (Candidates 57–76)
+
+At C55 start, two complementary read-only Explorer reports were compared and
+20 ordered candidates, C57–C76, selected. Their live scopes are in the
+[current slice-batch tracker](Current-Slice-Batches.md). Candidates beyond the
+20-item cap remain discovery targets. At C75 start, resume discovery for
+possible candidates after C76 and other deferred areas: Classes/Navigation
+page-owned preferences across platforms; macOS Candidate 16 signature-matrix
+completion and native Cocoa behavior; Linux package/install/startup/resources;
+current-source cross-platform Schedule/Roster/Speaking/Sub Prep output parity;
+Document Viewer lifecycle on Linux/macOS/ARM64; and Linux/ARM64 platform
+integrations. The discovery itself was read-only.
+
 ### 2026-11-28 — Candidate 54 Windows x64 profile file and recovery workflow visuals
 
 Accepted C54 for focused Windows x64 Debug visual evidence. The incremental

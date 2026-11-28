@@ -38,14 +38,16 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-28
-- Current note: Phase 10 remains In progress. C54 is accepted for focused
-  Windows x64 profile file and recovery workflow visuals. Candidate 55 (class
-  transfer teacher-name fallback) is next; Candidate 56 (Dynamic Co-Teachers
-  sidebar Windows visuals) is queued. Page-owned preference surfaces, macOS
-  x86_64 runtime, and broader cross-platform gates remain open. See the
-  [current slice-batch tracker](Current-Slice-Batches.md) for live scope and
-  the [Phase 10 progress log](11-Phase-10-Progress-Log.md) for accepted
-  findings.
+- Current note: Phase 10 remains In progress. C55 is accepted for focused
+  Legacy class-transfer fallback slot evidence. Candidate 56 (Dynamic
+  Co-Teachers sidebar Windows visuals) is active/next, beginning immediately
+  after the C55 candidate commit; Candidates 57–76 are discovered. Continue
+  discovery at C75 for any remaining candidates after C76 and other deferred
+  areas. Page-owned preference surfaces, the Korean Next C54 profile-flow
+  prompt differences, macOS x86_64 runtime, and broader cross-platform gates
+  remain open. See the [current slice-batch tracker](Current-Slice-Batches.md)
+  for live scope and the [Phase 10 progress log](11-Phase-10-Progress-Log.md)
+  for accepted findings.
 
 ### Slice batches
 
