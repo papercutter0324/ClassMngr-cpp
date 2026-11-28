@@ -4,6 +4,29 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 56 Windows x64 Dynamic Co-Teachers sidebar
+
+Accepted C56 for focused Windows x64 evidence. The incremental standard Debug
+build of `ClassMngrNextBootstrapTests` succeeded. Focused CTests #222, #223,
+and #228–#231 passed 6/6 in 5.11 s with reviewed access. An earlier
+default-access attempt passed only #223 because the process could not read
+generated `light.qss`; the same lifecycle/capture slots passed with reviewed
+access before the final six-test selection.
+
+The [durable package](../../captures/next-c56-co-teachers-sidebar-windows-x64-20261128/)
+contains eight files, including four Next sidebar images (1024×720), one per
+en_US/light, en_US/dark, ko_KR/light, and ko_KR/dark context; all seven
+`SHA256SUMS` entries verify. The expanded group shows Dana and Minseo with
+“Co-Teachers” / “공동 교사”. The original English/light hash
+`94096FAF…987C81E` and Korean/dark hash `DC27EB51…0C9002D` are unchanged; the
+C28 class-details co-teacher baseline's 18 tracked files are unchanged.
+
+Independent review observed Schedule table-header text clipped in both
+English screenshots at 1024×720. This is outside C56's sidebar scope and
+remains an open Phase 10 gap for later discovery, not an accepted or fixed
+result. This is offscreen evidence only; it does not establish pixel parity,
+native-window behavior, or a full-suite pass.
+
 ### 2026-11-28 — Candidate 55 Legacy class-transfer fallback
 
 Accepted C55 for focused Legacy fallback slot evidence. The incremental

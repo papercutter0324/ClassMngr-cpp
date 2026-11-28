@@ -1,0 +1,20 @@
+﻿COMMAND: ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure -R '^(ClassMngrNextCoTeacherProjection|ClassMngrNextCoTeacherSidebarAssignmentsAndLifecycle|ClassMngrNextCoTeacherSidebarVisualCapture_english-light|ClassMngrNextCoTeacherSidebarVisualCapture_english-dark|ClassMngrNextCoTeacherSidebarVisualCapture_korean-light|ClassMngrNextCoTeacherSidebarVisualCapture_korean-dark)$'
+
+Test project D:/Git/ClassMngr-cpp/build/windows-x64-debug
+    Start 222: ClassMngrNextCoTeacherSidebarAssignmentsAndLifecycle
+1/6 Test #222: ClassMngrNextCoTeacherSidebarAssignmentsAndLifecycle .......   Passed    2.22 sec
+    Start 223: ClassMngrNextCoTeacherProjection
+2/6 Test #223: ClassMngrNextCoTeacherProjection ...........................   Passed    0.13 sec
+    Start 228: ClassMngrNextCoTeacherSidebarVisualCapture_english-light
+3/6 Test #228: ClassMngrNextCoTeacherSidebarVisualCapture_english-light ...   Passed    0.68 sec
+    Start 229: ClassMngrNextCoTeacherSidebarVisualCapture_english-dark
+4/6 Test #229: ClassMngrNextCoTeacherSidebarVisualCapture_english-dark ....   Passed    0.67 sec
+    Start 230: ClassMngrNextCoTeacherSidebarVisualCapture_korean-light
+5/6 Test #230: ClassMngrNextCoTeacherSidebarVisualCapture_korean-light ....   Passed    0.70 sec
+    Start 231: ClassMngrNextCoTeacherSidebarVisualCapture_korean-dark
+6/6 Test #231: ClassMngrNextCoTeacherSidebarVisualCapture_korean-dark .....   Passed    0.68 sec
+
+100% tests passed out of 6
+
+Total Test time (real) =   5.11 sec
+

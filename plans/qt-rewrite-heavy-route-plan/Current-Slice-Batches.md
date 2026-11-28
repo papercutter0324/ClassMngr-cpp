@@ -1,16 +1,10 @@
 # Current Slice Batches
 
-## Active batch - Phase 10 supplemental Windows x64 (Candidate 56)
+## Active batch - Phase 10 supplemental Windows x64 (Candidates 57-76)
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 56 - Dynamic Co-Teachers sidebar Windows visuals | Active / next after the C55 candidate commit - Run current Windows projection/lifecycle tests and capture missing locale/theme combinations for the four-context matrix; this is the sidebar, not the C28 detail page. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1838)) |
-
-## Discovered next batch (Candidates 57-76)
-
-| Slice | Status and scope / next action |
-| --- | --- |
-| Candidate 57 - My Classes supported-grade tab overflow | Queued - Capture and review supported-grade tab overflow. |
+| Candidate 57 - My Classes supported-grade tab overflow | Active / next after the C56 candidate commit - Begin after that commit lands; capture and review supported-grade tab overflow. |
 | Candidate 58 - Korean Next profile-flow prompts | Queued - Localize and recheck the Korean Next prompts identified by C54. |
 | Candidate 59 - Schedule page-owned Preferences | Queued - Verify Windows x64 behavior and four-context visuals. |
 | Candidate 60 - Classes Navigator schedule-display settings | Queued - Verify visibility-scope settings and persisted state. |
@@ -31,4 +25,4 @@
 | Candidate 75 - Calendar page-owned Preferences | Queued - Requalify cross-platform beyond Windows C33/C34. |
 | Candidate 76 - Schedule page-owned Preferences | Queued - Requalify cross-platform beyond Windows C45/C51. |
 
-At C75 start, continue discovery for remaining possible candidates after C76 and any others.
+At C75 start, continue discovery for remaining possible candidates after C76 and any other gaps, including the Schedule table header clipping observed in C56 English screenshots.

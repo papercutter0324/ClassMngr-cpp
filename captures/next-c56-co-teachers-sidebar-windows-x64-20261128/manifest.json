@@ -1,0 +1,109 @@
+﻿{
+    "task_id":  "P10-C56-REVIEWED-TEST-AND-PACKAGE",
+    "captured_on":  "2026-11-28",
+    "host":  {
+                 "operating_system":  "Microsoft Windows NT 10.0.26300.0",
+                 "processor_architecture":  "AMD64"
+             },
+    "build":  {
+                  "directory":  "build/windows-x64-debug",
+                  "configuration":  "Debug",
+                  "generator":  "Visual Studio 18 2026",
+                  "cmake_version":  "4.4.2",
+                  "msbuild_version":  "18.12.3-1.26559.12+8df097b6f",
+                  "target":  "ClassMngrNextBootstrapTests"
+              },
+    "tests":  {
+                  "command":  "ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure -R \u0027^(ClassMngrNextCoTeacherProjection|ClassMngrNextCoTeacherSidebarAssignmentsAndLifecycle|ClassMngrNextCoTeacherSidebarVisualCapture_english-light|ClassMngrNextCoTeacherSidebarVisualCapture_english-dark|ClassMngrNextCoTeacherSidebarVisualCapture_korean-light|ClassMngrNextCoTeacherSidebarVisualCapture_korean-dark)$\u0027",
+                  "passed":  6,
+                  "failed":  0,
+                  "total":  6,
+                  "ctest_log":  "ctest.log",
+                  "test_ids":  [
+                                   {
+                                       "id":  222,
+                                       "name":  "ClassMngrNextCoTeacherSidebarAssignmentsAndLifecycle"
+                                   },
+                                   {
+                                       "id":  223,
+                                       "name":  "ClassMngrNextCoTeacherProjection"
+                                   },
+                                   {
+                                       "id":  228,
+                                       "name":  "ClassMngrNextCoTeacherSidebarVisualCapture_english-light"
+                                   },
+                                   {
+                                       "id":  229,
+                                       "name":  "ClassMngrNextCoTeacherSidebarVisualCapture_english-dark"
+                                   },
+                                   {
+                                       "id":  230,
+                                       "name":  "ClassMngrNextCoTeacherSidebarVisualCapture_korean-light"
+                                   },
+                                   {
+                                       "id":  231,
+                                       "name":  "ClassMngrNextCoTeacherSidebarVisualCapture_korean-dark"
+                                   }
+                               ]
+              },
+    "preserved_existing_output_files":  [
+                                            {
+                                                "sha256":  "94096FAFC3ADD25C3E9779B04959D1928DBD70B59D7B3EEA53B486575987C81E",
+                                                "baseline_verified":  true,
+                                                "file":  "build/windows-x64-debug/co-teachers-visual-captures/english-light.png"
+                                            },
+                                            {
+                                                "sha256":  "DC27EB517682A467FA8109D6A67B0BE2BBCE6586604CCDD62608AE3BE0C9002D",
+                                                "baseline_verified":  true,
+                                                "file":  "build/windows-x64-debug/co-teachers-visual-captures/korean-dark.png"
+                                            }
+                                        ],
+    "scope":  "Next dynamic co-teachers sidebar visual captures. This package is not C28 detail-view evidence.",
+    "limits":  [
+                   "Offscreen visual evidence only.",
+                   "No pixel-parity claim.",
+                   "No native-window capture claim."
+               ],
+    "screenshots":  [
+                        {
+                            "file":  "next-co-teachers-sidebar-english-light.png",
+                            "language":  "en_US",
+                            "theme":  "light",
+                            "test":  "ClassMngrNextCoTeacherSidebarVisualCapture_english-light",
+                            "width_px":  1024,
+                            "height_px":  720,
+                            "bytes":  136095,
+                            "sha256":  "94096FAFC3ADD25C3E9779B04959D1928DBD70B59D7B3EEA53B486575987C81E"
+                        },
+                        {
+                            "file":  "next-co-teachers-sidebar-english-dark.png",
+                            "language":  "en_US",
+                            "theme":  "dark",
+                            "test":  "ClassMngrNextCoTeacherSidebarVisualCapture_english-dark",
+                            "width_px":  1024,
+                            "height_px":  720,
+                            "bytes":  129055,
+                            "sha256":  "B86D815F876553694D6348BF5222A6CDD3C1DC716579C61241C74756421E6781"
+                        },
+                        {
+                            "file":  "next-co-teachers-sidebar-korean-light.png",
+                            "language":  "ko_KR",
+                            "theme":  "light",
+                            "test":  "ClassMngrNextCoTeacherSidebarVisualCapture_korean-light",
+                            "width_px":  1024,
+                            "height_px":  720,
+                            "bytes":  116052,
+                            "sha256":  "15BAEC7E6BD1E9FC271A05EEE7944580DCB23A21FD27603C1EB1D06D642CF9DF"
+                        },
+                        {
+                            "file":  "next-co-teachers-sidebar-korean-dark.png",
+                            "language":  "ko_KR",
+                            "theme":  "dark",
+                            "test":  "ClassMngrNextCoTeacherSidebarVisualCapture_korean-dark",
+                            "width_px":  1024,
+                            "height_px":  720,
+                            "bytes":  111038,
+                            "sha256":  "DC27EB517682A467FA8109D6A67B0BE2BBCE6586604CCDD62608AE3BE0C9002D"
+                        }
+                    ]
+}

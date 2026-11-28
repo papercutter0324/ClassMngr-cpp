@@ -4991,6 +4991,12 @@ void ApplicationBootstrapTests::coTeacherSidebarVisualCapture_data()
     QTest::newRow("english-light") << QStringLiteral("en_US") << 1
         << QStringLiteral("light") << static_cast<int>(Application::Theme::Light)
         << QStringLiteral("english-light.png");
+    QTest::newRow("english-dark") << QStringLiteral("en_US") << 1
+        << QStringLiteral("dark") << static_cast<int>(Application::Theme::Dark)
+        << QStringLiteral("english-dark.png");
+    QTest::newRow("korean-light") << QStringLiteral("ko_KR") << 5
+        << QStringLiteral("light") << static_cast<int>(Application::Theme::Light)
+        << QStringLiteral("korean-light.png");
     QTest::newRow("korean-dark") << QStringLiteral("ko_KR") << 5
         << QStringLiteral("dark") << static_cast<int>(Application::Theme::Dark)
         << QStringLiteral("korean-dark.png");

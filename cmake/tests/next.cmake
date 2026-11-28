@@ -627,6 +627,8 @@ foreach(_useful_links_capture IN ITEMS
 endforeach()
 foreach(_co_teacher_capture IN ITEMS
         "english-light;english-light"
+        "english-dark;english-dark"
+        "korean-light;korean-light"
         "korean-dark;korean-dark")
     list(GET _co_teacher_capture 0 _capture_test_name)
     list(GET _co_teacher_capture 1 _capture_data_row)
