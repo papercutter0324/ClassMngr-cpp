@@ -10,8 +10,10 @@
 #include "next/platform/workspace_store_personal_details_port.h"
 #include "next/resources/resource_catalog.h"
 #include "next/resources/resource_loader.h"
+#include "next/ui/font_size_presenter.h"
 #include "next/ui/my_workspace_page.h"
 #include "next/ui/page_host.h"
+#include "font_family_availability_test_support.h"
 #include "preferences_test_ports.h"
 #include "ui/shared/pages/page_header.h"
 #include "ui/shared/widgets/navigation_tab_widget.h"
@@ -21,19 +23,23 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QFrame>
+#include <QFont>
+#include <QFontInfo>
 #include <QImage>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
+#include <QLayout>
 #include <QLocale>
 #include <QListWidget>
 #include <QListWidgetItem>
-#include <QPalette>
 #include <QPushButton>
 #include <QQuickWidget>
 #include <QScrollArea>
 #include <QScrollBar>
+#include <QSizePolicy>
 #include <QSqlQuery>
 #include <QSqlError>
 #include <QStackedWidget>
@@ -43,10 +49,12 @@
 #include <QTranslator>
 
 #include <memory>
+#include <array>
 #include <optional>
 #include <string>
 #include <utility>
 #include <functional>
+#include <vector>
 
 using namespace ClassMngr;
 using namespace ClassMngr::Next;
@@ -55,39 +63,6 @@ namespace
 {
 
 constexpr QSize Viewport{1024, 768};
-
-QPalette themePalette(const QString& theme)
-{
-    QPalette palette;
-    const bool dark = theme == QStringLiteral("dark");
-    palette.setColor(QPalette::Window,
-        QColor(dark ? QStringLiteral("#202326") : QStringLiteral("#f5f6f7")));
-    palette.setColor(QPalette::WindowText,
-        QColor(dark ? QStringLiteral("#f1f3f4") : QStringLiteral("#202326")));
-    palette.setColor(QPalette::Base,
-        QColor(dark ? QStringLiteral("#292c30") : QStringLiteral("#ffffff")));
-    palette.setColor(QPalette::AlternateBase,
-        QColor(dark ? QStringLiteral("#30343a") : QStringLiteral("#f4f6f8")));
-    palette.setColor(QPalette::Button,
-        QColor(dark ? QStringLiteral("#292c30") : QStringLiteral("#fcfcfc")));
-    palette.setColor(QPalette::ButtonText,
-        QColor(dark ? QStringLiteral("#fcfcfc") : QStringLiteral("#232629")));
-    palette.setColor(QPalette::Text,
-        QColor(dark ? QStringLiteral("#f1f3f4") : QStringLiteral("#202326")));
-    palette.setColor(QPalette::Mid,
-        QColor(dark ? QStringLiteral("#4b5056") : QStringLiteral("#b0b5bb")));
-    palette.setColor(QPalette::Highlight, QColor(QStringLiteral("#3daee9")));
-    palette.setColor(QPalette::HighlightedText, QColor(QStringLiteral("#ffffff")));
-    return palette;
-}
-
-QString readText(const QString& path)
-{
-    QFile file(path);
-    return file.open(QIODevice::ReadOnly | QIODevice::Text)
-        ? QString::fromUtf8(file.readAll())
-        : QString{};
-}
 
 int widgetCount(const QWidget* root)
 {
@@ -107,6 +82,402 @@ QJsonObject geometryJson(const QWidget* widget, const QWidget* origin)
         {QStringLiteral("width"), widget->width()},
         {QStringLiteral("height"), widget->height()}
     };
+}
+
+QJsonObject sizeJson(const QSize& size)
+{
+    return {
+        {QStringLiteral("width"), size.width()},
+        {QStringLiteral("height"), size.height()}
+    };
+}
+
+QJsonObject marginsJson(const QMargins& margins)
+{
+    return {
+        {QStringLiteral("left"), margins.left()},
+        {QStringLiteral("top"), margins.top()},
+        {QStringLiteral("right"), margins.right()},
+        {QStringLiteral("bottom"), margins.bottom()}
+    };
+}
+
+QString sizePolicyName(const QSizePolicy::Policy policy)
+{
+    switch (policy)
+    {
+    case QSizePolicy::Fixed: return QStringLiteral("Fixed");
+    case QSizePolicy::Minimum: return QStringLiteral("Minimum");
+    case QSizePolicy::Maximum: return QStringLiteral("Maximum");
+    case QSizePolicy::Preferred: return QStringLiteral("Preferred");
+    case QSizePolicy::Expanding: return QStringLiteral("Expanding");
+    case QSizePolicy::MinimumExpanding:
+        return QStringLiteral("MinimumExpanding");
+    case QSizePolicy::Ignored: return QStringLiteral("Ignored");
+    }
+    return QStringLiteral("Unknown");
+}
+
+QJsonObject widgetLayoutDiagnostic(
+    const QWidget* widget,
+    const QWidget* origin
+    )
+{
+    if (!widget)
+    {
+        return {};
+    }
+
+    const QLayout* const layout = widget->layout();
+    const QSizePolicy policy = widget->sizePolicy();
+    QJsonObject result{
+        {QStringLiteral("class"), QString::fromLatin1(widget->metaObject()->className())},
+        {QStringLiteral("objectName"), widget->objectName()},
+        {QStringLiteral("rect"), geometryJson(widget, origin)},
+        {QStringLiteral("sizeHint"), sizeJson(widget->sizeHint())},
+        {QStringLiteral("minimumWidth"), widget->minimumWidth()},
+        {QStringLiteral("maximumWidth"), widget->maximumWidth()},
+        {QStringLiteral("contentsMargins"), marginsJson(widget->contentsMargins())},
+        {QStringLiteral("horizontalSizePolicy"),
+            sizePolicyName(policy.horizontalPolicy())}
+    };
+    if (const auto* const frame = qobject_cast<const QFrame*>(widget))
+    {
+        result.insert(QStringLiteral("frameWidth"), frame->frameWidth());
+    }
+    if (layout)
+    {
+        result.insert(QStringLiteral("layout"), QJsonObject{
+            {QStringLiteral("class"),
+                QString::fromLatin1(layout->metaObject()->className())},
+            {QStringLiteral("contentsMargins"),
+                marginsJson(layout->contentsMargins())},
+            {QStringLiteral("spacing"), layout->spacing()},
+            {QStringLiteral("sizeConstraint"),
+                static_cast<int>(layout->sizeConstraint())}
+        });
+    }
+    return result;
+}
+
+QJsonArray widgetParentChainDiagnostic(
+    const QWidget* leaf,
+    const QWidget* origin
+    )
+{
+    QJsonArray chain;
+    for (const QWidget* current = leaf; current; current = current->parentWidget())
+    {
+        chain.append(widgetLayoutDiagnostic(current, origin));
+        if (current == origin)
+        {
+            break;
+        }
+    }
+    return chain;
+}
+
+QJsonObject scrollAreaDiagnostic(
+    const QScrollArea* scrollArea,
+    const QWidget* origin
+    )
+{
+    if (!scrollArea)
+    {
+        return {};
+    }
+    return {
+        {QStringLiteral("scrollArea"),
+            widgetLayoutDiagnostic(scrollArea, origin)},
+        {QStringLiteral("internalViewport"),
+            widgetLayoutDiagnostic(scrollArea->viewport(), origin)},
+        {QStringLiteral("scrollWidget"),
+            widgetLayoutDiagnostic(scrollArea->widget(), origin)}
+    };
+}
+
+void writeDiagnosticJson(
+    const QString& referenceImagePath,
+    const QString& filename,
+    const QJsonObject& diagnostic
+    )
+{
+    QFile file(QDir(QFileInfo(referenceImagePath).absolutePath()).filePath(filename));
+    if (file.open(QIODevice::WriteOnly | QIODevice::Truncate))
+    {
+        file.write(QJsonDocument(diagnostic).toJson(QJsonDocument::Indented));
+    }
+}
+
+QJsonObject packageResourceEvidence(
+    const Resources::ResourceLoader& loader,
+    const QString& resourceId,
+    QString* error
+    )
+{
+    const auto id = Resources::ResourceId::fromString(resourceId);
+    if (!id)
+    {
+        *error = QStringLiteral("Invalid packaged resource ID: %1")
+            .arg(resourceId);
+        return {};
+    }
+    const Resources::ResourceDescriptor* const descriptor =
+        loader.catalog().find(*id);
+    if (!descriptor)
+    {
+        *error = QStringLiteral("Packaged resource is absent from catalog: %1")
+            .arg(resourceId);
+        return {};
+    }
+    if (descriptor->location() != Resources::ResourceLocation::PackageFile)
+    {
+        *error = QStringLiteral("Expected package-file resource: %1")
+            .arg(resourceId);
+        return {};
+    }
+    const QString packagePath = QDir(loader.catalog().resourceRoot()).filePath(
+        descriptor->packageRelativePath());
+    QFile file(packagePath);
+    if (!file.open(QIODevice::ReadOnly))
+    {
+        *error = QStringLiteral("Could not read packaged resource: %1")
+            .arg(packagePath);
+        return {};
+    }
+    const QByteArray contents = file.readAll();
+    if (contents.isEmpty())
+    {
+        *error = QStringLiteral("Packaged resource is empty: %1")
+            .arg(packagePath);
+        return {};
+    }
+    const QByteArray actualSha256 = QCryptographicHash::hash(
+        contents, QCryptographicHash::Sha256).toHex();
+    if ((descriptor->expectedBytes()
+            && contents.size() != *descriptor->expectedBytes())
+        || (descriptor->expectedSha256()
+            && actualSha256 != descriptor->expectedSha256()->toHex()))
+    {
+        *error = QStringLiteral("Packaged resource differs from catalog: %1")
+            .arg(resourceId);
+        return {};
+    }
+    return {
+        {QStringLiteral("resourceId"), resourceId},
+        {QStringLiteral("packageRelativePath"),
+            descriptor->packageRelativePath()},
+        {QStringLiteral("packageFile"), QFileInfo(packagePath).canonicalFilePath()},
+        {QStringLiteral("bytes"), contents.size()},
+        {QStringLiteral("sha256"), QString::fromLatin1(actualSha256)},
+        {QStringLiteral("catalogExpectedBytes"),
+            descriptor->expectedBytes().has_value()
+                ? QJsonValue(*descriptor->expectedBytes()) : QJsonValue{}},
+        {QStringLiteral("catalogExpectedSha256"),
+            descriptor->expectedSha256().has_value()
+                ? QJsonValue(QString::fromLatin1(
+                    descriptor->expectedSha256()->toHex())) : QJsonValue{}}
+    };
+}
+
+bool applyCaptureStylesheet(
+    QApplication& application,
+    Resources::ResourceLoader& loader,
+    const Resources::ResourceScope& startupScope,
+    const QString& theme,
+    std::optional<Resources::ScopedResource<QString>>* activeStylesheet,
+    QJsonObject* evidence,
+    QString* error
+    )
+{
+    const QString resourceIdText = QStringLiteral(
+        "resource:assets/styles/%1.qss").arg(theme);
+    const auto resourceId = Resources::ResourceId::fromString(resourceIdText);
+    if (!resourceId)
+    {
+        *error = QStringLiteral("Invalid stylesheet resource ID: %1")
+            .arg(resourceIdText);
+        return false;
+    }
+    const auto request = Resources::ResourceRequest::create(
+        *resourceId, startupScope);
+    if (!request)
+    {
+        *error = request.error().message;
+        return false;
+    }
+    auto stylesheet = loader.loadStylesheet(*request);
+    if (!stylesheet)
+    {
+        *error = stylesheet.error().message;
+        return false;
+    }
+    if (stylesheet->get().trimmed().isEmpty())
+    {
+        *error = QStringLiteral("Loaded stylesheet is empty: %1")
+            .arg(resourceIdText);
+        return false;
+    }
+    QJsonObject resourceEvidence = packageResourceEvidence(
+        loader, resourceIdText, error);
+    if (resourceEvidence.isEmpty())
+    {
+        return false;
+    }
+
+    const QString previousStylesheet = application.styleSheet();
+    application.setStyleSheet(stylesheet->get());
+    if (application.styleSheet() != stylesheet->get())
+    {
+        application.setStyleSheet(previousStylesheet);
+        *error = QStringLiteral(
+            "QApplication did not retain the ResourceLoader stylesheet.");
+        return false;
+    }
+    // Keep the loaded resource alive while Qt is using the installed QSS.
+    activeStylesheet->emplace(std::move(*stylesheet));
+    resourceEvidence.insert(QStringLiteral("loadResult"),
+        QStringLiteral("success"));
+    resourceEvidence.insert(QStringLiteral("loadedThrough"),
+        QStringLiteral("ResourceLoader::loadStylesheet"));
+    resourceEvidence.insert(QStringLiteral("appliedScope"),
+        QStringLiteral("QApplication::styleSheet"));
+    resourceEvidence.insert(QStringLiteral("applicationStyleSheetMatches"), true);
+    resourceEvidence.insert(QStringLiteral("loadedTextSha256"),
+        QString::fromLatin1(QCryptographicHash::hash(
+            activeStylesheet->value().get().toUtf8(),
+            QCryptographicHash::Sha256).toHex()));
+    *evidence = std::move(resourceEvidence);
+    return true;
+}
+
+struct CaptureFontResources final
+{
+    std::vector<Resources::ScopedResource<Resources::RegisteredFont>> interFonts;
+    std::optional<Resources::ScopedResource<Resources::RegisteredFont>>
+        pretendardFont;
+    QString interFamily;
+    QString pretendardFamily;
+    QJsonArray evidence;
+};
+
+bool loadCaptureFonts(
+    Resources::ResourceLoader& loader,
+    const Resources::ResourceScope& startupScope,
+    CaptureFontResources* fonts,
+    QString* error
+    )
+{
+    const std::array<QString, 6> interResources{
+        QStringLiteral("resource:assets/fonts/Inter-Regular.ttf"),
+        QStringLiteral("resource:assets/fonts/Inter-Medium.ttf"),
+        QStringLiteral("resource:assets/fonts/Inter-SemiBold.ttf"),
+        QStringLiteral("resource:assets/fonts/Inter-Bold.ttf"),
+        QStringLiteral("resource:assets/fonts/Inter-BoldItalic.ttf"),
+        QStringLiteral("resource:assets/fonts/Inter-Black.ttf")
+    };
+    for (const QString& resourceId : interResources)
+    {
+        const auto id = Resources::ResourceId::fromString(resourceId);
+        if (!id)
+        {
+            *error = QStringLiteral("Invalid Inter font resource ID: %1")
+                .arg(resourceId);
+            return false;
+        }
+        const auto request = Resources::ResourceRequest::create(*id, startupScope);
+        if (!request)
+        {
+            *error = request.error().message;
+            return false;
+        }
+        auto registration = loader.loadFileBackedFont(*request);
+        if (!registration)
+        {
+            *error = QStringLiteral("Could not register %1: %2")
+                .arg(resourceId, registration.error().message);
+            return false;
+        }
+        const QStringList families = registration->get().familyNames();
+        if (families.isEmpty())
+        {
+            *error = QStringLiteral("Registered font has no family: %1")
+                .arg(resourceId);
+            return false;
+        }
+        QJsonObject evidence = packageResourceEvidence(loader, resourceId, error);
+        if (evidence.isEmpty())
+        {
+            return false;
+        }
+        QJsonArray familyNames;
+        for (const QString& family : families)
+        {
+            familyNames.append(family);
+        }
+        evidence.insert(QStringLiteral("loadResult"), QStringLiteral("success"));
+        evidence.insert(QStringLiteral("loadMethod"),
+            QStringLiteral("ResourceLoader::loadFileBackedFont"));
+        evidence.insert(QStringLiteral("registeredFamilies"), familyNames);
+        evidence.insert(QStringLiteral("registeredSourceFile"),
+            registration->get().sourceFilePath());
+        fonts->evidence.append(evidence);
+        if (fonts->interFamily.isEmpty())
+        {
+            fonts->interFamily = families.front();
+        }
+        fonts->interFonts.emplace_back(std::move(*registration));
+    }
+
+    const QString pretendardIdText = QStringLiteral(
+        "resource:assets/fonts/PretendardVariable.ttf");
+    const auto pretendardId = Resources::ResourceId::fromString(pretendardIdText);
+    if (!pretendardId)
+    {
+        *error = QStringLiteral("Invalid Pretendard font resource ID.");
+        return false;
+    }
+    const auto pretendardRequest = Resources::ResourceRequest::create(
+        *pretendardId, startupScope);
+    if (!pretendardRequest)
+    {
+        *error = pretendardRequest.error().message;
+        return false;
+    }
+    auto pretendard = loader.loadFont(*pretendardRequest);
+    if (!pretendard)
+    {
+        *error = QStringLiteral("Could not register %1: %2")
+            .arg(pretendardIdText, pretendard.error().message);
+        return false;
+    }
+    const QStringList pretendardFamilies = pretendard->get().familyNames();
+    if (pretendardFamilies.isEmpty())
+    {
+        *error = QStringLiteral("Registered Pretendard has no family name.");
+        return false;
+    }
+    QJsonObject pretendardEvidence = packageResourceEvidence(
+        loader, pretendardIdText, error);
+    if (pretendardEvidence.isEmpty())
+    {
+        return false;
+    }
+    QJsonArray pretendardFamilyNames;
+    for (const QString& family : pretendardFamilies)
+    {
+        pretendardFamilyNames.append(family);
+    }
+    pretendardEvidence.insert(QStringLiteral("loadResult"),
+        QStringLiteral("success"));
+    pretendardEvidence.insert(QStringLiteral("loadMethod"),
+        QStringLiteral("ResourceLoader::loadFont"));
+    pretendardEvidence.insert(QStringLiteral("registeredFamilies"),
+        pretendardFamilyNames);
+    fonts->pretendardFamily = pretendardFamilies.front();
+    fonts->evidence.append(pretendardEvidence);
+    fonts->pretendardFont.emplace(std::move(*pretendard));
+    return true;
 }
 
 QRect widgetRectIn(const QWidget* widget, const QWidget* origin)
@@ -601,7 +972,6 @@ bool captureLegacySchedule(
 
 bool captureLegacyCalendar(
     const QString& databasePath,
-    const QString& stylesheet,
     const QString& outputPath,
     const QString& lowerOutputPath,
     QJsonObject* state,
@@ -618,7 +988,6 @@ bool captureLegacyCalendar(
         return false;
     }
     MyWorkspacePage page(&services);
-    page.setStyleSheet(stylesheet);
     page.setDatabaseOpen(true);
     page.openTab(WorkspaceTab::Calendar);
     QApplication::processEvents();
@@ -654,6 +1023,21 @@ bool captureLegacyCalendar(
     const auto* const calendarCard = calendarGrid
         ? calendarGrid->parentWidget()
         : nullptr;
+    const QJsonObject parentDiagnostic{
+        {QStringLiteral("route"), QStringLiteral("legacy_qml")},
+        {QStringLiteral("outerWorkspacePage"),
+            widgetLayoutDiagnostic(&page, &page)},
+        {QStringLiteral("calendarPage"),
+            widgetLayoutDiagnostic(calendar, &page)},
+        {QStringLiteral("calendarScrollArea"),
+            scrollAreaDiagnostic(calendarViewport, &page)},
+        {QStringLiteral("calendarCard"),
+            widgetLayoutDiagnostic(calendarCard, &page)},
+        {QStringLiteral("calendarView"),
+            widgetLayoutDiagnostic(calendarGrid, &page)},
+        {QStringLiteral("calendarViewToWorkspaceParentChain"),
+            widgetParentChainDiagnostic(calendarGrid, &page)}
+    };
     (*state).insert(QStringLiteral("calendarViewportRect"),
         geometryJson(calendarViewport, &page));
     (*state).insert(QStringLiteral("calendarGridRect"),
@@ -692,6 +1076,7 @@ bool captureLegacyCalendar(
                 {QStringLiteral("error"), *error},
                 {QStringLiteral("viewportRect"), viewportRect},
                 {QStringLiteral("gridRect"), gridRect},
+                {QStringLiteral("parentChain"), parentDiagnostic},
                 {QStringLiteral("expectedStableInsets"), QJsonObject{
                      {QStringLiteral("viewportX"), 44},
                      {QStringLiteral("viewportWidth"), 936},
@@ -762,7 +1147,6 @@ bool captureNextSurface(
     Resources::ResourceLoader& loader,
     Application::PreferencesModel& preferences,
     const QString& locale,
-    const QString& stylesheet,
     const int tabIndex,
     const QString& outputPath,
     const QString& lowerOutputPath,
@@ -781,7 +1165,6 @@ bool captureNextSurface(
     PlatformProcessMemorySnapshotProvider memoryProvider;
     const ProcessMemorySnapshot before = memoryProvider.snapshot();
     Ui::PageHost host(loader, preferences);
-    host.setStyleSheet(stylesheet);
     Ui::MyWorkspacePage* nextPage = nullptr;
     int detailsReadCount = 0;
     Ui::PageDescriptor workspace{
@@ -789,7 +1172,11 @@ bool captureNextSurface(
         .label = QStringLiteral("My Workspace"),
         .iconResourceId = std::nullopt,
         .requiredPermissions = {},
-        .factory = [&store, &nextPage, &detailsReadCount, databasePath](
+        .factory = [
+            &store,
+            &nextPage,
+            &detailsReadCount,
+            databasePath](
             const Ui::PageContext& context)
             -> Ui::PageOperationResult<std::unique_ptr<Ui::Page>> {
             Ui::MyWorkspacePageActions actions;
@@ -882,17 +1269,23 @@ bool captureNextSurface(
     QJsonObject calendarGridRect;
     QJsonObject workspaceTabPagesRect;
     QJsonObject workspaceTabBarRect;
+    QJsonObject calendarParentDiagnostic;
+    QScrollArea* workspaceCalendarScrollArea = nullptr;
     if (embeddedCalendar)
     {
         activeCalendarMetrics = embeddedCalendar->runtimeMetrics();
         if (tabIndex == 2)
         {
-            const auto* const calendarViewport = nextPage->findChild<QScrollArea*>(
+            workspaceCalendarScrollArea = nextPage->findChild<QScrollArea*>(
                 QStringLiteral("nextMyWorkspaceCalendarScrollArea"));
+            const QWidget* const calendarPageLazyContent =
+                embeddedCalendar->findChild<QWidget*>(
+                    QStringLiteral("calendarPageLazyContent"));
             const auto* const calendarCard = embeddedCalendarGrid
                 ? embeddedCalendarGrid->parentWidget()
                 : nullptr;
-            calendarViewportRect = geometryJson(calendarViewport, nextPage);
+            calendarViewportRect = geometryJson(
+                workspaceCalendarScrollArea, nextPage);
             calendarGridRect = geometryJson(embeddedCalendarGrid, nextPage);
             calendarCardRect = geometryJson(calendarCard, nextPage);
             workspaceTabPagesRect = geometryJson(
@@ -903,6 +1296,25 @@ bool captureNextSurface(
                 nextPage->findChild<QTabBar*>(
                     QStringLiteral("nextMyWorkspaceTabBar")),
                 nextPage);
+            calendarParentDiagnostic = QJsonObject{
+                {QStringLiteral("route"), QStringLiteral("next_widget_production")},
+                {QStringLiteral("viewFactory"),
+                    QStringLiteral("Ui::createWidgetCalendarView")},
+                {QStringLiteral("outerWorkspacePage"),
+                    widgetLayoutDiagnostic(nextPage, nextPage)},
+                {QStringLiteral("workspaceCalendarScrollArea"),
+                    scrollAreaDiagnostic(workspaceCalendarScrollArea, nextPage)},
+                {QStringLiteral("embeddedCalendarPage"),
+                    widgetLayoutDiagnostic(embeddedCalendar, nextPage)},
+                {QStringLiteral("calendarPageLazyContent"),
+                    widgetLayoutDiagnostic(calendarPageLazyContent, nextPage)},
+                {QStringLiteral("calendarCard"),
+                    widgetLayoutDiagnostic(calendarCard, nextPage)},
+                {QStringLiteral("calendarView"),
+                    widgetLayoutDiagnostic(embeddedCalendarGrid, nextPage)},
+                {QStringLiteral("calendarViewToWorkspaceParentChain"),
+                    widgetParentChainDiagnostic(embeddedCalendarGrid, nextPage)}
+            };
         }
     }
     if (tabIndex == 1 && scheduleTable && scheduleTable->model())
@@ -994,6 +1406,22 @@ bool captureNextSurface(
                     .toJson(QJsonDocument::Compact)))
                 .arg(QString::fromUtf8(QJsonDocument(calendarCardRect)
                     .toJson(QJsonDocument::Compact)));
+            writeDiagnosticJson(outputPath,
+                QStringLiteral("next-calendar-geometry-failure.json"),
+                QJsonObject{
+                    {QStringLiteral("error"), *error},
+                    {QStringLiteral("parentChain"), calendarParentDiagnostic},
+                    {QStringLiteral("strictViewport"), QJsonObject{
+                        {QStringLiteral("x"), 44},
+                        {QStringLiteral("y"), 185},
+                        {QStringLiteral("width"), 936},
+                        {QStringLiteral("height"), 495}}},
+                    {QStringLiteral("strictGrid"), QJsonObject{
+                        {QStringLiteral("x"), 90},
+                        {QStringLiteral("y"), 239},
+                        {QStringLiteral("width"), 834},
+                        {QStringLiteral("height"), 840}}}
+                });
             return false;
         }
         (*state).insert(QStringLiteral("workspaceTabPagesRect"),
@@ -1068,21 +1496,74 @@ int main(int argc, char* argv[])
     }
     Resources::ResourceLoader loader(std::move(*loadedCatalog));
     Test::MemoryPreferences preferences;
+    const auto startupScopeResult = Resources::ResourceScope::create(
+        Resources::ResourceScopeKind::Startup,
+        QStringLiteral("application-bootstrap"));
+    if (!startupScopeResult)
+    {
+        const QString message = startupScopeResult.error().message;
+        writeDiagnosticJson(
+            QDir(outputDirectory).filePath(QStringLiteral("resource-failure.json")),
+            QStringLiteral("resource-failure.json"),
+            QJsonObject{
+                {QStringLiteral("phase"), QStringLiteral("startup scope")},
+                {QStringLiteral("error"), message}
+            });
+        qCritical().noquote() << message;
+        return 1;
+    }
+    const Resources::ResourceScope startupScope = *startupScopeResult;
+    CaptureFontResources captureFonts;
+    if (!loadCaptureFonts(loader, startupScope, &captureFonts, &error))
+    {
+        writeDiagnosticJson(
+            QDir(outputDirectory).filePath(QStringLiteral("resource-failure.json")),
+            QStringLiteral("resource-failure.json"),
+            QJsonObject{
+                {QStringLiteral("phase"), QStringLiteral("packaged fonts")},
+                {QStringLiteral("error"), error},
+                {QStringLiteral("successfullyLoadedFonts"), captureFonts.evidence}
+            });
+        qCritical().noquote() << error;
+        return 1;
+    }
+    Test::FixedFontFamilyAvailabilityPort fontAvailability(
+        {}, {}, 14, 14, 15);
+    Ui::FontSizePresenter fontSizePresenter(application, fontAvailability);
     const QString translations = QStringLiteral(
         CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY);
-    const QString styles = QDir(resourceRoot).filePath(QStringLiteral("assets/styles"));
     const QStringList locales{QStringLiteral("en_US"), QStringLiteral("ko_KR")};
     const QStringList themes{QStringLiteral("light"), QStringLiteral("dark")};
     QJsonArray captures;
+    QJsonArray fontPresentationEvidence;
+    QJsonObject stylesheetEvidence;
+    std::optional<Resources::ScopedResource<QString>> activeCaptureStylesheet;
+    const auto fontPreferenceEvidence = [&preferences, &captureFonts, &application](
+        const QString& locale)
+    {
+        return QJsonObject{
+            {QStringLiteral("locale"), locale},
+            {QStringLiteral("preference"),
+                static_cast<int>(preferences.model.snapshot().fontSize())},
+            {QStringLiteral("interFamily"), captureFonts.interFamily},
+            {QStringLiteral("pretendardFamily"), captureFonts.pretendardFamily},
+            {QStringLiteral("applicationFamily"), application.font().family()},
+            {QStringLiteral("resolvedFamily"), QFontInfo(application.font()).family()},
+            {QStringLiteral("pointSize"), application.font().pointSize()}
+        };
+    };
 
     for (const QString& locale : locales)
     {
+        QLocale::setDefault(QLocale(locale));
+        fontSizePresenter.applyStartupPreference(
+            preferences.model.snapshot().fontSize(),
+            locale,
+            captureFonts.interFamily,
+            captureFonts.pretendardFamily);
+        fontPresentationEvidence.append(fontPreferenceEvidence(locale));
         for (const QString& theme : themes)
         {
-            QLocale::setDefault(QLocale(locale));
-            application.setPalette(themePalette(theme));
-            const QString stylesheet = readText(
-                QDir(styles).filePath(theme + QStringLiteral(".qss")));
             std::unique_ptr<QTranslator> translator;
             if (locale == QStringLiteral("ko_KR"))
             {
@@ -1096,41 +1577,123 @@ int main(int argc, char* argv[])
                 }
             }
 
+            auto themeState = preferences.model.state();
+            const auto themePreference = theme == QStringLiteral("dark")
+                ? Application::ThemePreference::Dark
+                : Application::ThemePreference::Light;
+            const auto themeValidated = themeState.setThemePreference(
+                themePreference);
+            const auto themeStateApplied = themeValidated
+                ? preferences.model.apply(std::move(themeState))
+                : Domain::Result<bool>::failure(themeValidated.error());
+            if (!themeValidated || !themeStateApplied)
+            {
+                error = !themeValidated
+                    ? QString::fromStdString(themeValidated.error().message)
+                    : QString::fromStdString(themeStateApplied.error().message);
+                writeDiagnosticJson(
+                    QDir(outputDirectory).filePath(
+                        QStringLiteral("resource-failure.json")),
+                    QStringLiteral("resource-failure.json"),
+                    QJsonObject{
+                        {QStringLiteral("phase"), QStringLiteral("theme preference")},
+                        {QStringLiteral("locale"), locale},
+                        {QStringLiteral("theme"), theme},
+                        {QStringLiteral("error"), error}
+                    });
+                qCritical().noquote() << error;
+                return 1;
+            }
+
+            QJsonObject stylesheetInfo;
+            if (!applyCaptureStylesheet(
+                    application,
+                    loader,
+                    startupScope,
+                    theme,
+                    &activeCaptureStylesheet,
+                    &stylesheetInfo,
+                    &error))
+            {
+                writeDiagnosticJson(
+                    QDir(outputDirectory).filePath(
+                        QStringLiteral("resource-failure.json")),
+                    QStringLiteral("resource-failure.json"),
+                    QJsonObject{
+                        {QStringLiteral("phase"), QStringLiteral("ResourceLoader stylesheet")},
+                        {QStringLiteral("locale"), locale},
+                        {QStringLiteral("theme"), theme},
+                        {QStringLiteral("error"), error}
+                    });
+                qCritical().noquote() << error;
+                return 1;
+            }
+            stylesheetEvidence.insert(theme, stylesheetInfo);
+            const QJsonObject runtimeEvidence{
+                {QStringLiteral("fixtureDate"),
+                    QDate::currentDate().toString(Qt::ISODate)},
+                {QStringLiteral("locale"), locale},
+                {QStringLiteral("theme"), theme},
+                {QStringLiteral("stylesheet"), stylesheetInfo},
+                {QStringLiteral("fonts"), captureFonts.evidence},
+                {QStringLiteral("fontPresentation"),
+                    fontPreferenceEvidence(locale)}
+            };
+            writeDiagnosticJson(
+                QDir(outputDirectory).filePath(
+                    QStringLiteral("capture-resource-evidence.json")),
+                QStringLiteral("capture-resource-evidence_%1_%2.json")
+                    .arg(locale, theme),
+                runtimeEvidence);
+
             for (int tabIndex : {1, 2})
             {
                 const QString suffix = locale + QLatin1Char('_') + theme;
-                const QString name = tabIndex == 1
-                    ? QStringLiteral("next_schedule_") + suffix + QStringLiteral(".png")
-                    : QStringLiteral("next_my_workspace_calendar_")
-                        + suffix + QStringLiteral(".png");
-                const QString lowerUpcomingName = tabIndex == 2
-                    ? QStringLiteral("next_my_workspace_calendar_upcoming_")
-                        + suffix + QStringLiteral(".png")
-                    : QString{};
-                QJsonObject nextState;
-                if (!captureNextSurface(
+                if (tabIndex == 1)
+                {
+                    QJsonObject scheduleState;
+                    if (!captureNextSurface(
+                            sourceDatabase,
+                            loader,
+                            preferences.model,
+                            locale,
+                            tabIndex,
+                            QDir(outputDirectory).filePath(
+                                QStringLiteral("next_schedule_") + suffix
+                                    + QStringLiteral(".png")),
+                            QString{},
+                            &scheduleState,
+                            &error))
+                    {
+                        qCritical().noquote() << error;
+                        return 1;
+                    }
+                    scheduleState.insert(QStringLiteral("locale"), locale);
+                    scheduleState.insert(QStringLiteral("theme"), theme);
+                    captures.append(scheduleState);
+                }
+                else
+                {
+                    bool nextCaptureSucceeded = false;
+                    QString nextCaptureError;
+                    QJsonObject nextState;
+                    const QString nextName = QStringLiteral(
+                        "next_my_workspace_calendar_") + suffix
+                        + QStringLiteral(".png");
+                    const QString nextLowerName = QStringLiteral(
+                        "next_my_workspace_calendar_upcoming_") + suffix
+                        + QStringLiteral(".png");
+                    nextCaptureSucceeded = captureNextSurface(
                         sourceDatabase,
                         loader,
                         preferences.model,
                         locale,
-                        stylesheet,
                         tabIndex,
-                        QDir(outputDirectory).filePath(name),
-                        lowerUpcomingName.isEmpty()
-                            ? QString{}
-                            : QDir(outputDirectory).filePath(lowerUpcomingName),
+                        QDir(outputDirectory).filePath(nextName),
+                        QDir(outputDirectory).filePath(nextLowerName),
                         &nextState,
-                        &error))
-                {
-                    qCritical().noquote() << error;
-                    return 1;
-                }
-                nextState.insert(QStringLiteral("locale"), locale);
-                nextState.insert(QStringLiteral("theme"), theme);
-                captures.append(nextState);
+                        &nextCaptureError);
 
-                if (tabIndex == 2)
-                {
                     const QString legacyName = QStringLiteral("legacy_my_workspace_calendar_")
                         + suffix + QStringLiteral(".png");
                     const QString legacyLowerUpcomingName =
@@ -1145,20 +1708,66 @@ int main(int argc, char* argv[])
                         return 1;
                     }
                     QJsonObject legacyState;
-                    if (!captureLegacyCalendar(
+                    const bool legacyCaptureSucceeded = captureLegacyCalendar(
                             legacyDatabase,
-                            stylesheet,
                             QDir(outputDirectory).filePath(legacyName),
                             QDir(outputDirectory).filePath(legacyLowerUpcomingName),
                             &legacyState,
-                            &error))
+                            &error);
+                    const QString legacyCaptureError = legacyCaptureSucceeded
+                        ? QString{} : error;
+                    if (nextCaptureSucceeded)
                     {
-                        qCritical().noquote() << error;
+                        nextState.insert(QStringLiteral("locale"), locale);
+                        nextState.insert(QStringLiteral("theme"), theme);
+                        captures.append(nextState);
+                    }
+                    if (legacyCaptureSucceeded)
+                    {
+                        legacyState.insert(QStringLiteral("locale"), locale);
+                        legacyState.insert(QStringLiteral("theme"), theme);
+                        captures.append(legacyState);
+                    }
+                    if (!nextCaptureSucceeded || !legacyCaptureSucceeded)
+                    {
+                        const QJsonObject runtimeFailure{
+                            {QStringLiteral("fixtureDate"),
+                                QDate::currentDate().toString(Qt::ISODate)},
+                            {QStringLiteral("locale"), locale},
+                            {QStringLiteral("theme"), theme},
+                            {QStringLiteral("executionOrder"), QJsonArray{
+                                QStringLiteral("Next production Widget"),
+                                QStringLiteral("Legacy QML")}},
+                            {QStringLiteral("nextRouteFactory"),
+                                QStringLiteral("Ui::createWidgetCalendarView")},
+                            {QStringLiteral("nextCaptureSucceeded"),
+                                nextCaptureSucceeded},
+                            {QStringLiteral("nextCaptureError"), nextCaptureError},
+                            {QStringLiteral("legacyCaptureSucceeded"),
+                                legacyCaptureSucceeded},
+                            {QStringLiteral("legacyCaptureError"),
+                                legacyCaptureError},
+                            {QStringLiteral("stylesheet"),
+                                stylesheetEvidence.value(theme)},
+                            {QStringLiteral("fonts"), captureFonts.evidence},
+                            {QStringLiteral("fontPresentation"),
+                                fontPreferenceEvidence(locale)}
+                        };
+                        writeDiagnosticJson(
+                            QDir(outputDirectory).filePath(
+                                QStringLiteral("calendar-capture-failure.json")),
+                            QStringLiteral("calendar-capture-failure.json"),
+                            runtimeFailure);
+                        if (!nextCaptureSucceeded)
+                        {
+                            qCritical().noquote() << nextCaptureError;
+                        }
+                        if (!legacyCaptureSucceeded)
+                        {
+                            qCritical().noquote() << legacyCaptureError;
+                        }
                         return 1;
                     }
-                    legacyState.insert(QStringLiteral("locale"), locale);
-                    legacyState.insert(QStringLiteral("theme"), theme);
-                    captures.append(legacyState);
                 }
             }
             if (translator)
@@ -1169,9 +1778,37 @@ int main(int argc, char* argv[])
     }
 
     QLocale::setDefault(QLocale(QStringLiteral("en_US")));
-    application.setPalette(themePalette(QStringLiteral("light")));
-    const QString lightStylesheet = readText(
-        QDir(styles).filePath(QStringLiteral("light.qss")));
+    fontSizePresenter.applyStartupPreference(
+        preferences.model.snapshot().fontSize(),
+        QStringLiteral("en_US"),
+        captureFonts.interFamily,
+        captureFonts.pretendardFamily);
+    auto lightThemeState = preferences.model.state();
+    const auto lightThemeValidated = lightThemeState.setThemePreference(
+        Application::ThemePreference::Light);
+    const auto lightThemeStateApplied = lightThemeValidated
+        ? preferences.model.apply(std::move(lightThemeState))
+        : Domain::Result<bool>::failure(lightThemeValidated.error());
+    if (!lightThemeValidated || !lightThemeStateApplied)
+    {
+        qCritical("Could not apply the light theme preference for the bounded schedule capture.");
+        return 1;
+    }
+    QJsonObject largeScheduleStylesheetEvidence;
+    if (!applyCaptureStylesheet(
+            application,
+            loader,
+            startupScope,
+            QStringLiteral("light"),
+            &activeCaptureStylesheet,
+            &largeScheduleStylesheetEvidence,
+            &error))
+    {
+        qCritical().noquote() << error;
+        return 1;
+    }
+    stylesheetEvidence.insert(QStringLiteral("large-schedule-light"),
+        largeScheduleStylesheetEvidence);
     const QString largeDatabase = temporaryDirectory.filePath(
         QStringLiteral("workspace-96-classes.tps"));
     if (!createWorkspaceFixture(largeDatabase, &error, 96))
@@ -1185,7 +1822,6 @@ int main(int argc, char* argv[])
             loader,
             preferences.model,
             QStringLiteral("en_US"),
-            lightStylesheet,
             1,
             QDir(outputDirectory).filePath(
                 QStringLiteral("next_schedule_96_classes_en_US_light.png")),
@@ -1229,6 +1865,20 @@ int main(int argc, char* argv[])
         {QStringLiteral("shellLabelEvidence"), QStringLiteral(
             "Each route records the title, subtitle, and tab labels read from the live "
             "Legacy or Next workspace widgets; no fixed localization divergence is asserted.")},
+        {QStringLiteral("runtimeResources"), QJsonObject{
+            {QStringLiteral("stylesheetScope"),
+                QStringLiteral("QApplication::styleSheet via ResourceLoader; matching Bootstrap ThemePresenter resource and scope behavior")},
+            {QStringLiteral("stylesheets"), stylesheetEvidence},
+            {QStringLiteral("fontRegistration"), captureFonts.evidence},
+            {QStringLiteral("fontSizePresenter"),
+                QStringLiteral("FontSizePresenter::applyStartupPreference")},
+            {QStringLiteral("fontPresentationPort"),
+                QStringLiteral("FixedFontFamilyAvailabilityPort with production Windows font metrics: app base 14 pt, Korean profile 15 pt")},
+            {QStringLiteral("fontPresentationByLocale"),
+                fontPresentationEvidence},
+            {QStringLiteral("nextCalendarViewFactory"),
+                QStringLiteral("Ui::createWidgetCalendarView")}
+        }},
         {QStringLiteral("captures"), captures}
     };
     QFile manifestFile(QDir(outputDirectory).filePath(QStringLiteral("manifest.json")));

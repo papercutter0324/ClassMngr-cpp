@@ -72,10 +72,12 @@
 #include <QRegion>
 #include <QScrollArea>
 #include <QScrollBar>
+#include <QScopeGuard>
 #include <QSizePolicy>
 #include <QSysInfo>
 #include <QSpinBox>
 #include <QStyle>
+#include <QStyleOptionButton>
 #include <QTemporaryDir>
 #include <QTimer>
 #include <QToolButton>
@@ -1936,6 +1938,30 @@ void CalendarPageTests::calendarWidgetGridCandidatePreservesMonthAndActivation()
     };
     QVERIFY2(fixture.initialize(true, false, true, false),
              qPrintable(fixture.initializationError));
+
+    const auto startupScope = Resources::ResourceScope::create(
+        Resources::ResourceScopeKind::Startup,
+        QStringLiteral("calendar-widget-date-label-test"));
+    QVERIFY(startupScope);
+    const auto lightStylesheetId = Resources::ResourceId::fromString(
+        QStringLiteral("resource:assets/styles/light.qss"));
+    QVERIFY(lightStylesheetId);
+    const auto lightStylesheetRequest = Resources::ResourceRequest::create(
+        *lightStylesheetId, *startupScope);
+    QVERIFY(lightStylesheetRequest);
+    auto lightStylesheet = fixture.loader->loadStylesheet(
+        *lightStylesheetRequest);
+    QVERIFY(lightStylesheet);
+    QVERIFY(!lightStylesheet->get().trimmed().isEmpty());
+    const QString previousApplicationStylesheet = qApp->styleSheet();
+    const auto restoreApplicationStylesheet = qScopeGuard(
+        [previousApplicationStylesheet]
+        {
+            qApp->setStyleSheet(previousApplicationStylesheet);
+        });
+    qApp->setStyleSheet(lightStylesheet->get());
+    QCOMPARE(qApp->styleSheet(), lightStylesheet->get());
+
     QVERIFY(fixture.host->activatePage(QStringLiteral("calendar")));
     QWidget* const viewWidget = fixture.page->calendarViewWidget();
     QVERIFY(viewWidget);
@@ -1973,6 +1999,34 @@ void CalendarPageTests::calendarWidgetGridCandidatePreservesMonthAndActivation()
     QCOMPARE(dateAccessible->role(), QAccessible::Button);
     QCOMPARE(dateAccessible->text(QAccessible::Name),
              dateButton->accessibleName());
+
+    QPushButton* doubleDigitDateButton = nullptr;
+    for (QPushButton* const button : viewWidget->findChildren<QPushButton*>(
+             QStringLiteral("calendarWidgetDateButton")))
+    {
+        if (button->property("calendarDate").toDate() == QDate(2026, 10, 15))
+        {
+            doubleDigitDateButton = button;
+            break;
+        }
+    }
+    QVERIFY(doubleDigitDateButton);
+    QCOMPARE(doubleDigitDateButton->text(), QStringLiteral("15"));
+    QStyleOptionButton dateButtonOption;
+    dateButtonOption.initFrom(doubleDigitDateButton);
+    dateButtonOption.text = doubleDigitDateButton->text();
+    const QRect dateButtonContents = doubleDigitDateButton->style()->subElementRect(
+        QStyle::SE_PushButtonContents,
+        &dateButtonOption,
+        doubleDigitDateButton);
+    const QFontMetricsF dateButtonMetrics(doubleDigitDateButton->font());
+    QVERIFY2(dateButtonContents.width()
+            >= qCeil(dateButtonMetrics.horizontalAdvance(
+                doubleDigitDateButton->text()))
+        && dateButtonContents.height() >= qCeil(dateButtonMetrics.height()),
+        "The packaged stylesheet must leave enough date-button content area "
+        "for a double-digit label.");
+
     dateButton->setFocus();
     QTest::keyClick(dateButton, Qt::Key_Space);
     QCOMPARE(callbackState.dayActivationCount, 1);

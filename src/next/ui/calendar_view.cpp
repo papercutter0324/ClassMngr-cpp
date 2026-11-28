@@ -830,13 +830,14 @@ private:
         {
             dayButton->setStyleSheet(QStringLiteral(
                 "QPushButton { border: 0px; border-radius: 15px; "
-                "background: %1; color: %2; }")
+                "padding: 0px; background: %1; color: %2; }")
                 .arg(m_accentColor.name(), m_accentTextColor.name()));
         }
         else
         {
             dayButton->setStyleSheet(QStringLiteral(
-                "QPushButton { border: 0px; background: transparent; color: %1; }")
+                "QPushButton { border: 0px; padding: 0px; "
+                "background: transparent; color: %1; }")
                 .arg(activeMonth ? m_textColor.name()
                                  : m_inactiveTextColor.name()));
         }

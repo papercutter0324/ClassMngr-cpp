@@ -1,0 +1,1347 @@
+﻿{
+    "taskId":  "P10-C49-DAY-LABEL-PRODUCTION-FIX",
+    "source":  {
+                   "head":  "40e4bafa5168bc15a8487e0b560d46e5534948fc",
+                   "workingTreeChanges":  [
+                                              {
+                                                  "path":  "src/next/ui/calendar_view.cpp",
+                                                  "sha256":  "cb238d272b6b6a3372d098d6c8c7f6435041d6da30056e304e290908d8c602d8"
+                                              },
+                                              {
+                                                  "path":  "tests/next/calendar_page_tests.cpp",
+                                                  "sha256":  "29df893dfec239fa4b7dd2a8e8d6d0ab833cc3c4a418bfa1c7a14ead34922294"
+                                              },
+                                              {
+                                                  "path":  "tests/next/my_workspace_visual_capture.cpp",
+                                                  "sha256":  "f28640d79967597929094a0f776bd84c52c10003776015bd169a906f8c384e24"
+                                              }
+                                          ],
+                   "workingTreeDiff":  {
+                                           "path":  "artifacts/phase10/p10-win-c49-calendar-20261128/day-label-fix/final-working-tree.patch",
+                                           "sha256":  "7151988047e1602f0c6228de259987187378db2e3abe4f3b04d2ee00be990d3d"
+                                       },
+                   "captureTestFixture":  "tests/next/my_workspace_visual_capture.cpp",
+                   "captureFixtureSha256":  "f28640d79967597929094a0f776bd84c52c10003776015bd169a906f8c384e24",
+                   "productionSource":  "src/next/ui/calendar_view.cpp",
+                   "calendarPageTest":  "tests/next/calendar_page_tests.cpp",
+                   "committedRevisionIncludesChanges":  false
+               },
+    "captureDate":  {
+                        "fixtureDate":  "2026-11-28",
+                        "captureTestCtestLogModifiedAt":  "2026-11-28T13:15:01+09:00",
+                        "manifestGeneratedAt":  "2026-11-28T13:24:19+09:00",
+                        "timeZone":  "Asia/Seoul",
+                        "fixtureDates":  "2026-11-28 through 2026-12-09"
+                    },
+    "system":  {
+                   "os":  "Microsoft Windows NT 10.0.26300.0",
+                   "architecture":  "Windows x64",
+                   "cmakeGenerator":  "Visual Studio 18 2026",
+                   "generatorPlatform":  "x64",
+                   "qtVersion":  "6.12.0",
+                   "qtPackageDirectory":  "C:/Qt/6.12.0/msvc2022_64/lib/cmake/Qt6",
+                   "qpaPlatform":  "offscreen",
+                   "scaleFactor":  "1",
+                   "widgetStyle":  "Fusion"
+               },
+    "capture":  {
+                    "viewport":  "1024x768",
+                    "nextCalendarViewport":  {
+                                                 "x":  44,
+                                                 "y":  185,
+                                                 "width":  936,
+                                                 "height":  495
+                                             },
+                    "nextCalendarGrid":  {
+                                             "x":  90,
+                                             "y":  239,
+                                             "width":  834,
+                                             "height":  840
+                                         },
+                    "visibleNextTopGridArea":  "834x441 at 1024x768",
+                    "nextFactory":  "Ui::createWidgetCalendarView",
+                    "legacyFactory":  "Legacy CalendarPage QML factory",
+                    "executionOrder":  "Next production Widget first, then Legacy QML",
+                    "dateSensitiveFixture":  "12 upcoming events beginning 2026-11-28"
+                },
+    "productionFix":  {
+                          "file":  "src/next/ui/calendar_view.cpp",
+                          "change":  "Set padding: 0px in both normal and today date-button local stylesheet branches; preserve fixed-size formula, font, color, border, and today radius.",
+                          "cause":  "WidgetCalendarView sizes each date button from text metrics plus 8 px, while the packaged global QPushButton QSS adds 6 px 12 px padding. Local button styles previously cleared the border only, leaving the global padding to clip double-digit text.",
+                          "test":  "calendarWidgetGridCandidatePreservesMonthAndActivation applies packaged light QSS and checks the computed date-button content rectangle fits the width and height of the double-digit label.",
+                          "patchSha256":  "7151988047e1602f0c6228de259987187378db2e3abe4f3b04d2ee00be990d3d"
+                      },
+    "runtimeResources":  {
+                             "stylesheetLoading":  "ResourceLoader::loadStylesheet; catalog hashes verified; installed at QApplication::styleSheet",
+                             "fontRegistration":  "Inter six packaged faces via ResourceLoader::loadFileBackedFont; Pretendard Variable via ResourceLoader::loadFont",
+                             "fontSizing":  "FontSizePresenter::applyStartupPreference using production Windows metrics",
+                             "fontPresentationByLocale":  {
+                                                              "ko_KR":  {
+                                                                            "applicationFamily":  "Pretendard Variable",
+                                                                            "interFamily":  "Inter",
+                                                                            "locale":  "ko_KR",
+                                                                            "pointSize":  15,
+                                                                            "preference":  0,
+                                                                            "pretendardFamily":  "Pretendard Variable",
+                                                                            "resolvedFamily":  "Pretendard Variable"
+                                                                        },
+                                                              "en_US":  {
+                                                                            "applicationFamily":  "Inter",
+                                                                            "interFamily":  "Inter",
+                                                                            "locale":  "en_US",
+                                                                            "pointSize":  14,
+                                                                            "preference":  0,
+                                                                            "pretendardFamily":  "Pretendard Variable",
+                                                                            "resolvedFamily":  "Inter"
+                                                                        }
+                                                          },
+                             "stylesheets":  {
+                                                 "dark":  {
+                                                              "resourceId":  "resource:assets/styles/dark.qss",
+                                                              "packageRelativePath":  "assets/styles/dark.qss",
+                                                              "bytes":  15635,
+                                                              "sha256":  "d33b37958b7601663312c28b49a40678957f6f88da0e3b21232c4a78935d5545",
+                                                              "loadedTextSha256":  "d33b37958b7601663312c28b49a40678957f6f88da0e3b21232c4a78935d5545",
+                                                              "loadResult":  "success",
+                                                              "loadedThrough":  "ResourceLoader::loadStylesheet",
+                                                              "appliedScope":  "QApplication::styleSheet",
+                                                              "applicationStyleSheetMatches":  true
+                                                          },
+                                                 "light":  {
+                                                               "resourceId":  "resource:assets/styles/light.qss",
+                                                               "packageRelativePath":  "assets/styles/light.qss",
+                                                               "bytes":  15702,
+                                                               "sha256":  "bcca318266c705d37a5dc75e16130ad3abdfeda95a4c69bdef52952dbb9b9372",
+                                                               "loadedTextSha256":  "bcca318266c705d37a5dc75e16130ad3abdfeda95a4c69bdef52952dbb9b9372",
+                                                               "loadResult":  "success",
+                                                               "loadedThrough":  "ResourceLoader::loadStylesheet",
+                                                               "appliedScope":  "QApplication::styleSheet",
+                                                               "applicationStyleSheetMatches":  true
+                                                           }
+                                             },
+                             "resources":  [
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/Inter-Medium.ttf",
+                                                   "packageRelativePath":  "assets/fonts/Inter-Medium.ttf",
+                                                   "bytes":  417300,
+                                                   "sha256":  "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFileBackedFont",
+                                                   "registeredFamilies":  [
+                                                                              "Inter"
+                                                                          ],
+                                                   "registeredSourceFile":  "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Medium.ttf"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/Inter-Black.ttf",
+                                                   "packageRelativePath":  "assets/fonts/Inter-Black.ttf",
+                                                   "bytes":  419968,
+                                                   "sha256":  "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFileBackedFont",
+                                                   "registeredFamilies":  [
+                                                                              "Inter"
+                                                                          ],
+                                                   "registeredSourceFile":  "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Black.ttf"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/PretendardVariable.ttf",
+                                                   "packageRelativePath":  "assets/fonts/PretendardVariable.ttf",
+                                                   "bytes":  6739336,
+                                                   "sha256":  "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFont",
+                                                   "registeredFamilies":  [
+                                                                              "Pretendard Variable"
+                                                                          ],
+                                                   "registeredSourceFile":  null
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/styles/dark.qss",
+                                                   "packageRelativePath":  "assets/styles/dark.qss",
+                                                   "bytes":  15635,
+                                                   "sha256":  "d33b37958b7601663312c28b49a40678957f6f88da0e3b21232c4a78935d5545",
+                                                   "loadedTextSha256":  "d33b37958b7601663312c28b49a40678957f6f88da0e3b21232c4a78935d5545",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadStylesheet",
+                                                   "appliedScope":  "QApplication::styleSheet"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/Inter-Bold.ttf",
+                                                   "packageRelativePath":  "assets/fonts/Inter-Bold.ttf",
+                                                   "bytes":  420428,
+                                                   "sha256":  "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFileBackedFont",
+                                                   "registeredFamilies":  [
+                                                                              "Inter"
+                                                                          ],
+                                                   "registeredSourceFile":  "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Bold.ttf"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/Inter-BoldItalic.ttf",
+                                                   "packageRelativePath":  "assets/fonts/Inter-BoldItalic.ttf",
+                                                   "bytes":  425296,
+                                                   "sha256":  "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFileBackedFont",
+                                                   "registeredFamilies":  [
+                                                                              "Inter"
+                                                                          ],
+                                                   "registeredSourceFile":  "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-BoldItalic.ttf"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/Inter-Regular.ttf",
+                                                   "packageRelativePath":  "assets/fonts/Inter-Regular.ttf",
+                                                   "bytes":  411640,
+                                                   "sha256":  "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFileBackedFont",
+                                                   "registeredFamilies":  [
+                                                                              "Inter"
+                                                                          ],
+                                                   "registeredSourceFile":  "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-Regular.ttf"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/styles/light.qss",
+                                                   "packageRelativePath":  "assets/styles/light.qss",
+                                                   "bytes":  15702,
+                                                   "sha256":  "bcca318266c705d37a5dc75e16130ad3abdfeda95a4c69bdef52952dbb9b9372",
+                                                   "loadedTextSha256":  "bcca318266c705d37a5dc75e16130ad3abdfeda95a4c69bdef52952dbb9b9372",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadStylesheet",
+                                                   "appliedScope":  "QApplication::styleSheet"
+                                               },
+                                               {
+                                                   "resourceId":  "resource:assets/fonts/Inter-SemiBold.ttf",
+                                                   "packageRelativePath":  "assets/fonts/Inter-SemiBold.ttf",
+                                                   "bytes":  419744,
+                                                   "sha256":  "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+                                                   "loadResult":  "success",
+                                                   "loadedThrough":  "ResourceLoader::loadFileBackedFont",
+                                                   "registeredFamilies":  [
+                                                                              "Inter"
+                                                                          ],
+                                                   "registeredSourceFile":  "D:/Git/ClassMngr-cpp/build/windows-x64-debug/generated/ClassMngrNext/Resources/assets/fonts/Inter-SemiBold.ttf"
+                                               }
+                                           ]
+                         },
+    "verification":  {
+                         "buildCommand":  "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNextCalendarPageTests ClassMngrNextMyWorkspaceVisualCapture --parallel 8",
+                         "buildResult":  "Passed",
+                         "buildLog":  "artifacts/phase10/p10-win-c49-calendar-20261128/day-label-fix/build-affected-targets.log",
+                         "calendarPageCtest":  {
+                                                   "name":  "ClassMngrNextCalendarPageTests",
+                                                   "result":  "Passed",
+                                                   "durationSeconds":  29.21,
+                                                   "log":  "artifacts/phase10/p10-win-c49-calendar-20261128/day-label-fix/calendar-page-ctest.log"
+                                               },
+                         "visualCaptureCtest":  {
+                                                    "name":  "ClassMngrNextMyWorkspaceVisualCapture",
+                                                    "result":  "Passed",
+                                                    "durationSeconds":  14.34,
+                                                    "log":  "artifacts/phase10/p10-win-c49-calendar-20261128/day-label-fix/visual-capture-ctest.log"
+                                                },
+                         "sourceCaptureManifestSha256":  "0b79dacff9ed73d55fde5b95df84b0677983e390df32856d9a925e6a566a732e",
+                         "outputRestoration":  "All 81 preexisting files in both build capture trees restored with identical paths, lengths, and SHA-256",
+                         "restorationVerification":  "artifacts/phase10/p10-win-c49-calendar-20261128/day-label-fix/preexisting-build-captures-restoration-verification.json"
+                     },
+    "imageCount":  16,
+    "images":  [
+                   {
+                       "image":  "next_my_workspace_calendar_en_US_light.png",
+                       "state":  "top-month-grid",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "en_US",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "b44c30c8e163f62e463664f56fbeee00de278e6c3f154f951df660f8a5b0ebd2",
+                       "sourceStateImage":  "next_my_workspace_calendar_en_US_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1167,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_en_US_light.png",
+                                                    "sha256":  "98dc0da18f989cb7afd05f2e4b089a4c9d55dc32f6a051c44c206e1decaab5c1",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1223
+                                                                   ],
+                                                   "maximum":  728,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  728,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  37,
+                                                          "width":  158,
+                                                          "x":  90,
+                                                          "y":  363
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  25,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "11/28/26 Â· 09:00â€“10:00  Workspace Event 1  Â·  Meeting"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_upcoming_en_US_light.png",
+                       "state":  "lower-upcoming",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "en_US",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "98dc0da18f989cb7afd05f2e4b089a4c9d55dc32f6a051c44c206e1decaab5c1",
+                       "sourceStateImage":  "next_my_workspace_calendar_en_US_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1167,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_en_US_light.png",
+                                                    "sha256":  "98dc0da18f989cb7afd05f2e4b089a4c9d55dc32f6a051c44c206e1decaab5c1",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1223
+                                                                   ],
+                                                   "maximum":  728,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  728,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  37,
+                                                          "width":  158,
+                                                          "x":  90,
+                                                          "y":  363
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  25,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "11/28/26 Â· 09:00â€“10:00  Workspace Event 1  Â·  Meeting"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_en_US_light.png",
+                       "state":  "top-month-grid",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "en_US",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "ca1d63af59dfcbfe20f2cecbdf0f03680f88140c8f83ac6f6266d38c508c4509",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_en_US_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  487,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  193
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1238,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  241
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  247
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_en_US_light.png",
+                                                    "sha256":  "ad045e9bab8bf6b4b41bbe0eac17a2bac4a712b5116d7e0f528cb94f9e6c10aa",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1339
+                                                                   ],
+                                                   "maximum":  852,
+                                                   "minimum":  0,
+                                                   "pageStep":  487,
+                                                   "value":  852,
+                                                   "viewportBounds":  {
+                                                                          "height":  487,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  193
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  275
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  395
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_upcoming_en_US_light.png",
+                       "state":  "lower-upcoming",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "en_US",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "ad045e9bab8bf6b4b41bbe0eac17a2bac4a712b5116d7e0f528cb94f9e6c10aa",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_en_US_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  487,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  193
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1238,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  241
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  247
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_en_US_light.png",
+                                                    "sha256":  "ad045e9bab8bf6b4b41bbe0eac17a2bac4a712b5116d7e0f528cb94f9e6c10aa",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1339
+                                                                   ],
+                                                   "maximum":  852,
+                                                   "minimum":  0,
+                                                   "pageStep":  487,
+                                                   "value":  852,
+                                                   "viewportBounds":  {
+                                                                          "height":  487,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  193
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  275
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  395
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_en_US_dark.png",
+                       "state":  "top-month-grid",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "en_US",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "b5bddd87507ccc57e967d3fd1a0f3f5df21187d8f5a68cdae87b8fd5dc9b864e",
+                       "sourceStateImage":  "next_my_workspace_calendar_en_US_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1169,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_en_US_dark.png",
+                                                    "sha256":  "50dd3df0d77784ea5977ead2f3eaa7903abc34b2856f74f7e0e99fae8b9f5dad",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1225
+                                                                   ],
+                                                   "maximum":  730,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  730,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  39,
+                                                          "width":  158,
+                                                          "x":  90,
+                                                          "y":  361
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  25,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "11/28/26 Â· 09:00â€“10:00  Workspace Event 1  Â·  Meeting"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_upcoming_en_US_dark.png",
+                       "state":  "lower-upcoming",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "en_US",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "50dd3df0d77784ea5977ead2f3eaa7903abc34b2856f74f7e0e99fae8b9f5dad",
+                       "sourceStateImage":  "next_my_workspace_calendar_en_US_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1169,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_en_US_dark.png",
+                                                    "sha256":  "50dd3df0d77784ea5977ead2f3eaa7903abc34b2856f74f7e0e99fae8b9f5dad",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1225
+                                                                   ],
+                                                   "maximum":  730,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  730,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  39,
+                                                          "width":  158,
+                                                          "x":  90,
+                                                          "y":  361
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  25,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "11/28/26 Â· 09:00â€“10:00  Workspace Event 1  Â·  Meeting"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_en_US_dark.png",
+                       "state":  "top-month-grid",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "en_US",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "e7661fd0c0dd61d287eced38b4013d12e80c134be83f15c509212515ae64ad88",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_en_US_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  487,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  193
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1238,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  241
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  247
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_en_US_dark.png",
+                                                    "sha256":  "ea24ea3cbd9df93cb376784c669a5e74c4cff61e2c8916936545649c4f2a67e7",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1339
+                                                                   ],
+                                                   "maximum":  852,
+                                                   "minimum":  0,
+                                                   "pageStep":  487,
+                                                   "value":  852,
+                                                   "viewportBounds":  {
+                                                                          "height":  487,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  193
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  275
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  395
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_upcoming_en_US_dark.png",
+                       "state":  "lower-upcoming",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "en_US",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "ea24ea3cbd9df93cb376784c669a5e74c4cff61e2c8916936545649c4f2a67e7",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_en_US_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  487,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  193
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1238,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  241
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  247
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_en_US_dark.png",
+                                                    "sha256":  "ea24ea3cbd9df93cb376784c669a5e74c4cff61e2c8916936545649c4f2a67e7",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1339
+                                                                   ],
+                                                   "maximum":  852,
+                                                   "minimum":  0,
+                                                   "pageStep":  487,
+                                                   "value":  852,
+                                                   "viewportBounds":  {
+                                                                          "height":  487,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  193
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  275
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  395
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_ko_KR_light.png",
+                       "state":  "top-month-grid",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "ko_KR",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "b95fedf7dba3cfd34453a95f8c3f4bd7dcaa1e0942ad30f616d6bdded22a7f40",
+                       "sourceStateImage":  "next_my_workspace_calendar_ko_KR_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1168,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_ko_KR_light.png",
+                                                    "sha256":  "e2cf0b9278de37fabdd650f9d139d44b7eb9ee82a92037dd8ce3f9ae392dde6b",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1224
+                                                                   ],
+                                                   "maximum":  729,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  729,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  38,
+                                                          "width":  90,
+                                                          "x":  90,
+                                                          "y":  362
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  26,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "26. 11. 28. Â· 09:00â€“10:00  Workspace Event 1  Â·  íšŒì˜"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_upcoming_ko_KR_light.png",
+                       "state":  "lower-upcoming",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "ko_KR",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "e2cf0b9278de37fabdd650f9d139d44b7eb9ee82a92037dd8ce3f9ae392dde6b",
+                       "sourceStateImage":  "next_my_workspace_calendar_ko_KR_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1168,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_ko_KR_light.png",
+                                                    "sha256":  "e2cf0b9278de37fabdd650f9d139d44b7eb9ee82a92037dd8ce3f9ae392dde6b",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1224
+                                                                   ],
+                                                   "maximum":  729,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  729,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  38,
+                                                          "width":  90,
+                                                          "x":  90,
+                                                          "y":  362
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  26,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "26. 11. 28. Â· 09:00â€“10:00  Workspace Event 1  Â·  íšŒì˜"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_ko_KR_light.png",
+                       "state":  "top-month-grid",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "ko_KR",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "040fef7f51d120faa11bc1d20e32775c0c146a0a6d527224ca03001b1e28a08b",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_ko_KR_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  486,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  194
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1239,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  242
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  248
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_ko_KR_light.png",
+                                                    "sha256":  "f7592191682c93c5db7f99dfb3f1dea410bbf28d73081f0cdf3b756ffbf3ab4f",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1341
+                                                                   ],
+                                                   "maximum":  855,
+                                                   "minimum":  0,
+                                                   "pageStep":  486,
+                                                   "value":  855,
+                                                   "viewportBounds":  {
+                                                                          "height":  486,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  194
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  273
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  394
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_upcoming_ko_KR_light.png",
+                       "state":  "lower-upcoming",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "ko_KR",
+                       "theme":  "light",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "f7592191682c93c5db7f99dfb3f1dea410bbf28d73081f0cdf3b756ffbf3ab4f",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_ko_KR_light.png",
+                       "calendarViewportRect":  {
+                                                    "height":  486,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  194
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1239,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  242
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  248
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_ko_KR_light.png",
+                                                    "sha256":  "f7592191682c93c5db7f99dfb3f1dea410bbf28d73081f0cdf3b756ffbf3ab4f",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1341
+                                                                   ],
+                                                   "maximum":  855,
+                                                   "minimum":  0,
+                                                   "pageStep":  486,
+                                                   "value":  855,
+                                                   "viewportBounds":  {
+                                                                          "height":  486,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  194
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  273
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  394
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_ko_KR_dark.png",
+                       "state":  "top-month-grid",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "ko_KR",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "e9a1a7e906efe3e6a527ea49da812a9d68dac452d2a53d799f0e8d6904549061",
+                       "sourceStateImage":  "next_my_workspace_calendar_ko_KR_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1170,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_ko_KR_dark.png",
+                                                    "sha256":  "05d9d5bd18b1837d876e6453e51e3649bd298ef211f9fc84691f8e1500cde694",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1226
+                                                                   ],
+                                                   "maximum":  731,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  731,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  40,
+                                                          "width":  90,
+                                                          "x":  90,
+                                                          "y":  360
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  26,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "26. 11. 28. Â· 09:00â€“10:00  Workspace Event 1  Â·  íšŒì˜"
+                   },
+                   {
+                       "image":  "next_my_workspace_calendar_upcoming_ko_KR_dark.png",
+                       "state":  "lower-upcoming",
+                       "route":  "next_my_workspace_calendar",
+                       "viewFactory":  "Ui::createWidgetCalendarView",
+                       "locale":  "ko_KR",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "05d9d5bd18b1837d876e6453e51e3649bd298ef211f9fc84691f8e1500cde694",
+                       "sourceStateImage":  "next_my_workspace_calendar_ko_KR_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  495,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  185
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1170,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  233
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  239
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "next_my_workspace_calendar_upcoming_ko_KR_dark.png",
+                                                    "sha256":  "05d9d5bd18b1837d876e6453e51e3649bd298ef211f9fc84691f8e1500cde694",
+                                                    "widgetCount":  253,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1226
+                                                                   ],
+                                                   "maximum":  731,
+                                                   "minimum":  0,
+                                                   "pageStep":  495,
+                                                   "value":  731,
+                                                   "viewportBounds":  {
+                                                                          "height":  495,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  185
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  40,
+                                                          "width":  90,
+                                                          "x":  90,
+                                                          "y":  360
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  26,
+                                                                      "width":  832,
+                                                                      "x":  91,
+                                                                      "y":  459
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "26. 11. 28. Â· 09:00â€“10:00  Workspace Event 1  Â·  íšŒì˜"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_ko_KR_dark.png",
+                       "state":  "top-month-grid",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "ko_KR",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "75d152695f2b9bc0af29e50007f6dee2f0c44c5b5bb9545c38c3ed984902a085",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_ko_KR_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  486,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  194
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1239,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  242
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  248
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_ko_KR_dark.png",
+                                                    "sha256":  "5ed1a252614cb9ca6d551b9d7664ef78d4c268ca60c076abcedb0b5fc45040e3",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1341
+                                                                   ],
+                                                   "maximum":  855,
+                                                   "minimum":  0,
+                                                   "pageStep":  486,
+                                                   "value":  855,
+                                                   "viewportBounds":  {
+                                                                          "height":  486,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  194
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  273
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  394
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   },
+                   {
+                       "image":  "legacy_my_workspace_calendar_upcoming_ko_KR_dark.png",
+                       "state":  "lower-upcoming",
+                       "route":  "legacy_my_workspace_calendar",
+                       "viewFactory":  "Legacy CalendarPage QML factory",
+                       "locale":  "ko_KR",
+                       "theme":  "dark",
+                       "dimensions":  {
+                                          "width":  1024,
+                                          "height":  768
+                                      },
+                       "sha256":  "5ed1a252614cb9ca6d551b9d7664ef78d4c268ca60c076abcedb0b5fc45040e3",
+                       "sourceStateImage":  "legacy_my_workspace_calendar_ko_KR_dark.png",
+                       "calendarViewportRect":  {
+                                                    "height":  486,
+                                                    "width":  936,
+                                                    "x":  44,
+                                                    "y":  194
+                                                },
+                       "calendarCardRect":  {
+                                                "height":  1239,
+                                                "width":  878,
+                                                "x":  68,
+                                                "y":  242
+                                            },
+                       "calendarGridRect":  {
+                                                "height":  840,
+                                                "width":  834,
+                                                "x":  90,
+                                                "y":  248
+                                            },
+                       "lowerUpcomingCapture":  {
+                                                    "height":  768,
+                                                    "image":  "legacy_my_workspace_calendar_upcoming_ko_KR_dark.png",
+                                                    "sha256":  "5ed1a252614cb9ca6d551b9d7664ef78d4c268ca60c076abcedb0b5fc45040e3",
+                                                    "widgetCount":  180,
+                                                    "width":  1024
+                                                },
+                       "lowerUpcomingScroll":  {
+                                                   "contentSize":  [
+                                                                       926,
+                                                                       1341
+                                                                   ],
+                                                   "maximum":  855,
+                                                   "minimum":  0,
+                                                   "pageStep":  486,
+                                                   "value":  855,
+                                                   "viewportBounds":  {
+                                                                          "height":  486,
+                                                                          "width":  926,
+                                                                          "x":  44,
+                                                                          "y":  194
+                                                                      }
+                                               },
+                       "lowerUpcomingHeadingBounds":  {
+                                                          "height":  33,
+                                                          "width":  834,
+                                                          "x":  90,
+                                                          "y":  273
+                                                      },
+                       "lowerUpcomingRepresentativeEventBounds":  {
+                                                                      "height":  51,
+                                                                      "width":  84,
+                                                                      "x":  98,
+                                                                      "y":  394
+                                                                  },
+                       "lowerUpcomingRepresentativeEventText":  "Nov 28 | 9:00 AM - 10:00 AM | Workspace Event 1"
+                   }
+               ],
+    "visualReview":  {
+                         "status":  "Passed",
+                         "method":  "Manual review of all four Next Widget upper-grid combinations (English/Korean × light/dark); dates 10 through 21 render fully. Legacy top and lower PNGs remain byte-identical to the pre-fix package.",
+                         "legacyImageByteEquality":  "All eight Legacy image hashes match the prior C49 package.",
+                         "strictGeometry":  "All four Next Widget captures retain the accepted viewport and grid rectangles.",
+                         "priorFlagResolution":  "The clipped double-digit labels flagged in the prior manifest are corrected by the production padding reset. The pre-fix package is preserved at artifacts/phase10/p10-win-c49-calendar-20261128/day-label-fix/prior-durable-package/."
+                     }
+}

@@ -1,11 +1,10 @@
 # Current Slice Batches
 
-## Active batch - Phase 10 supplemental Windows x64 (Candidates 49-53)
+## Active batch - Phase 10 supplemental Windows x64 (Candidates 50-53)
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 49 - Workspace Calendar | In progress - Following the C48 commit, check current inputs, run My Workspace page/calendar tests, and refresh captures if needed. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1601)) |
-| Candidate 50 - Classes parity/transfer boundary | Queued - Run navigator and transfer workflow tests, capture full-window states, and refresh captures when current inputs require it. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1630)) |
+| Candidate 50 - Classes parity/transfer boundary | In progress - Following the C49 acceptance commit, run navigator and transfer workflow tests, capture full-window states, and refresh captures when current inputs require it. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1630)) |
 | Candidate 51 - Schedule import/output follow-up | Queued - Run the current normal-schedule integration target, then cover Schedule page/output and five-block comparisons. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1669)) |
 | Candidate 52 - Document Catalog live-locale behavior | Queued - Verify the bootstrap live-locale switch and run catalog/viewer tests and captures. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1701)) |
 | Candidate 53 - Sub Prep PDF text mapping/output parity | Queued - Run PDF finalizer/package tests and capture current C53 SQL parity output. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1726)) |

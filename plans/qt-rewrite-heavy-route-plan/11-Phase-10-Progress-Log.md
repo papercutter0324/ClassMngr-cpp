@@ -4,6 +4,35 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 49 Windows x64 Workspace Calendar acceptance
+
+Accepted C49 for focused Windows x64 after production repair and independent
+verification. `WidgetCalendarView` now clears global QPushButton padding in
+both day-button stylesheet branches so fixed-size text metrics leave enough
+content area for double-digit dates. The regression checks that the styled
+content rectangle fits the font-metric width and height of a two-digit date.
+The capture fixture uses the production Widget factory, loads
+bundled QSS and hash-checked Inter/Pretendard fonts through `ResourceLoader`,
+and applies production Windows `FontSizePresenter` metrics; strict geometry
+checks remain and missing assets fail capture.
+
+The incremental affected-target Debug build passed in standard
+`build/windows-x64-debug` with reviewed access after sandbox MSBuild/resource
+access failed with `E_ACCESSDENIED`. The reviewed command
+`ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure --parallel 1 -R '^(ClassMngrNextMyWorkspacePageTests|ClassMngrNextCalendarPageTests|ClassMngrNextCalendarWorkspaceStoreActionsTests|ClassMngrNextMyWorkspaceVisualCapture)$'`
+passed 4/4 (52.63 s). Direct
+`ClassMngrNextBootstrapTests.exe calendarRoutesFollowWorkspaceReplacementAndCloseFlows`
+passed 3/3 (5.154 s).
+
+The final offscreen package contains 16 independently hash/dimension-checked
+1024×768 images: Next and Legacy top-calendar and lower-Upcoming views, each in
+English/Korean and Light/Dark. Next geometry is viewport `(44,185,936×495)` and
+grid `(90,239,834×840)` in every context; dates 10–21 render fully. The manifest
+records QSS/font hashes and provenance. All 81 existing build capture outputs
+were restored and hash-verified. This is focused Windows x64 offscreen evidence;
+the full suite and native-window behavior were not tested. See the [final
+capture package](../../captures/next-c49-workspace-calendar-windows-x64-20261128/).
+
 ### 2026-11-28 — Candidate 48 Windows x64 Useful Links acceptance
 
 Accepted C48 for focused Windows x64 after independent PASS at HEAD
