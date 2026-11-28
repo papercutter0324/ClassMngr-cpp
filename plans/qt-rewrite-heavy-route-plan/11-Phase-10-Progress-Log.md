@@ -4,6 +4,34 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 52 Windows x64 Document Catalog live-locale acceptance
+
+Accepted C52 for focused Windows x64 verification. The incremental
+reviewed-access Debug build succeeded in standard `build/windows-x64-debug` for
+six relevant targets. Independent CTests #205
+(`ClassMngrNextDocumentCatalogNavigationTests`), #206
+(`ClassMngrNextDocumentViewerTests`), #207
+(`ClassMngrNextDocumentCatalogVisualCapture`), #208
+(`ClassMngrNextDocumentViewerVisualCapture`), and #609
+(`ClassMngrNextPlatformQtPdfSessionReleaseTests`) passed 5/5 (82.92 s). Direct
+bootstrap slot `preferencesRouteRetranslatesActiveDocumentCatalogAndViewer`
+passed 3/3. Reviewed access was required because sandbox processes could not
+read generated resources.
+
+The durable package contains three 1024×720 images and a manifest, with 29
+current source/resource hashes and source revision `58c8799c`. The independent
+run's fresh output directory matches the durable images and manifest
+byte-for-byte. English→Korean→English preserves the selected `DocumentId`,
+collapsed `document_training`, the same viewer and `QPdfDocument`, page 2/38 at
+144%, and Ready/active stream state. The PDF body opened once; no extra opens or
+lifecycle, selection, or PDF-status signals occurred. The PDF viewport is
+blank, so this makes no PDF-canvas claim.
+
+The 17-file Next viewer, 17-file Legacy viewer, and 13-file catalog output
+trees were restored and hash-verified. P7/C6/C22/C43 packages were unchanged.
+This is focused Windows x64 offscreen evidence, not a full-suite or native
+runtime result. See the [C52 capture package](../../captures/next-c52-document-catalog-locale-windows-x64-20261128/).
+
 ### 2026-11-28 — Candidate 51 Windows x64 Schedule import/output acceptance
 
 Accepted C51 for focused Windows x64/offscreen verification at source revision
