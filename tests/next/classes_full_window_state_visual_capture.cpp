@@ -920,6 +920,17 @@ bool configureNextBootstrap(
     workspace.recentAutoOpenEnabled = false;
     workspace.initialSetupRecoveryJournalPath = QDir(QFileInfo(fixture.path).absolutePath())
         .filePath(QStringLiteral("startup-recovery.json"));
+    if (!fixture.testingClassesPresent)
+    {
+        // This fixture isolates the intended Classes list-read failure. Avoid
+        // the separate workspace assignment refresh querying the table that
+        // was deliberately removed to produce that state.
+        workspace.classTeacherAssignmentsReadForNavigationForTesting = [](
+            const Application::ClassTeacherAssignmentsReadPort&) {
+            return Application::ClassTeacherAssignmentsReadResult::success(
+                Application::ClassTeacherAssignmentsReadSnapshot{});
+        };
+    }
     bootstrap->reset(new Bootstrap::ApplicationBootstrap(
         application,
         {},
@@ -995,8 +1006,17 @@ bool captureNextModal(
             if (QWidget* const active = QApplication::activeModalWidget()) active->close();
             return;
         }
+        auto* const cancelButton = modal->findChild<QPushButton*>(QStringLiteral(
+            "classesDeleteConfirmationCancel"));
+        if (!cancelButton)
+        {
+            captureError = QStringLiteral(
+                "Next delete confirmation did not expose its Cancel action.");
+            modal->reject();
+            return;
+        }
         captured = composeModalImage(shell, modal, capture, &captureError);
-        modal->done(QMessageBox::No);
+        cancelButton->click();
     });
     invoke();
     QApplication::processEvents();

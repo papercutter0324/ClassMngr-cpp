@@ -36,6 +36,11 @@ QString translated(const char* source)
     return QCoreApplication::translate("NextClassesPage", source);
 }
 
+QString translatedDeleteConfirmationButton(const char* source)
+{
+    return QCoreApplication::translate("NextClassesDeleteConfirmation", source);
+}
+
 QString errorMessage(const Domain::OperationError& error)
 {
     return QString::fromUtf8(
@@ -1382,12 +1387,26 @@ void ClassesNavigatorPage::deleteSelectedClass()
     }
     else
     {
-        confirmed = QMessageBox::question(
-            this,
+        QMessageBox confirmation(
+            QMessageBox::Question,
             translated("Delete Class"),
             translated("Delete %1? This cannot be undone.").arg(className),
-            QMessageBox::Yes | QMessageBox::No,
-            QMessageBox::No) == QMessageBox::Yes;
+            QMessageBox::NoButton,
+            this);
+        QPushButton* const deleteButton = confirmation.addButton(
+            translatedDeleteConfirmationButton("Delete"),
+            QMessageBox::AcceptRole);
+        deleteButton->setObjectName(
+            QStringLiteral("classesDeleteConfirmationDelete"));
+        QPushButton* const cancelButton = confirmation.addButton(
+            translatedDeleteConfirmationButton("Cancel"),
+            QMessageBox::RejectRole);
+        cancelButton->setObjectName(
+            QStringLiteral("classesDeleteConfirmationCancel"));
+        confirmation.setDefaultButton(cancelButton);
+        confirmation.setEscapeButton(cancelButton);
+        confirmation.exec();
+        confirmed = confirmation.clickedButton() == deleteButton;
     }
     if (!confirmed)
     {

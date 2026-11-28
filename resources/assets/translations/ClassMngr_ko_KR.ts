@@ -10306,6 +10306,7 @@ Version: %2</source>
     <message><source>My Classes</source><translation>내 수업</translation></message>
     <message><source>Schedule</source><translation>일정</translation></message>
     <message><source>Classes</source><translation>수업</translation></message>
+    <message><source>Speaking Evaluation</source><translation>말하기 평가</translation></message>
     <message><source>Class Transfer</source><translation>수업 전송</translation></message>
     <message><source>Testing Classes</source><translation>테스트 수업</translation></message>
     <message><source>Sub Prep</source><translation>대체 수업 준비</translation></message>
@@ -11205,6 +11206,11 @@ GS 팀원: %8명 추가, %9명 업데이트, %10명 변경 없음.</translation>
     <message><source>The selected class cannot be deleted right now.</source><translation>현재 선택한 수업을 삭제할 수 없습니다.</translation></message>
     <message><source>Class changes could not be saved.</source><translation>수업 변경 내용을 저장하지 못했습니다.</translation></message>
     <message><source>Class changes could not be reloaded.</source><translation>수업 변경 내용을 다시 불러오지 못했습니다.</translation></message>
+</context>
+<context>
+    <name>NextClassesDeleteConfirmation</name>
+    <message><source>Delete</source><translation>삭제</translation></message>
+    <message><source>Cancel</source><translation>취소</translation></message>
 </context>
 <context>
     <name>TestingClassesManagerPage</name>

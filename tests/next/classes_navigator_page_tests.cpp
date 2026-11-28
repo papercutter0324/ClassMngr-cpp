@@ -2592,39 +2592,84 @@ void ClassesNavigatorPageTests::deleteDialogShowsClassNameAndHonorsBothChoices()
     QVERIFY(page);
     QCOMPARE(page->model()->classCount(), 1);
 
+    QStringList dialogTitles;
     QStringList dialogTexts;
-    QList<int> dialogButtons;
-    const auto chooseDialogButton = [page, &dialogTexts, &dialogButtons](
-        const QMessageBox::StandardButton choice) {
-        QTimer::singleShot(0, [choice, &dialogTexts, &dialogButtons] {
+    QStringList deleteButtonTexts;
+    QStringList cancelButtonTexts;
+    const auto chooseDialogButton = [page, &dialogTitles, &dialogTexts,
+            &deleteButtonTexts, &cancelButtonTexts](const QString& objectName) {
+        QTimer::singleShot(0, [objectName, &dialogTitles, &dialogTexts,
+                &deleteButtonTexts, &cancelButtonTexts] {
             auto* const dialog = qobject_cast<QMessageBox*>(
                 QApplication::activeModalWidget());
-            if (!dialog)
+            auto* const deleteButton = dialog
+                ? dialog->findChild<QPushButton*>(QStringLiteral(
+                    "classesDeleteConfirmationDelete"))
+                : nullptr;
+            auto* const cancelButton = dialog
+                ? dialog->findChild<QPushButton*>(QStringLiteral(
+                    "classesDeleteConfirmationCancel"))
+                : nullptr;
+            if (!dialog || !deleteButton || !cancelButton)
             {
+                if (dialog) dialog->reject();
                 return;
             }
+            dialogTitles.push_back(dialog->windowTitle());
             dialogTexts.push_back(dialog->text());
-            dialogButtons.push_back(static_cast<int>(dialog->standardButtons()));
-            if (QAbstractButton* const button = dialog->button(choice))
+            deleteButtonTexts.push_back(deleteButton->text());
+            cancelButtonTexts.push_back(cancelButton->text());
+            if (QPushButton* const button = dialog->findChild<QPushButton*>(objectName))
             {
                 button->click();
+            }
+            else
+            {
+                cancelButton->click();
             }
         });
         page->deleteClassButton()->click();
     };
 
-    chooseDialogButton(QMessageBox::No);
+    chooseDialogButton(QStringLiteral("classesDeleteConfirmationCancel"));
+    QCOMPARE(dialogTitles, QStringList{QStringLiteral("Delete Class")});
     QCOMPARE(dialogTexts,
         QStringList{QStringLiteral(
             "Delete E4 Theseus • M 9:00? This cannot be undone.")});
-    QCOMPARE(dialogButtons, QList<int>{static_cast<int>(
-        QMessageBox::Yes | QMessageBox::No)});
+    QCOMPARE(deleteButtonTexts, QStringList{QStringLiteral("Delete")});
+    QCOMPARE(cancelButtonTexts, QStringList{QStringLiteral("Cancel")});
     QCOMPARE(fixture.state.deleteCount, 0);
     QCOMPARE(page->model()->classCount(), 1);
 
-    chooseDialogButton(QMessageBox::Yes);
+    QTranslator koreanTranslator;
+    const QString translationPath = QStringLiteral(
+        CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY)
+        + QStringLiteral("/ClassMngr_ko_KR.qm");
+    QVERIFY2(koreanTranslator.load(translationPath), qPrintable(translationPath));
+    QVERIFY(qApp->installTranslator(&koreanTranslator));
+    QEvent koreanLanguageChange(QEvent::LanguageChange);
+    QCoreApplication::sendEvent(page, &koreanLanguageChange);
+
+    chooseDialogButton(QStringLiteral("classesDeleteConfirmationCancel"));
     QCOMPARE(dialogTexts.size(), 2);
-    QCOMPARE(dialogButtons.size(), 2);
+    QCOMPARE(dialogTitles.last(), QStringLiteral("수업 삭제"));
+    QCOMPARE(dialogTexts.last(), QStringLiteral(
+        "E4 Theseus • M 9:00 수업을 삭제하시겠습니까? 실행 취소할 수 없습니다."));
+    QCOMPARE(deleteButtonTexts.last(), QStringLiteral("삭제"));
+    QCOMPARE(cancelButtonTexts.last(), QStringLiteral("취소"));
+    QCOMPARE(fixture.state.deleteCount, 0);
+    QCOMPARE(page->model()->classCount(), 1);
+
+    QVERIFY(qApp->removeTranslator(&koreanTranslator));
+    QEvent englishLanguageChange(QEvent::LanguageChange);
+    QCoreApplication::sendEvent(page, &englishLanguageChange);
+    chooseDialogButton(QStringLiteral("classesDeleteConfirmationDelete"));
+    QCOMPARE(dialogTexts.size(), 3);
+    QCOMPARE(dialogTitles.last(), QStringLiteral("Delete Class"));
+    QCOMPARE(dialogTexts.last(), QStringLiteral(
+        "Delete E4 Theseus • M 9:00? This cannot be undone."));
+    QCOMPARE(deleteButtonTexts.last(), QStringLiteral("Delete"));
+    QCOMPARE(cancelButtonTexts.last(), QStringLiteral("Cancel"));
     QCOMPARE(fixture.state.deleteCount, 1);
     QCOMPARE(page->model()->classCount(), 0);
 }

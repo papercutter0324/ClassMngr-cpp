@@ -1,0 +1,791 @@
+{
+    "captures":  [
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Inter",
+                                                                                 "Pretendard Variable"
+                                                                             ],
+                                                       "resolvedFamily":  "Inter"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  0,
+                                         "fileName":  "classes-empty.tps",
+                                         "provenance":  "Created as a new empty v6 .tps by Legacy ApplicationServices::openDatabase; no class rows were inserted.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                        "fullWindow":  true,
+                                        "image":  "empty/en_US-light/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "No class rows in the shared v6 fixture.",
+                                                      "title":  "empty-state"
+                                                  },
+                                        "sha256":  "d71b812eeb8fcd16de460f1afa6ff0c247c7c827e4b01e7282962ba82728d521"
+                                    },
+                         "locale":  "en_US",
+                         "next":  {
+                                      "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                      "fullWindow":  true,
+                                      "image":  "empty/en_US-light/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "No class rows in the shared v6 fixture.",
+                                                    "title":  "empty-state"
+                                                },
+                                      "sha256":  "1222a4e58999c16a5a31c9a9a17854a96a77f57b37d25f5da969c7b6bc0811da"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "empty",
+                         "theme":  "light",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Inter",
+                                                                                 "Pretendard Variable"
+                                                                             ],
+                                                       "resolvedFamily":  "Inter"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-delete-confirmation.tps",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                        "fullWindow":  true,
+                                        "image":  "delete-confirmation/en_US-light/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "Delete \u0027E4 Level 02 • Teacher 01 • Fri/Mon/Tues/Wed/Thurs/Fri/Mon/Tues (5:00 / 6:00 / 3:00 / 4:00 / 5:00 / 6:00 / 3:00 / 4:00)\u0027?",
+                                                      "title":  "Delete Class"
+                                                  },
+                                        "sha256":  "c6973e6f314ee4831063fbd1f4d1a40a4727164b58fa304d598fbc26eeffd5fb"
+                                    },
+                         "locale":  "en_US",
+                         "next":  {
+                                      "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                      "fullWindow":  true,
+                                      "image":  "delete-confirmation/en_US-light/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "Delete E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01? This cannot be undone.",
+                                                    "title":  "Delete Class"
+                                                },
+                                      "sha256":  "9af87463b0c2cab148d61a6aed9bfb207d64560a012e9e985a368d4c8c878f6a"
+                                  },
+                         "selectedClassId":  25,
+                         "state":  "delete-confirmation",
+                         "theme":  "light",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Inter",
+                                                                                 "Pretendard Variable"
+                                                                             ],
+                                                       "resolvedFamily":  "Inter"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-list-read-error.tps",
+                                         "productionListReadDiagnostic":  "Loading bounded classes navigation failed: Parameter count mismatch",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture. The temporary copy was altered by dropping testing_classes; WorkspaceStore::openExisting accepted the reopened latest-v6 file without recreating that table, and the production Classes list read returned an error.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  false
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                        "fullWindow":  true,
+                                        "image":  "list-read-error/en_US-light/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location; the Legacy modal was presented from the PromptRequest emitted by production Classes navigation for deterministic offscreen capture.",
+                                                      "detailedText":  "Loading classes failed: no such table: testing_classes Unable to execute statement (database error 1)",
+                                                      "informativeText":  "",
+                                                      "message":  "Classes could not be loaded.",
+                                                      "title":  "Load Classes"
+                                                  },
+                                        "sha256":  "b5811fdb009de075175c1ce97d7b0274c08dde670cf65d2c5b6606920b36ea46"
+                                    },
+                         "locale":  "en_US",
+                         "next":  {
+                                      "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                      "fullWindow":  true,
+                                      "image":  "list-read-error/en_US-light/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab; the Classes read error is shown inline and has no modal window.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "The class list could not be loaded. Retry this page.\nLoading bounded classes navigation failed: Parameter count mismatch",
+                                                    "title":  "inline-status"
+                                                },
+                                      "sha256":  "0b0035e5a86fc2d14c77390d0b1491fedaa31b3df57f0767e946a05c26228bd5"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "list-read-error",
+                         "theme":  "light",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Inter",
+                                                                                 "Pretendard Variable"
+                                                                             ],
+                                                       "resolvedFamily":  "Inter"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  0,
+                                         "fileName":  "classes-empty.tps",
+                                         "provenance":  "Created as a new empty v6 .tps by Legacy ApplicationServices::openDatabase; no class rows were inserted.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                        "fullWindow":  true,
+                                        "image":  "empty/en_US-dark/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "No class rows in the shared v6 fixture.",
+                                                      "title":  "empty-state"
+                                                  },
+                                        "sha256":  "6951c54d992cae05c74287dac4daaae9e899cb0b2ae2918b2c4b04abee44008e"
+                                    },
+                         "locale":  "en_US",
+                         "next":  {
+                                      "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                      "fullWindow":  true,
+                                      "image":  "empty/en_US-dark/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "No class rows in the shared v6 fixture.",
+                                                    "title":  "empty-state"
+                                                },
+                                      "sha256":  "618c17265f1ed9964bbceeb7deab7b477df1989c4a96949b2cebe236c9a284d1"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "empty",
+                         "theme":  "dark",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Inter",
+                                                                                 "Pretendard Variable"
+                                                                             ],
+                                                       "resolvedFamily":  "Inter"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-delete-confirmation.tps",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                        "fullWindow":  true,
+                                        "image":  "delete-confirmation/en_US-dark/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "Delete \u0027E4 Level 02 • Teacher 01 • Fri/Mon/Tues/Wed/Thurs/Fri/Mon/Tues (5:00 / 6:00 / 3:00 / 4:00 / 5:00 / 6:00 / 3:00 / 4:00)\u0027?",
+                                                      "title":  "Delete Class"
+                                                  },
+                                        "sha256":  "d36f7e7ed82cb8be7bf25a0bd290013ed0c4e9e7ca410cf9f5edf037eed15d8d"
+                                    },
+                         "locale":  "en_US",
+                         "next":  {
+                                      "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                      "fullWindow":  true,
+                                      "image":  "delete-confirmation/en_US-dark/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "Delete E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01? This cannot be undone.",
+                                                    "title":  "Delete Class"
+                                                },
+                                      "sha256":  "0162fe461d1edcb47e78b2776e8803f74e7d33dbdf36dbddcc2eb111801d4bb9"
+                                  },
+                         "selectedClassId":  25,
+                         "state":  "delete-confirmation",
+                         "theme":  "dark",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Inter",
+                                                                                 "Pretendard Variable"
+                                                                             ],
+                                                       "resolvedFamily":  "Inter"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-list-read-error.tps",
+                                         "productionListReadDiagnostic":  "Loading bounded classes navigation failed: Parameter count mismatch",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture. The temporary copy was altered by dropping testing_classes; WorkspaceStore::openExisting accepted the reopened latest-v6 file without recreating that table, and the production Classes list read returned an error.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  false
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                        "fullWindow":  true,
+                                        "image":  "list-read-error/en_US-dark/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location; the Legacy modal was presented from the PromptRequest emitted by production Classes navigation for deterministic offscreen capture.",
+                                                      "detailedText":  "Loading classes failed: no such table: testing_classes Unable to execute statement (database error 1)",
+                                                      "informativeText":  "",
+                                                      "message":  "Classes could not be loaded.",
+                                                      "title":  "Load Classes"
+                                                  },
+                                        "sha256":  "f7c46602e27e58736aa7ed0218442ecc536b0f8f0537069c61c20d8f5535c172"
+                                    },
+                         "locale":  "en_US",
+                         "next":  {
+                                      "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                      "fullWindow":  true,
+                                      "image":  "list-read-error/en_US-dark/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab; the Classes read error is shown inline and has no modal window.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "The class list could not be loaded. Retry this page.\nLoading bounded classes navigation failed: Parameter count mismatch",
+                                                    "title":  "inline-status"
+                                                },
+                                      "sha256":  "fcff1559a3c1914c0ceb2a47401603efdc90e98138483f6c7bb3ae29eb21a6cd"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "list-read-error",
+                         "theme":  "dark",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Pretendard Variable",
+                                                                                 "Inter"
+                                                                             ],
+                                                       "resolvedFamily":  "Pretendard Variable"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  0,
+                                         "fileName":  "classes-empty.tps",
+                                         "provenance":  "Created as a new empty v6 .tps by Legacy ApplicationServices::openDatabase; no class rows were inserted.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                        "fullWindow":  true,
+                                        "image":  "empty/ko_KR-light/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "No class rows in the shared v6 fixture.",
+                                                      "title":  "empty-state"
+                                                  },
+                                        "sha256":  "7753490a74c1ea99c4d1f34d335e767e4b64240917f55616238eb7f93a818af5"
+                                    },
+                         "locale":  "ko_KR",
+                         "next":  {
+                                      "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                      "fullWindow":  true,
+                                      "image":  "empty/ko_KR-light/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "No class rows in the shared v6 fixture.",
+                                                    "title":  "empty-state"
+                                                },
+                                      "sha256":  "084509177eb6f129aee322b317336a422315531f48df40a27a090d4dd242502d"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "empty",
+                         "theme":  "light",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Pretendard Variable",
+                                                                                 "Inter"
+                                                                             ],
+                                                       "resolvedFamily":  "Pretendard Variable"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-delete-confirmation.tps",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                        "fullWindow":  true,
+                                        "image":  "delete-confirmation/ko_KR-light/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "\u0027E4 Level 02 • Teacher 01 • Fri/Mon/Tues/Wed/Thurs/Fri/Mon/Tues (5:00 / 6:00 / 3:00 / 4:00 / 5:00 / 6:00 / 3:00 / 4:00)\u0027을(를) 삭제할까요?",
+                                                      "title":  "수업 삭제"
+                                                  },
+                                        "sha256":  "900e52c4fc71ead89a3d17232a8af48ab3592bb58ee65e1699c60d58d324e9a9"
+                                    },
+                         "locale":  "ko_KR",
+                         "next":  {
+                                      "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                      "fullWindow":  true,
+                                      "image":  "delete-confirmation/ko_KR-light/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01 수업을 삭제하시겠습니까? 실행 취소할 수 없습니다.",
+                                                    "title":  "수업 삭제"
+                                                },
+                                      "sha256":  "53b56b88b72ddbdf7544f7a401fc89c1c21ec6d6c5de5ae2fca29fdb859f369d"
+                                  },
+                         "selectedClassId":  25,
+                         "state":  "delete-confirmation",
+                         "theme":  "light",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Pretendard Variable",
+                                                                                 "Inter"
+                                                                             ],
+                                                       "resolvedFamily":  "Pretendard Variable"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-list-read-error.tps",
+                                         "productionListReadDiagnostic":  "Loading bounded classes navigation failed: Parameter count mismatch",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture. The temporary copy was altered by dropping testing_classes; WorkspaceStore::openExisting accepted the reopened latest-v6 file without recreating that table, and the production Classes list read returned an error.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  false
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                        "fullWindow":  true,
+                                        "image":  "list-read-error/ko_KR-light/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location; the Legacy modal was presented from the PromptRequest emitted by production Classes navigation for deterministic offscreen capture.",
+                                                      "detailedText":  "Loading classes failed: no such table: testing_classes Unable to execute statement (database error 1)",
+                                                      "informativeText":  "",
+                                                      "message":  "Classes could not be loaded.",
+                                                      "title":  "Load Classes"
+                                                  },
+                                        "sha256":  "3f443da97fd5c923b84c8518c05e2fdf25c399ee7cf36afa7c2068cf44788f72"
+                                    },
+                         "locale":  "ko_KR",
+                         "next":  {
+                                      "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                      "fullWindow":  true,
+                                      "image":  "list-read-error/ko_KR-light/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab; the Classes read error is shown inline and has no modal window.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "수업 목록을 불러오지 못했습니다. 이 페이지에서 다시 시도하세요.\nLoading bounded classes navigation failed: Parameter count mismatch",
+                                                    "title":  "inline-status"
+                                                },
+                                      "sha256":  "ba71ffbe508c32758fc86d82b958464b64aee5d0882a54323eeabb48c6388ecb"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "list-read-error",
+                         "theme":  "light",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Pretendard Variable",
+                                                                                 "Inter"
+                                                                             ],
+                                                       "resolvedFamily":  "Pretendard Variable"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  0,
+                                         "fileName":  "classes-empty.tps",
+                                         "provenance":  "Created as a new empty v6 .tps by Legacy ApplicationServices::openDatabase; no class rows were inserted.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                        "fullWindow":  true,
+                                        "image":  "empty/ko_KR-dark/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "No class rows in the shared v6 fixture.",
+                                                      "title":  "empty-state"
+                                                  },
+                                        "sha256":  "0afd9ea88fda6b70f77203ce9fd0e03e37d86293c9112d78805211a3d877e015"
+                                    },
+                         "locale":  "ko_KR",
+                         "next":  {
+                                      "fixtureSha256":  "85c23437621fe67361b38157bb53acdb19e78573ebaa0297fad769b71ad0c9e9",
+                                      "fullWindow":  true,
+                                      "image":  "empty/ko_KR-dark/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "No class rows in the shared v6 fixture.",
+                                                    "title":  "empty-state"
+                                                },
+                                      "sha256":  "0d7df1dde2d28d6d29061d638ba62915763713b8b61e5699bfac82e6a99963df"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "empty",
+                         "theme":  "dark",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Pretendard Variable",
+                                                                                 "Inter"
+                                                                             ],
+                                                       "resolvedFamily":  "Pretendard Variable"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-delete-confirmation.tps",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  true
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                        "fullWindow":  true,
+                                        "image":  "delete-confirmation/ko_KR-dark/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                      "detailedText":  "",
+                                                      "informativeText":  "",
+                                                      "message":  "\u0027E4 Level 02 • Teacher 01 • Fri/Mon/Tues/Wed/Thurs/Fri/Mon/Tues (5:00 / 6:00 / 3:00 / 4:00 / 5:00 / 6:00 / 3:00 / 4:00)\u0027을(를) 삭제할까요?",
+                                                      "title":  "수업 삭제"
+                                                  },
+                                        "sha256":  "d26bd42aef7bfc9bbc3cca23494af8a794515bcf428ec245a2e9b9f97259d271"
+                                    },
+                         "locale":  "ko_KR",
+                         "next":  {
+                                      "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                      "fullWindow":  true,
+                                      "image":  "delete-confirmation/ko_KR-dark/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01 수업을 삭제하시겠습니까? 실행 취소할 수 없습니다.",
+                                                    "title":  "수업 삭제"
+                                                },
+                                      "sha256":  "ef98c85a6c8c4f7a69f768c1362709ddd36cb443b945df05dc7e1d40ee8e151c"
+                                  },
+                         "selectedClassId":  25,
+                         "state":  "delete-confirmation",
+                         "theme":  "dark",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     },
+                     {
+                         "activeApplicationFont":  {
+                                                       "hangulSyllableU+AC00InActiveFont":  true,
+                                                       "requestedFamilies":  [
+                                                                                 "Pretendard Variable",
+                                                                                 "Inter"
+                                                                             ],
+                                                       "resolvedFamily":  "Pretendard Variable"
+                                                   },
+                         "fixture":  {
+                                         "classCount":  96,
+                                         "fileName":  "classes-list-read-error.tps",
+                                         "productionListReadDiagnostic":  "Loading bounded classes navigation failed: Parameter count mismatch",
+                                         "provenance":  "Temporary copy of the tracked 96-class visual fixture. The temporary copy was altered by dropping testing_classes; WorkspaceStore::openExisting accepted the reopened latest-v6 file without recreating that table, and the production Classes list read returned an error.",
+                                         "schemaVersion":  6,
+                                         "sha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                         "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                                         "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                                         "temporary":  true,
+                                         "testingClassesTablePresent":  false
+                                     },
+                         "legacy":  {
+                                        "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                        "fullWindow":  true,
+                                        "image":  "list-read-error/ko_KR-dark/legacy.png",
+                                        "modal":  {
+                                                      "captureComposition":  "Full-window QWidget grab with the visible top-level QMessageBox grab composited at its shell-relative location; the Legacy modal was presented from the PromptRequest emitted by production Classes navigation for deterministic offscreen capture.",
+                                                      "detailedText":  "Loading classes failed: no such table: testing_classes Unable to execute statement (database error 1)",
+                                                      "informativeText":  "",
+                                                      "message":  "Classes could not be loaded.",
+                                                      "title":  "Load Classes"
+                                                  },
+                                        "sha256":  "676f91b5840fae6caf9c8c1a6addef0c1e632201b78849fb6e9bfd6948abbcfa"
+                                    },
+                         "locale":  "ko_KR",
+                         "next":  {
+                                      "fixtureSha256":  "103f9bc61086f280f2bfdc3225256413e6d84064ef2df9e6eaa4208b03daeceb",
+                                      "fullWindow":  true,
+                                      "image":  "list-read-error/ko_KR-dark/next.png",
+                                      "modal":  {
+                                                    "captureComposition":  "Full-window QWidget grab; the Classes read error is shown inline and has no modal window.",
+                                                    "detailedText":  "",
+                                                    "informativeText":  "",
+                                                    "message":  "수업 목록을 불러오지 못했습니다. 이 페이지에서 다시 시도하세요.\nLoading bounded classes navigation failed: Parameter count mismatch",
+                                                    "title":  "inline-status"
+                                                },
+                                      "sha256":  "8de63ac772efa56c10c5117fea1fb10892e221211027a66bddbd5acc0ba175bd"
+                                  },
+                         "selectedClassId":  0,
+                         "state":  "list-read-error",
+                         "theme":  "dark",
+                         "viewport":  {
+                                          "height":  600,
+                                          "width":  800
+                                      }
+                     }
+                 ],
+    "comparisonScope":  "Semantic state matching only. The Legacy and Next navigation and page presentations differ, so these captures do not claim pixel parity.",
+    "fixturePairing":  "Each Legacy/Next pair used the same temporary .tps path and fixture SHA-256; fixtures were discarded with QTemporaryDir after both applications closed.",
+    "legacyComposition":  "Production MainWindow opened the temporary .tps and navigated through the real sidebar Classes route.",
+    "localesAndThemes":  [
+                             {
+                                 "locale":  "en_US",
+                                 "theme":  "light"
+                             },
+                             {
+                                 "locale":  "en_US",
+                                 "theme":  "dark"
+                             },
+                             {
+                                 "locale":  "ko_KR",
+                                 "theme":  "light"
+                             },
+                             {
+                                 "locale":  "ko_KR",
+                                 "theme":  "dark"
+                             }
+                         ],
+    "modalCapture":  "For modal images, the shell and visible top-level QMessageBox were grabbed separately, then composited at the QMessageBox shell-relative location for deterministic Qt offscreen capture.",
+    "nextComposition":  "Production ApplicationBootstrap opened the same temporary .tps and navigated through its production ApplicationShell navigation tree to Classes.",
+    "parityClaim":  false,
+    "purpose":  "Matched empty, delete-confirmation, and Classes list-read-error full-window captures from the production Legacy MainWindow and Next ApplicationBootstrap navigation paths.",
+    "states":  [
+                   "empty",
+                   "delete-confirmation",
+                   "list-read-error"
+               ],
+    "viewport":  {
+                     "height":  600,
+                     "width":  800
+                 },
+    "provenance":  {
+                       "sourceRevision":  "677eb415f6bc401af63f170c9c5eb3a1913fa03f",
+                       "workingTreeInputs":  [
+                                                 {
+                                                     "path":  "src/next/ui/classes_navigator_page.cpp",
+                                                     "sha256":  "8d471b62e087c6158f41c3d59dc1ec08b292fe9c5facf6f97c446c8addb1493d"
+                                                 },
+                                                 {
+                                                     "path":  "resources/assets/translations/ClassMngr_ko_KR.ts",
+                                                     "sha256":  "b9de22c32c4754d752fe13d260aa35742ea32def0a12c48b73713e4c2e2290bd"
+                                                 },
+                                                 {
+                                                     "path":  "tests/next/classes_navigator_page_tests.cpp",
+                                                     "sha256":  "d292099b673a1a9119bc19cd7782938931eb963cb43526db9817bcfb3eaa4f48"
+                                                 },
+                                                 {
+                                                     "path":  "tests/next/application_bootstrap_tests.cpp",
+                                                     "sha256":  "b4e12852d2def481f6828b1d0b3027e1776435816b1bebe053f40d97336b45d9"
+                                                 },
+                                                 {
+                                                     "path":  "tests/next/classes_full_window_state_visual_capture.cpp",
+                                                     "sha256":  "71bcb15cfd7736b54be4542fa779a9007e1eb4b8243a9a4deb36b6b6faeb83f6"
+                                                 },
+                                                 {
+                                                     "path":  "docs/qt-rewrite/phase-4-resource-inventory.json",
+                                                     "sha256":  "1a362c0880611e407b136d82d3ec5d972ec464f35e3e727a46e8a14c554021a1"
+                                                 }
+                                             ],
+                       "captureDate":  "2026-11-28",
+                       "capturedAtLocal":  "2026-11-28T15:20:40+09:00",
+                       "timezone":  "Korea Standard Time",
+                       "platform":  "Windows x64",
+                       "windowsVersion":  "Microsoft Windows NT 10.0.26300.0",
+                       "processArchitecture":  "AMD64",
+                       "qtVersion":  "6.12.0 (MSVC 2022 x64)",
+                       "generator":  "Visual Studio 18 2026",
+                       "buildConfiguration":  "Debug",
+                       "buildCommand":  "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNextClassesNavigatorPageTests ClassMngrNextBootstrapTests ClassMngrNextClassesFullWindowStateVisualCapture --parallel 4",
+                       "buildExitCode":  0,
+                       "qtStyle":  "Fusion",
+                       "qtPlatform":  "offscreen",
+                       "scaleFactor":  1,
+                       "viewport":  {
+                                        "width":  800,
+                                        "height":  600,
+                                        "composition":  "Full-window capture"
+                                    },
+                       "captureTarget":  "ClassMngrNextClassesFullWindowStateVisualCapture",
+                       "captureCtest":  {
+                                            "name":  "ClassMngrNextClassesFullWindowStateVisualCapture",
+                                            "exitCode":  0,
+                                            "durationSeconds":  121.41
+                                        },
+                       "focusedChecks":  [
+                                             {
+                                                 "target":  "ClassMngrNextClassesNavigatorPageTests",
+                                                 "function":  "deleteDialogShowsClassNameAndHonorsBothChoices",
+                                                 "exitCode":  0,
+                                                 "result":  "3 passed, 0 failed"
+                                             },
+                                             {
+                                                 "target":  "ClassMngrNextBootstrapTests",
+                                                 "function":  "shellAppearanceUsesSelectedThemeAndLanguage",
+                                                 "exitCode":  0,
+                                                 "result":  "6 passed, 0 failed; English/Korean, light/dark data rows"
+                                             }
+                                         ],
+                       "localesAndThemes":  [
+                                                {
+                                                    "locale":  "en_US",
+                                                    "theme":  "light"
+                                                },
+                                                {
+                                                    "locale":  "en_US",
+                                                    "theme":  "dark"
+                                                },
+                                                {
+                                                    "locale":  "ko_KR",
+                                                    "theme":  "light"
+                                                },
+                                                {
+                                                    "locale":  "ko_KR",
+                                                    "theme":  "dark"
+                                                }
+                                            ],
+                       "states":  [
+                                      "empty",
+                                      "delete-confirmation",
+                                      "list-read-error"
+                                  ],
+                       "routes":  {
+                                      "legacy":  "Production Legacy MainWindow, route navigation",
+                                      "next":  "Production Next ApplicationBootstrap and ApplicationShell navigation"
+                                  },
+                       "fixtureSeam":  "For the list-read-error fixture only, classTeacherAssignmentsReadForNavigationForTesting supplies an empty assignment snapshot; production Classes list read remains the genuine altered-workspace failure.",
+                       "visualReview":  "All 24 full-window images reviewed. Korean Next navigation shows 말하기 평가; Korean Next delete controls show 삭제 and 취소; selected class 25 confirmation is visible. Next list-read-error retains localized status, Retry, and the raw English technical detail. The unrelated teacher-assignment bottom status is absent. Legacy-only English strings and the raw technical diagnostic remain documented baseline behavior; no pixel-parity claim."
+                   }
+}

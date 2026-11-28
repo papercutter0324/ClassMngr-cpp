@@ -4,6 +4,41 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 50 Windows x64 Classes parity/transfer boundary acceptance
+
+Accepted C50 for focused Windows x64 after Next localization and capture-fixture
+repairs and independent verification. The Next delete dialog now has explicit
+translated Delete/Cancel labels in a dedicated context; Korean `NextNavigation`
+adds `Speaking Evaluation` (`말하기 평가`). The capture fixture uses
+`classTeacherAssignmentsReadForNavigationForTesting` to retain the intended
+Classes list-read failure without the unrelated missing-table teacher-
+assignment warning. Legacy-only Korean strings were left unchanged; some Legacy
+English strings and the raw technical diagnostic remain documented baseline
+behavior, so no complete Legacy localization is claimed. Regression tests
+cover the translated delete labels and Korean navigation label.
+
+The canonical resource inventory check
+`python scripts/phase4/generate_resource_inventory.py --check` passed after the
+translation edits. The reviewed-access incremental Debug build of nine targets
+in standard `build/windows-x64-debug` succeeded after sandbox FileTracker and
+generated-resource access failures. Focused CTests #333, #336, #340, #345, and
+#424–#427 passed 8/8 (148.40 s); bootstrap slot
+`shellAppearanceUsesSelectedThemeAndLanguage` passed all six rows. No full-suite
+result is claimed.
+
+The final offscreen package has 24 hash/dimension-verified 800×600 PNGs and a
+manifest: empty, delete-confirmation, and list-read-error states × English/
+Korean × Light/Dark × production Legacy MainWindow and Next ApplicationBootstrap
+routes. Next Korean navigation/delete labels, localized error status and Retry,
+and the raw English diagnostic are visible; the unrelated assignment warning
+is absent. The original 25-file, 15-directory, 1,618,459-byte build output was
+restored and hash-verified. C20/C25 artifacts remain preserved; C25 transfer
+inputs did not change apart from a whole-file CMake hash whose diff is outside
+the transfer target block, so its package was not refreshed.
+
+This is focused Windows x64 offscreen evidence, not complete phase parity or
+native-window behavior. See the [C50 capture package](../../captures/next-c50-classes-full-window-windows-x64-20261128/).
+
 ### 2026-11-28 — Candidate 49 Windows x64 Workspace Calendar acceptance
 
 Accepted C49 for focused Windows x64 after production repair and independent

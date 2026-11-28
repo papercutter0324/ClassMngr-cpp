@@ -5748,6 +5748,7 @@ void ApplicationBootstrapTests::shellAppearanceUsesSelectedThemeAndLanguage()
         {"my_workspace", "My Workspace", "내 작업 공간"},
         {"my_classes", "My Classes", "내 수업"},
         {"classes", "Classes", "수업"},
+        {"speaking_evaluation", "Speaking Evaluation", "말하기 평가"},
         {"sub_prep", "Sub Prep", "대체 수업 준비"},
         {"native_english_teachers", "Native English Teachers", "원어민 영어 교사"},
         {"gs_team", "GS Team", "GS 팀"},
