@@ -1,0 +1,283 @@
+﻿{
+    "taskId":  "P10-C51-WIN64-NORMAL-SCHEDULE-OUTPUT",
+    "sourceRevision":  "467cb42a7a5e2c78cc8cde6295fdad7d6447b062",
+    "captureDate":  "2026-11-28",
+    "capturedAt":  "2026-11-28T16:12:31+09:00",
+    "packagePath":  "captures/next-c51-schedule-import-output-windows-x64-20261128",
+    "platform":  {
+                     "architecture":  "x86_64",
+                     "operatingSystem":  "windows 11",
+                     "product":  "Windows 11 Version 26H2",
+                     "qtVersion":  "6.12.0"
+                 },
+    "runtime":  {
+                    "renderDpi":  150,
+                    "platform":  "Qt offscreen",
+                    "qtVersion":  "6.12.0",
+                    "architecture":  "x86_64",
+                    "scaleFactor":  1
+                },
+    "fixture":  {
+                    "candidateCountTotal":  96,
+                    "path":  "tests/fixtures/imports/schedule_import_c51_conflict_free_5_blocks.xlsx",
+                    "sha256":  "2975f63c860113a7eecc7f1ba3dba965d9f68b88e0938c7715a4dc2009c3d742",
+                    "blocks":  [
+                                   {
+                                       "reloadedScheduleTableRows":  7,
+                                       "blockName":  "김선생",
+                                       "persistedClassInfoCount":  20,
+                                       "blockNumber":  1,
+                                       "classDecisionCount":  20,
+                                       "teacherDecisionCount":  1,
+                                       "reloadedVisibleClassCount":  20,
+                                       "persistedScheduleRowCount":  20,
+                                       "candidateCount":  20,
+                                       "persistedClassCount":  20,
+                                       "appliedCandidateCount":  20,
+                                       "reloadedScheduleEntryCount":  20
+                                   },
+                                   {
+                                       "reloadedScheduleTableRows":  7,
+                                       "blockName":  "이선생",
+                                       "persistedClassInfoCount":  20,
+                                       "blockNumber":  2,
+                                       "classDecisionCount":  20,
+                                       "teacherDecisionCount":  1,
+                                       "reloadedVisibleClassCount":  20,
+                                       "persistedScheduleRowCount":  20,
+                                       "candidateCount":  20,
+                                       "persistedClassCount":  20,
+                                       "appliedCandidateCount":  20,
+                                       "reloadedScheduleEntryCount":  20
+                                   },
+                                   {
+                                       "reloadedScheduleTableRows":  7,
+                                       "blockName":  "박선생",
+                                       "persistedClassInfoCount":  20,
+                                       "blockNumber":  3,
+                                       "classDecisionCount":  20,
+                                       "teacherDecisionCount":  1,
+                                       "reloadedVisibleClassCount":  20,
+                                       "persistedScheduleRowCount":  20,
+                                       "candidateCount":  20,
+                                       "persistedClassCount":  20,
+                                       "appliedCandidateCount":  20,
+                                       "reloadedScheduleEntryCount":  20
+                                   },
+                                   {
+                                       "reloadedScheduleTableRows":  7,
+                                       "blockName":  "최선생",
+                                       "persistedClassInfoCount":  20,
+                                       "blockNumber":  4,
+                                       "classDecisionCount":  20,
+                                       "teacherDecisionCount":  1,
+                                       "reloadedVisibleClassCount":  20,
+                                       "persistedScheduleRowCount":  20,
+                                       "candidateCount":  20,
+                                       "persistedClassCount":  20,
+                                       "appliedCandidateCount":  20,
+                                       "reloadedScheduleEntryCount":  20
+                                   },
+                                   {
+                                       "reloadedScheduleTableRows":  7,
+                                       "blockName":  "정선생",
+                                       "persistedClassInfoCount":  16,
+                                       "blockNumber":  5,
+                                       "classDecisionCount":  16,
+                                       "teacherDecisionCount":  1,
+                                       "reloadedVisibleClassCount":  16,
+                                       "persistedScheduleRowCount":  16,
+                                       "candidateCount":  16,
+                                       "persistedClassCount":  16,
+                                       "appliedCandidateCount":  16,
+                                       "reloadedScheduleEntryCount":  16
+                                   }
+                               ],
+                    "transactionInterpretation":  "Five block-level applies in separate temporary .tps workspaces; no 96-candidate transaction was performed."
+                },
+    "capture":  {
+                    "workspaceIncludedInPackage":  false,
+                    "capturedWorkspaceBytes":  143360,
+                    "ctestId":  617,
+                    "capturedWorkspaceHash":  "a0148dd17aed52c357a93d68c8828b863e7bf5b969156ea3c96c043f57c3dc4b",
+                    "physicalPrintPerformed":  false,
+                    "state":  "block 2 imported into separate temporary .tps workspace and reopened/reloaded",
+                    "test":  "ClassMngrNextNormalScheduleImportIntegrationTests",
+                    "result":  "passed 1/1 under reviewed access",
+                    "outputEnvironmentVariable":  "CLASSMNGR_C51_SCHEDULE_OUTPUT_DIR"
+                },
+    "outputSettings":  {
+                           "profileName":  "Alice",
+                           "style":  "Excel",
+                           "koreanFont":  "Pretendard Variable,15,-1,5,400,0,0,0,0,0,0,0,0,0,0,128,,0,0",
+                           "englishFont":  "Inter,14,-1,5,400,0,0,0,0,0,0,0,0,0,0,128,,0,0",
+                           "orientation":  "Landscape",
+                           "outputKind":  "SaveAsPdf",
+                           "showEnglishNames":  false,
+                           "theme":  "Light",
+                           "koreanFontFamilyAvailable":  true,
+                           "englishFontFamilyAvailable":  true,
+                           "locale":  "en_US"
+                       },
+    "pageGeometry":  {
+                         "renderedDpi":  150,
+                         "pageRasterWidth":  1754,
+                         "sideBySideWidth":  3508,
+                         "pageSize":  "A4 landscape",
+                         "sideBySideHeight":  1240,
+                         "pageHeightPoints":  595,
+                         "pageRasterHeight":  1240,
+                         "pdfPageCount":  1,
+                         "pageWidthPoints":  842
+                     },
+    "pdfs":  [
+                 {
+                     "route":  "legacy",
+                     "file":  "legacy-schedule.pdf",
+                     "sha256":  "b9eb25931a90de437c0ab858cf0f8e541fb5211163ef146b83ccbd13ee5ff257",
+                     "pageCount":  1,
+                     "pageSizePoints":  "842x595",
+                     "expectedTextFound":  [
+                                               "Alice",
+                                               "E6-Helios",
+                                               "E6-Poseidon",
+                                               "E6-Gaia",
+                                               "E6-Hera"
+                                           ]
+                 },
+                 {
+                     "route":  "next",
+                     "file":  "next-schedule.pdf",
+                     "sha256":  "96df722d83c09ddeddd5503fcc75713f3a05bac0203ab5db9db8feafd8289986",
+                     "pageCount":  1,
+                     "pageSizePoints":  "842x595",
+                     "expectedTextFound":  [
+                                               "Alice",
+                                               "E6-Helios",
+                                               "E6-Poseidon",
+                                               "E6-Gaia",
+                                               "E6-Hera"
+                                           ]
+                 }
+             ],
+    "renderComparison":  {
+                             "scope":  "Legacy and Next renders from the same Windows run",
+                             "meanAbsoluteChannelDifference":  0,
+                             "changedPixelFraction":  0,
+                             "changedPixels":  0,
+                             "visuallyReviewed":  true
+                         },
+    "frozenMacBaselineComparison":  {
+                                        "changedPixelFraction":  0.056628627652922356,
+                                        "changedPixels":  123165,
+                                        "comparable":  true,
+                                        "fontLimit":  "when Inter and Pretendard are unavailable, schedule output uses Helvetica Neue on macOS, Segoe UI on Windows, and QFontDatabase::systemFont(GeneralFont) elsewhere as its final font-family fallback",
+                                        "host":  "Windows 11 Version 26H2",
+                                        "imageHeight":  1240,
+                                        "imageWidth":  1754,
+                                        "meanAbsoluteChannelDifference":  6.435202793001557,
+                                        "referenceImage":  "docs/qt-rewrite/visual-baseline/next/phase-7/schedule-import-output-c51/legacy-page-1.png",
+                                        "renderedDpi":  150
+                                    },
+    "images":  [
+                   {
+                       "file":  "legacy-page-1.png",
+                       "width":  1754,
+                       "height":  1240,
+                       "sha256":  "c578e45401506df4414e85dc378e37c75df317744efc4eeb41c2fed8087ce70d"
+                   },
+                   {
+                       "file":  "next-page-1.png",
+                       "width":  1754,
+                       "height":  1240,
+                       "sha256":  "c578e45401506df4414e85dc378e37c75df317744efc4eeb41c2fed8087ce70d"
+                   },
+                   {
+                       "file":  "page-comparison.png",
+                       "width":  3508,
+                       "height":  1240,
+                       "sha256":  "8f3f8b541395aae95ec2d736ac292b45e0a1bfce1b27727eb4d5ed10b46da80c"
+                   }
+               ],
+    "packagePayload":  [
+                           {
+                               "file":  "block-apply-evidence.json",
+                               "bytes":  2874,
+                               "sha256":  "d9125541591655ff5d78da71e6e1be235db4703c12ecfa5b296f308d460caf28"
+                           },
+                           {
+                               "file":  "output-evidence.json",
+                               "bytes":  3865,
+                               "sha256":  "2f94389ada7e51cbd6031ba0f67b34305912984fd0620a63184643e78a9d3d50"
+                           },
+                           {
+                               "file":  "legacy-schedule.pdf",
+                               "bytes":  23557,
+                               "sha256":  "b9eb25931a90de437c0ab858cf0f8e541fb5211163ef146b83ccbd13ee5ff257"
+                           },
+                           {
+                               "file":  "next-schedule.pdf",
+                               "bytes":  23557,
+                               "sha256":  "96df722d83c09ddeddd5503fcc75713f3a05bac0203ab5db9db8feafd8289986"
+                           },
+                           {
+                               "file":  "legacy-page-1.png",
+                               "bytes":  240387,
+                               "sha256":  "c578e45401506df4414e85dc378e37c75df317744efc4eeb41c2fed8087ce70d"
+                           },
+                           {
+                               "file":  "next-page-1.png",
+                               "bytes":  240387,
+                               "sha256":  "c578e45401506df4414e85dc378e37c75df317744efc4eeb41c2fed8087ce70d"
+                           },
+                           {
+                               "file":  "page-comparison.png",
+                               "bytes":  283934,
+                               "sha256":  "8f3f8b541395aae95ec2d736ac292b45e0a1bfce1b27727eb4d5ed10b46da80c"
+                           }
+                       ],
+    "verification":  {
+                         "pdfHashesMatchEvidence":  true,
+                         "expectedPdfTextPresentInBothRoutes":  true,
+                         "fiveBlockCountAndPersistenceChecksPassed":  true,
+                         "fullPhysicalPrintNotTested":  true,
+                         "legacyNextCurrentRunRasterDifferenceZero":  true
+                     },
+    "build":  {
+                  "command":  "cmake --build build/windows-x64-debug --config Debug --target ClassMngrSchedulePrintModelTests ClassMngrScheduleBuilderTests ClassMngrSchedulePrintPdfTests ClassMngrNextSchedulePageTests ClassMngrNextScheduleOutputAdapterTests ClassMngrNextNormalScheduleImportIntegrationTests --parallel 4",
+                  "reviewedAccess":  true,
+                  "result":  "passed"
+              },
+    "tests":  [
+                  {
+                      "ctestId":  157,
+                      "result":  "passed",
+                      "name":  "ClassMngrSchedulePrintModelTests"
+                  },
+                  {
+                      "ctestId":  160,
+                      "result":  "passed",
+                      "name":  "ClassMngrScheduleBuilderTests"
+                  },
+                  {
+                      "ctestId":  161,
+                      "result":  "passed",
+                      "name":  "ClassMngrSchedulePrintPdfTests"
+                  },
+                  {
+                      "ctestId":  615,
+                      "result":  "passed",
+                      "name":  "ClassMngrNextSchedulePageTests"
+                  },
+                  {
+                      "ctestId":  616,
+                      "result":  "passed",
+                      "name":  "ClassMngrNextScheduleOutputAdapterTests"
+                  },
+                  {
+                      "ctestId":  617,
+                      "result":  "passed under reviewed access",
+                      "name":  "ClassMngrNextNormalScheduleImportIntegrationTests"
+                  }
+              ]
+}

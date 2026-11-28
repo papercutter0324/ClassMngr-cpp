@@ -38,9 +38,9 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-28
-- Current note: Phase 10 remains In progress. Candidate 50 (Classes
-  parity/transfer boundary) is accepted for focused Windows x64 verification;
-  Candidate 51 (Schedule import/output follow-up) is active following the C50
+- Current note: Phase 10 remains In progress. Candidate 51 (Schedule
+  import/output follow-up) is accepted for focused Windows x64 verification;
+  Candidate 52 (Document Catalog live-locale behavior) is next after the C51
   acceptance commit. Page-owned preference surfaces, macOS x86_64 runtime, and
   broader cross-platform gates remain open. See the [current slice-batch
   tracker](Current-Slice-Batches.md) for live scope and the [Phase 10 progress

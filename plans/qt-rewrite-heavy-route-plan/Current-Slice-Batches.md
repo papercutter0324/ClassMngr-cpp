@@ -1,11 +1,10 @@
 # Current Slice Batches
 
-## Active batch - Phase 10 supplemental Windows x64 (Candidates 51-53)
+## Active batch - Phase 10 supplemental Windows x64 (Candidates 52-53)
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 51 - Schedule import/output follow-up | In progress - Following the C50 acceptance commit, run the current normal-schedule integration target, then cover Schedule page/output and five-block comparisons. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1669)) |
-| Candidate 52 - Document Catalog live-locale behavior | Queued - Verify the bootstrap live-locale switch and run catalog/viewer tests and captures. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1701)) |
+| Candidate 52 - Document Catalog live-locale behavior | Queued - Next after the C51 acceptance commit: verify the bootstrap live-locale switch and run catalog/viewer tests and captures. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1701)) |
 | Candidate 53 - Sub Prep PDF text mapping/output parity | Queued - Run PDF finalizer/package tests and capture current C53 SQL parity output. ([Phase 7 scope](08-Phase-7-Progress-Log.md#L1726)) |
 
 When starting Candidate 52, begin next-batch discovery; do not add the next

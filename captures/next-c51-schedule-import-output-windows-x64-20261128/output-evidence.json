@@ -1,0 +1,113 @@
+{
+    "appliedBlock": "이선생",
+    "appliedCandidateCount": 20,
+    "blockNumber": 2,
+    "comparison": {
+        "changedPixelFraction": 0,
+        "changedPixels": 0,
+        "imageHeight": 1240,
+        "imageWidth": 1754,
+        "legacyImage": "legacy-page-1.png",
+        "meanAbsoluteChannelDifference": 0,
+        "nextImage": "next-page-1.png",
+        "renderedDpi": 150,
+        "representativePageIndex": 0,
+        "sideBySideImage": "page-comparison.png",
+        "tolerance": {
+            "maximumChangedPixelFraction": 0.001,
+            "maximumMeanAbsoluteChannelDifference": 0.5,
+            "scope": "Same-platform Legacy-to-Next raster; cross-platform font and QtPdf variation is measured against the frozen image but is not pixel-gated."
+        }
+    },
+    "expectedText": [
+        {
+            "expectedTextFound": [
+                "Alice",
+                "E6-Helios",
+                "E6-Poseidon",
+                "E6-Gaia",
+                "E6-Hera"
+            ],
+            "pageCount": 1,
+            "route": "Legacy"
+        },
+        {
+            "expectedTextFound": [
+                "Alice",
+                "E6-Helios",
+                "E6-Poseidon",
+                "E6-Gaia",
+                "E6-Hera"
+            ],
+            "pageCount": 1,
+            "route": "Next"
+        }
+    ],
+    "frozenBaselineComparison": {
+        "changedPixelFraction": 0.056628627652922356,
+        "changedPixels": 123165,
+        "comparable": true,
+        "fontLimit": "when Inter and Pretendard are unavailable, schedule output uses Helvetica Neue on macOS, Segoe UI on Windows, and QFontDatabase::systemFont(GeneralFont) elsewhere as its final font-family fallback",
+        "host": "Windows 11 Version 26H2",
+        "imageHeight": 1240,
+        "imageWidth": 1754,
+        "meanAbsoluteChannelDifference": 6.435202793001557,
+        "referenceImage": "docs/qt-rewrite/visual-baseline/next/phase-7/schedule-import-output-c51/legacy-page-1.png",
+        "renderedDpi": 150
+    },
+    "legacy": {
+        "pageCount": 1,
+        "pages": [
+            {
+                "heightPoints": 595,
+                "page": 1,
+                "widthPoints": 842
+            }
+        ],
+        "pdf": "legacy-schedule.pdf",
+        "sha256": "b9eb25931a90de437c0ab858cf0f8e541fb5211163ef146b83ccbd13ee5ff257"
+    },
+    "next": {
+        "pageCount": 1,
+        "pages": [
+            {
+                "heightPoints": 595,
+                "page": 1,
+                "widthPoints": 842
+            }
+        ],
+        "pdf": "next-schedule.pdf",
+        "sha256": "96df722d83c09ddeddd5503fcc75713f3a05bac0203ab5db9db8feafd8289986"
+    },
+    "persistedClassCount": 20,
+    "persistedClassInfoCount": 20,
+    "persistedScheduleRowCount": 20,
+    "physicalPrintPerformed": false,
+    "platform": {
+        "architecture": "x86_64",
+        "operatingSystem": "windows 11",
+        "product": "Windows 11 Version 26H2",
+        "qtVersion": "6.12.0"
+    },
+    "reloadedSchedulePageEntryCount": 20,
+    "settings": {
+        "englishFont": "Inter,14,-1,5,400,0,0,0,0,0,0,0,0,0,0,128,,0,0",
+        "englishFontFamilyAvailable": true,
+        "koreanFont": "Pretendard Variable,15,-1,5,400,0,0,0,0,0,0,0,0,0,0,128,,0,0",
+        "koreanFontFamilyAvailable": true,
+        "locale": "en_US",
+        "orientation": "Landscape",
+        "outputKind": "SaveAsPdf",
+        "profileName": "Alice",
+        "showEnglishNames": false,
+        "style": "Excel",
+        "theme": "Light"
+    },
+    "sourceWorkbook": "tests/fixtures/imports/schedule_import_c51_conflict_free_5_blocks.xlsx",
+    "taskId": "phase7_c51_schedule_import_output_implementation_01",
+    "workspace": {
+        "file": "applied-block-2.tps",
+        "sha256": "a0148dd17aed52c357a93d68c8828b863e7bf5b969156ea3c96c043f57c3dc4b",
+        "sizeBytes": 143360
+    }
+}

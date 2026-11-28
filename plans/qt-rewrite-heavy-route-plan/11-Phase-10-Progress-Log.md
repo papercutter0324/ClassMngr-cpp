@@ -4,6 +4,35 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 51 Windows x64 Schedule import/output acceptance
+
+Accepted C51 for focused Windows x64/offscreen verification at source revision
+`467cb42a`; no source code changed. The manifest matches HEAD and the current
+workbook fixture hash. The incremental reviewed-access Debug build succeeded
+in standard `build/windows-x64-debug` for six targets (#157 PrintModel, #160
+ScheduleBuilder, #161 SchedulePrintPdf, #615 NextSchedulePage, #616
+ScheduleOutputAdapter, #617 NormalScheduleImportIntegration). Focused CTests
+passed 6/6 (30.90 s). CTest #617 used fresh isolated storage through
+`CLASSMNGR_C51_SCHEDULE_OUTPUT_DIR` and applied five independent blocks
+(20/20/20/20/16 candidates) to five separate workspaces, verifying persisted
+and reloaded schedules.
+
+The final package contains eight files: two one-page landscape A4 PDFs (842×595
+pt), three page renders, block/output evidence JSON, and a manifest. Independent
+review verified rendered-page strings; Next and Legacy Windows page images
+match exactly (zero changed pixels). Fresh independent-run PDFs/workspace hashes
+differ due to timestamps and UUIDs, while rasters and block evidence match.
+Existing C30/C31/C32 packages were unchanged; 39 files (5,710,664 bytes) in
+`schedule-visual-capture` were restored and hash-verified. C31 had no output
+evidence with its output variable unset; C51 supplies it. The stale whole-file
+`cmake/tests/next.cmake` fingerprint reflects roster-target changes outside the
+Schedule target block; relevant Schedule sources and CTest blocks are unchanged.
+C30 page captures and C32 output evidence remain current for their targets.
+
+This is focused Windows x64 `SaveAsPdf`/Landscape evidence. No full suite,
+physical printing, text-utility extraction, or broader Phase 10 parity is
+claimed. See the [C51 capture package](../../captures/next-c51-schedule-import-output-windows-x64-20261128/).
+
 ### 2026-11-28 — Candidate 50 Windows x64 Classes parity/transfer boundary acceptance
 
 Accepted C50 for focused Windows x64 after Next localization and capture-fixture
