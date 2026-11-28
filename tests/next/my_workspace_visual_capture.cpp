@@ -805,6 +805,7 @@ bool captureNextSurface(
             actions.createCalendarActions = [databasePath](
                 const Ui::PageContext&) {
                 Ui::CalendarPageActions calendar;
+                calendar.calendarViewFactory = Ui::createWidgetCalendarView;
                 calendar.activeWorkspacePath = [databasePath] {
                     return databasePath;
                 };
@@ -986,10 +987,12 @@ bool captureNextSurface(
             || !geometryMatches(calendarGridRect, 90, 239, 834, 840))
         {
             *error = QStringLiteral(
-                "The Next embedded Calendar viewport or grid geometry changed: viewport=%1 grid=%2.")
+                "The Next embedded Calendar viewport or grid geometry changed: viewport=%1 grid=%2 card=%3.")
                 .arg(QString::fromUtf8(QJsonDocument(calendarViewportRect)
                     .toJson(QJsonDocument::Compact)))
                 .arg(QString::fromUtf8(QJsonDocument(calendarGridRect)
+                    .toJson(QJsonDocument::Compact)))
+                .arg(QString::fromUtf8(QJsonDocument(calendarCardRect)
                     .toJson(QJsonDocument::Compact)));
             return false;
         }
