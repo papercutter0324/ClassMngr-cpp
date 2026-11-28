@@ -4,8 +4,9 @@
 #include "next/ui/my_classes_summary_model.h"
 #include "next/ui/page.h"
 
-#include <optional>
+#include <array>
 #include <functional>
+#include <optional>
 #include <QString>
 
 class QLabel;
@@ -14,6 +15,7 @@ class QPlainTextEdit;
 class QTabBar;
 class QGridLayout;
 class QEvent;
+class QResizeEvent;
 
 namespace ClassMngr::Next::Ui
 {
@@ -55,9 +57,11 @@ public:
 
 protected:
     void changeEvent(QEvent* event) override;
+    void resizeEvent(QResizeEvent* event) override;
 
 private:
     void buildUi();
+    void updateTeacherFieldLayout();
     void retranslateUi();
     void rebuildGradeTabs(
         const std::optional<Domain::ClassId>& preferredClass
@@ -81,7 +85,10 @@ private:
     QTabBar* m_gradeTabs = nullptr;
     QListView* m_classList = nullptr;
     QWidget* m_detailPanel = nullptr;
+    QGridLayout* m_teacherFields = nullptr;
     QGridLayout* m_classFields = nullptr;
+    std::array<QLabel*, 6> m_teacherFieldLabels{};
+    int m_teacherFieldColumns = 3;
     QLabel* m_title = nullptr;
     QLabel* m_subtitle = nullptr;
     QLabel* m_loadState = nullptr;

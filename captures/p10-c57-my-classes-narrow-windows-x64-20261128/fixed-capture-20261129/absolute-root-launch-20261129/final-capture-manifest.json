@@ -1,0 +1,346 @@
+﻿{
+    "taskId":  "P10-C57-WIN64-CANDIDATE",
+    "createdAtUtc":  "2026-11-28T16:25:47.8608317+00:00",
+    "result":  "Production fix implemented; focused verification and supported-minimum real-window capture passed.",
+    "scope":  "Width-driven My Classes behavior for the six supported identifiers E4, E5, E6, M1, M2, M3.",
+    "source":  {
+                   "gitHead":  "884719d147aca78820d3a8102e8335f570198037",
+                   "modifiedTrackedFiles":  [
+                                                "src/next/ui/my_classes_page.cpp",
+                                                "src/next/ui/my_classes_page.h",
+                                                "tests/next/my_classes_page_tests.cpp"
+                                            ],
+                   "diffStat":  "3 files changed, 409 insertions(+), 16 deletions(-)",
+                   "diffCheck":  "git diff --check passed",
+                   "productionSummary":  [
+                                             "Grade tab bar accepts the page width while retaining Qt scroll buttons and no-elide labels.",
+                                             "Teacher fields reflow from three columns to two at page width \u003c=640 logical px; all six labels and values remain present.",
+                                             "Page title and teacher field labels wrap at narrow widths."
+                                         ],
+                   "sourceBuildSha256":  {
+                                             "my_classes_page_cpp":  "736B63332DF7C01099BD82D3E5FF73F5C0D151A372AD771026FF1777DDB063B0",
+                                             "my_classes_page_h":  "3D8993CBF2714AD95E8E86CE9F62D61DFAD1D61E1A75773000BE553DE5C77C01",
+                                             "my_classes_page_tests_cpp":  "F3D2FD43AE050CA656FB7FAE3AFEDB41BD83FE7C027BE7117EDD8048C4B5CE7D"
+                                         }
+               },
+    "build":  {
+                  "standardDirectory":  "build/windows-x64-debug",
+                  "appExecutable":  "build/windows-x64-debug/Debug/ClassMngrNext.exe",
+                  "appExecutableSha256":  "BAE7C0CFB4012F5DEC8B5D30F1310F38E5A19AAA2013F5D60C213CCADA67295E",
+                  "testExecutable":  "build/windows-x64-debug/Debug/ClassMngrNextMyClassesPageTests.exe",
+                  "testExecutableSha256":  "F633038BFC9A28D5EFAB0E104D16101530452399518754B2C9C2D0DCD343A4B0",
+                  "resourceCatalog":  "build/windows-x64-debug/generated/ClassMngrNext/resource-catalog.json",
+                  "resourceCatalogSha256":  "21EBDAC164901B315C57C40F8C01F3995667F3F6A271CBC57DAB9B071055ECEA",
+                  "commands":  [
+                                   "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNext ClassMngrNextMyClassesPageTests ClassMngrNextResourcePackage -- /m:2 /nologo /p:TrackFileAccess=false",
+                                   "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNextMyClassesPageTests -- /m:2 /nologo /p:TrackFileAccess=false",
+                                   "ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure -R \u0027^ClassMngrNextMyClassesPageTests$\u0027"
+                               ],
+                  "focusedCtest":  {
+                                       "testNumber":  330,
+                                       "test":  "ClassMngrNextMyClassesPageTests",
+                                       "result":  "1/1 passed, 0.97 sec",
+                                       "log":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fix-attempt-20261128/ctest-final-c57-pass.log",
+                                       "directDiagnostic":  "narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds: 3 passed, 0 failed, 0 skipped",
+                                       "directLog":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fix-attempt-20261128/direct-diagnostic-20261129/stdout-final-c57.txt",
+                                       "suite":  "Focused test only; full suite not run."
+                                   },
+                  "logs":  [
+                               "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fix-attempt-20261128/build-final-reflow-targets.log",
+                               "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fix-attempt-20261128/build-final-focused-test.log",
+                               "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fix-attempt-20261128/ctest-final-c57-pass.log"
+                           ]
+              },
+    "fixture":  {
+                    "source":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+                    "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                    "disposableCopy":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/fixture-copy/c57-six-grade-workspace.tps",
+                    "sha256BeforeLaunch":  "D4F40CD0E8C8C865CF51FF7341FAD3ECE565B98D3AF95DD7C1F7D05801A9FF1C",
+                    "sha256AfterClose":  "d4f40cd0e8c8c865cf51ff7341fad3ece565b98d3af95dd7c1f7d05801a9ff1c",
+                    "originalSourceUntouched":  true,
+                    "readOnlyValidation":  {
+                                               "quickCheck":  "ok",
+                                               "foreignKeyViolations":  [
+
+                                                                        ],
+                                               "counts":  {
+                                                              "classes":  98,
+                                                              "class_info":  98,
+                                                              "teachers":  24
+                                                          },
+                                               "gradeCounts":  {
+                                                                   "E4":  24,
+                                                                   "E5":  24,
+                                                                   "E6":  1,
+                                                                   "M1":  24,
+                                                                   "M2":  24,
+                                                                   "M3":  1
+                                                               },
+                                               "addedProbeRows":  [
+                                                                      [
+                                                                          97,
+                                                                          "C57 E6 scroll probe",
+                                                                          "E6",
+                                                                          "Level 01"
+                                                                      ],
+                                                                      [
+                                                                          98,
+                                                                          "C57 M3 scroll probe",
+                                                                          "M3",
+                                                                          "Level 01"
+                                                                      ]
+                                                                  ],
+                                               "validationPath":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/fixture-validation-after-close.json"
+                                           },
+                    "writableOriginalOrBuildFixture":  false
+                },
+    "application":  {
+                        "processId":  39776,
+                        "windowHandle":  "0x7070E",
+                        "title":  "ClassMngr Next",
+                        "executable":  "D:\\Git\\ClassMngr-cpp\\captures\\p10-c57-my-classes-narrow-windows-x64-20261128\\fixed-capture-20261129\\absolute-root-runtime-stage-20261129\\bin\\ClassMngrNext.exe",
+                        "executableSha256":  "BAE7C0CFB4012F5DEC8B5D30F1310F38E5A19AAA2013F5D60C213CCADA67295E",
+                        "matchesStandardBuild":  true,
+                        "workspaceArgument":  "D:\\Git\\ClassMngr-cpp\\captures\\p10-c57-my-classes-narrow-windows-x64-20261128\\fixed-capture-20261129\\fixture-copy\\c57-six-grade-workspace.tps",
+                        "workspaceSha256Before":  "D4F40CD0E8C8C865CF51FF7341FAD3ECE565B98D3AF95DD7C1F7D05801A9FF1C",
+                        "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\p10-c57-my-classes-narrow-windows-x64-20261128\\fixed-capture-20261129\\absolute-root-launch-20261129\\runtime\\settings",
+                        "freshSettingsFileCount":  0,
+                        "startupReady":  true,
+                        "routeVerified":  true,
+                        "gracefulShutdown":  true
+                    },
+    "window":  {
+                   "minimumLogicalClientSizeFromSource":  [
+                                                              720,
+                                                              480
+                                                          ],
+                   "dpi":  120,
+                   "clientPhysicalPixels":  [
+                                                900,
+                                                901
+                                            ],
+                   "clientLogicalWidth":  720,
+                   "minimumWidthHonored":  true,
+                   "outerPhysicalBounds":  [
+                                               100,
+                                               100,
+                                               918,
+                                               948
+                                           ],
+                   "screenshotPixelDimensions":  [
+                                                     918,
+                                                     948
+                                                 ],
+                   "measurement":  "SetThreadDpiAwarenessContext(PER_MONITOR_AWARE_V2) then GetWindowRect/GetClientRect; measurement log captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/measure-window-dpiaware.txt"
+               },
+    "pageGeometry":  {
+                         "units":  "UIA screen pixels at 120 DPI",
+                         "pageScrollArea":  [
+                                                446,
+                                                177,
+                                                562,
+                                                861
+                                            ],
+                         "viewport":  [
+                                          446,
+                                          177,
+                                          550,
+                                          861
+                                      ],
+                         "content":  [
+                                         446,
+                                         177,
+                                         550,
+                                         1697
+                                     ],
+                         "contentWidthEqualsViewportWidth":  true,
+                         "pageHorizontalScrollBar":  "not exposed; QScrollArea exposes only the vertical scrollbar",
+                         "gradeBarAtStart":  [
+                                                 491,
+                                                 366,
+                                                 450,
+                                                 48
+                                             ],
+                         "selectedDetails":  [
+                                                 491,
+                                                 507,
+                                                 450,
+                                                 1342
+                                             ],
+                         "teacherCard":  [
+                                             491,
+                                             553,
+                                             450,
+                                             532
+                                         ],
+                         "classCard":  [
+                                           491,
+                                           1147,
+                                           450,
+                                           702
+                                       ],
+                         "cardRightEdge":  941,
+                         "viewportRightEdge":  996,
+                         "detailsInsideHorizontalViewport":  true,
+                         "twoColumnFieldCells":  {
+                                                     "leftColumnX":  516,
+                                                     "cellWidth":  190,
+                                                     "rightColumnX":  726
+                                                 },
+                         "uiaFile":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/inspect-controls.txt",
+                         "summaryRowNote":  "Separate class-summary row is horizontally scrollable by existing class-scroll controls; its long text does not fit in one line at this viewport."
+                     },
+    "gradeBehavior":  {
+                          "supportedLabels":  [
+                                                  "E4",
+                                                  "E5",
+                                                  "E6",
+                                                  "M1",
+                                                  "M2",
+                                                  "M3"
+                                              ],
+                          "labelTextsFromUiAutomation":  true,
+                          "sourceElideMode":  "Qt::ElideNone",
+                          "sourceUsesScrollButtons":  true,
+                          "start":  {
+                                        "selected":  "E4",
+                                        "scrollLeftEnabled":  false,
+                                        "scrollRightEnabled":  true,
+                                        "selectedClassTitle":  "E4 - Level 02",
+                                        "selectedSummary":  "Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01",
+                                        "evidence":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/inspect-controls.txt",
+                                        "screenshot":  {
+                                                           "path":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/my-classes-e4-minimum-window.png",
+                                                           "sha256":  "64d930b67cc12801824f07b79172bc9db9f4f503457d36a0003d5cf4135fc226",
+                                                           "width":  918,
+                                                           "height":  948,
+                                                           "bytes":  114465,
+                                                           "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)"
+                                                       }
+                                    },
+                          "rightScroll":  {
+                                              "actionPath":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/scroll-right-once.txt",
+                                              "method":  "PID-verified click at UIA Scroll Right button center",
+                                              "result":  "right scroll button disabled at far-right endpoint"
+                                          },
+                          "last":  {
+                                       "selected":  "M3",
+                                       "selectedClassTitle":  "M3 - Level 01",
+                                       "selectedSummary":  "Level 01 • No time #98",
+                                       "selectedTabBounds":  [
+                                                                 833,
+                                                                 366,
+                                                                 82,
+                                                                 48
+                                                             ],
+                                       "gradeBarBounds":  [
+                                                              491,
+                                                              366,
+                                                              450,
+                                                              48
+                                                          ],
+                                       "scrollRightEnabled":  false,
+                                       "allTabs":  [
+                                                       {
+                                                           "name":  "E4",
+                                                           "selected":  false,
+                                                           "offscreen":  false,
+                                                           "bounds":  [
+                                                                          456,
+                                                                          366,
+                                                                          73,
+                                                                          48
+                                                                      ]
+                                                       },
+                                                       {
+                                                           "name":  "E5",
+                                                           "selected":  false,
+                                                           "offscreen":  false,
+                                                           "bounds":  [
+                                                                          530,
+                                                                          366,
+                                                                          72,
+                                                                          48
+                                                                      ]
+                                                       },
+                                                       {
+                                                           "name":  "E6",
+                                                           "selected":  false,
+                                                           "offscreen":  false,
+                                                           "bounds":  [
+                                                                          602,
+                                                                          366,
+                                                                          73,
+                                                                          48
+                                                                      ]
+                                                       },
+                                                       {
+                                                           "name":  "M1",
+                                                           "selected":  false,
+                                                           "offscreen":  false,
+                                                           "bounds":  [
+                                                                          676,
+                                                                          366,
+                                                                          76,
+                                                                          48
+                                                                      ]
+                                                       },
+                                                       {
+                                                           "name":  "M2",
+                                                           "selected":  false,
+                                                           "offscreen":  false,
+                                                           "bounds":  [
+                                                                          752,
+                                                                          366,
+                                                                          81,
+                                                                          48
+                                                                      ]
+                                                       },
+                                                       {
+                                                           "name":  "M3",
+                                                           "selected":  true,
+                                                           "offscreen":  false,
+                                                           "bounds":  [
+                                                                          833,
+                                                                          366,
+                                                                          82,
+                                                                          48
+                                                                      ]
+                                                       }
+                                                   ],
+                                       "actionAndScreenshotManifest":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/m3-selection-capture.json",
+                                       "screenshot":  {
+                                                          "relativePath":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/my-classes-m3-minimum-window.png",
+                                                          "sha256":  "511f20842e6eb7e73c1c32123218b61b66c94d7240b46bac42f5bfa46eafead2",
+                                                          "bytes":  103983,
+                                                          "width":  918,
+                                                          "height":  948,
+                                                          "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)"
+                                                      }
+                                   }
+                      },
+    "detailReachability":  {
+                               "realAppObservedAtMinimumWidth":  true,
+                               "gradeLabelValuesPreserved":  true,
+                               "populatedTeacherFieldsAndNotesAssertedInFocusedTest":  true,
+                               "classNotesAndTimeFillerReachabilityAssertedInFocusedTest":  true,
+                               "testViewportLogicalWidth":  516,
+                               "testPageWidthLogical":  530,
+                               "testName":  "narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds",
+                               "testAssertions":  "all six exact tab texts and no elision; enabled tab scroll buttons under overflow; E4/M3 reachable and selected content changes; populated six teacher field label/value pairs; teacher/class notes and time-filler contents vertically reachable; no horizontal page overflow; Korean narrow-width geometry",
+                               "visualCaptureShowsTopOfVerticalScrollOnly":  true
+                           },
+    "preservation":  {
+                         "previousOutputs":  "build/windows-x64-debug/my-classes-visual-capture",
+                         "count":  9,
+                         "allNineOriginalHashesMatch":  true,
+                         "manifest":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/preservation-manifest.json",
+                         "finalCheck":  "captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/preservation-check-final.json"
+                     },
+    "limitations":  [
+                        "No Legacy capture was used; no pixel-parity claim is made.",
+                        "Real app screenshots are English/light only. Korean narrow geometry and unelided supported grade IDs are covered by the focused CTest, not an additional Korean window capture.",
+                        "Screenshots show the top of the vertically scrollable page; focused test verifies notes and other class details remain reachable.",
+                        "The long class-summary text itself is in a separate horizontally scrollable row; C57 assertions and claims concern supported grade tabs and detail cards."
+                    ]
+}

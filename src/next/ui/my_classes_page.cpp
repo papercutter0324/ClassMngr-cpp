@@ -13,9 +13,11 @@
 #include <QLabel>
 #include <QListView>
 #include <QPlainTextEdit>
+#include <QResizeEvent>
 #include <QScrollArea>
 #include <QScrollBar>
 #include <QSignalBlocker>
+#include <QSizePolicy>
 #include <QTabBar>
 #include <QToolButton>
 #include <QVBoxLayout>
@@ -133,7 +135,13 @@ QString teacherName(
     return text("Unassigned");
 }
 
-QLabel* addField(
+struct FieldWidgets final
+{
+    QLabel* label = nullptr;
+    QLabel* value = nullptr;
+};
+
+FieldWidgets addField(
     QGridLayout* layout,
     const int row,
     const int column,
@@ -145,6 +153,7 @@ QLabel* addField(
     fieldLabel->setObjectName(QStringLiteral("myClassesFieldLabel_%1_%2")
         .arg(row).arg(column));
     fieldLabel->setProperty("translationSource", QString::fromUtf8(labelSource));
+    fieldLabel->setWordWrap(true);
     QFont font = fieldLabel->font();
     font.setWeight(QFont::DemiBold);
     fieldLabel->setFont(font);
@@ -155,7 +164,7 @@ QLabel* addField(
     valueLabel->setTextInteractionFlags(Qt::TextSelectableByMouse);
     layout->addWidget(fieldLabel, row * 2, column);
     layout->addWidget(valueLabel, row * 2 + 1, column);
-    return valueLabel;
+    return {fieldLabel, valueLabel};
 }
 
 void clearTabs(QTabBar* tabs)
@@ -434,6 +443,61 @@ void MyClassesPage::changeEvent(QEvent* event)
     }
 }
 
+void MyClassesPage::resizeEvent(QResizeEvent* event)
+{
+    QWidget::resizeEvent(event);
+    updateTeacherFieldLayout();
+}
+
+void MyClassesPage::updateTeacherFieldLayout()
+{
+    if (!m_teacherFields
+        || std::any_of(m_teacherFieldLabels.begin(), m_teacherFieldLabels.end(),
+            [](const QLabel* label) { return label == nullptr; }))
+    {
+        return;
+    }
+
+    // At the shell minimum the page is only 530 logical pixels wide.
+    constexpr int compactBreakpoint = 640;
+    const int columns = width() <= compactBreakpoint ? 2 : 3;
+    if (columns == m_teacherFieldColumns)
+    {
+        return;
+    }
+
+    const std::array<QLabel*, 6> values{
+        m_internetType, m_wifiName, m_wifiPassword,
+        m_projectionType, m_zoomId, m_zoomPassword
+    };
+    for (QLabel* const label : m_teacherFieldLabels)
+    {
+        m_teacherFields->removeWidget(label);
+    }
+    for (QLabel* const value : values)
+    {
+        m_teacherFields->removeWidget(value);
+    }
+
+    for (int column = 0; column < 3; ++column)
+    {
+        m_teacherFields->setColumnStretch(column, column < columns ? 1 : 0);
+    }
+    for (int index = 0; index < static_cast<int>(values.size()); ++index)
+    {
+        const int row = columns == 3 ? index / 3 : index % 3;
+        const int column = columns == 3 ? index % 3 : index / 3;
+        m_teacherFields->addWidget(m_teacherFieldLabels[static_cast<std::size_t>(index)],
+            row * 2, column);
+        m_teacherFields->addWidget(values[static_cast<std::size_t>(index)],
+            row * 2 + 1, column);
+    }
+
+    m_teacherFieldColumns = columns;
+    m_teacherFields->activate();
+    m_teacherFields->update();
+}
+
 void MyClassesPage::buildUi()
 {
     auto* const root = new QVBoxLayout(this);
@@ -456,6 +520,7 @@ void MyClassesPage::buildUi()
     titleFont.setPointSize(24);
     titleFont.setWeight(QFont::DemiBold);
     m_title->setFont(titleFont);
+    m_title->setWordWrap(true);
     m_subtitle = new QLabel(content);
     m_subtitle->setObjectName(QStringLiteral("pageSubtitle"));
     m_subtitle->setWordWrap(true);
@@ -471,6 +536,9 @@ void MyClassesPage::buildUi()
 
     m_gradeTabs = new QTabBar(content);
     m_gradeTabs->setObjectName(QStringLiteral("myClassesGradeTabs"));
+    QSizePolicy gradeTabsPolicy = m_gradeTabs->sizePolicy();
+    gradeTabsPolicy.setHorizontalPolicy(QSizePolicy::Ignored);
+    m_gradeTabs->setSizePolicy(gradeTabsPolicy);
     m_gradeTabs->setUsesScrollButtons(true);
     m_gradeTabs->setExpanding(false);
     m_gradeTabs->setElideMode(Qt::ElideNone);
@@ -551,19 +619,35 @@ void MyClassesPage::buildUi()
     auto* const teacherLayout = new QVBoxLayout(teacherCard);
     teacherLayout->setContentsMargins(18, 14, 18, 14);
     teacherLayout->setSpacing(8);
-    auto* const teacherFields = new QGridLayout;
-    teacherFields->setHorizontalSpacing(16);
-    teacherFields->setVerticalSpacing(8);
-    teacherFields->setColumnStretch(0, 1);
-    teacherFields->setColumnStretch(1, 1);
-    teacherFields->setColumnStretch(2, 1);
-    m_internetType = addField(teacherFields, 0, 0, "Internet Type", teacherCard);
-    m_wifiName = addField(teacherFields, 0, 1, "WiFi Name", teacherCard);
-    m_wifiPassword = addField(teacherFields, 0, 2, "WiFi Password", teacherCard);
-    m_projectionType = addField(teacherFields, 1, 0, "Projection Type", teacherCard);
-    m_zoomId = addField(teacherFields, 1, 1, "Zoom ID", teacherCard);
-    m_zoomPassword = addField(teacherFields, 1, 2, "Zoom Password", teacherCard);
-    teacherLayout->addLayout(teacherFields);
+    m_teacherFields = new QGridLayout;
+    m_teacherFields->setHorizontalSpacing(16);
+    m_teacherFields->setVerticalSpacing(8);
+    m_teacherFields->setColumnStretch(0, 1);
+    m_teacherFields->setColumnStretch(1, 1);
+    m_teacherFields->setColumnStretch(2, 1);
+    const FieldWidgets internetType = addField(
+        m_teacherFields, 0, 0, "Internet Type", teacherCard);
+    const FieldWidgets wifiName = addField(
+        m_teacherFields, 0, 1, "WiFi Name", teacherCard);
+    const FieldWidgets wifiPassword = addField(
+        m_teacherFields, 0, 2, "WiFi Password", teacherCard);
+    const FieldWidgets projectionType = addField(
+        m_teacherFields, 1, 0, "Projection Type", teacherCard);
+    const FieldWidgets zoomId = addField(
+        m_teacherFields, 1, 1, "Zoom ID", teacherCard);
+    const FieldWidgets zoomPassword = addField(
+        m_teacherFields, 1, 2, "Zoom Password", teacherCard);
+    m_teacherFieldLabels = {
+        internetType.label, wifiName.label, wifiPassword.label,
+        projectionType.label, zoomId.label, zoomPassword.label
+    };
+    m_internetType = internetType.value;
+    m_wifiName = wifiName.value;
+    m_wifiPassword = wifiPassword.value;
+    m_projectionType = projectionType.value;
+    m_zoomId = zoomId.value;
+    m_zoomPassword = zoomPassword.value;
+    teacherLayout->addLayout(m_teacherFields);
     m_teacherNotes = addReadOnlyText(
         teacherLayout, "Notes", QStringLiteral("myClassesTeacherNotes"),
         teacherCard, 116
@@ -666,6 +750,7 @@ void MyClassesPage::buildUi()
     retranslateUi();
     clearDetailFields();
     m_detailPanel->hide();
+    updateTeacherFieldLayout();
 }
 
 void MyClassesPage::retranslateUi()

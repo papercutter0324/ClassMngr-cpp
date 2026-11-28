@@ -1,0 +1,13 @@
+********* Start testing of NextMyClassesPageTests *********
+Config: Using QtTest library 6.12.0, Qt 6.12.0 (x86_64-little_endian-llp64 shared (dynamic) debug build; by MSVC 2022), windows 11
+INFO   : NextMyClassesPageTests::initTestCase() entering
+PASS   : NextMyClassesPageTests::initTestCase()
+INFO   : NextMyClassesPageTests::narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds() entering
+QWARN  : NextMyClassesPageTests::narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds() QFontDatabase: Cannot find font directory C:/Qt/6.12.0/msvc2022_64/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QWARN  : NextMyClassesPageTests::narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds() This plugin does not support propagateSizeHints()
+PASS   : NextMyClassesPageTests::narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds()
+INFO   : NextMyClassesPageTests::cleanupTestCase() entering
+PASS   : NextMyClassesPageTests::cleanupTestCase()
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 1208ms
+********* Finished testing of NextMyClassesPageTests *********

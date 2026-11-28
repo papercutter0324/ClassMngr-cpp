@@ -9,21 +9,27 @@
 
 #include <QApplication>
 #include <QFrame>
+#include <QFont>
 #include <QFile>
+#include <QGridLayout>
 #include <QLabel>
 #include <QItemSelectionModel>
 #include <QPlainTextEdit>
 #include <QPointer>
 #include <QSqlError>
 #include <QSqlQuery>
+#include <QScrollArea>
+#include <QScrollBar>
 #include <QTemporaryDir>
 #include <QTabBar>
+#include <QToolButton>
 #include <QTranslator>
 #include <QListView>
 #include <QtTest/QtTest>
 
 #include <algorithm>
 #include <array>
+#include <cmath>
 #include <memory>
 #include <optional>
 #include <string>
@@ -251,6 +257,7 @@ class NextMyClassesPageTests final : public QObject
 private slots:
     void summaryModelMatchesFlatAndGroupedLegacyLabels();
     void oneModelLoadsOneSelectedIdAndReleasesOnSuspension();
+    void narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds();
     void navigationMatchesLegacyFlatAndGroupedThreshold();
     void emptyReadFailureDetailFailureAndUnassignedTeacherAreVisible();
     void queryRejectsInvalidAndUnboundedRecords();
@@ -429,6 +436,300 @@ void NextMyClassesPageTests::oneModelLoadsOneSelectedIdAndReleasesOnSuspension()
              page->summaryModel()->summaries().front().classId.value());
     QCOMPARE(fixture.state.requestedIds.back(),
              page->selectedClassId()->value());
+}
+
+void NextMyClassesPageTests::narrowViewportKeepsGradeTabsScrollableAndDetailsWithinBounds()
+{
+    auto* const application = qobject_cast<QApplication*>(QCoreApplication::instance());
+    QVERIFY(application);
+    PageFixture fixture;
+    static const std::array<QString, 6> grades{
+        QStringLiteral("E4"), QStringLiteral("E5"), QStringLiteral("E6"),
+        QStringLiteral("M1"), QStringLiteral("M2"), QStringLiteral("M3")
+    };
+    for (int index = 0; index < static_cast<int>(grades.size()); ++index)
+    {
+        const QString& grade = grades[static_cast<std::size_t>(index)];
+        auto row = summary(
+            index + 1, grade, QStringLiteral("Level %1").arg(index + 1),
+            QStringLiteral("%1 class").arg(grade));
+        fixture.state.details.emplace(row.classId.value(), detailsFor(row, true));
+        fixture.state.summaries.push_back(std::move(row));
+    }
+    auto additionalE4 = summary(
+        7, QStringLiteral("E4"), QStringLiteral("Level 1 extra"),
+        QStringLiteral("E4 extra class"));
+    fixture.state.details.emplace(
+        additionalE4.classId.value(), detailsFor(additionalE4, true));
+    fixture.state.summaries.push_back(std::move(additionalE4));
+    QVERIFY(fixture.initialize());
+
+    Ui::MyClassesPage* const page = fixture.page();
+    QVERIFY(page);
+    fixture.host->resize(1024, 720);
+    fixture.host->show();
+    QApplication::processEvents();
+
+    QScrollArea* const scrollArea = page->findChild<QScrollArea*>(
+        QStringLiteral("myClassesPageScroll"));
+    QVERIFY(scrollArea);
+    QWidget* const content = scrollArea->widget();
+    QVERIFY(content);
+    QLabel* const title = content->findChild<QLabel*>(QStringLiteral("pageTitle"));
+    QVERIFY(title);
+    QVERIFY(title->wordWrap());
+    QTabBar* const tabs = page->gradeTabs();
+    QVERIFY(tabs);
+    // Use accessibility-sized tab text to force overflow at this fixed viewport.
+    QFont overflowTestFont = tabs->font();
+    if (overflowTestFont.pointSizeF() > 0.0)
+    {
+        overflowTestFont.setPointSizeF(overflowTestFont.pointSizeF() * 1.6);
+    }
+    else if (overflowTestFont.pixelSize() > 0)
+    {
+        overflowTestFont.setPixelSize(
+            static_cast<int>(std::ceil(overflowTestFont.pixelSize() * 1.6)));
+    }
+    else
+    {
+        overflowTestFont.setPointSizeF(12.0);
+    }
+    tabs->setFont(overflowTestFont);
+    QApplication::processEvents();
+    QWidget* const details = page->findChild<QWidget*>(
+        QStringLiteral("myClassesSelectedDetails"));
+    QVERIFY(details);
+    QWidget* const teacherCard = details->findChild<QWidget*>(
+        QStringLiteral("myClassesTeacherCard"));
+    QVERIFY(teacherCard);
+    QWidget* const classCard = details->findChild<QWidget*>(
+        QStringLiteral("myClassesClassCard"));
+    QVERIFY(classCard);
+    QGridLayout* const teacherFields = teacherCard->findChild<QGridLayout*>();
+    QVERIFY(teacherFields);
+    QCOMPARE(page->width(), 1024);
+    QVERIFY(teacherFields->itemAtPosition(0, 2));
+
+    fixture.host->resize(530, 720);
+    QApplication::processEvents();
+    QCOMPARE(page->width(), 530);
+    QVERIFY(!teacherFields->itemAtPosition(0, 2));
+    QVERIFY(teacherFields->itemAtPosition(4, 1));
+    QCOMPARE(teacherFields->itemAtPosition(4, 1)->widget()->objectName(),
+             QStringLiteral("myClassesFieldLabel_1_2"));
+
+    const QRect tabGeometry = tabs->geometry();
+    const QRect detailsGeometry = details->geometry();
+    const int viewportWidth = scrollArea->viewport()->width();
+    const QString bounds = QStringLiteral(
+        "page=%1 viewport=%2 content=%3 contentMin=%4 tabs=%5 details=%6 "
+        "detailsMin=%7 teacherCardMin=%8 teacherCardHint=%9 classCardMin=%10 classCardHint=%11 fields=%12")
+        .arg(page->width())
+        .arg(viewportWidth)
+        .arg(content->width())
+        .arg(content->minimumSizeHint().width())
+        .arg(tabGeometry.width())
+        .arg(detailsGeometry.width())
+        .arg(details->minimumSizeHint().width())
+        .arg(teacherCard->minimumSizeHint().width())
+        .arg(teacherCard->sizeHint().width())
+        .arg(classCard->minimumSizeHint().width())
+        .arg(classCard->sizeHint().width())
+        .arg(teacherFields->columnCount());
+    QVERIFY2(content->width() <= viewportWidth, qPrintable(bounds));
+    QCOMPARE(scrollArea->horizontalScrollBar()->maximum(), 0);
+    QVERIFY2(tabGeometry.right() < content->width(), qPrintable(bounds));
+    QVERIFY2(detailsGeometry.right() < content->width(), qPrintable(bounds));
+
+    QCOMPARE(tabs->count(), static_cast<int>(grades.size()));
+    QCOMPARE(tabs->elideMode(), Qt::ElideNone);
+    QVERIFY(tabs->usesScrollButtons());
+    int totalTabWidth = 0;
+    for (int index = 0; index < static_cast<int>(grades.size()); ++index)
+    {
+        QCOMPARE(tabs->tabText(index), grades[static_cast<std::size_t>(index)]);
+        totalTabWidth += tabs->tabRect(index).width();
+    }
+    const QString overflowBounds = bounds
+        + QStringLiteral(" tabWidth=%1 fontPoint=%2 fontPixel=%3")
+            .arg(totalTabWidth)
+            .arg(tabs->font().pointSizeF())
+            .arg(tabs->font().pixelSize());
+    QVERIFY2(totalTabWidth > tabs->width(), qPrintable(overflowBounds));
+    const auto scrollButtons = tabs->findChildren<QToolButton*>();
+    QVERIFY2(scrollButtons.size() >= 2, qPrintable(bounds));
+
+    const auto hasVisibleEnabledScrollButton = [tabs] {
+        const auto buttons = tabs->findChildren<QToolButton*>();
+        return std::any_of(buttons.cbegin(), buttons.cend(), [](const QToolButton* button) {
+            return button->isVisible() && button->isEnabled();
+        });
+    };
+    QString reachabilityFailure;
+    const auto reachableAfterScroll = [scrollArea, content,
+        &reachabilityFailure](QWidget* widget) {
+        const QString name = widget ? widget->objectName() : QStringLiteral("<null>");
+        if (!widget || !widget->isVisibleTo(content))
+        {
+            reachabilityFailure = QStringLiteral("%1 is not visible in page content")
+                .arg(name);
+            return false;
+        }
+        const QRect contentBounds(widget->mapTo(content, QPoint(0, 0)),
+            widget->size());
+        if (!content->rect().contains(contentBounds))
+        {
+            reachabilityFailure = QStringLiteral(
+                "%1 pageRect=(%2,%3 %4x%5) content=(%6x%7)")
+                .arg(name)
+                .arg(contentBounds.x()).arg(contentBounds.y())
+                .arg(contentBounds.width()).arg(contentBounds.height())
+                .arg(content->width()).arg(content->height());
+            return false;
+        }
+        scrollArea->ensureWidgetVisible(widget, 0, 0);
+        QScrollBar* const vertical = scrollArea->verticalScrollBar();
+        const int scrollBefore = vertical->value();
+        int targetScroll = vertical->value();
+        if (contentBounds.top() < targetScroll)
+        {
+            targetScroll = contentBounds.top();
+        }
+        const int contentBottomExclusive =
+            contentBounds.y() + contentBounds.height();
+        if (contentBottomExclusive
+            > targetScroll + scrollArea->viewport()->height())
+        {
+            targetScroll = contentBottomExclusive
+                - scrollArea->viewport()->height();
+        }
+        vertical->setValue(qBound(vertical->minimum(), targetScroll,
+            vertical->maximum()));
+        QApplication::processEvents();
+        const QRect viewportBounds(widget->mapTo(scrollArea->viewport(), QPoint(0, 0)),
+            widget->size());
+        const bool reachable = scrollArea->viewport()->rect().contains(viewportBounds);
+        if (!reachable)
+        {
+            reachabilityFailure = QStringLiteral(
+                "%1 contentRect=(%2,%3 %4x%5) viewportRect=(%6,%7 %8x%9) viewport=(%10x%11) scroll=%12 before=%13 requested=%14 max=%15 contentHeight=%16")
+                .arg(name)
+                .arg(contentBounds.x()).arg(contentBounds.y())
+                .arg(contentBounds.width()).arg(contentBounds.height())
+                .arg(viewportBounds.x()).arg(viewportBounds.y())
+                .arg(viewportBounds.width()).arg(viewportBounds.height())
+                .arg(scrollArea->viewport()->width())
+                .arg(scrollArea->viewport()->height())
+                .arg(vertical->value()).arg(scrollBefore).arg(targetScroll)
+                .arg(vertical->maximum()).arg(content->height());
+        }
+        return reachable;
+    };
+    const std::array<QString, 6> expectedTeacherLabels{
+        QStringLiteral("Internet Type"), QStringLiteral("WiFi Name"),
+        QStringLiteral("WiFi Password"), QStringLiteral("Projection Type"),
+        QStringLiteral("Zoom ID"), QStringLiteral("Zoom Password")
+    };
+    const std::array<QPoint, 6> compactTeacherLabelPositions{
+        QPoint(0, 0), QPoint(0, 2), QPoint(0, 4),
+        QPoint(1, 0), QPoint(1, 2), QPoint(1, 4)
+    };
+    std::array<QLabel*, 6> teacherLabels{};
+    for (std::size_t index = 0; index < teacherLabels.size(); ++index)
+    {
+        const QPoint position = compactTeacherLabelPositions[index];
+        teacherLabels[index] = qobject_cast<QLabel*>(
+            teacherFields->itemAtPosition(position.y(), position.x())->widget());
+        QVERIFY(teacherLabels[index]);
+        QCOMPARE(teacherLabels[index]->text(), expectedTeacherLabels[index]);
+        QVERIFY(teacherLabels[index]->wordWrap());
+    }
+    const std::array<QString, 6> expectedTeacherValues{
+        QStringLiteral("WiFi"), QStringLiteral("Teachers"),
+        QStringLiteral("wifi-secret"), QStringLiteral("HDMI"),
+        QStringLiteral("dana.kim"), QStringLiteral("zoom-secret")
+    };
+    const std::array<QString, 6> teacherValueObjectNames{
+        QStringLiteral("myClassesFieldValue_0_0"),
+        QStringLiteral("myClassesFieldValue_0_1"),
+        QStringLiteral("myClassesFieldValue_0_2"),
+        QStringLiteral("myClassesFieldValue_1_0"),
+        QStringLiteral("myClassesFieldValue_1_1"),
+        QStringLiteral("myClassesFieldValue_1_2")
+    };
+
+    tabs->setCurrentIndex(0);
+    QApplication::processEvents();
+    QVERIFY(hasVisibleEnabledScrollButton());
+    QVERIFY(tabs->rect().contains(tabs->tabRect(0)));
+    QCOMPARE(page->classList()->rootIndex().data().toString(), QStringLiteral("E4"));
+    QVERIFY(page->selectedDetails());
+    QCOMPARE(QString::fromStdU16String(page->selectedDetails()->grade),
+             QStringLiteral("E4"));
+    QCOMPARE(QString::fromStdU16String(page->selectedDetails()->className),
+             QStringLiteral("E4 class"));
+    QCOMPARE(page->findChild<QLabel*>(QStringLiteral("myClassesSelectedClassTitle"))
+                 ->text(), QStringLiteral("E4 - Level 1"));
+    QCOMPARE(page->findChild<QLabel*>(QStringLiteral("myClassesTeacherTitle"))
+                 ->text(), QStringLiteral("Dana Kim - Room 204"));
+    for (std::size_t index = 0; index < teacherLabels.size(); ++index)
+    {
+        QLabel* const value = teacherCard->findChild<QLabel*>(
+            teacherValueObjectNames[index]);
+        QVERIFY(value);
+        QCOMPARE(value->text(), expectedTeacherValues[index]);
+        QVERIFY2(reachableAfterScroll(teacherLabels[index]),
+            qPrintable(reachabilityFailure));
+        QVERIFY2(reachableAfterScroll(value), qPrintable(reachabilityFailure));
+    }
+    QPlainTextEdit* const teacherNotes = teacherCard->findChild<QPlainTextEdit*>(
+        QStringLiteral("myClassesTeacherNotes"));
+    QPlainTextEdit* const classNotes = classCard->findChild<QPlainTextEdit*>(
+        QStringLiteral("myClassesClassNotes"));
+    QPlainTextEdit* const timeFiller = classCard->findChild<QPlainTextEdit*>(
+        QStringLiteral("myClassesTimeFillerActivities"));
+    QVERIFY(teacherNotes);
+    QVERIFY(classNotes);
+    QVERIFY(timeFiller);
+    QCOMPARE(teacherNotes->toPlainText(), QStringLiteral("Bring the adapter."));
+    QCOMPARE(classNotes->toPlainText(), QStringLiteral("Class notes"));
+    QCOMPARE(timeFiller->toPlainText(), QStringLiteral("Quiet reading"));
+    QVERIFY2(reachableAfterScroll(teacherNotes), qPrintable(reachabilityFailure));
+    QVERIFY2(reachableAfterScroll(classNotes), qPrintable(reachabilityFailure));
+    QVERIFY2(reachableAfterScroll(timeFiller), qPrintable(reachabilityFailure));
+
+    tabs->setCurrentIndex(5);
+    QApplication::processEvents();
+    QVERIFY(hasVisibleEnabledScrollButton());
+    QVERIFY(tabs->rect().contains(tabs->tabRect(5)));
+    QCOMPARE(page->classList()->rootIndex().data().toString(), QStringLiteral("M3"));
+    QVERIFY(page->selectedDetails());
+    QCOMPARE(QString::fromStdU16String(page->selectedDetails()->grade),
+             QStringLiteral("M3"));
+    QCOMPARE(QString::fromStdU16String(page->selectedDetails()->className),
+             QStringLiteral("M3 class"));
+    QCOMPARE(page->findChild<QLabel*>(QStringLiteral("myClassesSelectedClassTitle"))
+                 ->text(), QStringLiteral("M3 - Level 6"));
+
+    QTranslator translator;
+    QVERIFY(translator.load(QStringLiteral(CLASSMNGR_NEXT_TEST_TRANSLATION_DIRECTORY)
+        + QStringLiteral("/ClassMngr_ko_KR.qm")));
+    QVERIFY(application->installTranslator(&translator));
+    QApplication::processEvents();
+    QVERIFY2(content->width() <= scrollArea->viewport()->width(),
+        qPrintable(QStringLiteral("Korean page=%1 viewport=%2 content=%3")
+            .arg(page->width())
+            .arg(scrollArea->viewport()->width())
+            .arg(content->width())));
+    QCOMPARE(scrollArea->horizontalScrollBar()->maximum(), 0);
+    QCOMPARE(tabs->elideMode(), Qt::ElideNone);
+    for (int index = 0; index < static_cast<int>(grades.size()); ++index)
+    {
+        QCOMPARE(tabs->tabText(index), grades[static_cast<std::size_t>(index)]);
+    }
+    application->removeTranslator(&translator);
+    QApplication::processEvents();
 }
 
 void NextMyClassesPageTests::emptyReadFailureDetailFailureAndUnassignedTeacherAreVisible()

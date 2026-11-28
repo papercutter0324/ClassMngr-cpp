@@ -4,6 +4,40 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-29 — Candidate 57 Windows x64 My Classes narrow-width behavior
+
+Accepted C57 after independent review for the focused Windows x64 slice. The
+My Classes teacher details reflow from three columns to two at narrow widths;
+field labels wrap, and the grade tab bar shrinks with scroll buttons while
+retaining all six unelided supported grades. The regression covers a 530
+logical-pixel page and 516-pixel scroll viewport, overflow controls, exact
+labels, E4/M3 selection and content, populated teacher values and notes,
+reachability of lower-page content, and Korean geometry.
+
+The standard Debug targets `ClassMngrNext`,
+`ClassMngrNextMyClassesPageTests`, and `ClassMngrNextResourcePackage` built in
+`build/windows-x64-debug`. After standard MSBuild FileTracker access was
+denied, the scoped `/p:TrackFileAccess=false` build succeeded. CTest #330
+passed 1/1; the direct focused QtTest passed 3/3. This was not a full-suite
+run.
+
+At the supported 720-logical-pixel minimum in a real Windows x64 app window at
+120 DPI, the 900×901 physical client was captured at 918×948. UIA measured a
+550-pixel page viewport/content width and 450-pixel cards. The final English/
+light E4 and scrolled M3 captures are
+[`my-classes-e4-minimum-window.png`](../../captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/my-classes-e4-minimum-window.png)
+and
+[`my-classes-m3-minimum-window.png`](../../captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/my-classes-m3-minimum-window.png);
+their hashes and dimensions are recorded in the
+[capture manifest](../../captures/p10-c57-my-classes-narrow-windows-x64-20261128/fixed-capture-20261129/absolute-root-launch-20261129/final-capture-manifest.json).
+The fixture copy passed SQLite `quick_check` with zero foreign-key violations
+and remained unchanged after close; the original fixture and all nine prior
+capture outputs are unchanged. No Legacy visual comparison or pixel-parity
+claim is made. The real-window captures show English/light at the top of the
+vertically scrollable page; Korean geometry and lower-content reachability are
+test-covered. The class-summary row retains its separate existing horizontal
+scroll buttons.
+
 ### 2026-11-28 — Candidate 56 Windows x64 Dynamic Co-Teachers sidebar
 
 Accepted C56 for focused Windows x64 evidence. The incremental standard Debug

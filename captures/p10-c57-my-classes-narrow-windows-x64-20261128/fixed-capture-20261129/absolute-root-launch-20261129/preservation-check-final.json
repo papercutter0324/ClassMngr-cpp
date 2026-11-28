@@ -1,0 +1,72 @@
+﻿{
+    "checkedAtUtc":  "2026-11-28T16:24:18.4720371+00:00",
+    "originalDirectory":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\my-classes-visual-capture",
+    "preservedDirectory":  "D:\\Git\\ClassMngr-cpp\\captures\\p10-c57-my-classes-narrow-windows-x64-20261128\\preserved-preexisting-capture",
+    "fileCount":  9,
+    "allMatch":  true,
+    "files":  [
+                  {
+                      "file":  "legacy_en_US_dark.png",
+                      "originalSha256":  "03E5706C09979B52D60D6D84450B177979A46B54D5A4F2C94A5CEB92255AFBF8",
+                      "preservedSha256":  "03E5706C09979B52D60D6D84450B177979A46B54D5A4F2C94A5CEB92255AFBF8",
+                      "expectedSha256":  "03E5706C09979B52D60D6D84450B177979A46B54D5A4F2C94A5CEB92255AFBF8",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "legacy_en_US_light.png",
+                      "originalSha256":  "AA2BB12F93385425FEEBE11B9659B61E5480761FF7CFEB42B7BEC883F0D672D7",
+                      "preservedSha256":  "AA2BB12F93385425FEEBE11B9659B61E5480761FF7CFEB42B7BEC883F0D672D7",
+                      "expectedSha256":  "AA2BB12F93385425FEEBE11B9659B61E5480761FF7CFEB42B7BEC883F0D672D7",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "legacy_ko_KR_dark.png",
+                      "originalSha256":  "6789D9AF094888C1E637A409F489A7C578802B04A33647D074D906CDF84E8001",
+                      "preservedSha256":  "6789D9AF094888C1E637A409F489A7C578802B04A33647D074D906CDF84E8001",
+                      "expectedSha256":  "6789D9AF094888C1E637A409F489A7C578802B04A33647D074D906CDF84E8001",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "legacy_ko_KR_light.png",
+                      "originalSha256":  "DE87969D566B546F41F5BAB85D9017A662C464E7BBB835A70F57180B2D74E164",
+                      "preservedSha256":  "DE87969D566B546F41F5BAB85D9017A662C464E7BBB835A70F57180B2D74E164",
+                      "expectedSha256":  "DE87969D566B546F41F5BAB85D9017A662C464E7BBB835A70F57180B2D74E164",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "manifest.json",
+                      "originalSha256":  "2749D26699B268BBAE439660C1D8104E76C9F7253240C334A6CC6A1C1339E348",
+                      "preservedSha256":  "2749D26699B268BBAE439660C1D8104E76C9F7253240C334A6CC6A1C1339E348",
+                      "expectedSha256":  "2749D26699B268BBAE439660C1D8104E76C9F7253240C334A6CC6A1C1339E348",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "next_en_US_dark.png",
+                      "originalSha256":  "4A8652BF43AEE62B04F64B77ED65C11A4C7BE0EF46DC59A73334761AD625E811",
+                      "preservedSha256":  "4A8652BF43AEE62B04F64B77ED65C11A4C7BE0EF46DC59A73334761AD625E811",
+                      "expectedSha256":  "4A8652BF43AEE62B04F64B77ED65C11A4C7BE0EF46DC59A73334761AD625E811",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "next_en_US_light.png",
+                      "originalSha256":  "B4CD0570ECFC6E51802F61A41D78886ED6A6E9658547F86FE5F1D717E2AFF80F",
+                      "preservedSha256":  "B4CD0570ECFC6E51802F61A41D78886ED6A6E9658547F86FE5F1D717E2AFF80F",
+                      "expectedSha256":  "B4CD0570ECFC6E51802F61A41D78886ED6A6E9658547F86FE5F1D717E2AFF80F",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "next_ko_KR_dark.png",
+                      "originalSha256":  "D743B87A060EB89152121E169C57892D43763108D031A2365154D6DB70019AA8",
+                      "preservedSha256":  "D743B87A060EB89152121E169C57892D43763108D031A2365154D6DB70019AA8",
+                      "expectedSha256":  "D743B87A060EB89152121E169C57892D43763108D031A2365154D6DB70019AA8",
+                      "matches":  true
+                  },
+                  {
+                      "file":  "next_ko_KR_light.png",
+                      "originalSha256":  "BA54E498B46158810E93F14AB583217BB2089E6CC564D66DC93D3E40E4DCCE94",
+                      "preservedSha256":  "BA54E498B46158810E93F14AB583217BB2089E6CC564D66DC93D3E40E4DCCE94",
+                      "expectedSha256":  "BA54E498B46158810E93F14AB583217BB2089E6CC564D66DC93D3E40E4DCCE94",
+                      "matches":  true
+                  }
+              ]
+}

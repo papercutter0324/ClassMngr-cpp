@@ -1,0 +1,43 @@
+﻿{
+    "purpose":  "Preserved preexisting my-classes visual capture outputs before C57",
+    "originalDirectory":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\my-classes-visual-capture",
+    "preservedDirectory":  "D:\\Git\\ClassMngr-cpp\\captures\\p10-c57-my-classes-narrow-windows-x64-20261128\\preserved-preexisting-capture",
+    "files":  [
+                  {
+                      "file":  "legacy_en_US_dark.png",
+                      "sha256":  "03E5706C09979B52D60D6D84450B177979A46B54D5A4F2C94A5CEB92255AFBF8"
+                  },
+                  {
+                      "file":  "legacy_en_US_light.png",
+                      "sha256":  "AA2BB12F93385425FEEBE11B9659B61E5480761FF7CFEB42B7BEC883F0D672D7"
+                  },
+                  {
+                      "file":  "legacy_ko_KR_dark.png",
+                      "sha256":  "6789D9AF094888C1E637A409F489A7C578802B04A33647D074D906CDF84E8001"
+                  },
+                  {
+                      "file":  "legacy_ko_KR_light.png",
+                      "sha256":  "DE87969D566B546F41F5BAB85D9017A662C464E7BBB835A70F57180B2D74E164"
+                  },
+                  {
+                      "file":  "manifest.json",
+                      "sha256":  "2749D26699B268BBAE439660C1D8104E76C9F7253240C334A6CC6A1C1339E348"
+                  },
+                  {
+                      "file":  "next_en_US_dark.png",
+                      "sha256":  "4A8652BF43AEE62B04F64B77ED65C11A4C7BE0EF46DC59A73334761AD625E811"
+                  },
+                  {
+                      "file":  "next_en_US_light.png",
+                      "sha256":  "B4CD0570ECFC6E51802F61A41D78886ED6A6E9658547F86FE5F1D717E2AFF80F"
+                  },
+                  {
+                      "file":  "next_ko_KR_dark.png",
+                      "sha256":  "D743B87A060EB89152121E169C57892D43763108D031A2365154D6DB70019AA8"
+                  },
+                  {
+                      "file":  "next_ko_KR_light.png",
+                      "sha256":  "BA54E498B46158810E93F14AB583217BB2089E6CC564D66DC93D3E40E4DCCE94"
+                  }
+              ]
+}
