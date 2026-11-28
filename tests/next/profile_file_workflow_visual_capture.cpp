@@ -27,6 +27,7 @@
 #include <QComboBox>
 #include <QCryptographicHash>
 #include <QDir>
+#include <QDirIterator>
 #include <QDialog>
 #include <QEvent>
 #include <QEventLoop>
@@ -46,6 +47,7 @@
 #include <QPainter>
 #include <QPointer>
 #include <QPushButton>
+#include <QSysInfo>
 #include <QSqlDatabase>
 #include <QSqlError>
 #include <QSqlQuery>
@@ -72,7 +74,8 @@ namespace
 
 constexpr QSize Viewport{1024, 720};
 constexpr int ExpectedSchemaVersion = 6;
-constexpr int ExpectedPairCount = 18;
+constexpr int ExpectedPairCount = 36;
+constexpr int ExpectedSupplementalCaptureCount = 4;
 
 struct Fixture final
 {
@@ -536,14 +539,114 @@ private:
 }
 
 [[nodiscard]] Bootstrap::ApplicationBootstrap::ResourcePackagePathsResolver
-resourceResolver()
+resourceResolver(QString resourceRoot)
 {
-    return []() -> Resources::ResourceResult<Resources::ResourcePackagePaths> {
+    return [resourceRoot = std::move(resourceRoot)]()
+        -> Resources::ResourceResult<Resources::ResourcePackagePaths> {
         return Resources::ResourcePackagePaths{
-            QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT),
+            resourceRoot,
             QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_CATALOG)
         };
     };
+}
+
+[[nodiscard]] bool copyResourceAssets(
+    const QString& sourceRoot,
+    const QString& destinationRoot,
+    QString* error
+    )
+{
+    const QString sourceAssets = QDir(sourceRoot).filePath(QStringLiteral("assets"));
+    const QString destinationAssets = QDir(destinationRoot).filePath(
+        QStringLiteral("assets"));
+    if (!QDir().mkpath(destinationAssets))
+    {
+        if (error) *error = QStringLiteral("Could not prepare temporary Next resource assets.");
+        return false;
+    }
+    QDirIterator iterator(sourceAssets,
+        QDir::AllEntries | QDir::NoDotAndDotDot,
+        QDirIterator::Subdirectories);
+    int copiedFileCount = 0;
+    while (iterator.hasNext())
+    {
+        const QFileInfo sourceInfo(iterator.next());
+        const QString relativePath = QDir(sourceAssets).relativeFilePath(
+            sourceInfo.filePath());
+        const QString destination = QDir(destinationAssets).filePath(relativePath);
+        if (sourceInfo.isDir())
+        {
+            if (!QDir().mkpath(destination))
+            {
+                if (error) *error = QStringLiteral(
+                    "Could not copy temporary Next resource directory: %1")
+                    .arg(relativePath);
+                return false;
+            }
+        }
+        else
+        {
+            if (!QDir().mkpath(QFileInfo(destination).absolutePath())
+                || !QFile::copy(sourceInfo.filePath(), destination))
+            {
+                if (error) *error = QStringLiteral(
+                    "Could not copy temporary Next resource file: %1")
+                    .arg(relativePath);
+                return false;
+            }
+            ++copiedFileCount;
+        }
+    }
+    if (copiedFileCount == 0)
+    {
+        if (error) *error = QStringLiteral(
+            "No Next resource assets were copied from: %1").arg(sourceAssets);
+        return false;
+    }
+    for (const QString& requiredPath : {
+             QStringLiteral("assets/styles/light.qss"),
+             QStringLiteral("assets/styles/dark.qss"),
+             QStringLiteral("assets/fonts/Inter-Regular.ttf")})
+    {
+        if (!QFileInfo::exists(QDir(destinationRoot).filePath(requiredPath)))
+        {
+            if (error) *error = QStringLiteral(
+                "Temporary Next resource package is missing %1.").arg(requiredPath);
+            return false;
+        }
+    }
+    return true;
+}
+
+[[nodiscard]] bool stageNextRuntimeTranslations(
+    const QString& destinationRoot,
+    QString* error
+    )
+{
+    const QString generatedTranslations = QDir(
+        QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT)).absoluteFilePath(
+            QStringLiteral("../assets/translations"));
+    const QString packagedTranslations = QDir(destinationRoot).filePath(
+        QStringLiteral("assets/translations"));
+    if (!QDir().mkpath(packagedTranslations))
+    {
+        if (error) *error = QStringLiteral(
+            "Could not prepare the temporary Next resource translation directory.");
+        return false;
+    }
+    for (const QString& locale : {QStringLiteral("en_US"), QStringLiteral("ko_KR")})
+    {
+        const QString fileName = QStringLiteral("ClassMngr_%1.qm").arg(locale);
+        const QString source = QDir(generatedTranslations).filePath(fileName);
+        const QString destination = QDir(packagedTranslations).filePath(fileName);
+        if (!QFile::copy(source, destination))
+        {
+            if (error) *error = QStringLiteral(
+                "Could not stage generated Next translation: %1").arg(source);
+            return false;
+        }
+    }
+    return true;
 }
 
 [[nodiscard]] bool configureLegacy(
@@ -627,6 +730,7 @@ resourceResolver()
     const Fixture& fixture,
     const QString& locale,
     const QString& theme,
+    const QString& resourceRoot,
     std::unique_ptr<Bootstrap::ApplicationBootstrap>* bootstrap,
     QString* error
     )
@@ -647,7 +751,7 @@ resourceResolver()
         application,
         {},
         [] { return std::make_unique<QuietStartupDiagnosticsSink>(); },
-        resourceResolver(),
+        resourceResolver(resourceRoot),
         QStringList{locale},
         std::move(workspace),
         [] { return std::make_unique<QuietStartupUpdateDispatcher>(); }
@@ -655,7 +759,26 @@ resourceResolver()
     const Application::StartupResult started = (*bootstrap)->start();
     if (!started.succeeded() || !(*bootstrap)->shell())
     {
-        if (error) *error = QStringLiteral("Next ApplicationBootstrap could not open the synthetic profile.");
+        QStringList stageDetails;
+        for (const Application::StartupEvent& event : started.stageResults)
+        {
+            QString detail = QStringLiteral("%1:%2")
+                .arg(static_cast<int>(event.stage))
+                .arg(static_cast<int>(event.outcome));
+            if (event.diagnostic)
+            {
+                detail += QStringLiteral("/d%1")
+                    .arg(static_cast<int>(event.diagnostic->code));
+            }
+            stageDetails.append(detail);
+        }
+        if (error) *error = QStringLiteral(
+            "Next ApplicationBootstrap could not open the synthetic profile "
+            "(status=%1, failure=%2, stages=[%3]).")
+            .arg(static_cast<int>(started.status))
+            .arg(started.failure
+                ? static_cast<int>(*started.failure) : -1)
+            .arg(stageDetails.join(QStringLiteral(",")));
         return false;
     }
     (*bootstrap)->shell()->resize(Viewport);
@@ -967,6 +1090,7 @@ resourceResolver()
     const Fixture& fixture,
     const QString& locale,
     const QString& theme,
+    const QString& resourceRoot,
     const QString& outputDirectory,
     QVector<CapturePair>* pairs,
     QVector<SupplementalCapture>* supplementalCaptures,
@@ -975,7 +1099,8 @@ resourceResolver()
     )
 {
     std::unique_ptr<Bootstrap::ApplicationBootstrap> bootstrap;
-    if (!configureNext(application, fixture, locale, theme, &bootstrap, error))
+    if (!configureNext(
+            application, fixture, locale, theme, resourceRoot, &bootstrap, error))
     {
         return false;
     }
@@ -1199,18 +1324,41 @@ resourceResolver()
             {QStringLiteral("image"), imageJson(capture.image)}
         });
     }
+    const QJsonArray appearanceContexts{
+        QJsonObject{{QStringLiteral("locale"), QStringLiteral("en_US")},
+                    {QStringLiteral("theme"), QStringLiteral("light")}},
+        QJsonObject{{QStringLiteral("locale"), QStringLiteral("en_US")},
+                    {QStringLiteral("theme"), QStringLiteral("dark")}},
+        QJsonObject{{QStringLiteral("locale"), QStringLiteral("ko_KR")},
+                    {QStringLiteral("theme"), QStringLiteral("light")}},
+        QJsonObject{{QStringLiteral("locale"), QStringLiteral("ko_KR")},
+                    {QStringLiteral("theme"), QStringLiteral("dark")}}
+    };
+    const QString platformLabel = QStringLiteral("%1 (%2); Qt offscreen; Fusion style")
+        .arg(QSysInfo::prettyProductName(), QSysInfo::currentCpuArchitecture());
     const QJsonObject manifest{
         {QStringLiteral("captureVersion"), 1},
         {QStringLiteral("profilePathName"), QStringLiteral("profile.tps")},
         {QStringLiteral("schemaV6InputFileName"), QStringLiteral("legacy-v6.db")},
         {QStringLiteral("schemaVersion"), fixture.schemaVersion},
+        {QStringLiteral("stateCount"), 9},
+        {QStringLiteral("appearanceContextCount"), appearanceContexts.size()},
+        {QStringLiteral("appearanceContexts"), appearanceContexts},
         {QStringLiteral("pairCount"), pairs.size()},
         {QStringLiteral("imageCount"), pairs.size() * 2},
         {QStringLiteral("supplementalImageCount"), supplementalCaptures.size()},
+        {QStringLiteral("totalImageCount"), pairs.size() * 2 + supplementalCaptures.size()},
         {QStringLiteral("viewport"), QJsonObject{
             {QStringLiteral("width"), Viewport.width()},
             {QStringLiteral("height"), Viewport.height()}}},
-        {QStringLiteral("platform"), QStringLiteral("macOS; Qt offscreen; Fusion style")},
+        {QStringLiteral("platform"), platformLabel},
+        {QStringLiteral("hostPlatform"), QSysInfo::prettyProductName()},
+        {QStringLiteral("architecture"), QSysInfo::currentCpuArchitecture()},
+        {QStringLiteral("qtVersion"), QString::fromLatin1(qVersion())},
+        {QStringLiteral("qpaPlatform"), QStringLiteral("offscreen")},
+        {QStringLiteral("style"), QStringLiteral("Fusion")},
+        {QStringLiteral("captureScope"), QStringLiteral(
+            "Synthetic Qt offscreen captures; no native Windows dialog or pixel-parity claim.")},
         {QStringLiteral("fixtureProvenance"), QStringLiteral(
             "Created in a QTemporaryDir by Legacy ApplicationServices::openDatabase, seeded with one synthetic teacher and synthetic My Workspace name, then copied to disposable .db/recent/recovery variants.")},
         {QStringLiteral("fixtureFiles"), QJsonArray{
@@ -1256,9 +1404,11 @@ int main(int argc, char* argv[])
     QTemporaryDir settingsDirectory;
     QTemporaryDir profileDirectory(
         QDir::tempPath() + QStringLiteral("/cmnf-XXXXXX"));
-    if (!settingsDirectory.isValid() || !profileDirectory.isValid())
+    QTemporaryDir nextResourceDirectory;
+    if (!settingsDirectory.isValid() || !profileDirectory.isValid()
+        || !nextResourceDirectory.isValid())
     {
-        qCritical("Could not create disposable settings or profile directories");
+        qCritical("Could not create disposable settings, profile, or resource directories");
         return 1;
     }
     qputenv("CLASSMNGR_SETTINGS_ROOT", settingsDirectory.path().toUtf8());
@@ -1274,8 +1424,29 @@ int main(int argc, char* argv[])
     QVector<CapturePair> pairs;
     QVector<SupplementalCapture> supplementalCaptures;
     std::vector<std::unique_ptr<Bootstrap::ApplicationBootstrap>> retainedBootstraps;
+    const auto recordFailure = [&](const QString& reason) {
+        QFile diagnostic(QDir(outputDirectory).filePath(
+            QStringLiteral("capture-failure.txt")));
+        if (diagnostic.open(QIODevice::WriteOnly | QIODevice::Truncate))
+        {
+            diagnostic.write(reason.toUtf8());
+        }
+        qCritical().noquote() << reason;
+    };
+    const QString nextResourceRoot = QDir(nextResourceDirectory.path()).filePath(
+        QStringLiteral("resources"));
+    if (!copyResourceAssets(
+            QStringLiteral(CLASSMNGR_NEXT_TEST_RESOURCE_ROOT),
+            nextResourceRoot, &error)
+        || !stageNextRuntimeTranslations(nextResourceRoot, &error))
+    {
+        recordFailure(error);
+        return 1;
+    }
     for (const auto& appearance : {
              std::pair{QStringLiteral("en_US"), QStringLiteral("light")},
+             std::pair{QStringLiteral("en_US"), QStringLiteral("dark")},
+             std::pair{QStringLiteral("ko_KR"), QStringLiteral("light")},
              std::pair{QStringLiteral("ko_KR"), QStringLiteral("dark")}})
     {
         const QString locale = appearance.first;
@@ -1283,14 +1454,15 @@ int main(int argc, char* argv[])
         if (!captureLegacyPair(application, fixture, locale, theme,
                 outputDirectory, &pairs, &error))
         {
-            qCritical().noquote() << error;
+            recordFailure(error);
             return 1;
         }
         if (!captureNextPair(application, fixture, locale, theme,
+                nextResourceRoot,
                 outputDirectory, &pairs, &supplementalCaptures,
                 &retainedBootstraps, &error))
         {
-            qCritical().noquote() << error;
+            recordFailure(error);
             return 1;
         }
     }
@@ -1298,6 +1470,11 @@ int main(int argc, char* argv[])
     if (pairs.size() != ExpectedPairCount)
     {
         qCritical("Visual capture pair count did not match the planned state matrix");
+        return 1;
+    }
+    if (supplementalCaptures.size() != ExpectedSupplementalCaptureCount)
+    {
+        qCritical("Supplemental capture count did not match the planned appearance matrix");
         return 1;
     }
     for (const CapturePair& pair : pairs)

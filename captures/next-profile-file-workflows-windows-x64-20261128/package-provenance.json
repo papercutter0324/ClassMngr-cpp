@@ -1,0 +1,59 @@
+﻿{
+    "taskId":  "P10-C54-WIN64-PROFILE-WORKFLOW-VISUALS",
+    "sourceHead":  "641468359b5573b6e0d92724ff3705987282729c",
+    "captureDate":  "2026-11-28",
+    "captureTimestamp":  "2026-11-28T20:28:51+09:00",
+    "timezone":  "Asia/Seoul",
+    "workingTreeSourceFile":  "tests/next/profile_file_workflow_visual_capture.cpp",
+    "workingTreeSourceSha256":  "ff64e2b6c7ccf00257ead3a12540b8e2586d87a7998bd99090c8988687c2ba56",
+    "workingTreeSourceFileModified":  true,
+    "hostPlatform":  "Windows 11 Version 26H2",
+    "architecture":  "x86_64",
+    "qtVersion":  "6.12.0",
+    "qpaPlatform":  "offscreen",
+    "scaleFactor":  1,
+    "style":  "Fusion",
+    "viewport":  {
+                     "height":  720,
+                     "width":  1024
+                 },
+    "appearanceContexts":  [
+                               {
+                                   "locale":  "en_US",
+                                   "theme":  "light"
+                               },
+                               {
+                                   "locale":  "en_US",
+                                   "theme":  "dark"
+                               },
+                               {
+                                   "locale":  "ko_KR",
+                                   "theme":  "light"
+                               },
+                               {
+                                   "locale":  "ko_KR",
+                                   "theme":  "dark"
+                               }
+                           ],
+    "stateCount":  9,
+    "pairedWorkflowCount":  36,
+    "pairedImageCount":  72,
+    "supplementalImageCount":  4,
+    "totalImageCount":  76,
+    "resourceSetup":  "Copied baked assets and generated English/Korean Qt translation files into a disposable temporary resource package for the Next bootstrap capture.",
+    "generatedQtTranslationSha256":  {
+                                         "en_US":  "3bda771c88ddc1116615bdb30acb70ee08ebe89a08df242123e0616fe7de0a04",
+                                         "ko_KR":  "cf405346ab56871607790ccf097189fcd427863ee13793fd3ee33e3aae75d4b3"
+                                     },
+    "buildCommand":  "cmake --build build/windows-x64-debug --config Debug --target ClassMngrProfileFileWorkflowVisualCapture -j 6",
+    "buildResult":  "succeeded",
+    "ctestCommand":  "ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure -R \u0027^ClassMngrProfileFileWorkflowVisualCapture$\u0027",
+    "ctestTestId":  626,
+    "ctestResult":  "passed (1/1)",
+    "ctestLog":  "artifacts/phase10/p10-win-c54-profile-file-workflows-20261128/ctest-626-temporary-resource-reviewed.log",
+    "buildLog":  "artifacts/phase10/p10-win-c54-profile-file-workflows-20261128/build-resource-copy-checks-dynamic-platform.log",
+    "captureOutputDirectory":  "build/windows-x64-debug/artifacts/next/profile-file-workflows",
+    "captureManifestSha256":  "322b2048fa41ec095aa2647189980389fdcf6cfeaf78bb149d1b842b732f221c",
+    "captureScope":  "Synthetic Qt offscreen captures; no native Windows dialog or pixel-parity claim.",
+    "visualReview":  "Reviewed all four context contact sheets and full-resolution representative confirmation/recovery/dirty-close images. Shell and dialog presentation differs by route; Korean Next explanatory prompts listed in README remain English. No pixel-parity assertion or native Windows dialog claim."
+}

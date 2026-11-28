@@ -4,6 +4,33 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-28 — Candidate 54 Windows x64 profile file and recovery workflow visuals
+
+Accepted C54 for focused Windows x64 Debug visual evidence. The incremental
+standard `build/windows-x64-debug` build of target
+`ClassMngrProfileFileWorkflowVisualCapture` succeeded; CTest #626 for that
+target passed 1/1. C9 behavior tests were
+already covered in prior evidence and were not rerun.
+
+The durable [capture package](../../captures/next-profile-file-workflows-windows-x64-20261128/)
+contains 76 unique 1024×720 PNGs: 36 Legacy/Next state pairs across en_US/light,
+en_US/dark, ko_KR/light, and ko_KR/dark, plus four Next-only New Profile
+confirmations. Image hashes and sizes match the manifest, and all 79
+`SHA256SUMS` entries validate. Dynamic host metadata and package provenance
+identify Windows 11 Version 26H2 x86_64, Qt 6.12, offscreen QPA, and Fusion.
+The original Phase 7 baseline's 40 tracked files are unchanged. The README
+makes no native-dialog or pixel-parity claim. C54 provenance records sourceHead
+`641468359b5573b6e0d92724ff3705987282729c` after the C53 commit-subject
+correction; the C53 tree remains `e1655ba78e48322a92a7d6a9cb707fa32f08a474`.
+
+Visual review confirms that three Korean Next prompt explanatory texts (New
+Profile confirmation, dirty-close prompt, and recovery selection) remain
+English, a previously documented localization difference that remains an open
+Phase 10 parity difference. In the recovery capture, the path editor is
+scrolled to a suffix while candidate paths are above it; shell and dialog
+layouts differ. This is focused offscreen evidence, not native Windows
+interaction, pixel parity, or full-suite success. See the [executor report](../../artifacts/phase10/p10-win-c54-profile-file-workflows-20261128/report.md).
+
 ### 2026-11-28 — Candidate 53 Windows x64 Sub Prep PDF text and raster acceptance
 
 Accepted C53 for focused Windows x64 Debug verification. The Next package
