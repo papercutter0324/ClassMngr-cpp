@@ -4,6 +4,38 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-29 - Candidate 59 Windows x64 Schedule page-owned Preferences
+
+Accepted C59 after independent review for focused Windows x64 Schedule
+Preferences behavior and popup visuals. No source or test files changed. The
+standard `build/windows-x64-debug` Debug build succeeded for
+`ClassMngrNextResourcePackage`, `ClassMngrNext`,
+`ClassMngrNextSchedulePageTests`,
+`ClassMngrNextScheduleWorkspaceStoreActionsTests`, and
+`ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests`.
+The stale generated Resources stage was preserved while rebuilding against the
+current inventory. The runtime resource audit counted 198 files, 192 SHA-256
+checks, five generated QM files, and two QML catalog keys. Focused CTests #604,
+#618, and #619 passed 3/3 in 14.01 seconds; #619 used the rebuilt current-source
+executable. CTest #622 and the full suite were not run; its 39-file output was
+left untouched.
+
+Four isolated app processes used unique `CLASSMNGR_SETTINGS_ROOT` values and
+disposable workspace copies. Child PEB roots were verified, workspace hashes
+remained `DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F`,
+and the normal registry key was absent before and after. No preference was
+toggled and no file dialog was opened.
+
+The [curated evidence package](../../captures/next-c59-schedule-preferences-windows-x64-20261129-final/)
+contains four PID-verified Schedule Preferences QMenu captures made with
+`PrintWindow(flags=2)`, plus the build, resource-audit, and focused-test
+evidence. All five controls and Import/Print are visible. The checked controls
+are English teacher names, weekends, and all intensive hours; 24-hour time and
+Testing affects M1 are unchecked. UIA did not expose checkbox IDs or states,
+so selected states were reviewed from pixels. The images show only the popup at
+native dimensions (English 309×236/309×251; Korean 275×245/275×260), without
+page context; they establish neither full-page nor pixel parity.
+
 ### 2026-11-29 - Candidate 58 Windows x64 Korean Next profile-flow prompts
 
 Accepted C58 after independent review for the focused Windows x64 slice. The

@@ -1,0 +1,476 @@
+﻿{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "attempt":  "retry-r5",
+    "revision":  "2c26ea32df6125a786955353d85fdf59c4407396",
+    "sourceExecutableSha256":  "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64",
+    "stagedExecutableSha256":  "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64",
+    "stagedExecutableMatchesStandardBuild":  true,
+    "resourceStageAuditSummary":  "198 audited files, 192 SHA-256 checks, 5 generated QM files, 2 QML catalog keys; local log: build-evidence/logs/audit-current-resource-stage.log",
+    "resourceCatalogSha256":  "5CC0E0D61E051634B9BDFBACA30F158DB0D1B860110D22C3CDEDBBD25B679D64",
+    "ctestCoverage":  "Evidence in build-evidence/build-results.json and build-evidence/logs/ctest-current-604-618-619.log; #604/#618/#619 passed 3/3 in 14.01 seconds; no full-suite claim",
+    "ctest622Run":  false,
+    "captures":  [
+                     {
+                         "context":  "en_US-light",
+                         "language":  "en_US",
+                         "theme":  "light",
+                         "pid":  18264,
+                         "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-light\\settings",
+                         "settingsRootReadFromChildEnvironment":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-light\\settings",
+                         "childSettingsRootVerifiedFromPeb":  true,
+                         "settingsOptions":  [
+                                                 "language=1",
+                                                 "theme=1"
+                                             ],
+                         "settingsIniSeedSha256":  "22DFD04FC2F52AE18336012847BDC05AB46459867AA46AC9C552FD976D4242FC",
+                         "settingsIniSha256AtCapture":  "E04DA09BD3E318D5368AC99FEE185A4DA078AE3CB86D1490FDBD9115090679D9",
+                         "settingsIniSha256AfterProcessExit":  "E04DA09BD3E318D5368AC99FEE185A4DA078AE3CB86D1490FDBD9115090679D9",
+                         "workspaceCopy":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-light\\workspace\\large-classes-visual.tps",
+                         "workspaceSha256Before":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceSha256After":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceUnchanged":  true,
+                         "processStopped":  true,
+                         "mainWindowHandle":  "0x170464",
+                         "preferencesQMenuHandle":  "0x1508CC",
+                         "preferencesQMenuPid":  18264,
+                         "preferencesQMenuVisible":  true,
+                         "preferencesQMenuOwnerHandle":  "0x0",
+                         "preferencesQMenuClass":  "Qt6120dQWindowPopupDropShadowSaveBits",
+                         "preferencesQMenuNativeBounds":  null,
+                         "preferencesQMenuUiaBounds":  null,
+                         "nativeVsUiaEdgeDeltasPixels":  [
+                                                             1,
+                                                             0,
+                                                             2,
+                                                             0
+                                                         ],
+                         "visibleOwnedHwndInventoryCount":  3,
+                         "printWindowMethod":  "PID-verified PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                         "printWindowReturned":  true,
+                         "screenshotPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\screenshots\\next-schedule-preferences-en_US-light.png",
+                         "screenshotSha256":  "8653448013492f9e71586c5841042e99f52e3a014812a9bbf0c38739f92826cb",
+                         "screenshotBytes":  15188,
+                         "screenshotPixelWidth":  309,
+                         "screenshotPixelHeight":  236,
+                         "uiaUnnamedWidgetActionRows":  5,
+                         "uiaNamedActions":  [
+                                                 "Import Schedule",
+                                                 "Print Scheduleâ€¦"
+                                             ],
+                         "checkboxAutomationIdMatchCounts":  [
+                                                                 {
+                                                                     "automationId":  "nextScheduleUse24Hour",
+                                                                     "matches":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleEnglishNames",
+                                                                     "matches":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowWeekends",
+                                                                     "matches":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowAllIntensiveHours",
+                                                                     "matches":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleTestingAffectsM1",
+                                                                     "matches":  0
+                                                                 }
+                                                             ],
+                         "visualReview":  {
+                                              "reviewMethod":  "direct image inspection with view_image",
+                                              "reviewed":  true,
+                                              "allFiveRowsVisible":  true,
+                                              "allLabelsReadable":  true,
+                                              "otherMenuActionsVisible":  true,
+                                              "theme":  "light",
+                                              "language":  "en_US",
+                                              "labels":  [
+                                                             "Import Schedule",
+                                                             "Print Schedule…",
+                                                             "24-hour time",
+                                                             "English teacher names",
+                                                             "Show weekends",
+                                                             "Show all intensive hours",
+                                                             "Testing affects M1"
+                                                         ],
+                                              "checked":  [
+                                                              "English teacher names",
+                                                              "Show weekends",
+                                                              "Show all intensive hours"
+                                                          ],
+                                              "unchecked":  [
+                                                                "24-hour time",
+                                                                "Testing affects M1"
+                                                            ],
+                                              "allTextWithinImageBounds":  true,
+                                              "popupBlankOrIncomplete":  false,
+                                              "pixelParityClaimed":  false
+                                          },
+                         "fileDialogsOpened":  false,
+                         "preferencesToggled":  false,
+                         "uiActionsRecorded":  2
+                     },
+                     {
+                         "context":  "en_US-dark",
+                         "language":  "en_US",
+                         "theme":  "dark",
+                         "pid":  11304,
+                         "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-dark\\settings",
+                         "settingsRootReadFromChildEnvironment":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-dark\\settings",
+                         "childSettingsRootVerifiedFromPeb":  true,
+                         "settingsOptions":  [
+                                                 "language=1",
+                                                 "theme=0"
+                                             ],
+                         "settingsIniSeedSha256":  "CE472CB71FCDE7CF2D1B2257433B85DDDBF4A6D61D3D00F332067642F7FED59D",
+                         "settingsIniSha256AtCapture":  "50D7A7CE1B4777EB7AB2F6DAD6DC396DB2BAFAADC96ABD60ABB1D3D708665683",
+                         "settingsIniSha256AfterProcessExit":  "50D7A7CE1B4777EB7AB2F6DAD6DC396DB2BAFAADC96ABD60ABB1D3D708665683",
+                         "workspaceCopy":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-dark\\workspace\\large-classes-visual.tps",
+                         "workspaceSha256Before":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceSha256After":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceUnchanged":  true,
+                         "processStopped":  true,
+                         "mainWindowHandle":  "0x4303C2",
+                         "preferencesQMenuHandle":  "0x3B0830",
+                         "preferencesQMenuPid":  11304,
+                         "preferencesQMenuVisible":  true,
+                         "preferencesQMenuOwnerHandle":  "0x0",
+                         "preferencesQMenuClass":  "Qt6120dQWindowPopupDropShadowSaveBits",
+                         "preferencesQMenuNativeBounds":  [
+                                                              2398,
+                                                              690,
+                                                              2707,
+                                                              941
+                                                          ],
+                         "preferencesQMenuUiaBounds":  {
+                                                           "x":  2397,
+                                                           "y":  690,
+                                                           "width":  308,
+                                                           "height":  251
+                                                       },
+                         "nativeVsUiaEdgeDeltasPixels":  [
+                                                             1,
+                                                             0,
+                                                             2,
+                                                             0
+                                                         ],
+                         "visibleOwnedHwndInventoryCount":  3,
+                         "printWindowMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                         "printWindowReturned":  true,
+                         "screenshotPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\screenshots\\next-schedule-preferences-en_US-dark.png",
+                         "screenshotSha256":  "bee197d6d3189f116a1aae12faf891cdf2a80aef06fd8548d4f7cab149702707",
+                         "screenshotBytes":  15127,
+                         "screenshotPixelWidth":  309,
+                         "screenshotPixelHeight":  251,
+                         "uiaUnnamedWidgetActionRows":  5,
+                         "uiaNamedActions":  [
+                                                 "Import Schedule",
+                                                 "Print Schedule…"
+                                             ],
+                         "checkboxAutomationIdMatchCounts":  [
+                                                                 {
+                                                                     "automationId":  "nextScheduleUse24Hour",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleEnglishNames",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowWeekends",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowAllIntensiveHours",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleTestingAffectsM1",
+                                                                     "matchCount":  0
+                                                                 }
+                                                             ],
+                         "visualReview":  {
+                                              "reviewMethod":  "direct image inspection with view_image",
+                                              "reviewed":  true,
+                                              "allFiveRowsVisible":  true,
+                                              "allLabelsReadable":  true,
+                                              "otherMenuActionsVisible":  true,
+                                              "language":  "en_US",
+                                              "theme":  "dark",
+                                              "paletteAppearance":  "dark charcoal menu background with light text",
+                                              "labels":  [
+                                                             "Import Schedule",
+                                                             "Print Schedule…",
+                                                             "24-hour time",
+                                                             "English teacher names",
+                                                             "Show weekends",
+                                                             "Show all intensive hours",
+                                                             "Testing affects M1"
+                                                         ],
+                                              "checked":  [
+                                                              "English teacher names",
+                                                              "Show weekends",
+                                                              "Show all intensive hours"
+                                                          ],
+                                              "unchecked":  [
+                                                                "24-hour time",
+                                                                "Testing affects M1"
+                                                            ],
+                                              "allTextWithinImageBounds":  true,
+                                              "popupBlankOrIncomplete":  false,
+                                              "pixelParityClaimed":  false
+                                          },
+                         "fileDialogsOpened":  false,
+                         "preferencesToggled":  false,
+                         "uiActionsRecorded":  2
+                     },
+                     {
+                         "context":  "ko_KR-light",
+                         "language":  "ko_KR",
+                         "theme":  "light",
+                         "pid":  35604,
+                         "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-light\\settings",
+                         "settingsRootReadFromChildEnvironment":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-light\\settings",
+                         "childSettingsRootVerifiedFromPeb":  true,
+                         "settingsOptions":  [
+                                                 "language=5",
+                                                 "theme=1"
+                                             ],
+                         "settingsIniSeedSha256":  "899828853A2994ABFA2393FB29F1C1E74295581DCD4F7295AC63B96D15B94B91",
+                         "settingsIniSha256AtCapture":  "56F22696370412E3521CE070578DF932FA19390846C783A233388B0D4880C886",
+                         "settingsIniSha256AfterProcessExit":  "56F22696370412E3521CE070578DF932FA19390846C783A233388B0D4880C886",
+                         "workspaceCopy":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-light\\workspace\\large-classes-visual.tps",
+                         "workspaceSha256Before":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceSha256After":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceUnchanged":  true,
+                         "processStopped":  true,
+                         "mainWindowHandle":  "0x180482",
+                         "preferencesQMenuHandle":  "0x120BEA",
+                         "preferencesQMenuPid":  35604,
+                         "preferencesQMenuVisible":  true,
+                         "preferencesQMenuOwnerHandle":  "0x0",
+                         "preferencesQMenuClass":  "Qt6120dQWindowPopupDropShadowSaveBits",
+                         "preferencesQMenuNativeBounds":  [
+                                                              2420,
+                                                              691,
+                                                              2695,
+                                                              936
+                                                          ],
+                         "preferencesQMenuUiaBounds":  {
+                                                           "x":  2420,
+                                                           "y":  691,
+                                                           "width":  275,
+                                                           "height":  245
+                                                       },
+                         "nativeVsUiaEdgeDeltasPixels":  [
+                                                             0,
+                                                             0,
+                                                             0,
+                                                             0
+                                                         ],
+                         "visibleOwnedHwndInventoryCount":  3,
+                         "printWindowMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                         "printWindowReturned":  true,
+                         "screenshotPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\screenshots\\next-schedule-preferences-ko_KR-light.png",
+                         "screenshotSha256":  "f9a1599580041fedf906d18800d9b7a3d9fd0292982c59e00616cf7be8fda007",
+                         "screenshotBytes":  14557,
+                         "screenshotPixelWidth":  275,
+                         "screenshotPixelHeight":  245,
+                         "uiaUnnamedWidgetActionRows":  5,
+                         "uiaNamedActions":  [
+                                                 "일정 가져오기",
+                                                 "시간표 인쇄…"
+                                             ],
+                         "checkboxAutomationIdMatchCounts":  [
+                                                                 {
+                                                                     "automationId":  "nextScheduleUse24Hour",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleEnglishNames",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowWeekends",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowAllIntensiveHours",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleTestingAffectsM1",
+                                                                     "matchCount":  0
+                                                                 }
+                                                             ],
+                         "visualReview":  {
+                                              "reviewMethod":  "direct image inspection with view_image",
+                                              "reviewed":  true,
+                                              "allFiveRowsVisible":  true,
+                                              "allLabelsReadable":  true,
+                                              "otherMenuActionsVisible":  true,
+                                              "language":  "ko_KR",
+                                              "theme":  "light",
+                                              "labels":  [
+                                                             "일정 가져오기",
+                                                             "시간표 인쇄…",
+                                                             "24시간제",
+                                                             "교사 영어 이름",
+                                                             "주말 표시",
+                                                             "집중 수업 시간 전체 표시",
+                                                             "테스트 일정에 M1 포함"
+                                                         ],
+                                              "checked":  [
+                                                              "교사 영어 이름",
+                                                              "주말 표시",
+                                                              "집중 수업 시간 전체 표시"
+                                                          ],
+                                              "unchecked":  [
+                                                                "24시간제",
+                                                                "테스트 일정에 M1 포함"
+                                                            ],
+                                              "allTextWithinImageBounds":  true,
+                                              "popupBlankOrIncomplete":  false,
+                                              "pixelParityClaimed":  false
+                                          },
+                         "fileDialogsOpened":  false,
+                         "preferencesToggled":  false,
+                         "uiActionsRecorded":  2
+                     },
+                     {
+                         "context":  "ko_KR-dark",
+                         "language":  "ko_KR",
+                         "theme":  "dark",
+                         "pid":  23100,
+                         "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-dark\\settings",
+                         "settingsRootReadFromChildEnvironment":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-dark\\settings",
+                         "childSettingsRootVerifiedFromPeb":  true,
+                         "settingsOptions":  [
+                                                 "language=5",
+                                                 "theme=0"
+                                             ],
+                         "settingsIniSeedSha256":  "9C34D70C7434B4FE2BE5CE3152A0BA2553F2EFBE1E906617533047F2B94A8C3F",
+                         "settingsIniSha256AtCapture":  "F123B1E80505726E271B3963D5DBAD36A3D73D2BC63C89D7E6DB6639F23B8FC4",
+                         "settingsIniSha256AfterProcessExit":  "F123B1E80505726E271B3963D5DBAD36A3D73D2BC63C89D7E6DB6639F23B8FC4",
+                         "workspaceCopy":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-dark\\workspace\\large-classes-visual.tps",
+                         "workspaceSha256Before":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceSha256After":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                         "workspaceUnchanged":  true,
+                         "processStopped":  true,
+                         "mainWindowHandle":  "0x1300B2",
+                         "preferencesQMenuHandle":  "0x130BEA",
+                         "preferencesQMenuPid":  23100,
+                         "preferencesQMenuVisible":  true,
+                         "preferencesQMenuOwnerHandle":  "0x0",
+                         "preferencesQMenuClass":  "Qt6120dQWindowPopupDropShadowSaveBits",
+                         "preferencesQMenuNativeBounds":  [
+                                                              2420,
+                                                              691,
+                                                              2695,
+                                                              951
+                                                          ],
+                         "preferencesQMenuUiaBounds":  {
+                                                           "x":  2420,
+                                                           "y":  691,
+                                                           "width":  275,
+                                                           "height":  260
+                                                       },
+                         "nativeVsUiaEdgeDeltasPixels":  [
+                                                             0,
+                                                             0,
+                                                             0,
+                                                             0
+                                                         ],
+                         "visibleOwnedHwndInventoryCount":  3,
+                         "printWindowMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                         "printWindowReturned":  true,
+                         "screenshotPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\screenshots\\next-schedule-preferences-ko_KR-dark.png",
+                         "screenshotSha256":  "98d8005189758221cc9fe48df6cde15222acfe6061fa3fe468f5692f7ee00eba",
+                         "screenshotBytes":  14591,
+                         "screenshotPixelWidth":  275,
+                         "screenshotPixelHeight":  260,
+                         "uiaUnnamedWidgetActionRows":  5,
+                         "uiaNamedActions":  [
+                                                 "일정 가져오기",
+                                                 "시간표 인쇄…"
+                                             ],
+                         "checkboxAutomationIdMatchCounts":  [
+                                                                 {
+                                                                     "automationId":  "nextScheduleUse24Hour",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleEnglishNames",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowWeekends",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleShowAllIntensiveHours",
+                                                                     "matchCount":  0
+                                                                 },
+                                                                 {
+                                                                     "automationId":  "nextScheduleTestingAffectsM1",
+                                                                     "matchCount":  0
+                                                                 }
+                                                             ],
+                         "visualReview":  {
+                                              "reviewMethod":  "direct image inspection with view_image",
+                                              "reviewed":  true,
+                                              "allFiveRowsVisible":  true,
+                                              "allLabelsReadable":  true,
+                                              "otherMenuActionsVisible":  true,
+                                              "language":  "ko_KR",
+                                              "theme":  "dark",
+                                              "paletteAppearance":  "dark charcoal menu background with light text",
+                                              "labels":  [
+                                                             "일정 가져오기",
+                                                             "시간표 인쇄…",
+                                                             "24시간제",
+                                                             "교사 영어 이름",
+                                                             "주말 표시",
+                                                             "집중 수업 시간 전체 표시",
+                                                             "테스트 일정에 M1 포함"
+                                                         ],
+                                              "checked":  [
+                                                              "교사 영어 이름",
+                                                              "주말 표시",
+                                                              "집중 수업 시간 전체 표시"
+                                                          ],
+                                              "unchecked":  [
+                                                                "24시간제",
+                                                                "테스트 일정에 M1 포함"
+                                                            ],
+                                              "allTextWithinImageBounds":  true,
+                                              "popupBlankOrIncomplete":  false,
+                                              "pixelParityClaimed":  false
+                                          },
+                         "fileDialogsOpened":  false,
+                         "preferencesToggled":  false,
+                         "uiActionsRecorded":  2
+                     }
+                 ],
+    "limitations":  [
+                        "QMenu checkbox AutomationIds and TogglePattern states are absent from UIA; labels/checks/states were visually reviewed from actual PrintWindow pixels.",
+                        "Images are physical native HWND popup dimensions, not 1024×720 logical captures and not a pixel-parity claim.",
+                        "en_US-light required two preflight retries before successful capture; ko_KR-light required one localized-navigation preflight retry. See logs.",
+                        "No file dialogs were opened; normal registry-backed settings were not changed."
+                    ],
+    "resourceStageSuppliedToR5From":  "retry-r4/runtime-stage; package-local copy is runtime-stage/",
+    "resourceStageComparison":  {
+                                    "comparedAttempts":  [
+                                                             "retry-r2",
+                                                             "retry-r4",
+                                                             "retry-r5"
+                                                         ],
+                                    "filesPerStage":  199,
+                                    "allRelativePathsMatch":  true,
+                                    "allSha256HashesMatch":  true
+                                },
+    "buildEvidenceRoot":  "build-evidence/"
+}

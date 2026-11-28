@@ -1,0 +1,428 @@
+{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "package":  "next-c59-schedule-preferences-windows-x64-20261129-final",
+    "sourceAttempt":  "retry-r5",
+    "sourceRevision":  "2c26ea32df6125a786955353d85fdf59c4407396",
+    "createdAtUtc":  "2026-11-28T22:41:14.1101942Z",
+    "copiedEvidenceFileCount":  39,
+    "fileCountWithReadmeIndexAndChecksums":  42,
+    "files":  [
+                  {
+                      "path":  "visuals-manifest.json",
+                      "sourcePath":  "visuals-manifest.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  36504,
+                      "sha256":  "041d155d1ae81f34627c5ae7b2d97c3d94894aa4c68359bd8d04ec73078c8c28"
+                  },
+                  {
+                      "path":  "final-verification.json",
+                      "sourcePath":  "final-verification.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  4071,
+                      "sha256":  "75c435e300665ab6b9f720ca71496876966a4aedc376d1f47e5840929393b63c"
+                  },
+                  {
+                      "path":  "isolation-summary.json",
+                      "sourcePath":  "isolation-summary.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  1263,
+                      "sha256":  "eb2051de918a64eb0341f3b21c9cf2450ce5ae8655046db7c5f8f501e670277f"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-en_US-light.png",
+                      "sourcePath":  "screenshots/next-schedule-preferences-en_US-light.png",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  15188,
+                      "sha256":  "8653448013492f9e71586c5841042e99f52e3a014812a9bbf0c38739f92826cb"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-en_US-light.json",
+                      "sourcePath":  "screenshots/next-schedule-preferences-en_US-light.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  11779,
+                      "sha256":  "51e5d78886e2e255c8eccbb59f0e5f0c2682f5c7bf8990a7cca5dc942c4f658f"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-en_US-dark.png",
+                      "sourcePath":  "screenshots/next-schedule-preferences-en_US-dark.png",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  15127,
+                      "sha256":  "bee197d6d3189f116a1aae12faf891cdf2a80aef06fd8548d4f7cab149702707"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-en_US-dark.json",
+                      "sourcePath":  "screenshots/next-schedule-preferences-en_US-dark.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  11778,
+                      "sha256":  "59bea0fbeff75c7f6eaa2d871060e1302fc0a550898f737270eb1eb88ce416c5"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-ko_KR-light.png",
+                      "sourcePath":  "screenshots/next-schedule-preferences-ko_KR-light.png",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  14557,
+                      "sha256":  "f9a1599580041fedf906d18800d9b7a3d9fd0292982c59e00616cf7be8fda007"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-ko_KR-light.json",
+                      "sourcePath":  "screenshots/next-schedule-preferences-ko_KR-light.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  11785,
+                      "sha256":  "a6c452072bca77cf2de039b316213aa3c624bdc75266859a8380c46b2f1ffb3a"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-ko_KR-dark.png",
+                      "sourcePath":  "screenshots/next-schedule-preferences-ko_KR-dark.png",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  14591,
+                      "sha256":  "98d8005189758221cc9fe48df6cde15222acfe6061fa3fe468f5692f7ee00eba"
+                  },
+                  {
+                      "path":  "screenshots/next-schedule-preferences-ko_KR-dark.json",
+                      "sourcePath":  "screenshots/next-schedule-preferences-ko_KR-dark.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  11784,
+                      "sha256":  "a0e83d8d514c039d9682a161ad1da00f2eaca0fcda18e55e16ad64183615f293"
+                  },
+                  {
+                      "path":  "runtime/en_US-light/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePath":  "runtime/en_US-light/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  347,
+                      "sha256":  "e04da09bd3e318d5368ac99fee185a4da078ae3cb86d1490fdbd9115090679d9"
+                  },
+                  {
+                      "path":  "runtime/en_US-light/child-environment-verification.json",
+                      "sourcePath":  "runtime/en_US-light/child-environment-verification.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  788,
+                      "sha256":  "8a35bf0e166df426ac808bfe1071fc04e4252ebeef1bddf63d4a7e2cfe319b67"
+                  },
+                  {
+                      "path":  "runtime/en_US-light/process-completion.json",
+                      "sourcePath":  "runtime/en_US-light/process-completion.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  880,
+                      "sha256":  "f9db080b3dca128c7d7ba1518491ac48f5fb560316edb4e258e2746dfe29bc67"
+                  },
+                  {
+                      "path":  "runtime/en_US-light/ui/ui-actions.jsonl",
+                      "sourcePath":  "runtime/en_US-light/ui/ui-actions.jsonl",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  2072,
+                      "sha256":  "09f5c5e9a04322907aff88c0861e5086126db217b6938bee8d5e37f316c69964"
+                  },
+                  {
+                      "path":  "runtime/en_US-light/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePath":  "runtime/en_US-light/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  1062,
+                      "sha256":  "f70f28d30a484dc9cf4412f7aa6d7dd578b37d1f4666207175b24daac0c30469"
+                  },
+                  {
+                      "path":  "runtime/en_US-dark/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePath":  "runtime/en_US-dark/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  345,
+                      "sha256":  "50d7a7ce1b4777eb7ab2f6dad6dc396db2bafaadc96abd60abb1d3d708665683"
+                  },
+                  {
+                      "path":  "runtime/en_US-dark/child-environment-verification.json",
+                      "sourcePath":  "runtime/en_US-dark/child-environment-verification.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  785,
+                      "sha256":  "44a005b08abf62e05fbb118d3f52ab6cb6befcd4d798c968b715d2377080e830"
+                  },
+                  {
+                      "path":  "runtime/en_US-dark/process-completion.json",
+                      "sourcePath":  "runtime/en_US-dark/process-completion.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  878,
+                      "sha256":  "98558a81db6208439aa31f0bd9abbb91ace1fb598cefa0ce7480f825b2bf0182"
+                  },
+                  {
+                      "path":  "runtime/en_US-dark/ui/ui-actions.jsonl",
+                      "sourcePath":  "runtime/en_US-dark/ui/ui-actions.jsonl",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  2072,
+                      "sha256":  "aed31a9f43c0cb7a321538a7ae1a0872907edfcbfbc1610630d33fe2635aa87d"
+                  },
+                  {
+                      "path":  "runtime/en_US-dark/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePath":  "runtime/en_US-dark/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  1063,
+                      "sha256":  "2bbaaf1e3656bff006923eab4fc7deea4c26ade15f11e74ccf37f8bfe5a4f8fd"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-light/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePath":  "runtime/ko_KR-light/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  347,
+                      "sha256":  "56f22696370412e3521ce070578df932fa19390846c783a233388b0d4880c886"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-light/child-environment-verification.json",
+                      "sourcePath":  "runtime/ko_KR-light/child-environment-verification.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  788,
+                      "sha256":  "5e1f3463da94c630aec515473e156bf387b24efd3b986b3939f3fcdd4409053b"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-light/process-completion.json",
+                      "sourcePath":  "runtime/ko_KR-light/process-completion.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  880,
+                      "sha256":  "e9db18aeb6249f64ea4aa0d1c85778c7c43dab8a4457e88d639fb09def8987f9"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-light/ui/ui-actions.jsonl",
+                      "sourcePath":  "runtime/ko_KR-light/ui/ui-actions.jsonl",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  2072,
+                      "sha256":  "b3e20c7e150c7598adc1695036578ce5e27bc65e46cc12f0b221fc50fdd49e46"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-light/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePath":  "runtime/ko_KR-light/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  1062,
+                      "sha256":  "f24ea3556d53760365715523fdcc6313e52a14bfbc0963c08812b25e682d4bff"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-dark/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePath":  "runtime/ko_KR-dark/settings/PaperCloud/ClassMngr.ini",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  345,
+                      "sha256":  "f123b1e80505726e271b3963d5dbad36a3d73d2bc63c89d7e6db6639f23b8fc4"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-dark/child-environment-verification.json",
+                      "sourcePath":  "runtime/ko_KR-dark/child-environment-verification.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  785,
+                      "sha256":  "086e9eb60d724bb46e9622a427253fa7ec1e78c611dd0c768974be7924745d13"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-dark/process-completion.json",
+                      "sourcePath":  "runtime/ko_KR-dark/process-completion.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  878,
+                      "sha256":  "340e45a8b0ae1ca7f67999eade762376a5f7b5f6b8753248328d73f2bf6397d6"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-dark/ui/ui-actions.jsonl",
+                      "sourcePath":  "runtime/ko_KR-dark/ui/ui-actions.jsonl",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  2072,
+                      "sha256":  "5af431f3bb8a1445198e5ceb52a6a5c82ca705d50027d4128bbb037332a50c8b"
+                  },
+                  {
+                      "path":  "runtime/ko_KR-dark/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePath":  "runtime/ko_KR-dark/ui/visible-owned-windows-before-printwindow.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  1063,
+                      "sha256":  "ef31562679a2a71108ec0369d55f016c657f1fbdfdbaaa2137a382c9d082e499"
+                  },
+                  {
+                      "path":  "build-evidence/build-results.json",
+                      "sourcePath":  "build-evidence/build-results.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  3741,
+                      "sha256":  "16fb983a0b617e498ace8c9860411434bdec2660028aa8ad1bff5b9bbb9f6311"
+                  },
+                  {
+                      "path":  "build-evidence/build-status.json",
+                      "sourcePath":  "build-evidence/build-status.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  511,
+                      "sha256":  "865079522a69b6d78e3be4ab3ffbc0413bcb825e8df7c130631936009cd1a233"
+                  },
+                  {
+                      "path":  "build-evidence/runtime-stage-provenance.json",
+                      "sourcePath":  "build-evidence/runtime-stage-provenance.json",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  1217,
+                      "sha256":  "b0ceb234432e2e582b203e3b3362228d3207f705a90a2082ce8c242d50117f4b"
+                  },
+                  {
+                      "path":  "build-evidence/logs/inventory-check.log",
+                      "sourcePath":  "build-evidence/logs/inventory-check.log",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  92,
+                      "sha256":  "9eceac6838615d9ff3f323283ad6a850b9bd82c96bc477354cf213fd592b65ba"
+                  },
+                  {
+                      "path":  "build-evidence/logs/build-current-targets.log",
+                      "sourcePath":  "build-evidence/logs/build-current-targets.log",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  35003,
+                      "sha256":  "cb057533c326b54ac879c1a5d5de06a905f73ee20d8d5a095e39baf48ab109fc"
+                  },
+                  {
+                      "path":  "build-evidence/logs/install-current-resources.log",
+                      "sourcePath":  "build-evidence/logs/install-current-resources.log",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  38887,
+                      "sha256":  "4a98ddfa439edc030f3038a955a4e1f2f09fe343ea62f549db255e592452e1d7"
+                  },
+                  {
+                      "path":  "build-evidence/logs/audit-current-resource-stage.log",
+                      "sourcePath":  "build-evidence/logs/audit-current-resource-stage.log",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  114,
+                      "sha256":  "f893d67569a70eb34c715207a5bb59f9bc4d4036c857d1491210fac0c35fdbc3"
+                  },
+                  {
+                      "path":  "build-evidence/logs/ctest-current-604-618-619.log",
+                      "sourcePath":  "build-evidence/logs/ctest-current-604-618-619.log",
+                      "sourcePackage":  "retry-r5",
+                      "bytes":  682,
+                      "sha256":  "d8c71c7840ad4ad1816b6c8711e8a809da1715400a070320597cf769aad32ab5"
+                  }
+              ],
+    "captures":  [
+                     {
+                         "context":  "en_US-light",
+                         "language":  "en_US",
+                         "theme":  "light",
+                         "image":  "screenshots/next-schedule-preferences-en_US-light.png",
+                         "width":  309,
+                         "height":  236,
+                         "sha256":  "8653448013492f9e71586c5841042e99f52e3a014812a9bbf0c38739f92826cb",
+                         "visualReview":  "Reviewed from the captured QMenu pixels; detailed review is recorded in copied visuals-manifest.json"
+                     },
+                     {
+                         "context":  "en_US-dark",
+                         "language":  "en_US",
+                         "theme":  "dark",
+                         "image":  "screenshots/next-schedule-preferences-en_US-dark.png",
+                         "width":  309,
+                         "height":  251,
+                         "sha256":  "bee197d6d3189f116a1aae12faf891cdf2a80aef06fd8548d4f7cab149702707",
+                         "visualReview":  "Reviewed from the captured QMenu pixels; detailed review is recorded in copied visuals-manifest.json"
+                     },
+                     {
+                         "context":  "ko_KR-light",
+                         "language":  "ko_KR",
+                         "theme":  "light",
+                         "image":  "screenshots/next-schedule-preferences-ko_KR-light.png",
+                         "width":  275,
+                         "height":  245,
+                         "sha256":  "f9a1599580041fedf906d18800d9b7a3d9fd0292982c59e00616cf7be8fda007",
+                         "visualReview":  "Reviewed from the captured QMenu pixels; detailed review is recorded in copied visuals-manifest.json"
+                     },
+                     {
+                         "context":  "ko_KR-dark",
+                         "language":  "ko_KR",
+                         "theme":  "dark",
+                         "image":  "screenshots/next-schedule-preferences-ko_KR-dark.png",
+                         "width":  275,
+                         "height":  260,
+                         "sha256":  "98d8005189758221cc9fe48df6cde15222acfe6061fa3fe468f5692f7ee00eba",
+                         "visualReview":  "Reviewed from the captured QMenu pixels; detailed review is recorded in copied visuals-manifest.json"
+                     }
+                 ],
+    "visiblePreferenceState":  {
+                                   "checked":  [
+                                                   "English teacher names",
+                                                   "Show weekends",
+                                                   "Show all intensive hours"
+                                               ],
+                                   "unchecked":  [
+                                                     "24-hour time",
+                                                     "Testing affects M1"
+                                                 ],
+                                   "checkboxAutomationIdsAndTogglePattern":  "Not exposed by UIA; visual states reviewed from native QMenu PrintWindow pixels; CTest #619 independently covers behavior and persistence"
+                               },
+    "buildAndTests":  {
+                          "buildResultsPath":  "build-evidence/build-results.json",
+                          "buildStatusPath":  "build-evidence/build-status.json",
+                          "buildTargets":  [
+                                               {
+                                                   "result":  "built",
+                                                   "name":  "ClassMngrNextResourcePackage"
+                                               },
+                                               {
+                                                   "result":  "built",
+                                                   "name":  "ClassMngrNext",
+                                                   "sha256":  "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64"
+                                               },
+                                               {
+                                                   "result":  "built",
+                                                   "name":  "ClassMngrNextSchedulePageTests",
+                                                   "sha256":  "0B61BC265F103CC97AFB25C2BC1A1B582919E6697C3AF7CFD0F075591BBB1923"
+                                               },
+                                               {
+                                                   "result":  "built",
+                                                   "name":  "ClassMngrNextScheduleWorkspaceStoreActionsTests",
+                                                   "sha256":  "DDF5DC249B2E160F1883166EC2E569856578F0A035C0CEEE0AA702A95B3BBD35"
+                                               },
+                                               {
+                                                   "result":  "built",
+                                                   "name":  "ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests",
+                                                   "sha256":  "0ED681FD7A4EB82643965AC2315704AF4154BDDB72F4246D79560B788DDFC5BE"
+                                               }
+                                           ],
+                          "buildExitCode":  0,
+                          "resourceStageAudit":  "Audited 198 files, 192 SHA-256 checks, 5 generated QM files, 2 QML catalog keys",
+                          "resourceCatalogSha256":  "5CC0E0D61E051634B9BDFBACA30F158DB0D1B860110D22C3CDEDBBD25B679D64",
+                          "resourceStageSuppliedToR5From":  "retry-r4/runtime-stage",
+                          "resourceStageComparison":  {
+                                                          "attempts":  [
+                                                                           "retry-r2",
+                                                                           "retry-r4",
+                                                                           "retry-r5"
+                                                                       ],
+                                                          "filesPerStage":  199,
+                                                          "relativePathsMatch":  true,
+                                                          "allSha256HashesMatch":  true
+                                                      },
+                          "resourceStageAuditLog":  "build-evidence/logs/audit-current-resource-stage.log",
+                          "focusedCtestLog":  "build-evidence/logs/ctest-current-604-618-619.log",
+                          "ctestResults":  [
+                                               {
+                                                   "number":  604,
+                                                   "result":  "passed",
+                                                   "name":  "ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests",
+                                                   "seconds":  0.74
+                                               },
+                                               {
+                                                   "number":  618,
+                                                   "result":  "passed",
+                                                   "name":  "ClassMngrNextScheduleWorkspaceStoreActionsTests",
+                                                   "seconds":  1.14
+                                               },
+                                               {
+                                                   "number":  619,
+                                                   "result":  "passed",
+                                                   "name":  "ClassMngrNextSchedulePageTests",
+                                                   "seconds":  12.06
+                                               }
+                                           ],
+                          "ctestPassed":  3,
+                          "ctestFailed":  0,
+                          "ctestTotalSeconds":  14.01,
+                          "fullSuiteRun":  false,
+                          "ctest622Run":  false,
+                          "ctest622ExistingOutputFileCount":  39
+                      },
+    "isolation":  {
+                      "isolatedChildSettingsRootVerified":  true,
+                      "registrySettingsKeyPresentAfterRun":  false,
+                      "workspaceCloneBundled":  false,
+                      "sourceAndCloneWorkspaceSha256":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+                      "captureProcessesStopped":  true,
+                      "fileDialogsOpened":  false,
+                      "preferencesToggled":  false,
+                      "metadataPathNote":  "Absolute settings/workspace/screenshot paths in copied acquisition records refer to retry-r5 and are historical. Workspace clone files are intentionally omitted; their identical recorded hash is retained."
+                  },
+    "limitations":  [
+                        "Popup-only four-context visual scope; no whole-page visual acceptance or pixel-parity claim.",
+                        "PNG dimensions are physical native popup sizes, not 1024x720 logical captures.",
+                        "No full test suite run.",
+                        "No runtime-stage files or disposable workspace clones are bundled."
+                    ],
+    "sourcePackageRelativePath":  "../next-c59-schedule-preferences-windows-x64-20261129-retry-r5",
+    "buildEvidenceLogOrigin":  "The inventory, current-target build, resource install/audit, and focused CTest logs originated as accepted current-source evidence in retry-r2 and were copied byte-identically into retry-r5; this bundle includes the retry-r5 copies."
+}

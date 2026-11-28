@@ -1,0 +1,8 @@
+{
+  "taskId": "P10-C59-WIN64-CANDIDATE",
+  "command": "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNextResourcePackage ClassMngrNext ClassMngrNextSchedulePageTests ClassMngrNextScheduleWorkspaceStoreActionsTests ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests --parallel 4",
+  "startedAtUtc": "2026-11-28T20:43:36.0368927+00:00",
+  "completedAtUtc": "2026-11-28T20:47:39.6090864+00:00",
+  "exitCode": 0,
+  "log": "logs/build-current-targets.log"
+}

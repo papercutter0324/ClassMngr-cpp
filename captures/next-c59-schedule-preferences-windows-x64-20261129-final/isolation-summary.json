@@ -1,0 +1,31 @@
+﻿{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "attempt":  "retry-r5",
+    "observedAtUtc":  "2026-11-28T22:00:19.6849984Z",
+    "contextCount":  4,
+    "settingsRootsUnique":  true,
+    "parentSettingsRootEnvironmentPresent":  false,
+    "registry64Path":  "HKCU\\Software\\PaperCloud\\ClassMngr",
+    "registry64PresentBefore":  false,
+    "registry64PresentAfter":  false,
+    "registryUnchanged":  true,
+    "registryFingerprintBefore":  "5ad38304b535c2987dbd24657c1a11b884984ff600d9f389deb0d4e634fee792",
+    "workspaceHash":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "perContextWorkspaceHashesUnchanged":  true,
+    "successfulCapturePids":  [
+                                  18264,
+                                  11304,
+                                  35604,
+                                  23100
+                              ],
+    "allSuccessfulProcessesStopped":  true,
+    "remainingClassMngrNextPids":  [
+
+                                   ],
+    "noFileDialogsOpened":  true,
+    "noPreferencesToggled":  true,
+    "ctest622Run":  false,
+    "ctest622DirectoryFileCount":  39,
+    "ctest622FileCountMatchesBaseline":  true,
+    "trackedSourceTestsAndDocsChanged":  false
+}

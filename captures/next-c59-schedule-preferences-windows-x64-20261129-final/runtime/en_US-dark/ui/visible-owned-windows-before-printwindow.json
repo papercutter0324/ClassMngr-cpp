@@ -1,0 +1,38 @@
+﻿[
+    {
+        "handle":  3868720,
+        "processId":  11304,
+        "ownerHandle":  0,
+        "visible":  true,
+        "className":  "Qt6120dQWindowPopupDropShadowSaveBits",
+        "title":  "ClassMngrNext",
+        "left":  2398,
+        "top":  690,
+        "right":  2707,
+        "bottom":  941
+    },
+    {
+        "handle":  4391874,
+        "processId":  11304,
+        "ownerHandle":  0,
+        "visible":  true,
+        "className":  "Qt6120dQWindowIcon",
+        "title":  "ClassMngr Next",
+        "left":  1271,
+        "top":  562,
+        "right":  2569,
+        "bottom":  1509
+    },
+    {
+        "handle":  2164762,
+        "processId":  11304,
+        "ownerHandle":  0,
+        "visible":  true,
+        "className":  "ConsoleWindowClass",
+        "title":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime-stage\\bin\\ClassMngrNext.exe",
+        "left":  448,
+        "top":  448,
+        "right":  1567,
+        "bottom":  1095
+    }
+]

@@ -1,0 +1,66 @@
+﻿{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "revision":  "2c26ea32df6125a786955353d85fdf59c4407396",
+    "configuration":  "Debug",
+    "buildDirectory":  "build/windows-x64-debug",
+    "command":  "cmake --build build/windows-x64-debug --config Debug --target ClassMngrNextResourcePackage ClassMngrNext ClassMngrNextSchedulePageTests ClassMngrNextScheduleWorkspaceStoreActionsTests ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests --parallel 4",
+    "buildExitCode":  0,
+    "buildLog":  "logs/build-current-targets.log",
+    "targets":  [
+                    {
+                        "result":  "built",
+                        "name":  "ClassMngrNextResourcePackage"
+                    },
+                    {
+                        "result":  "built",
+                        "name":  "ClassMngrNext",
+                        "sha256":  "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64"
+                    },
+                    {
+                        "result":  "built",
+                        "name":  "ClassMngrNextSchedulePageTests",
+                        "sha256":  "0B61BC265F103CC97AFB25C2BC1A1B582919E6697C3AF7CFD0F075591BBB1923"
+                    },
+                    {
+                        "result":  "built",
+                        "name":  "ClassMngrNextScheduleWorkspaceStoreActionsTests",
+                        "sha256":  "DDF5DC249B2E160F1883166EC2E569856578F0A035C0CEEE0AA702A95B3BBD35"
+                    },
+                    {
+                        "result":  "built",
+                        "name":  "ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests",
+                        "sha256":  "0ED681FD7A4EB82643965AC2315704AF4154BDDB72F4246D79560B788DDFC5BE"
+                    }
+                ],
+    "resourceStageAudit":  "Audited 198 files, 192 SHA-256 checks, 5 generated QM files, 2 QML catalog keys",
+    "resourceCatalogSha256":  "5CC0E0D61E051634B9BDFBACA30F158DB0D1B860110D22C3CDEDBBD25B679D64",
+    "ctest":  {
+                  "command":  "ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure -R \"^(ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests|ClassMngrNextScheduleWorkspaceStoreActionsTests|ClassMngrNextSchedulePageTests)$\"",
+                  "log":  "logs/ctest-current-604-618-619.log",
+                  "results":  [
+                                  {
+                                      "number":  604,
+                                      "result":  "passed",
+                                      "name":  "ClassMngrNextPlatformApplicationServicesScheduleDisplayPreferencesPortTests",
+                                      "seconds":  0.74
+                                  },
+                                  {
+                                      "number":  618,
+                                      "result":  "passed",
+                                      "name":  "ClassMngrNextScheduleWorkspaceStoreActionsTests",
+                                      "seconds":  1.14
+                                  },
+                                  {
+                                      "number":  619,
+                                      "result":  "passed",
+                                      "name":  "ClassMngrNextSchedulePageTests",
+                                      "seconds":  12.06
+                                  }
+                              ],
+                  "passed":  3,
+                  "failed":  0,
+                  "totalSeconds":  14.01,
+                  "fullSuite":  false,
+                  "test622Run":  false
+              }
+}

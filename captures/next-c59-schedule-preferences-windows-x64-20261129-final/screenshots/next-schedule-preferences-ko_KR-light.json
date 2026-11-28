@@ -1,0 +1,235 @@
+﻿{
+    "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+    "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\screenshots\\next-schedule-preferences-ko_KR-light.png",
+    "sha256":  "f9a1599580041fedf906d18800d9b7a3d9fd0292982c59e00616cf7be8fda007",
+    "bytes":  14557,
+    "width":  275,
+    "height":  245,
+    "pixelDimensions":  "native HWND client-sized bitmap",
+    "popupHwnd":  "0x120BEA",
+    "popupProcessId":  35604,
+    "popupOwnerHwnd":  "0x0",
+    "popupClassName":  "Qt6120dQWindowPopupDropShadowSaveBits",
+    "popupTitle":  "ClassMngrNext",
+    "popupRect":  [
+                      2420,
+                      691,
+                      2695,
+                      936
+                  ],
+    "nativeVsUiaEdgeDeltasPixels":  [
+                                        0,
+                                        0,
+                                        0,
+                                        0
+                                    ],
+    "acceptedRoundingTolerancePixels":  2,
+    "popupUia":  {
+                     "automationId":  "QApplication.QMenu",
+                     "name":  "ClassMngrNext",
+                     "controlType":  "ControlType.Window",
+                     "className":  "QMenu",
+                     "frameworkId":  "Qt",
+                     "processId":  35604,
+                     "nativeWindowHandle":  1182698,
+                     "isEnabled":  true,
+                     "isOffscreen":  false,
+                     "helpText":  "",
+                     "value":  "",
+                     "selection":  [
+
+                                   ],
+                     "rectangle":  {
+                                       "x":  2420,
+                                       "y":  691,
+                                       "width":  275,
+                                       "height":  245
+                                   }
+                 },
+    "popupUiaRows":  [
+                         {
+                             "automationId":  "QApplication.QMenu.QWidgetAction",
+                             "name":  "",
+                             "controlType":  "ControlType.MenuItem",
+                             "className":  "QWidgetAction",
+                             "frameworkId":  "Qt",
+                             "processId":  35604,
+                             "nativeWindowHandle":  0,
+                             "isEnabled":  true,
+                             "isOffscreen":  false,
+                             "helpText":  "",
+                             "value":  "",
+                             "selection":  [
+
+                                           ],
+                             "rectangle":  {
+                                               "x":  2421,
+                                               "y":  785,
+                                               "width":  272,
+                                               "height":  30
+                                           }
+                         },
+                         {
+                             "automationId":  "QApplication.QMenu.QWidgetAction",
+                             "name":  "",
+                             "controlType":  "ControlType.MenuItem",
+                             "className":  "QWidgetAction",
+                             "frameworkId":  "Qt",
+                             "processId":  35604,
+                             "nativeWindowHandle":  0,
+                             "isEnabled":  true,
+                             "isOffscreen":  false,
+                             "helpText":  "",
+                             "value":  "",
+                             "selection":  [
+
+                                           ],
+                             "rectangle":  {
+                                               "x":  2421,
+                                               "y":  815,
+                                               "width":  272,
+                                               "height":  30
+                                           }
+                         },
+                         {
+                             "automationId":  "QApplication.QMenu.QWidgetAction",
+                             "name":  "",
+                             "controlType":  "ControlType.MenuItem",
+                             "className":  "QWidgetAction",
+                             "frameworkId":  "Qt",
+                             "processId":  35604,
+                             "nativeWindowHandle":  0,
+                             "isEnabled":  true,
+                             "isOffscreen":  false,
+                             "helpText":  "",
+                             "value":  "",
+                             "selection":  [
+
+                                           ],
+                             "rectangle":  {
+                                               "x":  2421,
+                                               "y":  845,
+                                               "width":  272,
+                                               "height":  30
+                                           }
+                         },
+                         {
+                             "automationId":  "QApplication.QMenu.QWidgetAction",
+                             "name":  "",
+                             "controlType":  "ControlType.MenuItem",
+                             "className":  "QWidgetAction",
+                             "frameworkId":  "Qt",
+                             "processId":  35604,
+                             "nativeWindowHandle":  0,
+                             "isEnabled":  true,
+                             "isOffscreen":  false,
+                             "helpText":  "",
+                             "value":  "",
+                             "selection":  [
+
+                                           ],
+                             "rectangle":  {
+                                               "x":  2421,
+                                               "y":  875,
+                                               "width":  272,
+                                               "height":  30
+                                           }
+                         },
+                         {
+                             "automationId":  "QApplication.QMenu.QWidgetAction",
+                             "name":  "",
+                             "controlType":  "ControlType.MenuItem",
+                             "className":  "QWidgetAction",
+                             "frameworkId":  "Qt",
+                             "processId":  35604,
+                             "nativeWindowHandle":  0,
+                             "isEnabled":  true,
+                             "isOffscreen":  false,
+                             "helpText":  "",
+                             "value":  "",
+                             "selection":  [
+
+                                           ],
+                             "rectangle":  {
+                                               "x":  2421,
+                                               "y":  905,
+                                               "width":  272,
+                                               "height":  30
+                                           }
+                         }
+                     ],
+    "popupUiaNamedActions":  [
+                                 {
+                                     "automationId":  "QApplication.QMenu.nextScheduleImportAction",
+                                     "name":  "일정 가져오기",
+                                     "controlType":  "ControlType.MenuItem",
+                                     "className":  "QAction",
+                                     "frameworkId":  "Qt",
+                                     "processId":  35604,
+                                     "nativeWindowHandle":  0,
+                                     "isEnabled":  true,
+                                     "isOffscreen":  false,
+                                     "helpText":  "",
+                                     "value":  "",
+                                     "selection":  [
+
+                                                   ],
+                                     "rectangle":  {
+                                                       "x":  2421,
+                                                       "y":  692,
+                                                       "width":  272,
+                                                       "height":  42
+                                                   }
+                                 },
+                                 {
+                                     "automationId":  "QApplication.QMenu.nextScheduleOutputAction",
+                                     "name":  "시간표 인쇄…",
+                                     "controlType":  "ControlType.MenuItem",
+                                     "className":  "QAction",
+                                     "frameworkId":  "Qt",
+                                     "processId":  35604,
+                                     "nativeWindowHandle":  0,
+                                     "isEnabled":  true,
+                                     "isOffscreen":  false,
+                                     "helpText":  "",
+                                     "value":  "",
+                                     "selection":  [
+
+                                                   ],
+                                     "rectangle":  {
+                                                       "x":  2421,
+                                                       "y":  738,
+                                                       "width":  272,
+                                                       "height":  42
+                                                   }
+                                 }
+                             ],
+    "checkboxAutomationIdMatchCounts":  [
+                                            {
+                                                "automationId":  "nextScheduleUse24Hour",
+                                                "matchCount":  0
+                                            },
+                                            {
+                                                "automationId":  "nextScheduleEnglishNames",
+                                                "matchCount":  0
+                                            },
+                                            {
+                                                "automationId":  "nextScheduleShowWeekends",
+                                                "matchCount":  0
+                                            },
+                                            {
+                                                "automationId":  "nextScheduleShowAllIntensiveHours",
+                                                "matchCount":  0
+                                            },
+                                            {
+                                                "automationId":  "nextScheduleTestingAffectsM1",
+                                                "matchCount":  0
+                                            }
+                                        ],
+    "mainHwnd":  "0x180482",
+    "appProcessId":  35604,
+    "printWindowReturned":  true,
+    "capturedAtUtc":  "2026-11-28T21:53:33.9832222Z",
+    "popupVisible":  true,
+    "ownedHwndInventoryCount":  3
+}

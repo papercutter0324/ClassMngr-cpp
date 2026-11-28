@@ -6,8 +6,8 @@
 | --- | --- |
 | Candidate 57 - My Classes supported-grade tab overflow | Complete - Accepted focused Windows x64 narrow-width behavior and supported-minimum real-window evidence. |
 | Candidate 58 - Korean Next profile-flow prompts | Complete - Accepted focused Windows x64 localization and capture evidence. |
-| Candidate 59 - Schedule page-owned Preferences | Active / next after the C58 candidate commit - Verify Windows x64 behavior and four-context visuals. |
-| Candidate 60 - Classes Navigator schedule-display settings | Queued - Verify visibility-scope settings and persisted state. |
+| Candidate 59 - Schedule page-owned Preferences | Complete - Accepted focused Windows x64 behavior and popup visuals. |
+| Candidate 60 - Classes Navigator schedule-display settings | Active / immediate next after the C59 candidate commit - Verify visibility-scope settings and persisted state. |
 | Candidate 61 - Native Windows profile file dialogs | Queued - Verify Open, Save As, Export, and recovery workflows. |
 | Candidate 62 - Windows signature-image picker | Queued - Verify picker interaction and persistence. |
 | Candidate 63 - Windows Teacher Birthday popup | Queued - Verify interaction and placement. |

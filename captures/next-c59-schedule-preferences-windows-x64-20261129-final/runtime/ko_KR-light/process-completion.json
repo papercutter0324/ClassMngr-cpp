@@ -1,0 +1,15 @@
+﻿{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "context":  "ko_KR-light",
+    "pid":  35604,
+    "wasRunningAtCaptureCompletion":  true,
+    "processStopped":  true,
+    "waitForExitSucceeded":  true,
+    "workspaceHashBefore":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "workspaceHashAfter":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "workspaceUnchanged":  true,
+    "settingsIniSha256BeforeClose":  "56F22696370412E3521CE070578DF932FA19390846C783A233388B0D4880C886",
+    "settingsIniSha256After":  "56F22696370412E3521CE070578DF932FA19390846C783A233388B0D4880C886",
+    "settingsIni":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-light\\settings\\PaperCloud\\ClassMngr.ini",
+    "completedAtUtc":  "2026-11-28T21:53:34.0397610Z"
+}

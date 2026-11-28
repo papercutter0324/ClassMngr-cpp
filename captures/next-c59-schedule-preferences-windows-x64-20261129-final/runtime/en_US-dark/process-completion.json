@@ -1,0 +1,15 @@
+﻿{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "context":  "en_US-dark",
+    "pid":  11304,
+    "wasRunningAtCaptureCompletion":  true,
+    "processStopped":  true,
+    "waitForExitSucceeded":  true,
+    "workspaceHashBefore":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "workspaceHashAfter":  "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "workspaceUnchanged":  true,
+    "settingsIniSha256BeforeClose":  "CE472CB71FCDE7CF2D1B2257433B85DDDBF4A6D61D3D00F332067642F7FED59D",
+    "settingsIniSha256After":  "50D7A7CE1B4777EB7AB2F6DAD6DC396DB2BAFAADC96ABD60ABB1D3D708665683",
+    "settingsIni":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\en_US-dark\\settings\\PaperCloud\\ClassMngr.ini",
+    "completedAtUtc":  "2026-11-28T21:51:24.8891293Z"
+}

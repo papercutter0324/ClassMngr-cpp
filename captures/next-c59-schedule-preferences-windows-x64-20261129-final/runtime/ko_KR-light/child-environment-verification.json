@@ -1,0 +1,11 @@
+﻿{
+    "taskId":  "P10-C59-WIN64-CANDIDATE",
+    "context":  "ko_KR-light",
+    "pid":  35604,
+    "executable":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime-stage\\bin\\ClassMngrNext.exe",
+    "executableSha256":  "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64",
+    "settingsRootExpected":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-light\\settings",
+    "settingsRootReadFromChildEnvironment":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime\\ko_KR-light\\settings",
+    "verifiedByPebReadProcessMemory":  true,
+    "observedAtUtc":  "2026-11-28T21:53:29.7064371Z"
+}
