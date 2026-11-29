@@ -79,3 +79,7 @@ artifacts/
 /CMakeCache.txt
 /cmake_install.cmake
 ClassMngr-cpp.code-workspace
+
+# Local evidence and capture output
+/captures/
+/evidence/
