@@ -1,0 +1,21 @@
+{
+    "processId":  31688,
+    "dialogHwnd":  "0x6A0830",
+    "dialogTitle":  "Save Teacher Profile",
+    "dialogOwnerPid":  31688,
+    "dialogClosePostMessage":  true,
+    "dialogStillOpenAfterClose":  false,
+    "mainHwnd":  "0x90050E",
+    "mainTitle":  "ClassMngr Next",
+    "mainOwnerPid":  31688,
+    "mainClosePostMessage":  true,
+    "processStillRunning":  false,
+    "targetPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\outputs\\save-as-profile.tps",
+    "targetExistedBeforeClose":  false,
+    "targetExistsAfter":  false,
+    "registryPresentBefore":  false,
+    "registryPresentAfter":  false,
+    "workspaceCopyPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\profiles\\active\\open-base.tps",
+    "workspaceCopySha256After":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "decision":  "No accepted Save As selection was made; stopped after documented UIA/screenshot blocker."
+}

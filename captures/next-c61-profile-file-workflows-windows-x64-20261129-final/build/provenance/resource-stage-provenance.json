@@ -1,0 +1,1413 @@
+{
+  "taskId": "P10-C61-WIN64-PROFILE-DIALOGS",
+  "sourceHead": "5ff680466b16ad13e54fbf4221e7805cd37b6ad8",
+  "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2",
+  "relativeResourceRoot": "bin/resources",
+  "resourceRecordCount": 199,
+  "assetFileCount": 192,
+  "translationFileCount": 5,
+  "stageFileCount": 200,
+  "mismatchCount": 0,
+  "files": [
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\bundang.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\bundang.json",
+      "bytes": 6937,
+      "sourceSha256": "005f7058de14e865439555a357a04c3f7c0656d296a61fe4b94a020f140f59c3",
+      "stageSha256": "005f7058de14e865439555a357a04c3f7c0656d296a61fe4b94a020f140f59c3"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\daechi.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\daechi.json",
+      "bytes": 4593,
+      "sourceSha256": "eb33554c495fc44bc1887ca4b8825a9f9351b20f99d9671872fbccbaa68cdb74",
+      "stageSha256": "eb33554c495fc44bc1887ca4b8825a9f9351b20f99d9671872fbccbaa68cdb74"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\dongtan_2.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\dongtan_2.json",
+      "bytes": 4600,
+      "sourceSha256": "2aa2846af7349cffc136bc1eb927b62960f3395c3e9901db66c04b5d5113b58a",
+      "stageSha256": "2aa2846af7349cffc136bc1eb927b62960f3395c3e9901db66c04b5d5113b58a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\dongtan.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\dongtan.json",
+      "bytes": 4598,
+      "sourceSha256": "3a120114d0f0c1161df04162447fa58c209cea996c140c312cd46689b9e05928",
+      "stageSha256": "3a120114d0f0c1161df04162447fa58c209cea996c140c312cd46689b9e05928"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\hanam.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\hanam.json",
+      "bytes": 4591,
+      "sourceSha256": "b313de0530359990778743cb7bc0d2244e9f349a4a4db9110bf24e729731fdb7",
+      "stageSha256": "b313de0530359990778743cb7bc0d2244e9f349a4a4db9110bf24e729731fdb7"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\ilsan.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\ilsan.json",
+      "bytes": 4591,
+      "sourceSha256": "278f207e0251272b034d132225831c159b68d7b30137462c71dc2e6911bf2f45",
+      "stageSha256": "278f207e0251272b034d132225831c159b68d7b30137462c71dc2e6911bf2f45"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\j.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\j.json",
+      "bytes": 4589,
+      "sourceSha256": "8b11e416f25de4b8dcf3f8e222f64bea10946c4d276b44e397f37e0ce021ff82",
+      "stageSha256": "8b11e416f25de4b8dcf3f8e222f64bea10946c4d276b44e397f37e0ce021ff82"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\juk.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\juk.json",
+      "bytes": 4591,
+      "sourceSha256": "0e296d5a380e96229bab9cbd4b8c39bb4d41ce41597e350351d05c764077af00",
+      "stageSha256": "0e296d5a380e96229bab9cbd4b8c39bb4d41ce41597e350351d05c764077af00"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\jung.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\jung.json",
+      "bytes": 4592,
+      "sourceSha256": "f19e9fad1f4f32005179f56e695e53fc821915d81a706a18cbbdc4574244c637",
+      "stageSha256": "f19e9fad1f4f32005179f56e695e53fc821915d81a706a18cbbdc4574244c637"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\pyeongchon.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\pyeongchon.json",
+      "bytes": 4601,
+      "sourceSha256": "4de6712c5aa309d640197a940cc4392384ebfac8ad58d22404d3e21017700d62",
+      "stageSha256": "4de6712c5aa309d640197a940cc4392384ebfac8ad58d22404d3e21017700d62"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\songpa.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\songpa.json",
+      "bytes": 4593,
+      "sourceSha256": "6a86bb915d972e8c13f526645d7ab015ca38f54b1385a44e42253b6dfd2b046a",
+      "stageSha256": "6a86bb915d972e8c13f526645d7ab015ca38f54b1385a44e42253b6dfd2b046a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\suji.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\suji.json",
+      "bytes": 4589,
+      "sourceSha256": "101e5b5e955ed1b39809eb19ae333711b12cd5421ffd0a23c94c9f53c71cd91a",
+      "stageSha256": "101e5b5e955ed1b39809eb19ae333711b12cd5421ffd0a23c94c9f53c71cd91a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\yongtong.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\yongtong.json",
+      "bytes": 4598,
+      "sourceSha256": "de6ec45f10266aa18b408995abf3fee4cc075cee17f095bc71ba12926a7fdca1",
+      "stageSha256": "de6ec45f10266aa18b408995abf3fee4cc075cee17f095bc71ba12926a7fdca1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\bundang\\bundang_building.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\bundang\\bundang_building.png",
+      "bytes": 1572653,
+      "sourceSha256": "24af182da4017cded8152a0815bdf079966afb41e5a78a306497f87cbf71f10a",
+      "stageSha256": "24af182da4017cded8152a0815bdf079966afb41e5a78a306497f87cbf71f10a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\bundang\\bundang_map.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\bundang\\bundang_map.png",
+      "bytes": 615603,
+      "sourceSha256": "63d31a3bb8d045cf529cad5520eb92c2dd1621bed160d21e4431cb11138ab41e",
+      "stageSha256": "63d31a3bb8d045cf529cad5520eb92c2dd1621bed160d21e4431cb11138ab41e"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\bundang\\cheonggu_building.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\bundang\\cheonggu_building.png",
+      "bytes": 2562279,
+      "sourceSha256": "78b6fed3224f45a56a218c188cac5d95eba435014e03df6ec34c07f3be49681c",
+      "stageSha256": "78b6fed3224f45a56a218c188cac5d95eba435014e03df6ec34c07f3be49681c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\campuses\\bundang\\cheonggu_map.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\campuses\\bundang\\cheonggu_map.png",
+      "bytes": 306574,
+      "sourceSha256": "d679b6af3c2a5d118bb7f2bc72abf5203d7713472b1e6cbfdfdd0aae8db6bf84",
+      "stageSha256": "d679b6af3c2a5d118bb7f2bc72abf5203d7713472b1e6cbfdfdd0aae8db6bf84"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\documents.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\documents.json",
+      "bytes": 16401,
+      "sourceSha256": "6874229e41481ad279a03fc8aba93c4b4533ad4ddca07244c269bc04c0c40a44",
+      "stageSha256": "6874229e41481ad279a03fc8aba93c4b4533ad4ddca07244c269bc04c0c40a44"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Book Reports\\Book Report Grading Rubric (Sentence Requirements Not Met).pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Book Reports\\Book Report Grading Rubric (Sentence Requirements Not Met).pdf",
+      "bytes": 114647,
+      "sourceSha256": "f9776a948c8cbca5e1976b996b53a4511bd011e62f796360e422a8eb12e1ca2c",
+      "stageSha256": "f9776a948c8cbca5e1976b996b53a4511bd011e62f796360e422a8eb12e1ca2c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Book Reports\\Book Report Grading Rubric.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Book Reports\\Book Report Grading Rubric.pdf",
+      "bytes": 176698,
+      "sourceSha256": "4d93b7fd3a6ae38f4b199e604e06f30f7450ff1bb56aaffe48e68b28763885fa",
+      "stageSha256": "4d93b7fd3a6ae38f4b199e604e06f30f7450ff1bb56aaffe48e68b28763885fa"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Book Reports\\Book Report Grading.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Book Reports\\Book Report Grading.pdf",
+      "bytes": 778582,
+      "sourceSha256": "a6f6a9935c94107f81d5b3f7424c81e4634a6d19bf6a03c0e61816102b594fd6",
+      "stageSha256": "a6f6a9935c94107f81d5b3f7424c81e4634a6d19bf6a03c0e61816102b594fd6"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Guides\\DYB Lesson Planning Guide.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Guides\\DYB Lesson Planning Guide.pdf",
+      "bytes": 3533707,
+      "sourceSha256": "295accab548b41f0b4f56e6ab89958ad5c3347646904c155b16a56ebe926caec",
+      "stageSha256": "295accab548b41f0b4f56e6ab89958ad5c3347646904c155b16a56ebe926caec"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Guides\\PowerPoint Keyboard Shortcuts.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Guides\\PowerPoint Keyboard Shortcuts.pdf",
+      "bytes": 75026,
+      "sourceSha256": "f2aa5e4825faff6472c7b221aa1934e09ca12fc7bf5ff515bc2f5f92109c9414",
+      "stageSha256": "f2aa5e4825faff6472c7b221aa1934e09ca12fc7bf5ff515bc2f5f92109c9414"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\CREO Creative Writing Lesson Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\CREO Creative Writing Lesson Template.pdf",
+      "bytes": 494052,
+      "sourceSha256": "dcff04e4e4cd1001593e70aa5eb2b9f8824ad242d5f92309acdf756d2b882a2f",
+      "stageSha256": "dcff04e4e4cd1001593e70aa5eb2b9f8824ad242d5f92309acdf756d2b882a2f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\CREO Creative Writing Lesson Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\CREO Creative Writing Lesson Template.pptx",
+      "bytes": 210861,
+      "sourceSha256": "4fae5c137193442b5c24473ad7bed67427a4e8dae5c8628124469b4bd25c9aa7",
+      "stageSha256": "4fae5c137193442b5c24473ad7bed67427a4e8dae5c8628124469b4bd25c9aa7"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Lesson Brainstorming Handout.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Lesson Brainstorming Handout.pdf",
+      "bytes": 142116,
+      "sourceSha256": "0dd6d769a0c88a7db6762fca8fb76a76e5cf34f4668154db5124989f75096dc1",
+      "stageSha256": "0dd6d769a0c88a7db6762fca8fb76a76e5cf34f4668154db5124989f75096dc1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Lesson Brainstorming Handout.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Lesson Brainstorming Handout.pptx",
+      "bytes": 56865,
+      "sourceSha256": "15b15b03a615d69e96b6d5fbdc1464a152c3082e9c80532a48576fda1e11acb9",
+      "stageSha256": "15b15b03a615d69e96b6d5fbdc1464a152c3082e9c80532a48576fda1e11acb9"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Middle School OE Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Middle School OE Template.pdf",
+      "bytes": 400987,
+      "sourceSha256": "6c3fd5ae103fbdd3951c828f21797eb456114266db92bfe6859539f0583e93db",
+      "stageSha256": "6c3fd5ae103fbdd3951c828f21797eb456114266db92bfe6859539f0583e93db"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Middle School OE Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Middle School OE Template.pptx",
+      "bytes": 56737,
+      "sourceSha256": "2db527e5159c6413717cefe473a930e7203e742a547594e8df29e111d9b2e7d4",
+      "stageSha256": "2db527e5159c6413717cefe473a930e7203e742a547594e8df29e111d9b2e7d4"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Skill Lesson Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Skill Lesson Template.pdf",
+      "bytes": 588493,
+      "sourceSha256": "95b22233b2a086768fb70f48ed3c02b0cdc9057fbad69988eaf58c09de783d3f",
+      "stageSha256": "95b22233b2a086768fb70f48ed3c02b0cdc9057fbad69988eaf58c09de783d3f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Skill Lesson Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Skill Lesson Template.pptx",
+      "bytes": 1108431,
+      "sourceSha256": "5618d9323bd07dea243088659497e78ec637b5b3325672c7b1104c6ba17e735c",
+      "stageSha256": "5618d9323bd07dea243088659497e78ec637b5b3325672c7b1104c6ba17e735c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\SP+WR Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\SP+WR Template.pdf",
+      "bytes": 595983,
+      "sourceSha256": "b762bbcc867c58e05ea7263397a8b8d62f322daaec381d9a5ebb85569f936f18",
+      "stageSha256": "b762bbcc867c58e05ea7263397a8b8d62f322daaec381d9a5ebb85569f936f18"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\SP+WR Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\SP+WR Template.pptx",
+      "bytes": 305510,
+      "sourceSha256": "43ca78d3b17a786a718bdc7513890a8c8d0219f85e0a0b287767758accc8c4be",
+      "stageSha256": "43ca78d3b17a786a718bdc7513890a8c8d0219f85e0a0b287767758accc8c4be"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Student-Led Activity Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Student-Led Activity Template.pdf",
+      "bytes": 437168,
+      "sourceSha256": "4165e6be5c0d976b567785726e873151c983408c8ebaa0dd95898da39f009251",
+      "stageSha256": "4165e6be5c0d976b567785726e873151c983408c8ebaa0dd95898da39f009251"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Student-Led Activity Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Student-Led Activity Template.pptx",
+      "bytes": 1073905,
+      "sourceSha256": "39f8b9a87aeb97408176aa127d43bb6d781492ba363b1824fc624a4f23bb1961",
+      "stageSha256": "39f8b9a87aeb97408176aa127d43bb6d781492ba363b1824fc624a4f23bb1961"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Theseus Paragraph Writing Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Theseus Paragraph Writing Template.pdf",
+      "bytes": 648774,
+      "sourceSha256": "d2e5007436d4c277d01520e1ce9c253c4e65733383973721115d97c2e9562e41",
+      "stageSha256": "d2e5007436d4c277d01520e1ce9c253c4e65733383973721115d97c2e9562e41"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Lesson Templates\\Theseus Paragraph Writing Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Lesson Templates\\Theseus Paragraph Writing Template.pptx",
+      "bytes": 1122355,
+      "sourceSha256": "9e0c9d0af9b061e7a4f9dc7a14893d9abc68dcbc48ad90d93d123a2d84d4cd16",
+      "stageSha256": "9e0c9d0af9b061e7a4f9dc7a14893d9abc68dcbc48ad90d93d123a2d84d4cd16"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Essay Topic Template for Students.docx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Essay Topic Template for Students.docx",
+      "bytes": 41054,
+      "sourceSha256": "d0346f27eb418eeb14ca64c93d6a501ba8a9fd6adfe853996cdf2ee4a4f3b6c7",
+      "stageSha256": "d0346f27eb418eeb14ca64c93d6a501ba8a9fd6adfe853996cdf2ee4a4f3b6c7"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Essay Topic Template for Students.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Essay Topic Template for Students.pdf",
+      "bytes": 187481,
+      "sourceSha256": "7f43c235c09508155aa3537a957b21a623cd945cfc0b45a8e130dcbc867eb452",
+      "stageSha256": "7f43c235c09508155aa3537a957b21a623cd945cfc0b45a8e130dcbc867eb452"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Essay Writing Brainstorm Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Essay Writing Brainstorm Template.pdf",
+      "bytes": 287605,
+      "sourceSha256": "2452be9d0d4f25ab3b3d5e2090124c497009ae8f4b206dbf751724405b0a413b",
+      "stageSha256": "2452be9d0d4f25ab3b3d5e2090124c497009ae8f4b206dbf751724405b0a413b"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Essay Writing Brainstorm Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Essay Writing Brainstorm Template.pptx",
+      "bytes": 249313,
+      "sourceSha256": "f2eb3d7f12860d30e773afd2237812883c5d1f49c74669ce03e5c33c2d589320",
+      "stageSha256": "f2eb3d7f12860d30e773afd2237812883c5d1f49c74669ce03e5c33c2d589320"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Theseus Paragraph Writing Explained.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Theseus Paragraph Writing Explained.pdf",
+      "bytes": 246465,
+      "sourceSha256": "b985497c69d7e8438831ef7f4be858a5a078671417202558ef7a3ba9e274bfca",
+      "stageSha256": "b985497c69d7e8438831ef7f4be858a5a078671417202558ef7a3ba9e274bfca"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Theseus Paragraph Writing Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Theseus Paragraph Writing Template.pdf",
+      "bytes": 648774,
+      "sourceSha256": "d2e5007436d4c277d01520e1ce9c253c4e65733383973721115d97c2e9562e41",
+      "stageSha256": "d2e5007436d4c277d01520e1ce9c253c4e65733383973721115d97c2e9562e41"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Online Essay\\Theseus Paragraph Writing Template.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Online Essay\\Theseus Paragraph Writing Template.pptx",
+      "bytes": 1122355,
+      "sourceSha256": "9e0c9d0af9b061e7a4f9dc7a14893d9abc68dcbc48ad90d93d123a2d84d4cd16",
+      "stageSha256": "9e0c9d0af9b061e7a4f9dc7a14893d9abc68dcbc48ad90d93d123a2d84d4cd16"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\CertificateTemplate-Full.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\CertificateTemplate-Full.pdf",
+      "bytes": 79291,
+      "sourceSha256": "db6b12ab3eef380a26d8d21bd1c285b21d93a4081435a3182be7ba689a3a221b",
+      "stageSha256": "db6b12ab3eef380a26d8d21bd1c285b21d93a4081435a3182be7ba689a3a221b"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\CertificateTemplate-Full.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\CertificateTemplate-Full.pptx",
+      "bytes": 12963528,
+      "sourceSha256": "0cf9b948f977b36f60e3e32609471446483b672a146380834ba77c676f0a1375",
+      "stageSha256": "0cf9b948f977b36f60e3e32609471446483b672a146380834ba77c676f0a1375"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluation Topic Options.docx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluation Topic Options.docx",
+      "bytes": 34276,
+      "sourceSha256": "b3c1fb94cc8d427f41fe28f6bed38d24b1c64171be24422077bdf82823f9d7d3",
+      "stageSha256": "b3c1fb94cc8d427f41fe28f6bed38d24b1c64171be24422077bdf82823f9d7d3"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluation Topic Options.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluation Topic Options.pdf",
+      "bytes": 303259,
+      "sourceSha256": "717392204e6953efc2c80c5bd8a81261fc7fa04d2a8cc6c3600cb8c6c80e8b07",
+      "stageSha256": "717392204e6953efc2c80c5bd8a81261fc7fa04d2a8cc6c3600cb8c6c80e8b07"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluations Explained - 1-on-1.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluations Explained - 1-on-1.pdf",
+      "bytes": 257091,
+      "sourceSha256": "bfd94cc83c1d726bf2cf2383e7dfa4e239e4b3b3fce86774a044ce41796829d7",
+      "stageSha256": "bfd94cc83c1d726bf2cf2383e7dfa4e239e4b3b3fce86774a044ce41796829d7"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluations Explained - In-class Presentations.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluations Explained - In-class Presentations.pdf",
+      "bytes": 265507,
+      "sourceSha256": "7da5bac6c92c8ffdd5304303d823cc362bb2ecd5ae22c17d2db670dbd01a932e",
+      "stageSha256": "7da5bac6c92c8ffdd5304303d823cc362bb2ecd5ae22c17d2db670dbd01a932e"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluations Explained - One Class Tips.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\Speaking Evaluations Explained - One Class Tips.pdf",
+      "bytes": 263202,
+      "sourceSha256": "abaea91d1f95407ddc84854cbc9a232f016111fbf572172923ec9eab80955367",
+      "stageSha256": "abaea91d1f95407ddc84854cbc9a232f016111fbf572172923ec9eab80955367"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate_Advanced-Full.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate_Advanced-Full.pdf",
+      "bytes": 181371,
+      "sourceSha256": "be42cf560dcbd27572fee4c259db58a500a995adbb533ac7c3376e34e4ecf9e0",
+      "stageSha256": "be42cf560dcbd27572fee4c259db58a500a995adbb533ac7c3376e34e4ecf9e0"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate_Advanced-Full.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate_Advanced-Full.pptx",
+      "bytes": 501561,
+      "sourceSha256": "33dd29630e859942a0ab9a9883338f4797e5d10974744a736929223f405e781c",
+      "stageSha256": "33dd29630e859942a0ab9a9883338f4797e5d10974744a736929223f405e781c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate-Full.odp",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate-Full.odp",
+      "bytes": 108198,
+      "sourceSha256": "d35cd367f691d1726291f698017efe6d7472e8a9934d79c9ad9fe77652f650cd",
+      "stageSha256": "d35cd367f691d1726291f698017efe6d7472e8a9934d79c9ad9fe77652f650cd"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate-Full.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate-Full.pdf",
+      "bytes": 252452,
+      "sourceSha256": "8758bfc27499a60d884eed9602c2fc977ace062072eab1d8c677e23ad4e329af",
+      "stageSha256": "8758bfc27499a60d884eed9602c2fc977ace062072eab1d8c677e23ad4e329af"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate-Full.pptx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Speaking Evaluations\\SpeakingEvaluationTemplate-Full.pptx",
+      "bytes": 2144427,
+      "sourceSha256": "b76f69e0a011c934c33a1fd808de4fb64f8ac547288c5f2fcd4bf9f9989ec97e",
+      "stageSha256": "b76f69e0a011c934c33a1fd808de4fb64f8ac547288c5f2fcd4bf9f9989ec97e"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Training\\Name Surname Observation 0 - By Name .docx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Training\\Name Surname Observation 0 - By Name .docx",
+      "bytes": 49573,
+      "sourceSha256": "bc850f242759efd349acdd016fe19e923ef93fa274d34d2a904abf65788c0978",
+      "stageSha256": "bc850f242759efd349acdd016fe19e923ef93fa274d34d2a904abf65788c0978"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Training\\Name Surname Observation 0 - By Name .pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Training\\Name Surname Observation 0 - By Name .pdf",
+      "bytes": 196436,
+      "sourceSha256": "994c7e35c850f1353842dae7725928499caf17b6ff42c905d43bcc40bb0e0c0e",
+      "stageSha256": "994c7e35c850f1353842dae7725928499caf17b6ff42c905d43bcc40bb0e0c0e"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Training\\Name Surname Reflection 0.docx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Training\\Name Surname Reflection 0.docx",
+      "bytes": 41758,
+      "sourceSha256": "3e20de0524cade01e832e6c7ecabd5e9a7a8ebc0ab1987efe1f92c40cc203218",
+      "stageSha256": "3e20de0524cade01e832e6c7ecabd5e9a7a8ebc0ab1987efe1f92c40cc203218"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Training\\Name Surname Reflection 0.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Training\\Name Surname Reflection 0.pdf",
+      "bytes": 184581,
+      "sourceSha256": "d8e27554871c5881ef48c415e5646570d4c03193982c53ac7317623cbb85db20",
+      "stageSha256": "d8e27554871c5881ef48c415e5646570d4c03193982c53ac7317623cbb85db20"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Training\\Name Surname Reflection 8 (Final Reflection).docx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Training\\Name Surname Reflection 8 (Final Reflection).docx",
+      "bytes": 37517,
+      "sourceSha256": "ca0e3ec864bd57945bce2c1bb8bf5987a4b2ed00a5c47ca7f4d5fc5d69028ed0",
+      "stageSha256": "ca0e3ec864bd57945bce2c1bb8bf5987a4b2ed00a5c47ca7f4d5fc5d69028ed0"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Training\\Name Surname Reflection 8 (Final Reflection).pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Training\\Name Surname Reflection 8 (Final Reflection).pdf",
+      "bytes": 188489,
+      "sourceSha256": "27e77b01a48ad10e9468a919234c2e7613d62e09a6e0926c9df0c2cd97519fab",
+      "stageSha256": "27e77b01a48ad10e9468a919234c2e7613d62e09a6e0926c9df0c2cd97519fab"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\1 - How to Apply for Vacation.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\1 - How to Apply for Vacation.pdf",
+      "bytes": 284638,
+      "sourceSha256": "cd97c1002c2885fb5771e43b97f73c469a3448a3de80fdbb61bdc79b959fc157",
+      "stageSha256": "cd97c1002c2885fb5771e43b97f73c469a3448a3de80fdbb61bdc79b959fc157"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\2 - Vacation Guidelines.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\2 - Vacation Guidelines.pdf",
+      "bytes": 344983,
+      "sourceSha256": "06ad0203f13b47588895985382f7dd7e9d874fea93ac8d45eb5dce211697fdb3",
+      "stageSha256": "06ad0203f13b47588895985382f7dd7e9d874fea93ac8d45eb5dce211697fdb3"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\3 - Vacation Request Form.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\3 - Vacation Request Form.pdf",
+      "bytes": 82634,
+      "sourceSha256": "2ea21f1e2937c6f834c5d641480f4b83027885335c714d61d87e937110b3a97a",
+      "stageSha256": "2ea21f1e2937c6f834c5d641480f4b83027885335c714d61d87e937110b3a97a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Prep Checklist.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Prep Checklist.pdf",
+      "bytes": 231538,
+      "sourceSha256": "73c7542bb39002938bcc3be579f703961f0abf044fc00caf99fa1f20721480d4",
+      "stageSha256": "73c7542bb39002938bcc3be579f703961f0abf044fc00caf99fa1f20721480d4"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Prep Template.docx",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Prep Template.docx",
+      "bytes": 53980,
+      "sourceSha256": "c3f7a84dae3cc74e8300b7db2c00a5bcca45469ca13da504c53694da9c7cd460",
+      "stageSha256": "c3f7a84dae3cc74e8300b7db2c00a5bcca45469ca13da504c53694da9c7cd460"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Prep Template.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Prep Template.pdf",
+      "bytes": 522266,
+      "sourceSha256": "6a208955cddfd4ce6dcfbdad9fab52514aaef612555d4a636a45115d4822cc73",
+      "stageSha256": "6a208955cddfd4ce6dcfbdad9fab52514aaef612555d4a636a45115d4822cc73"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Procedures.pdf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\documents\\Vacation & Sub Prep\\DYB Sub Procedures.pdf",
+      "bytes": 191242,
+      "sourceSha256": "812adc0fc3d413d2a93be41160e197f001772abac24286e5edeb87f3baa7c577",
+      "stageSha256": "812adc0fc3d413d2a93be41160e197f001772abac24286e5edeb87f3baa7c577"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Caveat-wght.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Caveat-wght.ttf",
+      "bytes": 403648,
+      "sourceSha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+      "stageSha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\DancingScript-wght.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\DancingScript-wght.ttf",
+      "bytes": 133636,
+      "sourceSha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c",
+      "stageSha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\GreatVibes-Regular.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\GreatVibes-Regular.ttf",
+      "bytes": 457588,
+      "sourceSha256": "8d509802186f1b51572531ecf313e8098f9a5bfdfaca93f0c9b34467f9982d15",
+      "stageSha256": "8d509802186f1b51572531ecf313e8098f9a5bfdfaca93f0c9b34467f9982d15"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Inter-Black.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Inter-Black.ttf",
+      "bytes": 419968,
+      "sourceSha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da",
+      "stageSha256": "6342d3ea6dc088b43867f615e807d898adf100c93edb978b8e52c5eb71a264da"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Inter-Bold.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Inter-Bold.ttf",
+      "bytes": 420428,
+      "sourceSha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+      "stageSha256": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Inter-BoldItalic.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Inter-BoldItalic.ttf",
+      "bytes": 425296,
+      "sourceSha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d",
+      "stageSha256": "948405a16cdc62701da5f4005ed068ca5f4d27061d98f7974ccfc37831d9581d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Inter-Medium.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Inter-Medium.ttf",
+      "bytes": 417300,
+      "sourceSha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+      "stageSha256": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Inter-Regular.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Inter-Regular.ttf",
+      "bytes": 411640,
+      "sourceSha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "stageSha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\Inter-SemiBold.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\Inter-SemiBold.ttf",
+      "bytes": 419744,
+      "sourceSha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+      "stageSha256": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\JustAnotherHand-Regular.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\JustAnotherHand-Regular.ttf",
+      "bytes": 191076,
+      "sourceSha256": "f1cd102ebacdb6388c879c9d481d63908ee0d5939a301415a78cdfdc752f79ea",
+      "stageSha256": "f1cd102ebacdb6388c879c9d481d63908ee0d5939a301415a78cdfdc752f79ea"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\fonts\\PretendardVariable.ttf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\fonts\\PretendardVariable.ttf",
+      "bytes": 6739336,
+      "sourceSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22",
+      "stageSha256": "3090ccde0442bb347aa7685d9ba8b17436a60682df6e8f92a9a670de14056e22"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\app_icon.icns",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\app_icon.icns",
+      "bytes": 95219,
+      "sourceSha256": "74ea7f3c6a2023bd36c609cd9c62fbde3da8550803839fdd862026ca2d59bb33",
+      "stageSha256": "74ea7f3c6a2023bd36c609cd9c62fbde3da8550803839fdd862026ca2d59bb33"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\app_icon.ico",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\app_icon.ico",
+      "bytes": 123383,
+      "sourceSha256": "f4e504037602d94d167dfdea490b4e4642d172c62cd4b20941f3ef378558c94f",
+      "stageSha256": "f4e504037602d94d167dfdea490b4e4642d172c62cd4b20941f3ef378558c94f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\check_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\check_dark.svg",
+      "bytes": 204,
+      "sourceSha256": "d1e7464f2ca3627e31a704b664c0db4db4ec6a2b5fa72dfd5d54572e4502e36d",
+      "stageSha256": "d1e7464f2ca3627e31a704b664c0db4db4ec6a2b5fa72dfd5d54572e4502e36d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\check_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\check_light.svg",
+      "bytes": 204,
+      "sourceSha256": "d1e7464f2ca3627e31a704b664c0db4db4ec6a2b5fa72dfd5d54572e4502e36d",
+      "stageSha256": "d1e7464f2ca3627e31a704b664c0db4db4ec6a2b5fa72dfd5d54572e4502e36d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\check.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\check.png",
+      "bytes": 438,
+      "sourceSha256": "29649eebc22c00771bbdd5cf0783566d6b2e4d74318889f9a816b2104cdf2109",
+      "stageSha256": "29649eebc22c00771bbdd5cf0783566d6b2e4d74318889f9a816b2104cdf2109"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\combo_arrow_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\combo_arrow_dark.svg",
+      "bytes": 211,
+      "sourceSha256": "0f4b3739e22665e717d8a59c5567156687f809025be2aa55c47d91a459a40292",
+      "stageSha256": "0f4b3739e22665e717d8a59c5567156687f809025be2aa55c47d91a459a40292"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\combo_arrow_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\combo_arrow_light.svg",
+      "bytes": 211,
+      "sourceSha256": "e23d31ba5a76f06b8f0080974369fed89ad7a2af270c4fd39392b4e07290eead",
+      "stageSha256": "e23d31ba5a76f06b8f0080974369fed89ad7a2af270c4fd39392b4e07290eead"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\grade_A_plus.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\grade_A_plus.svg",
+      "bytes": 290,
+      "sourceSha256": "4dc092479f5611df6fadf797cf22871d8469168e87fadeca2370c0e104936581",
+      "stageSha256": "4dc092479f5611df6fadf797cf22871d8469168e87fadeca2370c0e104936581"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\grade_A.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\grade_A.svg",
+      "bytes": 287,
+      "sourceSha256": "8ef58493eaab1d3cf6996965663a4bdff11d24a78667b6a9810e21eb976a2aa6",
+      "stageSha256": "8ef58493eaab1d3cf6996965663a4bdff11d24a78667b6a9810e21eb976a2aa6"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\grade_B_plus.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\grade_B_plus.svg",
+      "bytes": 291,
+      "sourceSha256": "45df80242118f6104ba3bbf353b7c8f6b17531bf9999feb9748a39715cc28f70",
+      "stageSha256": "45df80242118f6104ba3bbf353b7c8f6b17531bf9999feb9748a39715cc28f70"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\grade_B.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\grade_B.svg",
+      "bytes": 290,
+      "sourceSha256": "adbf4aaf94586b28f24e8093584b45daa07b469099c4503af0b135b0471487d1",
+      "stageSha256": "adbf4aaf94586b28f24e8093584b45daa07b469099c4503af0b135b0471487d1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\grade_C.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\grade_C.svg",
+      "bytes": 287,
+      "sourceSha256": "9e5d035a13beaa4ab481dc837e8642712da4d75c4e2f412f611dd739ac55a285",
+      "stageSha256": "9e5d035a13beaa4ab481dc837e8642712da4d75c4e2f412f611dd739ac55a285"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\icon_256x256.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\icon_256x256.png",
+      "bytes": 75311,
+      "sourceSha256": "e3a30bd42b802812105f18cf4c281e99bff1257f0ec17d41143a27861f45fc4c",
+      "stageSha256": "e3a30bd42b802812105f18cf4c281e99bff1257f0ec17d41143a27861f45fc4c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\keyboard_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\keyboard_dark.svg",
+      "bytes": 354,
+      "sourceSha256": "606a73a1723e50b67c503d8b2ffdb5a08440c0e5d8b33b926f6c918f4faea3a4",
+      "stageSha256": "606a73a1723e50b67c503d8b2ffdb5a08440c0e5d8b33b926f6c918f4faea3a4"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\keyboard_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\keyboard_light.svg",
+      "bytes": 354,
+      "sourceSha256": "b145569818195e63fde43a040b36faaa8737a67bc6ab5141c1e8e1623e6d9f5a",
+      "stageSha256": "b145569818195e63fde43a040b36faaa8737a67bc6ab5141c1e8e1623e6d9f5a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\radio_checked.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\radio_checked.png",
+      "bytes": 458,
+      "sourceSha256": "bda25005804fd33ccd2e7ff3b1b53b48ed3e1f1272d3b24964c5f77ce881bc76",
+      "stageSha256": "bda25005804fd33ccd2e7ff3b1b53b48ed3e1f1272d3b24964c5f77ce881bc76"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\radio_checked.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\radio_checked.svg",
+      "bytes": 115,
+      "sourceSha256": "9b74f42fa4950ddacaa0418ffcb630918f0bef307699a404b4032623d268050e",
+      "stageSha256": "9b74f42fa4950ddacaa0418ffcb630918f0bef307699a404b4032623d268050e"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\spin_up_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\spin_up_dark.svg",
+      "bytes": 211,
+      "sourceSha256": "ae46f7139e2de3990c1f092affa097625d5c2dbb0db2e1dcd616a52f7ec0a7fc",
+      "stageSha256": "ae46f7139e2de3990c1f092affa097625d5c2dbb0db2e1dcd616a52f7ec0a7fc"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\spin_up_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\spin_up_light.svg",
+      "bytes": 211,
+      "sourceSha256": "ff5ac983d9e9efa0caec8145d3aafd0c28af55477bb4e8d336b176b1240293e1",
+      "stageSha256": "ff5ac983d9e9efa0caec8145d3aafd0c28af55477bb4e8d336b176b1240293e1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\back_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\back_dark_disabled.svg",
+      "bytes": 226,
+      "sourceSha256": "9e74d8ea96ae76ef1a9566c8d78921205ddce3185a09fd55a99abcb92e260b3e",
+      "stageSha256": "9e74d8ea96ae76ef1a9566c8d78921205ddce3185a09fd55a99abcb92e260b3e"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\back_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\back_dark.svg",
+      "bytes": 226,
+      "sourceSha256": "0e7d4f82a4b5c699389d9d730f2a33fe024e4893013efdb134a41e736ef07d2b",
+      "stageSha256": "0e7d4f82a4b5c699389d9d730f2a33fe024e4893013efdb134a41e736ef07d2b"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\back_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\back_light_disabled.svg",
+      "bytes": 226,
+      "sourceSha256": "91380410df72ede60093086c0181a4da09b27603f0c0d19f8480598666756149",
+      "stageSha256": "91380410df72ede60093086c0181a4da09b27603f0c0d19f8480598666756149"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\back_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\back_light.svg",
+      "bytes": 226,
+      "sourceSha256": "40956104fcbe288be5b43ec86fe72ab820e631a65ea02d010e4aa32ecf134511",
+      "stageSha256": "40956104fcbe288be5b43ec86fe72ab820e631a65ea02d010e4aa32ecf134511"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\close_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\close_dark_disabled.svg",
+      "bytes": 191,
+      "sourceSha256": "657f6d0a3c3343962534d7be201201329317280862f912ea831e506733d64475",
+      "stageSha256": "657f6d0a3c3343962534d7be201201329317280862f912ea831e506733d64475"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\close_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\close_dark.svg",
+      "bytes": 191,
+      "sourceSha256": "e285628ab458641ce5f29348574872ab2ea152ce67907f49fe7f0aef5c3dbba1",
+      "stageSha256": "e285628ab458641ce5f29348574872ab2ea152ce67907f49fe7f0aef5c3dbba1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\close_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\close_light_disabled.svg",
+      "bytes": 191,
+      "sourceSha256": "75cc5fe4c95cd79f92574a0ff758a1d8fb0cbc3f1eb99b51be0f40855ed5cef1",
+      "stageSha256": "75cc5fe4c95cd79f92574a0ff758a1d8fb0cbc3f1eb99b51be0f40855ed5cef1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\close_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\close_light.svg",
+      "bytes": 191,
+      "sourceSha256": "bf21c0fcd30a071f2519fa7b7b2e37faabcad567bbf6aa8e60189adab5e190c1",
+      "stageSha256": "bf21c0fcd30a071f2519fa7b7b2e37faabcad567bbf6aa8e60189adab5e190c1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\computer_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\computer_dark_disabled.svg",
+      "bytes": 232,
+      "sourceSha256": "5f6592f7b93204143c27f2d55f913c2f67571814853b835a5237d1d14a3d1ec1",
+      "stageSha256": "5f6592f7b93204143c27f2d55f913c2f67571814853b835a5237d1d14a3d1ec1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\computer_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\computer_dark.svg",
+      "bytes": 232,
+      "sourceSha256": "be09c5bc8b52cce358b59a33e7a36c0ba6d523ea06073d4981278cf4514dbbe5",
+      "stageSha256": "be09c5bc8b52cce358b59a33e7a36c0ba6d523ea06073d4981278cf4514dbbe5"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\computer_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\computer_light_disabled.svg",
+      "bytes": 232,
+      "sourceSha256": "86930c9161d06d7694fe5163296c7c8fe87d52c0fcc5f855e2163aa932882570",
+      "stageSha256": "86930c9161d06d7694fe5163296c7c8fe87d52c0fcc5f855e2163aa932882570"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\computer_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\computer_light.svg",
+      "bytes": 232,
+      "sourceSha256": "13c8bf9fca863df7918a2bf2f600d8e122f8c9f19c5b5aa8b35a9815ef0dcf2a",
+      "stageSha256": "13c8bf9fca863df7918a2bf2f600d8e122f8c9f19c5b5aa8b35a9815ef0dcf2a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\desktop_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\desktop_dark_disabled.svg",
+      "bytes": 241,
+      "sourceSha256": "fb923f8d2ed5815f5f04041a4c6c8ca66aaf0b0dd42dedaea8b503817b52eeca",
+      "stageSha256": "fb923f8d2ed5815f5f04041a4c6c8ca66aaf0b0dd42dedaea8b503817b52eeca"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\desktop_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\desktop_dark.svg",
+      "bytes": 241,
+      "sourceSha256": "c2c3df6dd6522542af1212cc0fbdb30d873cb4f9af1b57f7744226d285eed6ac",
+      "stageSha256": "c2c3df6dd6522542af1212cc0fbdb30d873cb4f9af1b57f7744226d285eed6ac"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\desktop_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\desktop_light_disabled.svg",
+      "bytes": 241,
+      "sourceSha256": "63aedce75c88c2c5f0cbbe65f6f5697f9730f737819496e199fea431c5653717",
+      "stageSha256": "63aedce75c88c2c5f0cbbe65f6f5697f9730f737819496e199fea431c5653717"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\desktop_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\desktop_light.svg",
+      "bytes": 241,
+      "sourceSha256": "528ab661a8401720b8a9c4780eb80cc315e091d76ee95e2947d4629330ad53dd",
+      "stageSha256": "528ab661a8401720b8a9c4780eb80cc315e091d76ee95e2947d4629330ad53dd"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\details_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\details_dark_disabled.svg",
+      "bytes": 212,
+      "sourceSha256": "9ba6c044ad4a001f4ab929acb809d043a685e522a38ca8a91d485c8b2fbcfa85",
+      "stageSha256": "9ba6c044ad4a001f4ab929acb809d043a685e522a38ca8a91d485c8b2fbcfa85"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\details_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\details_dark.svg",
+      "bytes": 212,
+      "sourceSha256": "3f4f385cea47681856337f4e6fba67da397770b80e36603bc331c7628fc93ad7",
+      "stageSha256": "3f4f385cea47681856337f4e6fba67da397770b80e36603bc331c7628fc93ad7"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\details_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\details_light_disabled.svg",
+      "bytes": 212,
+      "sourceSha256": "87e83031227f1006b08ebaa58e288a035be6d55ebf41c304ba9d9d485cb7a765",
+      "stageSha256": "87e83031227f1006b08ebaa58e288a035be6d55ebf41c304ba9d9d485cb7a765"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\details_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\details_light.svg",
+      "bytes": 212,
+      "sourceSha256": "98d7ec20b5d3a7bce8a718747aea7b9053ffd38af8bf635f574110353cac8340",
+      "stageSha256": "98d7ec20b5d3a7bce8a718747aea7b9053ffd38af8bf635f574110353cac8340"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\drive_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\drive_dark_disabled.svg",
+      "bytes": 249,
+      "sourceSha256": "f44086236f0bb1e4ad4c6b1d53b980e057df8f2b5465dd76bb19e9d6c3f117ed",
+      "stageSha256": "f44086236f0bb1e4ad4c6b1d53b980e057df8f2b5465dd76bb19e9d6c3f117ed"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\drive_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\drive_dark.svg",
+      "bytes": 249,
+      "sourceSha256": "dc0512cccd7df589841f19dd2eac49250c6eb91698d936c2f6f6ce3318ba6299",
+      "stageSha256": "dc0512cccd7df589841f19dd2eac49250c6eb91698d936c2f6f6ce3318ba6299"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\drive_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\drive_light_disabled.svg",
+      "bytes": 249,
+      "sourceSha256": "e322fb2330a905bf069686976b01172b299466410479ac54852e05e67dc0643b",
+      "stageSha256": "e322fb2330a905bf069686976b01172b299466410479ac54852e05e67dc0643b"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\drive_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\drive_light.svg",
+      "bytes": 249,
+      "sourceSha256": "a5709a3a334a0dd0a38f6133cf4b4fea4386409c3f76d0b2b6ef0a2ce4fd3d3c",
+      "stageSha256": "a5709a3a334a0dd0a38f6133cf4b4fea4386409c3f76d0b2b6ef0a2ce4fd3d3c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\file_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\file_dark_disabled.svg",
+      "bytes": 240,
+      "sourceSha256": "e9aefa3028118c1fd20a2d29aefca32f08e3140ebd779cd0057fce1dd9beaca7",
+      "stageSha256": "e9aefa3028118c1fd20a2d29aefca32f08e3140ebd779cd0057fce1dd9beaca7"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\file_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\file_dark.svg",
+      "bytes": 240,
+      "sourceSha256": "bfbd202e3bf6f05d68b9288162e12be14b6b4995598fb8645842c2585e21104c",
+      "stageSha256": "bfbd202e3bf6f05d68b9288162e12be14b6b4995598fb8645842c2585e21104c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\file_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\file_light_disabled.svg",
+      "bytes": 240,
+      "sourceSha256": "0e44d8022952a0580d5f117c595cde9ea7a6d940e6d71b53ecb5af4b5f4440bd",
+      "stageSha256": "0e44d8022952a0580d5f117c595cde9ea7a6d940e6d71b53ecb5af4b5f4440bd"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\file_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\file_light.svg",
+      "bytes": 240,
+      "sourceSha256": "a763f7f7465cee61849322a7e47aed99f137fe5de32fa867ea637e256d3b112f",
+      "stageSha256": "a763f7f7465cee61849322a7e47aed99f137fe5de32fa867ea637e256d3b112f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\folder_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\folder_dark_disabled.svg",
+      "bytes": 225,
+      "sourceSha256": "36401c93b79d4f857b92745954007df876591ac8f172b3a2aaa1a40fbb5f1737",
+      "stageSha256": "36401c93b79d4f857b92745954007df876591ac8f172b3a2aaa1a40fbb5f1737"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\folder_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\folder_dark.svg",
+      "bytes": 225,
+      "sourceSha256": "705026a8aacca189b8a8b469983c585642d70da13f4895439c7f60b097c3fae3",
+      "stageSha256": "705026a8aacca189b8a8b469983c585642d70da13f4895439c7f60b097c3fae3"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\folder_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\folder_light_disabled.svg",
+      "bytes": 225,
+      "sourceSha256": "5782329973460edcdede92e2c1ff98fdc56126f3f5002401615640ae52c9fd29",
+      "stageSha256": "5782329973460edcdede92e2c1ff98fdc56126f3f5002401615640ae52c9fd29"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\folder_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\folder_light.svg",
+      "bytes": 225,
+      "sourceSha256": "45260f0d795780e1dea88c51d521580c820d58578ccb3dbb271e6bd76c848e1f",
+      "stageSha256": "45260f0d795780e1dea88c51d521580c820d58578ccb3dbb271e6bd76c848e1f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\forward_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\forward_dark_disabled.svg",
+      "bytes": 228,
+      "sourceSha256": "ad6aec7f4a5348968a96b8dbcf6a4818a1f90dcca86a36e3e233cf54dfe9388a",
+      "stageSha256": "ad6aec7f4a5348968a96b8dbcf6a4818a1f90dcca86a36e3e233cf54dfe9388a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\forward_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\forward_dark.svg",
+      "bytes": 228,
+      "sourceSha256": "b05d0c9315bdac98388070844ca84984d2be12e89a4aefdbfced34deffc2e6d4",
+      "stageSha256": "b05d0c9315bdac98388070844ca84984d2be12e89a4aefdbfced34deffc2e6d4"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\forward_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\forward_light_disabled.svg",
+      "bytes": 228,
+      "sourceSha256": "6dcdc14ff1dc2930f838bf4241bdff39bd3737e2d8eac3b4d193589f96d51865",
+      "stageSha256": "6dcdc14ff1dc2930f838bf4241bdff39bd3737e2d8eac3b4d193589f96d51865"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\forward_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\forward_light.svg",
+      "bytes": 228,
+      "sourceSha256": "d6bbd431105790aab5d286e31fb560bc90bd010977276248ab891be30f2bceed",
+      "stageSha256": "d6bbd431105790aab5d286e31fb560bc90bd010977276248ab891be30f2bceed"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\list_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\list_dark_disabled.svg",
+      "bytes": 230,
+      "sourceSha256": "3ac05696bdb864884993166b30af1cd6be9ae1cf64a785cb6ea9d37ddb50dcbb",
+      "stageSha256": "3ac05696bdb864884993166b30af1cd6be9ae1cf64a785cb6ea9d37ddb50dcbb"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\list_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\list_dark.svg",
+      "bytes": 230,
+      "sourceSha256": "c0463bd93265b526351c76c0947de3c09955187342efd99d00da03e465510be8",
+      "stageSha256": "c0463bd93265b526351c76c0947de3c09955187342efd99d00da03e465510be8"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\list_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\list_light_disabled.svg",
+      "bytes": 230,
+      "sourceSha256": "a806b54947818e8f3b492b1c50d785fa3c0d5cbeb79ef8ad7e7201138677dc48",
+      "stageSha256": "a806b54947818e8f3b492b1c50d785fa3c0d5cbeb79ef8ad7e7201138677dc48"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\list_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\list_light.svg",
+      "bytes": 230,
+      "sourceSha256": "1020e6b1665207d95dcb00cb7b11b9a9625fbbced87dc8f0f2bd4b9629466a56",
+      "stageSha256": "1020e6b1665207d95dcb00cb7b11b9a9625fbbced87dc8f0f2bd4b9629466a56"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\network_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\network_dark_disabled.svg",
+      "bytes": 323,
+      "sourceSha256": "ddb248b58a937a3ebdfd8e719951b2abe1af9049f6c0ea2a6cb4681eec36bf9c",
+      "stageSha256": "ddb248b58a937a3ebdfd8e719951b2abe1af9049f6c0ea2a6cb4681eec36bf9c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\network_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\network_dark.svg",
+      "bytes": 323,
+      "sourceSha256": "a1e436661527fd07d7112b1c67f5c17c0e3b225a77a94802a1dfbd18e3ff9af6",
+      "stageSha256": "a1e436661527fd07d7112b1c67f5c17c0e3b225a77a94802a1dfbd18e3ff9af6"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\network_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\network_light_disabled.svg",
+      "bytes": 323,
+      "sourceSha256": "92267dc5a113d500085cc699b31a813549cef2a4d44f4185abe7bd169f667db5",
+      "stageSha256": "92267dc5a113d500085cc699b31a813549cef2a4d44f4185abe7bd169f667db5"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\network_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\network_light.svg",
+      "bytes": 323,
+      "sourceSha256": "becdedcc39fbf74fa50c500a60e0c7804fd0882f003392d73d484e69a22e4f31",
+      "stageSha256": "becdedcc39fbf74fa50c500a60e0c7804fd0882f003392d73d484e69a22e4f31"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\new_folder_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\new_folder_dark_disabled.svg",
+      "bytes": 270,
+      "sourceSha256": "50cece00344ac157f6bcbfc7912326dafea107b143baad3f990d922a32f787de",
+      "stageSha256": "50cece00344ac157f6bcbfc7912326dafea107b143baad3f990d922a32f787de"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\new_folder_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\new_folder_dark.svg",
+      "bytes": 270,
+      "sourceSha256": "ac3a26898a619ea2bf46335adc2d0593f185169e87b924349caa1ce4fce8a457",
+      "stageSha256": "ac3a26898a619ea2bf46335adc2d0593f185169e87b924349caa1ce4fce8a457"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\new_folder_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\new_folder_light_disabled.svg",
+      "bytes": 270,
+      "sourceSha256": "2e92e3ef9db39cf6c60bd85af6a35e7260f71a42852e01ed113a43e664953610",
+      "stageSha256": "2e92e3ef9db39cf6c60bd85af6a35e7260f71a42852e01ed113a43e664953610"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\new_folder_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\new_folder_light.svg",
+      "bytes": 270,
+      "sourceSha256": "b42b8f875a9634a486b2babeab4d443fbd89042ba7acdcb12c39fd1b28823a98",
+      "stageSha256": "b42b8f875a9634a486b2babeab4d443fbd89042ba7acdcb12c39fd1b28823a98"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\open_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\open_dark_disabled.svg",
+      "bytes": 276,
+      "sourceSha256": "b92c82ea4f83a9c63d089d1acd77f692e26130d0baaa9bcd006eed9975d57e5d",
+      "stageSha256": "b92c82ea4f83a9c63d089d1acd77f692e26130d0baaa9bcd006eed9975d57e5d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\open_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\open_dark.svg",
+      "bytes": 276,
+      "sourceSha256": "f29da74c0c5cc309852eee158cf34168d55f99745eb758fcd2d7ac2e459fb8d0",
+      "stageSha256": "f29da74c0c5cc309852eee158cf34168d55f99745eb758fcd2d7ac2e459fb8d0"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\open_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\open_light_disabled.svg",
+      "bytes": 276,
+      "sourceSha256": "fde9971a16ed49ca686343b4e95dfe3d13015b186d9cfac1cad7982032661ca3",
+      "stageSha256": "fde9971a16ed49ca686343b4e95dfe3d13015b186d9cfac1cad7982032661ca3"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\open_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\open_light.svg",
+      "bytes": 276,
+      "sourceSha256": "aa7dae37083d18048e57683551dec07f8eb4fe269c295bf7d8c40f232c9bf210",
+      "stageSha256": "aa7dae37083d18048e57683551dec07f8eb4fe269c295bf7d8c40f232c9bf210"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\parent_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\parent_dark_disabled.svg",
+      "bytes": 216,
+      "sourceSha256": "a590ef09ef5fae4f527d49037496a764ce4c496bc4f7a873992becaff166a1ec",
+      "stageSha256": "a590ef09ef5fae4f527d49037496a764ce4c496bc4f7a873992becaff166a1ec"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\parent_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\parent_dark.svg",
+      "bytes": 216,
+      "sourceSha256": "a1c1db2acc60cf1adc9a5d75900f820c0dcab829cd5df99cd94b197ac367cc6c",
+      "stageSha256": "a1c1db2acc60cf1adc9a5d75900f820c0dcab829cd5df99cd94b197ac367cc6c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\parent_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\parent_light_disabled.svg",
+      "bytes": 216,
+      "sourceSha256": "66d64e80aae0f8d8a9ffe84f7fe2e82810db6db881c27eafe1b85923bc43ae8d",
+      "stageSha256": "66d64e80aae0f8d8a9ffe84f7fe2e82810db6db881c27eafe1b85923bc43ae8d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\parent_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\parent_light.svg",
+      "bytes": 216,
+      "sourceSha256": "148783667f047e6cfc4825151d8c6a30e09211701e6f771235f68666b5252e4c",
+      "stageSha256": "148783667f047e6cfc4825151d8c6a30e09211701e6f771235f68666b5252e4c"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\save_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\save_dark_disabled.svg",
+      "bytes": 263,
+      "sourceSha256": "fd7509da7136b509e4fcb020fade69360f64b349e86e5051d3da416126c4ef19",
+      "stageSha256": "fd7509da7136b509e4fcb020fade69360f64b349e86e5051d3da416126c4ef19"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\save_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\save_dark.svg",
+      "bytes": 263,
+      "sourceSha256": "49e05fd4ad0e8d73e57233c50713083650d99cba647b91e6ab8bd2e7f200cacc",
+      "stageSha256": "49e05fd4ad0e8d73e57233c50713083650d99cba647b91e6ab8bd2e7f200cacc"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\save_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\save_light_disabled.svg",
+      "bytes": 263,
+      "sourceSha256": "609c5b4f3bbdd0fdb7125de223fd7235dd511c247307b1f694e97b43df356c38",
+      "stageSha256": "609c5b4f3bbdd0fdb7125de223fd7235dd511c247307b1f694e97b43df356c38"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\save_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\save_light.svg",
+      "bytes": 263,
+      "sourceSha256": "0f8dd8311f96ea5f3da36395089e1d406788e4acc9272fece6689a4c8b39dec1",
+      "stageSha256": "0f8dd8311f96ea5f3da36395089e1d406788e4acc9272fece6689a4c8b39dec1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\trash_dark_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\trash_dark_disabled.svg",
+      "bytes": 257,
+      "sourceSha256": "aba50661a72b7b37e7b7502c977e2346ea7035c195b2002b6d04800c5e2796d1",
+      "stageSha256": "aba50661a72b7b37e7b7502c977e2346ea7035c195b2002b6d04800c5e2796d1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\trash_dark.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\trash_dark.svg",
+      "bytes": 257,
+      "sourceSha256": "d8756d44e21d57063c430a7e401e3f06f66321d46516e7cd28bfbf011e3c0d6f",
+      "stageSha256": "d8756d44e21d57063c430a7e401e3f06f66321d46516e7cd28bfbf011e3c0d6f"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\trash_light_disabled.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\trash_light_disabled.svg",
+      "bytes": 257,
+      "sourceSha256": "31b2730c883ff6141b13d4db76e1ed4407a60ea769b3ac9514c64fb693f38cdb",
+      "stageSha256": "31b2730c883ff6141b13d4db76e1ed4407a60ea769b3ac9514c64fb693f38cdb"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\icons\\file_dialog\\trash_light.svg",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\icons\\file_dialog\\trash_light.svg",
+      "bytes": 257,
+      "sourceSha256": "06e26b7ff2ddccdc78b4b45f4a589abc23414eacebdfca966b782b0acfca2770",
+      "stageSha256": "06e26b7ff2ddccdc78b4b45f4a589abc23414eacebdfca966b782b0acfca2770"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\styles\\dark.qss",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\styles\\dark.qss",
+      "bytes": 15635,
+      "sourceSha256": "d33b37958b7601663312c28b49a40678957f6f88da0e3b21232c4a78935d5545",
+      "stageSha256": "d33b37958b7601663312c28b49a40678957f6f88da0e3b21232c4a78935d5545"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\styles\\light.qss",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\styles\\light.qss",
+      "bytes": 15702,
+      "sourceSha256": "bcca318266c705d37a5dc75e16130ad3abdfeda95a4c69bdef52952dbb9b9372",
+      "stageSha256": "bcca318266c705d37a5dc75e16130ad3abdfeda95a4c69bdef52952dbb9b9372"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-background.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-background.png",
+      "bytes": 661922,
+      "sourceSha256": "42c96012bdf601ce11a568e0ce2f40dae5830298341fc07c66518084c2f30a29",
+      "stageSha256": "42c96012bdf601ce11a568e0ce2f40dae5830298341fc07c66518084c2f30a29"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-grey-a.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-grey-a.png",
+      "bytes": 2452,
+      "sourceSha256": "71af08cb144ad144a42b4809a3bd2725c556fd14a0dca5e3a468c10be06f7df6",
+      "stageSha256": "71af08cb144ad144a42b4809a3bd2725c556fd14a0dca5e3a468c10be06f7df6"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-grey-aplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-grey-aplus.png",
+      "bytes": 2683,
+      "sourceSha256": "b5d9126bc8c2083fa71ea3592314493401f15f2a6d7254b338108b70179eaacd",
+      "stageSha256": "b5d9126bc8c2083fa71ea3592314493401f15f2a6d7254b338108b70179eaacd"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-grey-b.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-grey-b.png",
+      "bytes": 2424,
+      "sourceSha256": "6916fd1fe54b5bb64347967e79c815363b9998f0bc02a45f95f1f59826939bf1",
+      "stageSha256": "6916fd1fe54b5bb64347967e79c815363b9998f0bc02a45f95f1f59826939bf1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-grey-bplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-grey-bplus.png",
+      "bytes": 2606,
+      "sourceSha256": "124fd8d5eeb41ef67415a2310d8f50bcfa6d1c19935c3f1c4bd96b758f72bc14",
+      "stageSha256": "124fd8d5eeb41ef67415a2310d8f50bcfa6d1c19935c3f1c4bd96b758f72bc14"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-grey-c.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-grey-c.png",
+      "bytes": 3383,
+      "sourceSha256": "4642c378ef3fd1c899bfc8fa6f4a392f78911a0e107c3f579b3143f85189a6ac",
+      "stageSha256": "4642c378ef3fd1c899bfc8fa6f4a392f78911a0e107c3f579b3143f85189a6ac"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-manifest.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-manifest.json",
+      "bytes": 39613,
+      "sourceSha256": "17990bfd36028391be19c782b5c837d2e8933bcd4fa0f40a08049ccb35441bf1",
+      "stageSha256": "17990bfd36028391be19c782b5c837d2e8933bcd4fa0f40a08049ccb35441bf1"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-overall-a.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-overall-a.png",
+      "bytes": 2677,
+      "sourceSha256": "17a9a4d5041308ffd1e9373d0f110082089fcd66107197f9ab2116f62eee5d34",
+      "stageSha256": "17a9a4d5041308ffd1e9373d0f110082089fcd66107197f9ab2116f62eee5d34"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-overall-aplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-overall-aplus.png",
+      "bytes": 3486,
+      "sourceSha256": "058d43ce7352f28fc7a89b580edb55eef7dc79abeac9c70373ecad651b538138",
+      "stageSha256": "058d43ce7352f28fc7a89b580edb55eef7dc79abeac9c70373ecad651b538138"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-overall-b.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-overall-b.png",
+      "bytes": 2455,
+      "sourceSha256": "e45eaedfc5d0cc9fe91ddf0c83792ff7101544f2ad7e8690f04d1d3c86ac3f53",
+      "stageSha256": "e45eaedfc5d0cc9fe91ddf0c83792ff7101544f2ad7e8690f04d1d3c86ac3f53"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-overall-bplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-overall-bplus.png",
+      "bytes": 3289,
+      "sourceSha256": "dd9aa3eb21c4503007bbcf32e268d446b45d2ad52e457c91c31a2bb2da41fb29",
+      "stageSha256": "dd9aa3eb21c4503007bbcf32e268d446b45d2ad52e457c91c31a2bb2da41fb29"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-overall-c.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-overall-c.png",
+      "bytes": 3411,
+      "sourceSha256": "f246548a997f307f1da6eb75c319b858b86eb1e7ab25db3f2aa5f064d01cdf24",
+      "stageSha256": "f246548a997f307f1da6eb75c319b858b86eb1e7ab25db3f2aa5f064d01cdf24"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-sprites.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-sprites.png",
+      "bytes": 20937,
+      "sourceSha256": "38c06c8fa4171a3e54ae2c282c0589494aa886b8c270391d3562d64b25453463",
+      "stageSha256": "38c06c8fa4171a3e54ae2c282c0589494aa886b8c270391d3562d64b25453463"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-yellow-a.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-yellow-a.png",
+      "bytes": 1763,
+      "sourceSha256": "13517da15f5e0487fb40f3603d35abee4c22715a4b2fdd9c2d87f5e23627d448",
+      "stageSha256": "13517da15f5e0487fb40f3603d35abee4c22715a4b2fdd9c2d87f5e23627d448"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-yellow-aplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-yellow-aplus.png",
+      "bytes": 1950,
+      "sourceSha256": "f07749e75b5cb46b140d467dd0d42a840c48a052cb407f050bc3556fdfde5daa",
+      "stageSha256": "f07749e75b5cb46b140d467dd0d42a840c48a052cb407f050bc3556fdfde5daa"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-yellow-b.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-yellow-b.png",
+      "bytes": 1487,
+      "sourceSha256": "96db8701b60faf5227305ce97449c58997f0bb34eec84ca9ccde06cbb957f899",
+      "stageSha256": "96db8701b60faf5227305ce97449c58997f0bb34eec84ca9ccde06cbb957f899"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-yellow-bplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-yellow-bplus.png",
+      "bytes": 1737,
+      "sourceSha256": "178698888567a515a4ad1d0681955769aca081914930e54b24d821b9a2a7e843",
+      "stageSha256": "178698888567a515a4ad1d0681955769aca081914930e54b24d821b9a2a7e843"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\advanced-yellow-c.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\advanced-yellow-c.png",
+      "bytes": 1892,
+      "sourceSha256": "e511074f3379b5a877036845ce3ae763a2b6738117e0f0f5e6bd07e67ccb9e8a",
+      "stageSha256": "e511074f3379b5a877036845ce3ae763a2b6738117e0f0f5e6bd07e67ccb9e8a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-background.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-background.png",
+      "bytes": 632245,
+      "sourceSha256": "453a820987d808278f1e3177da7c858c7496cc9528001f7a9dcb024f80c79a4a",
+      "stageSha256": "453a820987d808278f1e3177da7c858c7496cc9528001f7a9dcb024f80c79a4a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-manifest.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-manifest.json",
+      "bytes": 37391,
+      "sourceSha256": "a1b6b59abc140eb7363a30fc98c5cff4c1042ab056fb7b5f2871f53621dd8b50",
+      "stageSha256": "a1b6b59abc140eb7363a30fc98c5cff4c1042ab056fb7b5f2871f53621dd8b50"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-sprites.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-sprites.png",
+      "bytes": 7723,
+      "sourceSha256": "4dac82f20f9d1d670a09dbed4e0afe05ef3236ec898fbfe875e73bc1d0ca009a",
+      "stageSha256": "4dac82f20f9d1d670a09dbed4e0afe05ef3236ec898fbfe875e73bc1d0ca009a"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-yellow-a.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-yellow-a.png",
+      "bytes": 2890,
+      "sourceSha256": "a7d56eb37c2bb767fa7b7f2de82d7479ab780d95a2fafcf87c65bac29732d602",
+      "stageSha256": "a7d56eb37c2bb767fa7b7f2de82d7479ab780d95a2fafcf87c65bac29732d602"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-yellow-aplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-yellow-aplus.png",
+      "bytes": 2961,
+      "sourceSha256": "9cb95e6010b2ef437ba8ef1eb30db58247bde49d84e1c1bbe0f2dd13d38b4a3d",
+      "stageSha256": "9cb95e6010b2ef437ba8ef1eb30db58247bde49d84e1c1bbe0f2dd13d38b4a3d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-yellow-b.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-yellow-b.png",
+      "bytes": 2578,
+      "sourceSha256": "78957e549816093a9b521f1fdce262a27c951725c98ba9157589c74b8ba2a424",
+      "stageSha256": "78957e549816093a9b521f1fdce262a27c951725c98ba9157589c74b8ba2a424"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-yellow-bplus.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-yellow-bplus.png",
+      "bytes": 2804,
+      "sourceSha256": "3a6f3663fd6b14941e754a90b030c2679383b03c508bc9293b2b60380491d40b",
+      "stageSha256": "3a6f3663fd6b14941e754a90b030c2679383b03c508bc9293b2b60380491d40b"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-yellow-c.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-yellow-c.png",
+      "bytes": 2952,
+      "sourceSha256": "f6028be4746960fc7e8affafb9e76478699b40e77a2f427e5ff474fd7367277d",
+      "stageSha256": "f6028be4746960fc7e8affafb9e76478699b40e77a2f427e5ff474fd7367277d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\Resources\\assets\\templates\\speaking-eval\\standard-yellow-highlight.png",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\templates\\speaking-eval\\standard-yellow-highlight.png",
+      "bytes": 706,
+      "sourceSha256": "a5e762d9db35f6dd79e85b8805a831d04e8db1a5a9eea4f3eafe6eefa4dfd362",
+      "stageSha256": "a5e762d9db35f6dd79e85b8805a831d04e8db1a5a9eea4f3eafe6eefa4dfd362"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\resource-catalog.json",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\resource-catalog.json",
+      "bytes": 269810,
+      "sourceSha256": "5cc0e0d61e051634b9bdfbaca30f158db0d1b860110d22c3cdedbbd25b679d64",
+      "stageSha256": "5cc0e0d61e051634b9bdfbaca30f158db0d1b860110d22c3cdedbbd25b679d64"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\assets\\translations\\ClassMngr_en_AU.qm",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\translations\\ClassMngr_en_AU.qm",
+      "bytes": 51573,
+      "sourceSha256": "900d11a572263f46f77c5b2b30ddbd296ad53077ce72d882ce847e11626e7013",
+      "stageSha256": "900d11a572263f46f77c5b2b30ddbd296ad53077ce72d882ce847e11626e7013"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\assets\\translations\\ClassMngr_en_CA.qm",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\translations\\ClassMngr_en_CA.qm",
+      "bytes": 49404,
+      "sourceSha256": "574bceb182fcbd9686dac6d560a8bdca438b50f1c5b26379229c0a7832962768",
+      "stageSha256": "574bceb182fcbd9686dac6d560a8bdca438b50f1c5b26379229c0a7832962768"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\assets\\translations\\ClassMngr_en_GB.qm",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\translations\\ClassMngr_en_GB.qm",
+      "bytes": 51573,
+      "sourceSha256": "c7de373e49cbec5d39871e0daf0304a207e5db4ff396b6d0c17869096153a2fe",
+      "stageSha256": "c7de373e49cbec5d39871e0daf0304a207e5db4ff396b6d0c17869096153a2fe"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\assets\\translations\\ClassMngr_en_US.qm",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\translations\\ClassMngr_en_US.qm",
+      "bytes": 140066,
+      "sourceSha256": "3bda771c88ddc1116615bdb30acb70ee08ebe89a08df242123e0616fe7de0a04",
+      "stageSha256": "3bda771c88ddc1116615bdb30acb70ee08ebe89a08df242123e0616fe7de0a04"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\generated\\ClassMngrNext\\assets\\translations\\ClassMngr_ko_KR.qm",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\resources\\assets\\translations\\ClassMngr_ko_KR.qm",
+      "bytes": 296366,
+      "sourceSha256": "89a06d02db8cf8af7a39e2bbfe76535c7d3477a650889890c0687a14cee8d63d",
+      "stageSha256": "89a06d02db8cf8af7a39e2bbfe76535c7d3477a650889890c0687a14cee8d63d"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\Debug\\ClassMngrNext.exe",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\ClassMngrNext.exe",
+      "bytes": 44761088,
+      "sourceSha256": "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64",
+      "stageSha256": "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64"
+    },
+    {
+      "source": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\Debug\\qt.conf",
+      "stage": "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\qt.conf",
+      "bytes": 102,
+      "sourceSha256": "28b1a76dd72571bf1ddf7be2eb9bdf80326cf44f631d897a22c82bbfc82c907a",
+      "stageSha256": "28b1a76dd72571bf1ddf7be2eb9bdf80326cf44f631d897a22c82bbfc82c907a"
+    }
+  ]
+}

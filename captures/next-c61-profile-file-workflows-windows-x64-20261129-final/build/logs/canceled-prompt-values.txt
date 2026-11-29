@@ -1,0 +1,17 @@
+plain=[]
+hasSource=true
+template=[Candidates were found in:
+%1
+
+Target and recovery-copy paths:
+
+%2]
+argumentCount=2
+kind=0 value=[active-profile-parent]
+kind=0 value=[Teacher.tps
+scan-directory/Teacher.tps
+scan-directory/.Teacher.tps.workspace-create-12345678-9abc-def0-1234-567890abcdef.recovery
+
+Other Teacher.tps
+scan-directory/Other Teacher.tps
+scan-directory/.Other Teacher.tps.workspace-create-12345678-9abc-def0-1234-567890abcdef.recovery]

@@ -1,0 +1,16 @@
+{
+    "taskId":  "P10-C61-WIN64-PROFILE-DIALOGS",
+    "registryPath":  "HKCU\\Software\\PaperCloud\\ClassMngr",
+    "beforeAnyAcceptedChoice":  {
+                                    "present":  false,
+                                    "source":  "audit/preflight.json",
+                                    "observation":  "Absent before the first accepted Open selection in the original partial run, and absent before the final-root Save As attempt."
+                                },
+    "afterFinalProcessExit":  {
+                                  "present":  false,
+                                  "observed":  true,
+                                  "targetSelectionAccepted":  false
+                              },
+    "restorationNeeded":  false,
+    "note":  "The app-specific registry subtree was absent before and after both runs; no registry values were written by the final-root Save As attempt."
+}

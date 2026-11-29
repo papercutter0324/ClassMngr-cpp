@@ -1,0 +1,39 @@
+{
+    "checkedAtUtc":  "2026-11-29T02:50:23.8992804Z",
+    "hashes":  [
+                   {
+                       "role":  "tracked-source-fixture",
+                       "path":  "D:\\Git\\ClassMngr-cpp\\docs\\qt-rewrite\\visual-baseline\\release\\large-classes-visual-states\\generated-large-classes-visual.tps",
+                       "bytes":  622592,
+                       "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                       "matchesSource":  true
+                   },
+                   {
+                       "role":  "disposable-open-cancel-copy",
+                       "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\profiles\\active\\open-cancel-current.tps",
+                       "bytes":  622592,
+                       "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                       "matchesSource":  true
+                   },
+                   {
+                       "role":  "disposable-open-selected-copy",
+                       "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\profiles\\active\\open-selected.tps",
+                       "bytes":  622592,
+                       "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                       "matchesSource":  true
+                   },
+                   {
+                       "role":  "disposable-source-copy",
+                       "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\profiles\\source\\large-classes-visual.tps",
+                       "bytes":  622592,
+                       "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                       "matchesSource":  true
+                   }
+               ],
+    "sourceSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "allSourceCopiesUnchanged":  true,
+    "processExited":  true,
+    "hkcuAppSubtreePresent":  false,
+    "registryWasAbsentBeforeFirstAcceptedChoice":  true,
+    "normalUserRegistryBackToPreflightState":  true
+}

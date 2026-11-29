@@ -4,6 +4,50 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-29 - Candidate 61 Windows x64 profile dialogs (blocked, partial)
+
+C61 remains unaccepted. Source review confirmed that both Next and Legacy use
+Qt widget dialogs on Windows; their platform-default/native-dialog policy only
+selects native dialogs on macOS. The tracker now names the actual Qt widget
+backend. No native Windows dialog behavior or pixel-parity claim is made.
+
+The standard `build/windows-x64-debug` Debug build succeeded for the Next
+resource package and app, the dialog contract/presenter and Open, Save As,
+Export, recovery test targets, and the Legacy app/controller test target. The
+initial build attempt hit an MSBuild FileTracker access denial; the build later
+passed in the same standard folder under reviewed elevated execution. The app
+stage hash matched the built executable. The first `#322` run found two stale
+assertions after C58 moved recovery informative text to the source-template
+field. Those existing assertions were updated to check the template and path
+arguments; the recovery-flow test target rebuilt and CTest #322 passed. This
+test-only correction is committed separately as
+`67c6d29fceecd3cf6aae677836b6c03885c32daf`. Focused CTests #260, #261, #321,
+#322, #323, #324, and #616 passed 7/7 after the repair. The full suite and CTest
+#630 were not run; the existing #630 fixed-output directory remained unchanged.
+
+In the production Next app, Open cancel retained the active isolated profile,
+and Open selected a disposable `.tps` copy. The app returned to My Workspace,
+and recent-profile state recorded the selected copy. The source fixture and
+disposable copies remained at SHA-256
+`dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f`. The
+app-specific registry subtree was absent before and after; the process used a
+package-local `CLASSMNGR_SETTINGS_ROOT`.
+
+Save As remains unqualified: the first observed Qt widget dialog exposed no
+usable filename UIA control; screenshots omitted the filename row, and the
+attempted path was not present at the unique output target. No Save action was
+sent. A later Computer Use attempt returned “Computer Use app approval timed
+out” before a target window, screenshot, or UI input. Export and interrupted
+recovery were not attempted. The C61 partial package records the Open flows and
+failed Save As attempt; the separate Computer Use attempt package records the
+approval blocker. Both packages passed independent checksum review. C54's 80
+files and the existing #630 output's 77 files remained unchanged. See the
+[partial workflow package](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-final/)
+and [Computer Use blocker record](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1/).
+
+C61 is blocked pending Windows Computer Use app access. Resume it before C62;
+no later candidate has started.
+
 ### 2026-11-29 - Candidate 60 Windows x64 Classes Navigator visibility scope
 
 Accepted C60 after independent review for focused Windows x64 visibility-scope

@@ -1,0 +1,10 @@
+{
+    "capturedAtUtc":  "2026-11-29T02:36:44.8380447Z",
+    "path":  "HKCU\\Software\\PaperCloud\\ClassMngr",
+    "present":  false,
+    "values":  null,
+    "subkeys":  [
+
+                ],
+    "scope":  "Exact app-specific subtree; was absent before first accepted selection; delete only this subtree after run if created"
+}

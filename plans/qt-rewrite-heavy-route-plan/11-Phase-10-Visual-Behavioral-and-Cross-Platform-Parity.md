@@ -40,13 +40,15 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Last updated: 2026-11-29
 - Current note: Phase 10 remains In progress. C60 is accepted for focused
   Windows x64 Classes Navigator visibility-scope behavior and workspace
-  persistence; C61 is the immediate resume point after the C60 candidate
-  commit. Candidates C62-C76 remain queued. Resume discovery at C75. Other
+  persistence. C61 is blocked pending Windows Computer Use app access: Open
+  cancel/open and focused tests are verified, while Save As, Export, and
+  interrupted recovery remain unqualified. Resume C61 when app access is
+  available. Candidates C62-C76 remain queued; resume discovery at C75. Other
   page-owned preference surfaces, Schedule table-header clipping in the C56
   English screenshots, macOS x86_64 runtime, and broader cross-platform parity
   gaps remain open. See the [current slice-batch tracker](Current-Slice-Batches.md)
   for live scope and the [Phase 10 progress log](11-Phase-10-Progress-Log.md)
-  for accepted findings.
+  for historical evidence.
 
 ### Slice batches
 

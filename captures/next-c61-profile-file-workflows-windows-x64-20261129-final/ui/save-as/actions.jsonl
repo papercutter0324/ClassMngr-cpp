@@ -1,0 +1,8 @@
+{"step":1,"action":"Opened Save As from the File menu in the current Next process","pid":31688,"mainHwnd":"0x90050E","mainTitle":"ClassMngr Next","dialogHwnd":"0x6A0830","dialogTitle":"Save Teacher Profile","ownerPid":31688}
+{"step":2,"action":"Queried UI Automation for the exact dialog HWND","dialogAutomationId":"","descendantCount":0,"focusedValuePattern":"Unsupported Pattern"}
+{"step":3,"action":"Captured exact PID-owned visible dialog with PrintWindow flags=2","image":"ui/save-as/save-dialog-printwindow-retry1.png","boundsPx":[1168,572,717,494],"filenameRowVisible":false,"saveButtonVisible":false}
+{"step":4,"action":"Tried bounded screen capture on the PID-owned dialog bounds","method":"Graphics.CopyFromScreen","result":"The handle is invalid"}
+{"step":5,"action":"Checked foreground activation","setForegroundWindowReturned":false,"foregroundHwnd":"0x0","foregroundPid":0}
+{"step":6,"action":"Tried the English Alt+N mnemonic through exact dialog WM_SYSKEY messages","postMessagesSucceeded":true,"focusedHwnd":"0x6A0830","caretHwnd":"0x6A0830","caretRect":[229,461,231,463],"valueReadbackAvailable":false}
+{"step":7,"action":"Posted Ctrl+A and the full absolute target path as WM_CHAR to the exact dialog HWND","targetPath":"D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\outputs\\save-as-profile.tps","typedCharacterCount":116,"filenameValueConfirmed":false,"postTypeScreenshotHashUnchanged":true,"accepted":false}
+{"step":8,"action":"Canceled the unverified dialog with WM_CLOSE, then closed the PID-owned main HWND","dialogDestroyed":true,"processExited":true,"targetExistsAfter":false,"registrySubtreePresentAfter":false}

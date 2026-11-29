@@ -1,0 +1,225 @@
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrNextWorkspaceInterruptedRecoveryFlowTests
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrUpdater
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC for target ClassMngrQtPdfPrint
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrSettings
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrUpdatePresentation
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  Running rcc for resource sub_prep_font_resources
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  qrc_sub_prep_font_resources.cpp
+  ClassMngrFontManager.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFontManager.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC for target ClassMngrAboutPresentation
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrAboutPresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrAboutPresentation.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrWorkbookReader
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrWorkbookReader.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkbookReader.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrCalendarImportParser
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrCalendarImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrCalendarImportParser.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrColorValidation
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrFileNameUtils
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrClassTransferSupport
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrClassTransferSupport.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrClassTransferSupport.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrDomain
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrDomainArchive
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrQtZipArchiveReadAdapter
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrQtZipArchiveReadAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtZipArchiveReadAdapter.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrScheduleImportRules
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrScheduleImportRules.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportRules.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrScheduleImportParser
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrScheduleImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportParser.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrTeacherImportParser
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrTeacherImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrTeacherImportParser.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrLegacyCalendarArchiveComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrLegacyCalendarArchiveComposition.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrWorkspaceStore
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC for target ClassMngrNextCalendarUi
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrNextCalendarUi.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextCalendarUi.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC for target ClassMngrUpdateOperations
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrUpdateOperations.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrUpdateOperations.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrNextUpdateAdapters.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUpdateAdapters.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrQtPdfGeneration.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfGeneration.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrRosterTemplateRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRosterTemplateRenderer.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrAppServices
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrAppServices.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrAppServices.dir\Debug\ClassMngrAppServices.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrCore
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrCore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrCore.dir\Debug\ClassMngrCore.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrData
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrData.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrData.dir\Debug\ClassMngrData.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrFeatures
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrFeatures.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFeatures.dir\Debug\ClassMngrFeatures.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC for target ClassMngrSpeakingEvalReportEngine
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSpeakingEvalReportEngine.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalReportEngine.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSpeakingEvalPowerPointAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalPowerPointAdapter.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC for target ClassMngrSubPrepShared
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSubPrepShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSubPrepShared.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrLegacyPdfComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrLegacyPdfComposition.dir\Debug\ClassMngrLegacyPdfComposition.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrOnScreenKeyboard
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrSchedulePdfRenderer
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSchedulePdfRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePdfRenderer.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrSchedulePrint
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSchedulePrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePrint.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrSignature
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  1>
+  2>Automatic MOC and UIC for target ClassMngrRuntime
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrStudentName
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  2>
+  1>Automatic MOC and UIC for target ClassMngrUiShared
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrUiShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUiShared.dir\Debug\ClassMngrUiShared.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrRuntime.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRuntime.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  next_workspace_interrupted_recovery_flow_tests.cpp
+  ClassMngrNextWorkspaceInterruptedRecoveryFlowTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextWorkspaceInterruptedRecoveryFlowTests.exe

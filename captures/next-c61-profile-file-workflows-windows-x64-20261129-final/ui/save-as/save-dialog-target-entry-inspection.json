@@ -1,0 +1,19 @@
+{
+    "pid":  31688,
+    "hwnd":  "0x6A0830",
+    "targetPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\outputs\\save-as-profile.tps",
+    "targetExistedBefore":  false,
+    "postedCharacterCount":  116,
+    "focus":  "0x6A0830",
+    "caret":  "0x6A0830",
+    "caretRect":  [
+                      1621,
+                      461,
+                      1623,
+                      463
+                  ],
+    "screenshot":  "captures/next-c61-profile-file-workflows-windows-x64-20261129-final/ui/save-as/save-dialog-target-entry-inspection.png",
+    "screenshotSha256":  "59d2c31152b5eb4ff38caf5b4bab68fe02259f264cc6f61e73953bef2060f292",
+    "screenshotBytes":  22376,
+    "accepted":  false
+}

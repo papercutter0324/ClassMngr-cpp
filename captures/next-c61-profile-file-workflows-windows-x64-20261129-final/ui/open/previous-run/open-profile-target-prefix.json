@@ -1,0 +1,11 @@
+{
+    "timestampUtc":  "2026-11-29T02:36:01.7532608Z",
+    "pid":  22512,
+    "mainHwnd":  "0x7808FE",
+    "dialogHwnd":  "0xA600B6",
+    "method":  "PID-verified PostMessage Home key to scroll filename field to prefix; no file accepted",
+    "imagePath":  "ui/en_US-light/dialogs/open-profile-target-prefix.png",
+    "width":  896,
+    "height":  618,
+    "sha256":  "45e458bc4263afd6b519fb667b939ef5d497a90a2f6fd67d77a0ac848ff554a6"
+}

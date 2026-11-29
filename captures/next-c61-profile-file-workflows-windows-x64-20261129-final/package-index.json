@@ -1,0 +1,458 @@
+{
+    "taskId":  "P10-C61-WIN64-PROFILE-DIALOGS",
+    "sourceHead":  "5ff680466b16ad13e54fbf4221e7805cd37b6ad8",
+    "status":  "partial-candidate",
+    "packageRoot":  "captures/next-c61-profile-file-workflows-windows-x64-20261129-final",
+    "artifactFileCount":  62,
+    "packageFileCountAfterReadmeIndexAndSums":  65,
+    "app":  {
+                "path":  "build/windows-x64-debug/Debug/ClassMngrNext.exe",
+                "sha256":  "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64",
+                "historicalRuntimePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/runtime/next-app-r2/bin/ClassMngrNext.exe"
+            },
+    "buildTree":  "build/windows-x64-debug",
+    "focusedCtests":  [
+                          {
+                              "result":  "passed",
+                              "name":  "ClassMngrNextFileDialogContractTests",
+                              "id":  260
+                          },
+                          {
+                              "result":  "passed",
+                              "name":  "ClassMngrNextFileDialogPresenterTests",
+                              "id":  261
+                          },
+                          {
+                              "result":  "passed",
+                              "name":  "ClassMngrNextWorkspaceOpenFlowTests",
+                              "id":  321
+                          },
+                          {
+                              "result":  "passed after typed-prompt contract repair",
+                              "name":  "ClassMngrNextWorkspaceInterruptedRecoveryFlowTests",
+                              "id":  322
+                          },
+                          {
+                              "result":  "passed",
+                              "name":  "ClassMngrNextWorkspaceSaveAsFlowTests",
+                              "id":  323
+                          },
+                          {
+                              "result":  "passed",
+                              "name":  "ClassMngrNextWorkspaceExportFlowTests",
+                              "id":  324
+                          },
+                          {
+                              "result":  "passed",
+                              "name":  "ClassMngrFileControllerWorkspaceLifecycleTests",
+                              "id":  616
+                          }
+                      ],
+    "workflowResults":  {
+                            "export":  "not attempted",
+                            "saveAs":  "stopped before acceptance because filename could not be read back or visually confirmed",
+                            "openSelected":  "verified in original isolated en_US/light run",
+                            "openCancel":  "verified in original isolated en_US/light run",
+                            "interruptedRecovery":  "not attempted"
+                        },
+    "isolation":  {
+                      "fixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                      "fixtureBytes":  622592,
+                      "finalRootSettings":  "settings/",
+                      "registryPath":  "HKCU\\Software\\PaperCloud\\ClassMngr",
+                      "registryAbsentBeforeAndAfter":  true
+                  },
+    "ctest630":  "not run; fixed output path preserved",
+    "artifacts":  [
+                      {
+                          "path":  "audit/preflight.json",
+                          "bytes":  1753,
+                          "sha256":  "b1affb8a6a5a9875792f5a84f17750b2be5d312d6b0d60f483d1ffd2003e4fec",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/build-app-and-focused-targets.log",
+                          "bytes":  48596,
+                          "sha256":  "57660a419fce8670fe746c3986d4a128baaf78217641e8c3bd333ae85970f7c7",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/build/logs/build-focused-targets-success.log"
+                      },
+                      {
+                          "path":  "build/logs/build-app-and-focused-targets-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/build/logs/build-focused-targets-success-exit-code.txt"
+                      },
+                      {
+                          "path":  "build/logs/build-recovery-test.log",
+                          "bytes":  14501,
+                          "sha256":  "e5812eb5251b28711a3d8243dc4f0720827907194ea85cade90151aecae71b3a",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/build-recovery-test-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/build-recovery-test-final.log",
+                          "bytes":  14501,
+                          "sha256":  "0b72b5fc0d59be5d2b041756b081e76d930ef0026e2b59598f1efa05eb737e99",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/build-recovery-test-final-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/canceled-prompt-values.txt",
+                          "bytes":  448,
+                          "sha256":  "5fe538b8ee9fad5d7669a608ebf991f3001746697994a4addab6ba77cf0ccbad",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/ctest-before-repair.log",
+                          "bytes":  3316,
+                          "sha256":  "0ce26dea9477a7654282e1c58edab900349d16d31bb852e67f10c7276e7adeb4",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/build/logs/ctest-focused.log"
+                      },
+                      {
+                          "path":  "build/logs/ctest-before-repair-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "e0c18a6a8d48da87994c100bbb324c758d413e95f0fa5135bd0738a692b4d56f",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/build/logs/ctest-exit-code.txt"
+                      },
+                      {
+                          "path":  "build/logs/ctest-focused.log",
+                          "bytes":  2572,
+                          "sha256":  "3526107e9bac828d2b2a3246923282df7320535fc779ced4ca87c911875de412",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/ctest-focused-final.log",
+                          "bytes":  2340,
+                          "sha256":  "d98e0b929b4143def9a30aca6b42809e49bc9111749ab8c605e2af9937264fc3",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/ctest-focused-final-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/ctest-recovery-verbose.log",
+                          "bytes":  3422,
+                          "sha256":  "752e70eb7861dbe6d7912054be570e632ebdbe11959694cdbbcea420fd2b279c",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/ctest-recovery-verbose-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "e0c18a6a8d48da87994c100bbb324c758d413e95f0fa5135bd0738a692b4d56f",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/ctest-selected-names.txt",
+                          "bytes":  922,
+                          "sha256":  "80359fc9d185d0e448319a89b576ff32aedec9f1aa0827a83037ae15aab9d8ed",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/noCandidatesAndCandidateCancelStopBeforeDirtyResolution.stderr.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/noCandidatesAndCandidateCancelStopBeforeDirtyResolution.stdout.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-diagnostic-build.log",
+                          "bytes":  14501,
+                          "sha256":  "e8e8d7ca061441952567bc8bcfbd12b3eaa9bf3219c266c37c080551cf56c9a8",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-diagnostic-build-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-diagnostic-slot.stderr.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-diagnostic-slot.stdout.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-diagnostic-slot-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-functions.stderr.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-functions.stdout.txt",
+                          "bytes":  522,
+                          "sha256":  "8c48257368e7bc891a8dc706ec835bb91a8a9fb44161d7b2ec968ee11ad74393",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-test-direct-exit-code.txt",
+                          "bytes":  3,
+                          "sha256":  "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-test-v2.stderr.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/recovery-test-v2.stdout.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/selectionShowsPathsUsesSafeCancelAndRetriesExistingDestination.stderr.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/logs/selectionShowsPathsUsesSafeCancelAndRetriesExistingDestination.stdout.txt",
+                          "bytes":  0,
+                          "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "build/provenance/resource-stage-provenance.json",
+                          "bytes":  114658,
+                          "sha256":  "ac89bde3105fca49fc91f09eb70480dfe53068efe2006b4192e26e304df7310c",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/runtime/next-app-r2/resource-stage-provenance.json"
+                      },
+                      {
+                          "path":  "profiles/active/open-base.tps",
+                          "bytes":  622592,
+                          "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "profiles/previous-open-cancel-current.tps",
+                          "bytes":  622592,
+                          "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/profiles/active/open-cancel-current.tps"
+                      },
+                      {
+                          "path":  "profiles/previous-open-selected.tps",
+                          "bytes":  622592,
+                          "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/profiles/active/open-selected.tps"
+                      },
+                      {
+                          "path":  "profiles/source/large-classes-visual.tps",
+                          "bytes":  622592,
+                          "sha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "registry/state.json",
+                          "bytes":  933,
+                          "sha256":  "22948ba34be9d689553fd00331e67374c2521141b488fa2c505547306a70db8d",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "runtime/next-run1-stderr.log",
+                          "bytes":  20911,
+                          "sha256":  "1a5630434c38c39103b1efa70aa66eb8c2938ae5f0145fa17f9eb74e26922794",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "runtime/next-run1-stdout.log",
+                          "bytes":  37,
+                          "sha256":  "d8bdf95078efdd5edfa653605e271c5a9818183269ccaf32c79ec6682963a53b",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "runtime/run1-launch-and-initial-state.json",
+                          "bytes":  1764,
+                          "sha256":  "c314cb37a46ac51374941d9101cdbc0c78245c4b677a413ed8050f6cadce8127",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "settings/PaperCloud/ClassMngr.ini",
+                          "bytes":  499,
+                          "sha256":  "b5a243eb7eeffb55461572c6e0de386ed43cff3839379588613d49c03bee30ea",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "ui/open/previous-run/launch.json",
+                          "bytes":  1513,
+                          "sha256":  "cf1dd2764c69ddd5b10209d12e4c6abe116b414ebe255bb52d5a9013d39c2ab7",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/runtime/contexts/en_US-light/launch-r2.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/main-after-open-success.png",
+                          "bytes":  89036,
+                          "sha256":  "497cc01e243f843b790b7772d17a81d03d85375461f76da21dab5b36fba1ab48",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/workflow/main-after-open-success.png",
+                          "width":  1038,
+                          "height":  758
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-accepted-postcheck.json",
+                          "bytes":  1406,
+                          "sha256":  "b3a071becd44fbb55856368088983ce4257c2b6f247205e9815192dfc2673754",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/workflow/open-accepted-postcheck.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-cancel-verification.json",
+                          "bytes":  3339,
+                          "sha256":  "f6f73b36e6131b6c0c23530dbf8334de430e830f2ea84d56a48cbfa5d628cbd8",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/workflow/open-cancel-verification.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-profile-before-cancel.json",
+                          "bytes":  1147,
+                          "sha256":  "7ff30b31301369476d8250722d4cf642fd47494dcaf42a660ef965452e93b4e7",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/dialogs/open-profile-before-cancel.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-profile-before-cancel.png",
+                          "bytes":  43068,
+                          "sha256":  "977a68df06c6f0a9cfe587db6fc197b924bdb1b59dc10de3226d267f1d52a934",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/dialogs/open-profile-before-cancel.png",
+                          "width":  896,
+                          "height":  618
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-profile-target-filled.json",
+                          "bytes":  1048,
+                          "sha256":  "6c2b5fa65b42259a8e01fdc7dd2dfb92847e05f7df10710d0b11f9a682099a0c",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/dialogs/open-profile-target-filled.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-profile-target-filled.png",
+                          "bytes":  48237,
+                          "sha256":  "f2fedc16aa077b81fa44a98a8aade1db1c58b8308f6c603f455bd82bcd6a2980",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/dialogs/open-profile-target-filled.png",
+                          "width":  896,
+                          "height":  618
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-profile-target-prefix.json",
+                          "bytes":  448,
+                          "sha256":  "68ee276b5fa46cea129dc19fa0d759ba442ecf927a85b99ce5823d109b83b852",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/dialogs/open-profile-target-prefix.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/open-profile-target-prefix.png",
+                          "bytes":  48231,
+                          "sha256":  "45e458bc4263afd6b519fb667b939ef5d497a90a2f6fd67d77a0ac848ff554a6",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/ui/en_US-light/dialogs/open-profile-target-prefix.png",
+                          "width":  896,
+                          "height":  618
+                      },
+                      {
+                          "path":  "ui/open/previous-run/registry-before-open.json",
+                          "bytes":  338,
+                          "sha256":  "2c750d3cc511c37972b292bb44deea0fc7de152200b32dae196ba455906b2662",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/registry/before-open-accepted.json"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/settings.ini",
+                          "bytes":  619,
+                          "sha256":  "f4e6f10b98820b4b7b0e773211f123e3de7cd8b35a993b3ba6d426683f0f7f08",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/runtime/contexts/en_US-light/settings/PaperCloud/ClassMngr.ini"
+                      },
+                      {
+                          "path":  "ui/open/previous-run/workspace-hash-record.json",
+                          "bytes":  2259,
+                          "sha256":  "b60be17edb259e46023d3e0d3df646cff44920eeda0fe26065094301f6ef75bb",
+                          "historicalSourcePath":  "captures/next-c61-profile-file-workflows-windows-x64-20261129/audit/final-isolation-and-workspace-hashes.json"
+                      },
+                      {
+                          "path":  "ui/open/run1-main-initial.png",
+                          "bytes":  129622,
+                          "sha256":  "522724e74d161d3af78e439ca9b46aac1e809d47d8b48704dbdea8aab2c30502",
+                          "historicalSourcePath":  null,
+                          "width":  1298,
+                          "height":  947
+                      },
+                      {
+                          "path":  "ui/save-as/actions.jsonl",
+                          "bytes":  1696,
+                          "sha256":  "cc9e0753ebe45e8c9b499c888b11a49ed4b43f20015358e9c518a28bab958423",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "ui/save-as/save-dialog-alt-n-focus.png",
+                          "bytes":  22376,
+                          "sha256":  "59d2c31152b5eb4ff38caf5b4bab68fe02259f264cc6f61e73953bef2060f292",
+                          "historicalSourcePath":  null,
+                          "width":  717,
+                          "height":  494
+                      },
+                      {
+                          "path":  "ui/save-as/save-dialog-maximized.png",
+                          "bytes":  66096,
+                          "sha256":  "e32550df26203b8ab44f34311fa08b729cf1c4cef4551a35102364d8a521046e",
+                          "historicalSourcePath":  null,
+                          "width":  3086,
+                          "height":  1742
+                      },
+                      {
+                          "path":  "ui/save-as/save-dialog-printwindow-retry1.png",
+                          "bytes":  22367,
+                          "sha256":  "fe874b696e833f9e7b2173a7641a2fd5afe5cd360d2be8d0d1db35a6e8bdeb15",
+                          "historicalSourcePath":  null,
+                          "width":  717,
+                          "height":  494
+                      },
+                      {
+                          "path":  "ui/save-as/save-dialog-target-entry-inspection.json",
+                          "bytes":  771,
+                          "sha256":  "010b75816cd0dad9ed31a0af8c0d49a9ba6143341d1c08da213c81132653bd80",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "ui/save-as/save-dialog-target-entry-inspection.png",
+                          "bytes":  22376,
+                          "sha256":  "59d2c31152b5eb4ff38caf5b4bab68fe02259f264cc6f61e73953bef2060f292",
+                          "historicalSourcePath":  null,
+                          "width":  717,
+                          "height":  494
+                      },
+                      {
+                          "path":  "ui/save-as/stop-before-acceptance.json",
+                          "bytes":  1051,
+                          "sha256":  "0ee0f8bd13e183cc12c1dc3bee77ff8bcc296d75f3f3c877a4cedce92f4d429a",
+                          "historicalSourcePath":  null
+                      },
+                      {
+                          "path":  "ui/save-as/ui-blocker.json",
+                          "bytes":  6224,
+                          "sha256":  "cca3d63929faeb8e8171b5454a3b80c7edc24a9e17cc9af29ce0f902d8aeb9d3",
+                          "historicalSourcePath":  null
+                      }
+                  ]
+}

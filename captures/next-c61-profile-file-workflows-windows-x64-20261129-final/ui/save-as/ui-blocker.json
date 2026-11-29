@@ -1,0 +1,88 @@
+{
+    "taskId":  "P10-C61-WIN64-PROFILE-DIALOGS",
+    "attempt":  "final-root live Save As stop-before-acceptance",
+    "processId":  31688,
+    "processExited":  true,
+    "dialog":  {
+                   "title":  "Save Teacher Profile",
+                   "hwnd":  "0x6A0830",
+                   "class":  "Qt6120dQWindowIcon",
+                   "pidOwned":  true,
+                   "automationId":  "",
+                   "automationElementDescendantCount":  0,
+                   "focusedElementValuePattern":  "Unsupported Pattern",
+                   "visible":  true
+               },
+    "interaction":  {
+                        "exactOutputPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\outputs\\save-as-profile.tps",
+                        "outputAbsentBefore":  true,
+                        "outputAbsentAfter":  true,
+                        "altNPostMessageRouteAttempted":  true,
+                        "typedUtf16CharacterCount":  116,
+                        "filenameValueConfirmed":  false,
+                        "saveButtonUiAUnavailable":  true,
+                        "acceptedSelection":  false,
+                        "stopReason":  "No filename value could be read back or visually confirmed, and the Save button was not accessible as a named UIA control. No accepted dialog action was sent."
+                    },
+    "capture":  {
+                    "primaryMethod":  "PrintWindow flags=2, HWND and PID verified",
+                    "screenshotResults":  [
+                                              {
+                                                  "path":  "ui/save-as/save-dialog-printwindow-retry1.png",
+                                                  "width":  717,
+                                                  "height":  494,
+                                                  "bytes":  22367,
+                                                  "sha256":  "fe874b696e833f9e7b2173a7641a2fd5afe5cd360d2be8d0d1db35a6e8bdeb15"
+                                              },
+                                              {
+                                                  "path":  "ui/save-as/save-dialog-maximized.png",
+                                                  "width":  3086,
+                                                  "height":  1742,
+                                                  "bytes":  66096,
+                                                  "sha256":  "e32550df26203b8ab44f34311fa08b729cf1c4cef4551a35102364d8a521046e"
+                                              },
+                                              {
+                                                  "path":  "ui/save-as/save-dialog-alt-n-focus.png",
+                                                  "width":  717,
+                                                  "height":  494,
+                                                  "bytes":  22376,
+                                                  "sha256":  "59d2c31152b5eb4ff38caf5b4bab68fe02259f264cc6f61e73953bef2060f292"
+                                              },
+                                              {
+                                                  "path":  "ui/save-as/save-dialog-target-entry-inspection.png",
+                                                  "width":  717,
+                                                  "height":  494,
+                                                  "bytes":  22376,
+                                                  "sha256":  "59d2c31152b5eb4ff38caf5b4bab68fe02259f264cc6f61e73953bef2060f292"
+                                              },
+                                              {
+                                                  "path":  "ui/open/run1-main-initial.png",
+                                                  "width":  1298,
+                                                  "height":  947,
+                                                  "bytes":  129622,
+                                                  "sha256":  "522724e74d161d3af78e439ca9b46aac1e809d47d8b48704dbdea8aab2c30502"
+                                              }
+                                          ],
+                    "printWindowRendering":  "The dialog surface showed directory/navigation and file-list content, but did not render the filename row or Save button; after the Alt+N and typed-path attempt, the normal-size screenshot hash was unchanged.",
+                    "copyFromScreenError":  "The handle is invalid",
+                    "copyFromScreenTarget":  "PID-verified visible dialog bounds",
+                    "foregroundAttempt":  {
+                                              "setForegroundWindowReturned":  false,
+                                              "getForegroundWindow":  "0x0",
+                                              "foregroundPid":  0
+                                          }
+                },
+    "isolation":  {
+                      "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\settings",
+                      "settingsIniPath":  "captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\settings\\PaperCloud\\ClassMngr.ini",
+                      "settingsIniSha256":  "b5a243eb7eeffb55461572c6e0de386ed43cff3839379588613d49c03bee30ea",
+                      "settingsIniBytes":  499,
+                      "workspaceCopyPath":  "captures\\next-c61-profile-file-workflows-windows-x64-20261129-final\\profiles\\active\\open-base.tps",
+                      "workspaceSha256AfterClose":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                      "sourceFixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                      "registryPath":  "HKCU\\Software\\PaperCloud\\ClassMngr",
+                      "registryAbsentBefore":  true,
+                      "registryAbsentAfter":  true
+                  },
+    "conclusion":  "Stop before accepted Save As. Export and interrupted recovery not attempted."
+}

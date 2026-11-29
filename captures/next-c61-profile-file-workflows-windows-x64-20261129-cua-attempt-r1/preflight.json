@@ -1,0 +1,23 @@
+{
+    "taskId":  "P10-C61-WIN64-PROFILE-DIALOGS",
+    "attemptRoot":  "captures/next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1",
+    "rootAbsentBeforeCreation":  true,
+    "sourceFixturePath":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+    "sourceFixtureBytes":  622592,
+    "sourceFixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "workspaceCopyPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1\\profiles\\active\\cua-open-base.tps",
+    "workspaceCopySha256Before":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1\\settings",
+    "settingsIniPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1\\settings\\PaperCloud\\ClassMngr.ini",
+    "settingsIniSha256Before":  "623cf080679d2f6c671d6d68f19a266ec0a28b1dc4f03fb0fba64a4dd627b408",
+    "settingsSeed":  {
+                         "interpretation":  "en_US/light",
+                         "language":  1,
+                         "theme":  1
+                     },
+    "appExecutable":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\ClassMngrNext.exe",
+    "appExecutableSha256":  "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64",
+    "appStagePath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin",
+    "registryPath":  "HKCU\\Software\\PaperCloud\\ClassMngr",
+    "registryPresentBeforeLaunch":  false
+}

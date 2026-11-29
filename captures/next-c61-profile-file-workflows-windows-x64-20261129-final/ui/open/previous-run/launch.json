@@ -1,0 +1,16 @@
+{
+    "pid":  22512,
+    "executable":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\ClassMngrNext.exe",
+    "profile":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\profiles\\active\\open-cancel-current.tps",
+    "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\contexts\\en_US-light\\settings",
+    "launchCommand":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\next-app-r2\\bin\\ClassMngrNext.exe D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\profiles\\active\\open-cancel-current.tps",
+    "configuredChildEnvironment":  {
+                                       "CLASSMNGR_SETTINGS_ROOT":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\contexts\\en_US-light\\settings",
+                                       "PATHPrefix":  "C:\\Qt\\6.12.0\\msvc2022_64\\bin"
+                                   },
+    "alive":  true,
+    "exitCode":  null,
+    "stdout":  "captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\contexts\\en_US-light\\launch-r2-stdout.log",
+    "stderr":  "captures\\next-c61-profile-file-workflows-windows-x64-20261129\\runtime\\contexts\\en_US-light\\launch-r2-stderr.log",
+    "capturedAtUtc":  "2026-11-29T02:09:48.4446800Z"
+}
