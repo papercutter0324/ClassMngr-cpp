@@ -32,23 +32,22 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 
 ## Status
 
-- Status: In progress
+- Status: Blocked
 - Default route: Heavy
 - Depends on: Phases 7 through 9
 - Blocks: Final release qualification
 - Owner: Unassigned
-- Last updated: 2026-11-29
-- Current note: Phase 10 remains In progress. C60 is accepted for focused
-  Windows x64 Classes Navigator visibility-scope behavior and workspace
-  persistence. C61 is blocked pending Windows Computer Use app access: Open
-  cancel/open and focused tests are verified, while Save As, Export, and
-  interrupted recovery remain unqualified. Resume C61 when app access is
-  available. Candidates C62-C76 remain queued; resume discovery at C75. Other
-  page-owned preference surfaces, Schedule table-header clipping in the C56
-  English screenshots, macOS x86_64 runtime, and broader cross-platform parity
-  gaps remain open. See the [current slice-batch tracker](Current-Slice-Batches.md)
-  for live scope and the [Phase 10 progress log](11-Phase-10-Progress-Log.md)
-  for historical evidence.
+- Last updated: 2026-11-30
+- Current note: Phase 10 is Blocked because the fresh Computer Use attempt did
+  not expose a targetable ClassMngrNext window. C61 remains the current
+  candidate before C62. Open cancel/open and focused tests are verified; Save
+  As, Export, and interrupted recovery remain unqualified. Candidates C62-C76
+  remain queued; discovery is due at C75, and no following batch has been
+  discovered. Other page-owned preference surfaces, Schedule table-header
+  clipping in the C56 English screenshots, macOS x86_64 runtime, and broader
+  cross-platform parity gaps remain open. See the [current slice-batch
+  tracker](Current-Slice-Batches.md) for live scope and the [Phase 10 progress
+  log](11-Phase-10-Progress-Log.md) for historical evidence.
 
 ### Slice batches
 

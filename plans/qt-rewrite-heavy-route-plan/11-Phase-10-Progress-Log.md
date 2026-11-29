@@ -4,6 +4,15 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-30 - Candidate 61 Windows x64 profile dialogs (blocked follow-up)
+
+A fresh authorized Computer Use attempt launched the Windows x64 Debug
+ClassMngrNext.exe but did not expose a targetable window; a fresh listWindows
+call showed no Next window. No UI actions were performed and no files were
+created. Save As, Export, and interrupted recovery remain unqualified. C61
+remains current and blocked before C62; the verified Open cancel/open and
+focused-test results remain as recorded in the 2026-11-29 entry.
+
 ### 2026-11-29 - Candidate 61 Windows x64 profile dialogs (blocked, partial)
 
 C61 remains unaccepted. Source review confirmed that both Next and Legacy use

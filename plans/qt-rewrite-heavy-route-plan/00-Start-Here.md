@@ -5,7 +5,7 @@
 - Overall status: In progress
 - Default route: Heavy route
 - Branch scope: Qt-Rewrite
-- Last updated: 2026-11-27
+- Last updated: 2026-11-30
 - Current milestone: Phase 9 remains In progress and is not Complete. P9-17
   plateau and P9-18 cold cleanup remain failed and unaccepted for Phase 14.
   User deferred the remaining Phase 9 work to Phase 14 after Phase 13: P9-19
@@ -13,8 +13,9 @@
   and final packaged Release exit gates. None is accepted by deferral. Preserve
   current Maps page retention and the original thresholds and formulas. The
   user authorized Phase 10 to start after a passing focused Windows x64 Release
-  precheck, so Phase 10 is In progress while Phase 9 remains incomplete. That
-  precheck is not a Phase 9 final Release gate. Phase 14 remains Not started
+  precheck. Phase 10 is Blocked at current candidate C61 while Phase 9 remains
+  incomplete. That precheck is not a Phase 9 final Release gate.
+  Phase 14 remains Not started
   until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
   [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
@@ -47,7 +48,7 @@
 | 8 | 09-Phase-8-Platform-and-Output-Adapters.md | Complete | Heavy | 2, 3, 7 |
 | 8a | 09.5-Phase-8a-CI-Failure-and-QWARN-Triage.md | Complete | Heavy | 8 |
 | 9 | 10-Phase-9-Windows-Memory-Hardening.md | In progress | Heavy | 4–8 |
-| 10 | 11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md | In progress | Heavy | 7–9 |
+| 10 | 11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md | Blocked | Heavy | 7–9 |
 | 11 | 12-Phase-11-Test-Restructuring-and-Release-Gates.md | Not started | Heavy | 0–10 |
 | 12 | 13-Phase-12-Beta-Cutover-and-Legacy-Removal.md | Not started | Heavy | 10, 11 |
 | 13 | 14-Phase-13-Post-Release-Maintenance.md | Not started | Heavy | 12 |

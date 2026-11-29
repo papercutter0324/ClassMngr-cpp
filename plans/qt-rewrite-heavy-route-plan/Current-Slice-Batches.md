@@ -4,11 +4,7 @@
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 57 - My Classes supported-grade tab overflow | Complete - Accepted focused Windows x64 narrow-width behavior and supported-minimum real-window evidence. |
-| Candidate 58 - Korean Next profile-flow prompts | Complete - Accepted focused Windows x64 localization and capture evidence. |
-| Candidate 59 - Schedule page-owned Preferences | Complete - Accepted focused Windows x64 behavior and popup visuals. |
-| Candidate 60 - Classes Navigator schedule-display settings | Complete - Accepted focused Windows x64 visibility-scope behavior and workspace persistence. |
-| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Blocked - Open cancel/open and focused tests are verified; Save As, Export, and recovery await Computer Use app access. |
+| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Current, blocked - Open cancel/open and focused tests are verified; Save As, Export, and interrupted recovery remain unqualified pending a targetable ClassMngrNext window. |
 | Candidate 62 - Windows signature-image picker | Queued - Verify picker interaction and persistence. |
 | Candidate 63 - Windows Teacher Birthday popup | Queued - Verify interaction and placement. |
 | Candidate 64 - Schedule long-entry hover and row order | Queued - Compare hover/accessibility behavior and row ordering. |
