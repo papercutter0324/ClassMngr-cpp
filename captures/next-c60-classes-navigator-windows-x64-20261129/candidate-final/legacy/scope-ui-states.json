@@ -1,0 +1,98 @@
+{
+    "initial":  {
+                    "allClassesToggle":  "Off",
+                    "activeScheduleToggle":  "On",
+                    "allClasses":  {
+                                       "automationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationAllClasses",
+                                       "name":  "All Classes",
+                                       "controlType":  "ControlType.RadioButton",
+                                       "className":  "QRadioButton",
+                                       "frameworkId":  "Qt",
+                                       "processId":  42388,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1561,
+                                                         "y":  868,
+                                                         "width":  1033,
+                                                         "height":  28
+                                                     }
+                                   },
+                    "activeSchedule":  {
+                                           "automationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationActiveSchedule",
+                                           "name":  "Active Schedule",
+                                           "controlType":  "ControlType.RadioButton",
+                                           "className":  "QRadioButton",
+                                           "frameworkId":  "Qt",
+                                           "processId":  42388,
+                                           "nativeWindowHandle":  0,
+                                           "isEnabled":  true,
+                                           "isOffscreen":  false,
+                                           "helpText":  "",
+                                           "value":  "",
+                                           "selection":  [
+
+                                                         ],
+                                           "rectangle":  {
+                                                             "x":  1561,
+                                                             "y":  912,
+                                                             "width":  1033,
+                                                             "height":  28
+                                                         }
+                                       }
+                },
+    "allClasses":  {
+                       "allClassesToggle":  "On",
+                       "activeScheduleToggle":  "Off",
+                       "allClasses":  {
+                                          "automationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationAllClasses",
+                                          "name":  "All Classes",
+                                          "controlType":  "ControlType.RadioButton",
+                                          "className":  "QRadioButton",
+                                          "frameworkId":  "Qt",
+                                          "processId":  42388,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1561,
+                                                            "y":  868,
+                                                            "width":  1033,
+                                                            "height":  28
+                                                        }
+                                      },
+                       "activeSchedule":  {
+                                              "automationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationActiveSchedule",
+                                              "name":  "Active Schedule",
+                                              "controlType":  "ControlType.RadioButton",
+                                              "className":  "QRadioButton",
+                                              "frameworkId":  "Qt",
+                                              "processId":  42388,
+                                              "nativeWindowHandle":  0,
+                                              "isEnabled":  true,
+                                              "isOffscreen":  false,
+                                              "helpText":  "",
+                                              "value":  "",
+                                              "selection":  [
+
+                                                            ],
+                                              "rectangle":  {
+                                                                "x":  1561,
+                                                                "y":  912,
+                                                                "width":  1033,
+                                                                "height":  28
+                                                            }
+                                          }
+                   }
+}

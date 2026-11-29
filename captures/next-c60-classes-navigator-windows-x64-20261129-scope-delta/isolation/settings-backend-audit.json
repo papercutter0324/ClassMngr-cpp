@@ -1,0 +1,55 @@
+﻿{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "settingsImplementationSource":  "src/core/settingsmanager.cpp",
+    "settingsImplementationSha256":  "a874d2e04b5c04b3ddf8916acf38b47be7b3292b9736f99869e30d226f4137d0",
+    "relevantSourceLines":  [
+                                {
+                                    "line":  31,
+                                    "text":  "qEnvironmentVariable(\"CLASSMNGR_SETTINGS_ROOT\");"
+                                },
+                                {
+                                    "line":  36,
+                                    "text":  "SettingsManager::ORG,"
+                                },
+                                {
+                                    "line":  37,
+                                    "text":  "SettingsManager::APP"
+                                },
+                                {
+                                    "line":  44,
+                                    "text":  "QString::fromUtf8(SettingsManager::ORG)"
+                                },
+                                {
+                                    "line":  51,
+                                    "text":  "QString::fromUtf8(SettingsManager::ORG),"
+                                },
+                                {
+                                    "line":  52,
+                                    "text":  "QString::fromUtf8(SettingsManager::APP)"
+                                },
+                                {
+                                    "line":  55,
+                                    "text":  "QSettings::IniFormat"
+                                }
+                            ],
+    "org":  "PaperCloud",
+    "application":  "ClassMngr",
+    "expectedIniRelativePath":  "PaperCloud/ClassMngr.ini",
+    "backendWithEnvironmentRoot":  "QSettings::IniFormat file under CLASSMNGR_SETTINGS_ROOT",
+    "normalBackendWhenUnset":  "QSettings(ORG, APP), platform default (Windows registry)",
+    "normalUserRegistrySettingsKey":  "HKCU:\\Software\\PaperCloud\\ClassMngr",
+    "normalUserRegistrySettingsKeyPresentBeforeCandidate":  false,
+    "normalUserRegistrySettingsKeyPresentAfterCapture":  false,
+    "nextChildPebSettingsRootVerified":  [
+                                             "all-proof",
+                                             "all-proof-relaunch",
+                                             "active-proof",
+                                             "active-proof-relaunch"
+                                         ],
+    "legacyChildPebSettingsRootVerified":  true,
+    "legacyIniSha256Before":  "67436adb759cd40645af4481ef5ebafb4f8053499ff10ba00cd1e014cde15152",
+    "legacyIniSha256After":  "67436adb759cd40645af4481ef5ebafb4f8053499ff10ba00cd1e014cde15152",
+    "fileDialogsOpened":  false,
+    "normalUserRegistrySettingsTouched":  false,
+    "basis":  "Each process PEB was read and matched to a package-local CLASSMNGR_SETTINGS_ROOT; source selects INI file format when the environment root is nonempty; the PaperCloud/ClassMngr HKCU key was absent before the first candidate and remains absent after the supplemental runs."
+}

@@ -1,0 +1,17 @@
+{
+    "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\ko_KR-light\\runs\\classes-all\\screenshots\\classes-ko_KR-light-classes-all.png",
+    "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+    "returnValue":  true,
+    "windowHandle":  "0x500548",
+    "pid":  9356,
+    "bounds":  [
+                   1271,
+                   562,
+                   2569,
+                   1509
+               ],
+    "pixelWidth":  1298,
+    "pixelHeight":  947,
+    "sha256":  "9ced6982981bcb326ec0bd92d165d11176e2314484f7d432e8d7d03a32126c91",
+    "bytes":  143194
+}

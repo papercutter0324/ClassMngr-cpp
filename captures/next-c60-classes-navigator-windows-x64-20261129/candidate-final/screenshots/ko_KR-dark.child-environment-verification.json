@@ -1,0 +1,14 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "ko_KR-dark",
+    "runId":  "classes-all",
+    "pid":  26372,
+    "settingsRootExpected":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\ko_KR-dark\\settings",
+    "settingsRootReadFromChildPeb":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\ko_KR-dark\\settings",
+    "verifiedByPebReadProcessMemory":  true,
+    "executable":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r5\\runtime-stage\\bin\\ClassMngrNext.exe",
+    "executableSha256":  "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64",
+    "standardBuildExecutable":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\Debug\\ClassMngrNext.exe",
+    "standardBuildExecutableSha256":  "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64",
+    "observedAtUtc":  "2026-11-28T23:39:23.9537389Z"
+}

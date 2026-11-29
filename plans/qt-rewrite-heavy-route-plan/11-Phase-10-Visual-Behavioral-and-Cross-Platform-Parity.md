@@ -38,14 +38,15 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-29
-- Current note: Phase 10 remains In progress. C59 is accepted for focused
-  Windows x64 Schedule Preferences behavior and popup visuals; C60 is the
-  immediate resume point after the C59 candidate commit. Candidates C61-C76
-  remain queued. Resume discovery at C75. Other page-owned preference surfaces,
-  Schedule table-header clipping in the C56 English screenshots, macOS x86_64
-  runtime, and broader cross-platform parity gaps remain open. See the [current
-  slice-batch tracker](Current-Slice-Batches.md) for live scope and the [Phase
-  10 progress log](11-Phase-10-Progress-Log.md) for accepted findings.
+- Current note: Phase 10 remains In progress. C60 is accepted for focused
+  Windows x64 Classes Navigator visibility-scope behavior and workspace
+  persistence; C61 is the immediate resume point after the C60 candidate
+  commit. Candidates C62-C76 remain queued. Resume discovery at C75. Other
+  page-owned preference surfaces, Schedule table-header clipping in the C56
+  English screenshots, macOS x86_64 runtime, and broader cross-platform parity
+  gaps remain open. See the [current slice-batch tracker](Current-Slice-Batches.md)
+  for live scope and the [Phase 10 progress log](11-Phase-10-Progress-Log.md)
+  for accepted findings.
 
 ### Slice batches
 

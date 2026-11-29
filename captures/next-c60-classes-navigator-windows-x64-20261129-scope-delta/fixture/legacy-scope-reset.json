@@ -1,0 +1,192 @@
+{
+  "taskId": "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+  "atUtc": "2026-11-29T00:37:02.680497+00:00",
+  "workspacePath": "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\workspace\\derived-large-classes-visual.tps",
+  "sql": "UPDATE app_settings SET value = ? WHERE key = ?",
+  "boundParameters": [
+    "active_schedule",
+    "classes_navigation_visibility_scope"
+  ],
+  "rowsChanged": 1,
+  "before": {
+    "path": "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\workspace\\derived-large-classes-visual.tps",
+    "sha256": "7b8fe07118cff036e60b311580b67cccd59db70e5d8c9c5cef1d64bcbad80700",
+    "scopeRows": [
+      [
+        "classes_navigation_visibility_scope",
+        "all_classes"
+      ]
+    ],
+    "classes": 96,
+    "regularScheduleRows": 760,
+    "classesWithoutRegularRows": 1,
+    "targetRegularRows": 0,
+    "integrityCheck": [
+      "ok"
+    ],
+    "foreignKeyCheck": [],
+    "tables": {
+      "app_settings": {
+        "rows": 17,
+        "sha256": "a522d10e76d6b36179146227a892607e106d355ec7ecba6fcd3a6e8ea6a55f32"
+      },
+      "calendar_events": {
+        "rows": 180,
+        "sha256": "7e2b4866de29bcf9c0b3ccd3bb843dab334a057f72b6372a6ae1fada9a2a0606"
+      },
+      "campuses": {
+        "rows": 3,
+        "sha256": "5f59c5b4394863ab57dc08972b27d112563bb31fed0e76100b0149a7fe47221a"
+      },
+      "class_info": {
+        "rows": 96,
+        "sha256": "50c1168b9932795ac57a4a74ce1d008a5cb84cf81946df9785e840ada1e646ba"
+      },
+      "class_intensive_times": {
+        "rows": 24,
+        "sha256": "2732b1081cff0a4bb9461689ffc3ad2cb14ae89ff5525e68bda466512f87aa13"
+      },
+      "class_times": {
+        "rows": 760,
+        "sha256": "2a7f51932f35bebd4266bc4456e975a42b6cff507173ae2ba19d699be151f19c"
+      },
+      "classes": {
+        "rows": 96,
+        "sha256": "c3aec1a09c0703456e426a57cb56c5357c8eb5754cfff58e09b556074ebf91ea"
+      },
+      "gs_team": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "intensive_slot_states": {
+        "rows": 5,
+        "sha256": "3d525322bb50cc074c60abcd2a61e84053d958f5bb066c789c4d4b2595bd0f95"
+      },
+      "native_english_teachers": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "roster_columns": {
+        "rows": 288,
+        "sha256": "1e395e3b3260146d2f80620031c545a19f151eaa7605905df20826b6c2c14885"
+      },
+      "roster_data": {
+        "rows": 7200,
+        "sha256": "5ff634e1609a7cafd7a137bedb39bf872a6228b7990ee53d443ed248e0ec30b0"
+      },
+      "schedule_testing_blocks": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "speaking_eval_data": {
+        "rows": 600,
+        "sha256": "ec4a5a13a10d41c034a2a93d112851ccfa83a7174d0ef526a62f9f7d5b14ef53"
+      },
+      "speaking_evaluations": {
+        "rows": 20,
+        "sha256": "9fd2f26b003e3ab496cb96dcddf2e9f834c1a01792768d91f90443b1a010f471"
+      },
+      "teachers": {
+        "rows": 24,
+        "sha256": "3801ec8ed8201664a9d81b4b94dc31cdc0458c43a7aa6f21f29f11dbb16c033d"
+      },
+      "testing_classes": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "after": {
+    "path": "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\workspace\\derived-large-classes-visual.tps",
+    "sha256": "325028f6bdbfd32b6a1b0653213c44fe842cf7a0b89b9aee0707813fb80ad490",
+    "scopeRows": [
+      [
+        "classes_navigation_visibility_scope",
+        "active_schedule"
+      ]
+    ],
+    "classes": 96,
+    "regularScheduleRows": 760,
+    "classesWithoutRegularRows": 1,
+    "targetRegularRows": 0,
+    "integrityCheck": [
+      "ok"
+    ],
+    "foreignKeyCheck": [],
+    "tables": {
+      "app_settings": {
+        "rows": 17,
+        "sha256": "c6e96d84e44aebb0c5c7aa39a8a20e4ecce871fc72298d7e075e4a56e677b919"
+      },
+      "calendar_events": {
+        "rows": 180,
+        "sha256": "7e2b4866de29bcf9c0b3ccd3bb843dab334a057f72b6372a6ae1fada9a2a0606"
+      },
+      "campuses": {
+        "rows": 3,
+        "sha256": "5f59c5b4394863ab57dc08972b27d112563bb31fed0e76100b0149a7fe47221a"
+      },
+      "class_info": {
+        "rows": 96,
+        "sha256": "50c1168b9932795ac57a4a74ce1d008a5cb84cf81946df9785e840ada1e646ba"
+      },
+      "class_intensive_times": {
+        "rows": 24,
+        "sha256": "2732b1081cff0a4bb9461689ffc3ad2cb14ae89ff5525e68bda466512f87aa13"
+      },
+      "class_times": {
+        "rows": 760,
+        "sha256": "2a7f51932f35bebd4266bc4456e975a42b6cff507173ae2ba19d699be151f19c"
+      },
+      "classes": {
+        "rows": 96,
+        "sha256": "c3aec1a09c0703456e426a57cb56c5357c8eb5754cfff58e09b556074ebf91ea"
+      },
+      "gs_team": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "intensive_slot_states": {
+        "rows": 5,
+        "sha256": "3d525322bb50cc074c60abcd2a61e84053d958f5bb066c789c4d4b2595bd0f95"
+      },
+      "native_english_teachers": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "roster_columns": {
+        "rows": 288,
+        "sha256": "1e395e3b3260146d2f80620031c545a19f151eaa7605905df20826b6c2c14885"
+      },
+      "roster_data": {
+        "rows": 7200,
+        "sha256": "5ff634e1609a7cafd7a137bedb39bf872a6228b7990ee53d443ed248e0ec30b0"
+      },
+      "schedule_testing_blocks": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "speaking_eval_data": {
+        "rows": 600,
+        "sha256": "ec4a5a13a10d41c034a2a93d112851ccfa83a7174d0ef526a62f9f7d5b14ef53"
+      },
+      "speaking_evaluations": {
+        "rows": 20,
+        "sha256": "9fd2f26b003e3ab496cb96dcddf2e9f834c1a01792768d91f90443b1a010f471"
+      },
+      "teachers": {
+        "rows": 24,
+        "sha256": "3801ec8ed8201664a9d81b4b94dc31cdc0458c43a7aa6f21f29f11dbb16c033d"
+      },
+      "testing_classes": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "changedTables": [
+    "app_settings"
+  ],
+  "scheduleDataUnchanged": true,
+  "integrityPassed": true
+}

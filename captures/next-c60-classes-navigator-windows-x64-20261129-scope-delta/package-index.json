@@ -1,0 +1,689 @@
+{
+  "taskId": "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+  "packagePath": "captures/next-c60-classes-navigator-windows-x64-20261129-scope-delta",
+  "generatedAtUtc": "2026-11-29T01:00:07.1714960+00:00",
+  "copiedEvidenceCount": 70,
+  "copiedEvidence": [
+    {
+      "packagePath": "fixture/source-original.tps",
+      "sourcePath": "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+      "kind": "tracked-source-fixture",
+      "bytes": 622592,
+      "sourceSha256": "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+      "packageSha256": "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f"
+    },
+    {
+      "packagePath": "fixture/derived-workspace-final.tps",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/workspace/derived-large-classes-visual.tps",
+      "kind": "disposable-derived-workspace-final-state",
+      "bytes": 622592,
+      "sourceSha256": "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900",
+      "packageSha256": "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900"
+    },
+    {
+      "packagePath": "fixture/source-fixture-snapshot.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/audit/source-fixture-snapshot.json",
+      "kind": "evidence",
+      "bytes": 4436,
+      "sourceSha256": "4b5b1b25922b4a7cca6eebdf00714125dd663f8e7fb9739f9d1bbc88359cd126",
+      "packageSha256": "4b5b1b25922b4a7cca6eebdf00714125dd663f8e7fb9739f9d1bbc88359cd126"
+    },
+    {
+      "packagePath": "fixture/derived-workspace-before-transform.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/audit/derived-workspace-before.json",
+      "kind": "evidence",
+      "bytes": 4448,
+      "sourceSha256": "3431f0d1b1cfa5b7872c2f21670df31da8bda7ce2eafd85eb5fa899000d69608",
+      "packageSha256": "3431f0d1b1cfa5b7872c2f21670df31da8bda7ce2eafd85eb5fa899000d69608"
+    },
+    {
+      "packagePath": "fixture/derived-workspace-after-transform.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/audit/derived-workspace-after.json",
+      "kind": "evidence",
+      "bytes": 3601,
+      "sourceSha256": "a774916c4bc0b7c961ac1dbc503ce57c806f609714c877d8f601f8f49110152a",
+      "packageSha256": "a774916c4bc0b7c961ac1dbc503ce57c806f609714c877d8f601f8f49110152a"
+    },
+    {
+      "packagePath": "fixture/fixture-transformation.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/audit/fixture-transformation.json",
+      "kind": "evidence",
+      "bytes": 2197,
+      "sourceSha256": "b5c3abc0acfca71afd4885c7c890bd7bbfa555f48f2f2d4f11b71891fc0999dc",
+      "packageSha256": "b5c3abc0acfca71afd4885c7c890bd7bbfa555f48f2f2d4f11b71891fc0999dc"
+    },
+    {
+      "packagePath": "fixture/legacy-scope-reset.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r4/audit/legacy-scope-reset.json",
+      "kind": "evidence",
+      "bytes": 6668,
+      "sourceSha256": "9e2eebcecb6fc59d5401b94a2a79e1c0951b6b6ae416ca01eddee4214c6512b7",
+      "packageSha256": "9e2eebcecb6fc59d5401b94a2a79e1c0951b6b6ae416ca01eddee4214c6512b7"
+    },
+    {
+      "packagePath": "fixture/final-workspace-db-snapshot.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/workspace-db-after-process-exit.json",
+      "kind": "evidence",
+      "bytes": 6116,
+      "sourceSha256": "10a621f47c9a2894aea873fad03eb3fa638c20f1e525db114b9ed8f290c6530e",
+      "packageSha256": "10a621f47c9a2894aea873fad03eb3fa638c20f1e525db114b9ed8f290c6530e"
+    },
+    {
+      "packagePath": "fixture/legacy-run-preflight.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/audit/preflight.json",
+      "kind": "evidence",
+      "bytes": 1284,
+      "sourceSha256": "a0778625ac928ccefe6da88518f596389254ce7f97e97113aa6805aeff60ec98",
+      "packageSha256": "a0778625ac928ccefe6da88518f596389254ce7f97e97113aa6805aeff60ec98"
+    },
+    {
+      "packagePath": "build/build-summary.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/build/build-summary.json",
+      "kind": "evidence",
+      "bytes": 2664,
+      "sourceSha256": "caf1c91b149a4eba20bc9740312b5289a367b5aeca77ba4a780bf84fab0b1bd5",
+      "packageSha256": "caf1c91b149a4eba20bc9740312b5289a367b5aeca77ba4a780bf84fab0b1bd5"
+    },
+    {
+      "packagePath": "build/test-summary.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/build/test-summary.json",
+      "kind": "evidence",
+      "bytes": 1944,
+      "sourceSha256": "a623414ba0615de6afe487c9604d745c336e1cb8681604ec52e5f7aa983267b4",
+      "packageSha256": "a623414ba0615de6afe487c9604d745c336e1cb8681604ec52e5f7aa983267b4"
+    },
+    {
+      "packagePath": "build/ctest-focused-307-337-349-609.log",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/build/logs/ctest-focused-307-337-349-609.log",
+      "kind": "evidence",
+      "bytes": 1750,
+      "sourceSha256": "be59f45ed5addc730870c7c5d17efa52dd3eb80ddcf76219b048a46b66f8ea45",
+      "packageSha256": "be59f45ed5addc730870c7c5d17efa52dd3eb80ddcf76219b048a46b66f8ea45"
+    },
+    {
+      "packagePath": "build/runtime-stage-provenance.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/build/c59-runtime-stage-provenance.json",
+      "kind": "evidence",
+      "bytes": 1217,
+      "sourceSha256": "b0ceb234432e2e582b203e3b3362228d3207f705a90a2082ce8c242d50117f4b",
+      "packageSha256": "b0ceb234432e2e582b203e3b3362228d3207f705a90a2082ce8c242d50117f4b"
+    },
+    {
+      "packagePath": "build/accepted-candidate-preflight.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/metadata/preflight.json",
+      "kind": "evidence",
+      "bytes": 667,
+      "sourceSha256": "866769a48f4f6b3e206740e2bb0254aaf3bb52e95a09df6cfe71d64861e10a08",
+      "packageSha256": "866769a48f4f6b3e206740e2bb0254aaf3bb52e95a09df6cfe71d64861e10a08"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/screenshot.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/screenshots/classes-en_US-light-all-proof.png",
+      "kind": "next-window-screenshot",
+      "bytes": 152307,
+      "sourceSha256": "f71816658ae2c3cd3842c0a3ba1cee9ee507050f1f61a5a9bc02527e5628abe1",
+      "packageSha256": "f71816658ae2c3cd3842c0a3ba1cee9ee507050f1f61a5a9bc02527e5628abe1"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/capture-metadata.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/screenshots/capture-metadata.json",
+      "kind": "evidence",
+      "bytes": 640,
+      "sourceSha256": "20166acd66c483c55ac7513f42e9ac78f8cc2a4768813f471cacd9e4a56de2ed",
+      "packageSha256": "20166acd66c483c55ac7513f42e9ac78f8cc2a4768813f471cacd9e4a56de2ed"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/classes-page-state.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/ui/classes-page-state.json",
+      "kind": "evidence",
+      "bytes": 60679,
+      "sourceSha256": "45dd6ea7dcfb0a54bb3d676f5c5a18d6fc3d4faa726e91f4df4319e9ed07a75d",
+      "packageSha256": "45dd6ea7dcfb0a54bb3d676f5c5a18d6fc3d4faa726e91f4df4319e9ed07a75d"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/workspace-db-after-exit.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/ui/workspace-db-after-exit.json",
+      "kind": "evidence",
+      "bytes": 6112,
+      "sourceSha256": "211854d8ad60413c23fe2489ff34cfeef682fc1f4b3a3733d02968885dbd2d95",
+      "packageSha256": "211854d8ad60413c23fe2489ff34cfeef682fc1f4b3a3733d02968885dbd2d95"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/process-completion.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/process-completion.json",
+      "kind": "evidence",
+      "bytes": 1937,
+      "sourceSha256": "05012ffea679828868cdd4156af5c7380430bc212b82a15e5d29eec609b4f4f9",
+      "packageSha256": "05012ffea679828868cdd4156af5c7380430bc212b82a15e5d29eec609b4f4f9"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/child-environment-verification.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/child-environment-verification.json",
+      "kind": "evidence",
+      "bytes": 1035,
+      "sourceSha256": "e1140295e390e0a9bba40488370a9bd3fbe3bc3a23a9a41adbdda73b9a3f1bb9",
+      "packageSha256": "e1140295e390e0a9bba40488370a9bd3fbe3bc3a23a9a41adbdda73b9a3f1bb9"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/run-success.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/ui/run-success.json",
+      "kind": "evidence",
+      "bytes": 1170,
+      "sourceSha256": "296ad7a63483f48e2551575328f9bf512631ce454105f61b7726fde543dc50d3",
+      "packageSha256": "296ad7a63483f48e2551575328f9bf512631ce454105f61b7726fde543dc50d3"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof/ui-actions.jsonl",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/ui/ui-actions.jsonl",
+      "kind": "evidence",
+      "bytes": 2666,
+      "sourceSha256": "aa121a005fc40c080fccd224132ad40a9beb1ef7cb9ae3196e5c36583e29785d",
+      "packageSha256": "aa121a005fc40c080fccd224132ad40a9beb1ef7cb9ae3196e5c36583e29785d"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/screenshot.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/screenshots/classes-en_US-light-all-proof-relaunch.png",
+      "kind": "next-window-screenshot",
+      "bytes": 152693,
+      "sourceSha256": "8bb753061b5fb3af54cf8a6a7be09cf8beb04d6e7b7421229c024a7a0488917b",
+      "packageSha256": "8bb753061b5fb3af54cf8a6a7be09cf8beb04d6e7b7421229c024a7a0488917b"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/capture-metadata.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/screenshots/capture-metadata.json",
+      "kind": "evidence",
+      "bytes": 657,
+      "sourceSha256": "5b0d99150794c5e299fcc7a7a397dc98e360703f4032ad78f3d8120c722f2acb",
+      "packageSha256": "5b0d99150794c5e299fcc7a7a397dc98e360703f4032ad78f3d8120c722f2acb"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/classes-page-state.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/ui/classes-page-state.json",
+      "kind": "evidence",
+      "bytes": 55632,
+      "sourceSha256": "ccebb678302247edd4865d5f30c7519b8193910d1317ae572b7b362aebc877d8",
+      "packageSha256": "ccebb678302247edd4865d5f30c7519b8193910d1317ae572b7b362aebc877d8"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/workspace-db-after-exit.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/ui/workspace-db-after-exit.json",
+      "kind": "evidence",
+      "bytes": 6112,
+      "sourceSha256": "211854d8ad60413c23fe2489ff34cfeef682fc1f4b3a3733d02968885dbd2d95",
+      "packageSha256": "211854d8ad60413c23fe2489ff34cfeef682fc1f4b3a3733d02968885dbd2d95"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/process-completion.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/process-completion.json",
+      "kind": "evidence",
+      "bytes": 1961,
+      "sourceSha256": "0c7579d7b90656f0153a4d3968a2f3d2ab0ec9a55ef6d8ef35a1ab4ba5e65f9b",
+      "packageSha256": "0c7579d7b90656f0153a4d3968a2f3d2ab0ec9a55ef6d8ef35a1ab4ba5e65f9b"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/child-environment-verification.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/child-environment-verification.json",
+      "kind": "evidence",
+      "bytes": 1043,
+      "sourceSha256": "afb53c249727500a42e1b6b79d4ce659b46a3db31c81e522c8a6ab07bc497364",
+      "packageSha256": "afb53c249727500a42e1b6b79d4ce659b46a3db31c81e522c8a6ab07bc497364"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/run-success.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/ui/run-success.json",
+      "kind": "evidence",
+      "bytes": 1191,
+      "sourceSha256": "1f71523ba52bd28c46299cae67e114484d0a80331dd86f2da65b8d1af7528355",
+      "packageSha256": "1f71523ba52bd28c46299cae67e114484d0a80331dd86f2da65b8d1af7528355"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/ui-actions.jsonl",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/ui/ui-actions.jsonl",
+      "kind": "evidence",
+      "bytes": 797,
+      "sourceSha256": "e96c03aca71486ccc8e51544170f137ed70c17d770d1929b43f604b872420f8c",
+      "packageSha256": "e96c03aca71486ccc8e51544170f137ed70c17d770d1929b43f604b872420f8c"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/screenshot.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/screenshots/classes-en_US-light-active-proof.png",
+      "kind": "next-window-screenshot",
+      "bytes": 155551,
+      "sourceSha256": "794639276665e8a97148333fab80edd06102800fd69563d5a7cf32e421efe6ff",
+      "packageSha256": "794639276665e8a97148333fab80edd06102800fd69563d5a7cf32e421efe6ff"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/capture-metadata.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/screenshots/capture-metadata.json",
+      "kind": "evidence",
+      "bytes": 646,
+      "sourceSha256": "58f16ab1eb440926f14f163578905dcf46021fb27710ca6e68ccd9442a6a9a29",
+      "packageSha256": "58f16ab1eb440926f14f163578905dcf46021fb27710ca6e68ccd9442a6a9a29"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/classes-page-state.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/ui/classes-page-state.json",
+      "kind": "evidence",
+      "bytes": 60749,
+      "sourceSha256": "cc125ae921f7d219438590125f5cce445cbc4e8874297c107350511c08436113",
+      "packageSha256": "cc125ae921f7d219438590125f5cce445cbc4e8874297c107350511c08436113"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/workspace-db-after-exit.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/ui/workspace-db-after-exit.json",
+      "kind": "evidence",
+      "bytes": 6116,
+      "sourceSha256": "e4196cb84e835832e9821a1a46e114342bafe6a195fe1803459e3dc66cd87694",
+      "packageSha256": "e4196cb84e835832e9821a1a46e114342bafe6a195fe1803459e3dc66cd87694"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/process-completion.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/process-completion.json",
+      "kind": "evidence",
+      "bytes": 1946,
+      "sourceSha256": "65368679bcfc63bafb6aab8e1534ac4ea6328d114d1f61a9ec0c90fe5ca89dc3",
+      "packageSha256": "65368679bcfc63bafb6aab8e1534ac4ea6328d114d1f61a9ec0c90fe5ca89dc3"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/child-environment-verification.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/child-environment-verification.json",
+      "kind": "evidence",
+      "bytes": 1038,
+      "sourceSha256": "10a86f032897bf3b9968f962db5bc0af73a929ae35aefd82cb8782d0040bdb7c",
+      "packageSha256": "10a86f032897bf3b9968f962db5bc0af73a929ae35aefd82cb8782d0040bdb7c"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/run-success.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/ui/run-success.json",
+      "kind": "evidence",
+      "bytes": 1187,
+      "sourceSha256": "d06d06c74a287aac04de7c2a85e5f1e953f721ff94bbb8185a2f3347485532d7",
+      "packageSha256": "d06d06c74a287aac04de7c2a85e5f1e953f721ff94bbb8185a2f3347485532d7"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/ui-actions.jsonl",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/ui/ui-actions.jsonl",
+      "kind": "evidence",
+      "bytes": 2670,
+      "sourceSha256": "b5d3a21f2b7e722899fafc8a3191646df361e0494f530934488cade8e83a45a5",
+      "packageSha256": "b5d3a21f2b7e722899fafc8a3191646df361e0494f530934488cade8e83a45a5"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/screenshot.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/screenshots/classes-en_US-light-active-proof-relaunch.png",
+      "kind": "next-window-screenshot",
+      "bytes": 155941,
+      "sourceSha256": "571dd84472ff64b9b02a4f0841a8f135d02fa8a1f5b953694345f01cf7ecfd2c",
+      "packageSha256": "571dd84472ff64b9b02a4f0841a8f135d02fa8a1f5b953694345f01cf7ecfd2c"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/capture-metadata.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/screenshots/capture-metadata.json",
+      "kind": "evidence",
+      "bytes": 664,
+      "sourceSha256": "5ffd70152634596280e1908f3c9a3c90fb05b7560be87522b515bd025126754c",
+      "packageSha256": "5ffd70152634596280e1908f3c9a3c90fb05b7560be87522b515bd025126754c"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/classes-page-state.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/ui/classes-page-state.json",
+      "kind": "evidence",
+      "bytes": 55729,
+      "sourceSha256": "0921cf3de69c364e4e64b3402bb3f28d18b730acf541d2dc88b55133150941e6",
+      "packageSha256": "0921cf3de69c364e4e64b3402bb3f28d18b730acf541d2dc88b55133150941e6"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/workspace-db-after-exit.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/ui/workspace-db-after-exit.json",
+      "kind": "evidence",
+      "bytes": 6116,
+      "sourceSha256": "e4196cb84e835832e9821a1a46e114342bafe6a195fe1803459e3dc66cd87694",
+      "packageSha256": "e4196cb84e835832e9821a1a46e114342bafe6a195fe1803459e3dc66cd87694"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/process-completion.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/process-completion.json",
+      "kind": "evidence",
+      "bytes": 1972,
+      "sourceSha256": "761cbce53006f7cf9785a7a2e5bdedf95c8122f34e3c0782633c229297f0a329",
+      "packageSha256": "761cbce53006f7cf9785a7a2e5bdedf95c8122f34e3c0782633c229297f0a329"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/child-environment-verification.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/child-environment-verification.json",
+      "kind": "evidence",
+      "bytes": 1047,
+      "sourceSha256": "2351cd4b8a60bf1a76b4f1ea3216a4a01788b0e429e45d6296ea07ad5be07f16",
+      "packageSha256": "2351cd4b8a60bf1a76b4f1ea3216a4a01788b0e429e45d6296ea07ad5be07f16"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/run-success.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/ui/run-success.json",
+      "kind": "evidence",
+      "bytes": 1205,
+      "sourceSha256": "1eb9c336efc191e0b721452a56377facf02a54861c911d6b50fa6f7a4f303307",
+      "packageSha256": "1eb9c336efc191e0b721452a56377facf02a54861c911d6b50fa6f7a4f303307"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/ui-actions.jsonl",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/ui/ui-actions.jsonl",
+      "kind": "evidence",
+      "bytes": 799,
+      "sourceSha256": "dadec7a23f52297e7fa15d1ffc85c939aa68411f2c548a0534f40efd7fcb68ec",
+      "packageSha256": "dadec7a23f52297e7fa15d1ffc85c939aa68411f2c548a0534f40efd7fcb68ec"
+    },
+    {
+      "packagePath": "legacy/screenshots/classes-active-initial.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/classes-active-initial.png",
+      "kind": "legacy-window-screenshot",
+      "bytes": 230549,
+      "sourceSha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+      "packageSha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec"
+    },
+    {
+      "packagePath": "legacy/screenshots/preferences-active-initial.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/preferences-active-initial.png",
+      "kind": "legacy-preferences-screenshot",
+      "bytes": 84950,
+      "sourceSha256": "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+      "packageSha256": "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c"
+    },
+    {
+      "packagePath": "legacy/ui/classes-page-active-initial.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/classes-page-active-initial.json",
+      "kind": "evidence",
+      "bytes": 403140,
+      "sourceSha256": "e93436698905b548f8f82fd093b549347d02ed5666e614b1622b749e0148afd0",
+      "packageSha256": "e93436698905b548f8f82fd093b549347d02ed5666e614b1622b749e0148afd0"
+    },
+    {
+      "packagePath": "legacy/ui/preferences-active-initial.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/preferences-active-initial.json",
+      "kind": "evidence",
+      "bytes": 3320,
+      "sourceSha256": "09f4731e30196209a23232faf1e9cdc78521d1e58b4880a1c3556e49ee73f127",
+      "packageSha256": "09f4731e30196209a23232faf1e9cdc78521d1e58b4880a1c3556e49ee73f127"
+    },
+    {
+      "packagePath": "legacy/screenshots/classes-all-selected.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/classes-all-selected.png",
+      "kind": "legacy-window-screenshot",
+      "bytes": 230389,
+      "sourceSha256": "aa84a4c7265cceb6743619c4806a0b487b8246513d8713ca22cf30086fdc6aa8",
+      "packageSha256": "aa84a4c7265cceb6743619c4806a0b487b8246513d8713ca22cf30086fdc6aa8"
+    },
+    {
+      "packagePath": "legacy/screenshots/preferences-all-selected.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/preferences-all-selected.png",
+      "kind": "legacy-preferences-screenshot",
+      "bytes": 84940,
+      "sourceSha256": "4f0d06beec67eae228a22b25a6f66d3880b5df5d4ac3352260ff7f88e0ecf00f",
+      "packageSha256": "4f0d06beec67eae228a22b25a6f66d3880b5df5d4ac3352260ff7f88e0ecf00f"
+    },
+    {
+      "packagePath": "legacy/ui/classes-page-all-selected.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/classes-page-all-selected.json",
+      "kind": "evidence",
+      "bytes": 403087,
+      "sourceSha256": "846cdeedcd814786d9d9c4bc0cf2d446357fd692c54d6d1c7aadc5258843dcf8",
+      "packageSha256": "846cdeedcd814786d9d9c4bc0cf2d446357fd692c54d6d1c7aadc5258843dcf8"
+    },
+    {
+      "packagePath": "legacy/ui/preferences-all-selected.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/preferences-all-selected.json",
+      "kind": "evidence",
+      "bytes": 3316,
+      "sourceSha256": "50661efca1f0b18b7bf020e4d5f0d8267d804b98a580ecb5467fcb9f6f49de6a",
+      "packageSha256": "50661efca1f0b18b7bf020e4d5f0d8267d804b98a580ecb5467fcb9f6f49de6a"
+    },
+    {
+      "packagePath": "legacy/screenshots/classes-active-restored.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/classes-active-restored.png",
+      "kind": "legacy-window-screenshot",
+      "bytes": 230549,
+      "sourceSha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+      "packageSha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec"
+    },
+    {
+      "packagePath": "legacy/screenshots/preferences-active-restored.png",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/preferences-active-restored.png",
+      "kind": "legacy-preferences-screenshot",
+      "bytes": 84950,
+      "sourceSha256": "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+      "packageSha256": "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c"
+    },
+    {
+      "packagePath": "legacy/ui/classes-page-active-restored.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/classes-page-active-restored.json",
+      "kind": "evidence",
+      "bytes": 403233,
+      "sourceSha256": "4eb48269d5ece0d27894b8156b719daa8215bb24d16cf13798c9cbd5b206dd25",
+      "packageSha256": "4eb48269d5ece0d27894b8156b719daa8215bb24d16cf13798c9cbd5b206dd25"
+    },
+    {
+      "packagePath": "legacy/ui/preferences-active-restored.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/preferences-active-restored.json",
+      "kind": "evidence",
+      "bytes": 3322,
+      "sourceSha256": "a6161f8a09612bccdae31a9453064e4d499d1b83e650f2b67a96a58e198648da",
+      "packageSha256": "a6161f8a09612bccdae31a9453064e4d499d1b83e650f2b67a96a58e198648da"
+    },
+    {
+      "packagePath": "legacy/ui/workspace-db-after-active-initial.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/workspace-db-after-active-initial.json",
+      "kind": "evidence",
+      "bytes": 6116,
+      "sourceSha256": "c6580115aa556964d1d9b39645c40b3091426c2ade18b421a92b975a08f53824",
+      "packageSha256": "c6580115aa556964d1d9b39645c40b3091426c2ade18b421a92b975a08f53824"
+    },
+    {
+      "packagePath": "legacy/ui/workspace-db-after-all-selected.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/workspace-db-after-all-selected.json",
+      "kind": "evidence",
+      "bytes": 6112,
+      "sourceSha256": "366a74d03084288954d20f5213b76e4dce32abf77d9260f567a4557db0fad61f",
+      "packageSha256": "366a74d03084288954d20f5213b76e4dce32abf77d9260f567a4557db0fad61f"
+    },
+    {
+      "packagePath": "legacy/ui/workspace-db-after-active-restored.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/workspace-db-after-active-restored.json",
+      "kind": "evidence",
+      "bytes": 6116,
+      "sourceSha256": "10a621f47c9a2894aea873fad03eb3fa638c20f1e525db114b9ed8f290c6530e",
+      "packageSha256": "10a621f47c9a2894aea873fad03eb3fa638c20f1e525db114b9ed8f290c6530e"
+    },
+    {
+      "packagePath": "legacy/ui/workspace-db-after-process-exit.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/workspace-db-after-process-exit.json",
+      "kind": "evidence",
+      "bytes": 6116,
+      "sourceSha256": "10a621f47c9a2894aea873fad03eb3fa638c20f1e525db114b9ed8f290c6530e",
+      "packageSha256": "10a621f47c9a2894aea873fad03eb3fa638c20f1e525db114b9ed8f290c6530e"
+    },
+    {
+      "packagePath": "legacy/ui/scope-run-state.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/scope-run-state.json",
+      "kind": "evidence",
+      "bytes": 1832901,
+      "sourceSha256": "e92ac2e367b6f8026f1275c17b9dc0746fb7217223c213d9e176c65b0b940cbc",
+      "packageSha256": "e92ac2e367b6f8026f1275c17b9dc0746fb7217223c213d9e176c65b0b940cbc"
+    },
+    {
+      "packagePath": "legacy/ui/ui-actions.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui-actions.json",
+      "kind": "evidence",
+      "bytes": 644796,
+      "sourceSha256": "c8823eba6645e78f9dee2de8adddbb4a33deb614171ad6a33bd8bea1937a5802",
+      "packageSha256": "c8823eba6645e78f9dee2de8adddbb4a33deb614171ad6a33bd8bea1937a5802"
+    },
+    {
+      "packagePath": "legacy/screenshots/captures.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/captures.json",
+      "kind": "evidence",
+      "bytes": 4030,
+      "sourceSha256": "2bf4b10f568924e42374d5ac1a680e3d7efba9cfba6f31beed9d49105255234d",
+      "packageSha256": "2bf4b10f568924e42374d5ac1a680e3d7efba9cfba6f31beed9d49105255234d"
+    },
+    {
+      "packagePath": "legacy/process-completion.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/process-completion.json",
+      "kind": "evidence",
+      "bytes": 1325,
+      "sourceSha256": "f241ec63adf20e65518692dc4e1a83a8492cb405a74b8ee2232f3dc5196de785",
+      "packageSha256": "f241ec63adf20e65518692dc4e1a83a8492cb405a74b8ee2232f3dc5196de785"
+    },
+    {
+      "packagePath": "legacy/child-environment-verification.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/child-environment-verification.json",
+      "kind": "evidence",
+      "bytes": 1012,
+      "sourceSha256": "ed8ec852820172df19ceb03ae658af8124358a4dc3f3ac652c3f513f01c22a6a",
+      "packageSha256": "ed8ec852820172df19ceb03ae658af8124358a4dc3f3ac652c3f513f01c22a6a"
+    },
+    {
+      "packagePath": "legacy/ui/main-window-maximize.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/ui/main-window-maximize.json",
+      "kind": "evidence",
+      "bytes": 579,
+      "sourceSha256": "d1e5aaeb0f8ea7c33fc84fd87414c6d4df36e3c810346816377865033fe3e0d7",
+      "packageSha256": "d1e5aaeb0f8ea7c33fc84fd87414c6d4df36e3c810346816377865033fe3e0d7"
+    },
+    {
+      "packagePath": "legacy/settings/PaperCloud/ClassMngr.ini",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/settings/PaperCloud/ClassMngr.ini",
+      "kind": "isolated-app-settings-ini",
+      "bytes": 685,
+      "sourceSha256": "67436adb759cd40645af4481ef5ebafb4f8053499ff10ba00cd1e014cde15152",
+      "packageSha256": "67436adb759cd40645af4481ef5ebafb4f8053499ff10ba00cd1e014cde15152"
+    },
+    {
+      "packagePath": "isolation/original-candidate-isolation-summary.json",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/metadata/isolation-summary.json",
+      "kind": "accepted-candidate-isolation-baseline",
+      "bytes": 6065,
+      "sourceSha256": "334f20cd37b95beef1f286c60885bb53a78ea1691621c76ff66e611f2a1d34e0",
+      "packageSha256": "334f20cd37b95beef1f286c60885bb53a78ea1691621c76ff66e611f2a1d34e0"
+    }
+  ],
+  "generatedFiles": [
+    {
+      "packagePath": "README.md",
+      "kind": "generated",
+      "bytes": 6086,
+      "sha256": "dec9a7594db7552c21f1b38ffbdb1888e5de9c68648560828b6ebabb603e704b"
+    },
+    {
+      "packagePath": "build/current-source-build-check.json",
+      "kind": "generated",
+      "bytes": 751,
+      "sha256": "58316534d3aca029ed5c40a813e1d90ec08a23f4c341a841ce4b88c89515e32c"
+    },
+    {
+      "packagePath": "isolation/settings-backend-audit.json",
+      "kind": "generated",
+      "bytes": 3218,
+      "sha256": "b6aeb4084013f373fd0cb6f74f3167275ce64ced709b9180b1426d493377205e"
+    },
+    {
+      "packagePath": "audit/supplemental-verification.json",
+      "kind": "generated",
+      "bytes": 16346,
+      "sha256": "e47386f2eb4b2dc546a3e62ec3a0720cf8d05d746d7b077699df83feddd43ce9"
+    }
+  ],
+  "screenshots": [
+    {
+      "packagePath": "next/en_US-light/all-proof/screenshot.png",
+      "width": 1298,
+      "height": 947,
+      "sha256": "f71816658ae2c3cd3842c0a3ba1cee9ee507050f1f61a5a9bc02527e5628abe1",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof/screenshots/classes-en_US-light-all-proof.png"
+    },
+    {
+      "packagePath": "next/en_US-light/all-proof-relaunch/screenshot.png",
+      "width": 1298,
+      "height": 947,
+      "sha256": "8bb753061b5fb3af54cf8a6a7be09cf8beb04d6e7b7421229c024a7a0488917b",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/all-proof-relaunch/screenshots/classes-en_US-light-all-proof-relaunch.png"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof/screenshot.png",
+      "width": 1298,
+      "height": 947,
+      "sha256": "794639276665e8a97148333fab80edd06102800fd69563d5a7cf32e421efe6ff",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof/screenshots/classes-en_US-light-active-proof.png"
+    },
+    {
+      "packagePath": "next/en_US-light/active-proof-relaunch/screenshot.png",
+      "width": 1298,
+      "height": 947,
+      "sha256": "571dd84472ff64b9b02a4f0841a8f135d02fa8a1f5b953694345f01cf7ecfd2c",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2/runtime/next/runs/active-proof-relaunch/screenshots/classes-en_US-light-active-proof-relaunch.png"
+    },
+    {
+      "packagePath": "legacy/screenshots/classes-active-initial.png",
+      "width": 3858,
+      "height": 2118,
+      "sha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/classes-active-initial.png"
+    },
+    {
+      "packagePath": "legacy/screenshots/preferences-active-initial.png",
+      "width": 1184,
+      "height": 965,
+      "sha256": "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/preferences-active-initial.png"
+    },
+    {
+      "packagePath": "legacy/screenshots/classes-all-selected.png",
+      "width": 3858,
+      "height": 2118,
+      "sha256": "aa84a4c7265cceb6743619c4806a0b487b8246513d8713ca22cf30086fdc6aa8",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/classes-all-selected.png"
+    },
+    {
+      "packagePath": "legacy/screenshots/preferences-all-selected.png",
+      "width": 1184,
+      "height": 965,
+      "sha256": "4f0d06beec67eae228a22b25a6f66d3880b5df5d4ac3352260ff7f88e0ecf00f",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/preferences-all-selected.png"
+    },
+    {
+      "packagePath": "legacy/screenshots/classes-active-restored.png",
+      "width": 3858,
+      "height": 2118,
+      "sha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/classes-active-restored.png"
+    },
+    {
+      "packagePath": "legacy/screenshots/preferences-active-restored.png",
+      "width": 1184,
+      "height": 965,
+      "sha256": "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+      "sourcePath": "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6/runtime/legacy/runs/scope-proof-en_US-light/screenshots/preferences-active-restored.png"
+    }
+  ],
+  "behaviorSummary": {
+    "derivedFixtureClasses": 96,
+    "regularScheduleRows": 760,
+    "classesWithoutRegularRows": 1,
+    "targetClassId": 96,
+    "targetClass": "Heavy Fixture Class 096",
+    "targetLabel": "M2 Level 01 • No time",
+    "nextAllTabCount": 1,
+    "nextActiveTabCount": 0,
+    "legacyAllTabCount": 1,
+    "legacyActiveTabCount": 0,
+    "testIdsPassed": [
+      307,
+      337,
+      349,
+      609
+    ],
+    "testCount": 4,
+    "testPassed": 4,
+    "testFailed": 0,
+    "fullSuiteRun": false,
+    "visualCaptureCtest345Run": false
+  }
+}

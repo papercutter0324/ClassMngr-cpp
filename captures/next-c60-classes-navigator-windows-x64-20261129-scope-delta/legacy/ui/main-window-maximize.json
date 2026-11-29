@@ -1,0 +1,20 @@
+{
+    "method":  "PID-owned UIA WindowPattern.SetWindowVisualState(Maximized)",
+    "pid":  24540,
+    "hwnd":  "0x6C0C68",
+    "hwndPid":  24540,
+    "boundsBefore":  [
+                         1117,
+                         362,
+                         2723,
+                         1709
+                     ],
+    "boundsAfter":  [
+                        -9,
+                        -9,
+                        3849,
+                        2109
+                    ],
+    "confirmedMaximized":  true,
+    "atUtc":  "2026-11-29T00:46:38.2734518+00:00"
+}

@@ -1,0 +1,434 @@
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  Generating ClassMngrNext resource catalog
+  Generated 199 runtime resource records (192 direct, 7 generated) at D:\Git\ClassMngr-cpp\build\windows-x64-debug\generated\ClassMngrNext\resource-catalog.json.
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  1>
+  1>
+  ClassMngrNextSubPrepProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextSubPrepProfilerCompat.dir\Debug\ClassMngrNextSubPrepProfilerCompat.lib
+  1>
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  ClassMngrNextWorkspaceProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspaceProfilerCompat.dir\Debug\ClassMngrNextWorkspaceProfilerCompat.lib
+  1>
+  1>
+  1>
+  1>
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  1>
+  1>
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  1>
+  1>
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  1>
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  1>
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  1>
+  1>
+  ClassMngrNextWorkspaceDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextWorkspaceDomain.lib
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  1>
+  ClassMngrNextWorkspace.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspace.dir\Debug\ClassMngrNextWorkspace.lib
+  ClassMngrFontManager.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFontManager.lib
+  1>
+  ClassMngrQtPdfGeneration.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfGeneration.lib
+  1>
+  1>
+  ClassMngrRosterTemplateRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRosterTemplateRenderer.lib
+  ClassMngrClassTransferSupport.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrClassTransferSupport.lib
+  ClassMngrNextDocumentCatalog.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextDocumentCatalog.lib
+  ClassMngrWorkbookReader.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkbookReader.lib
+  ClassMngrNextRosterOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextRosterOutput.lib
+  1>
+  ClassMngrCalendarImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrCalendarImportParser.lib
+  1>
+  ClassMngrScheduleImportRules.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportRules.lib
+  1>
+  1>
+  1>
+  1>
+  ClassMngrNextCalendarUi.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextCalendarUi.lib
+  1>
+  1>
+  ClassMngrUpdateOperations.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrUpdateOperations.lib
+  ClassMngrScheduleImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportParser.lib
+  ClassMngrNextUpdateAdapters.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUpdateAdapters.lib
+  ClassMngrSchedulePdfRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePdfRenderer.lib
+  1>
+  ClassMngrNextScheduleOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextScheduleOutput.lib
+  ClassMngrTeacherImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrTeacherImportParser.lib
+  1>
+  1>
+  ClassMngrNextStartupUpdates.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextStartupUpdates.lib
+  ClassMngrAboutPresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrAboutPresentation.lib
+  ClassMngrSpeakingEvalReportEngine.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalReportEngine.lib
+  ClassMngrQtZipArchiveReadAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtZipArchiveReadAdapter.lib
+  ClassMngrSpeakingEvalPowerPointAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalPowerPointAdapter.lib
+  ClassMngrNextSpeakingEvaluationOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextSpeakingEvaluationOutput.lib
+  1>
+  1>
+  ClassMngrSubPrepShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSubPrepShared.lib
+  ClassMngrNext.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNext.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  1>
+  1>
+  1>
+  1>
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  ClassMngrNextWorkspaceProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspaceProfilerCompat.dir\Debug\ClassMngrNextWorkspaceProfilerCompat.lib
+  ClassMngrNextSubPrepProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextSubPrepProfilerCompat.dir\Debug\ClassMngrNextSubPrepProfilerCompat.lib
+  1>
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  1>
+  1>
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  1>
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  1>
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  1>
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  1>
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  1>
+  1>
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  1>
+  1>
+  ClassMngrNextWorkspaceDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextWorkspaceDomain.lib
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  1>
+  ClassMngrNextWorkspace.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspace.dir\Debug\ClassMngrNextWorkspace.lib
+  ClassMngrFontManager.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFontManager.lib
+  1>
+  1>
+  ClassMngrQtPdfGeneration.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfGeneration.lib
+  1>
+  ClassMngrNextDocumentCatalog.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextDocumentCatalog.lib
+  ClassMngrClassTransferSupport.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrClassTransferSupport.lib
+  ClassMngrRosterTemplateRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRosterTemplateRenderer.lib
+  ClassMngrWorkbookReader.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkbookReader.lib
+  ClassMngrNextRosterOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextRosterOutput.lib
+  1>
+  1>
+  ClassMngrCalendarImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrCalendarImportParser.lib
+  ClassMngrScheduleImportRules.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportRules.lib
+  1>
+  1>
+  1>
+  1>
+  ClassMngrNextCalendarUi.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextCalendarUi.lib
+  1>
+  ClassMngrQtZipArchiveReadAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtZipArchiveReadAdapter.lib
+  1>
+  ClassMngrScheduleImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportParser.lib
+  1>
+  ClassMngrSchedulePdfRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePdfRenderer.lib
+  ClassMngrTeacherImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrTeacherImportParser.lib
+  ClassMngrUpdateOperations.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrUpdateOperations.lib
+  ClassMngrNextUpdateAdapters.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUpdateAdapters.lib
+  1>
+  ClassMngrNextStartupUpdates.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextStartupUpdates.lib
+  ClassMngrAboutPresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrAboutPresentation.lib
+  1>
+  ClassMngrSpeakingEvalReportEngine.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalReportEngine.lib
+  ClassMngrSpeakingEvalPowerPointAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalPowerPointAdapter.lib
+  ClassMngrNextSpeakingEvaluationOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextSpeakingEvaluationOutput.lib
+  ClassMngrNextScheduleOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextScheduleOutput.lib
+  1>
+  1>
+  ClassMngrSubPrepShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSubPrepShared.lib
+  ClassMngrNext.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNext.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  next_application_class_day_filter_policy_tests.cpp
+  ClassMngrNextApplicationClassDayFilterPolicyTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextApplicationClassDayFilterPolicyTests.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  Generating ClassMngrNext resource catalog
+  1>
+  1>
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  Generated 199 runtime resource records (192 direct, 7 generated) at D:\Git\ClassMngr-cpp\build\windows-x64-debug\generated\ClassMngrNext\resource-catalog.json.
+  1>
+  1>
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  1>
+  ClassMngrNextSubPrepProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextSubPrepProfilerCompat.dir\Debug\ClassMngrNextSubPrepProfilerCompat.lib
+  ClassMngrNextWorkspaceProfilerCompat.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspaceProfilerCompat.dir\Debug\ClassMngrNextWorkspaceProfilerCompat.lib
+  1>
+  1>
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  1>
+  1>
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  1>
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  1>
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  1>
+  1>
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  ClassMngrNextWorkspaceDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextWorkspaceDomain.lib
+  1>
+  1>
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  1>
+  ClassMngrNextWorkspace.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspace.dir\Debug\ClassMngrNextWorkspace.lib
+  ClassMngrFontManager.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFontManager.lib
+  ClassMngrQtPdfGeneration.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfGeneration.lib
+  1>
+  1>
+  ClassMngrRosterTemplateRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRosterTemplateRenderer.lib
+  ClassMngrClassTransferSupport.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrClassTransferSupport.lib
+  ClassMngrNextDocumentCatalog.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextDocumentCatalog.lib
+  1>
+  ClassMngrWorkbookReader.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkbookReader.lib
+  ClassMngrNextRosterOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextRosterOutput.lib
+  1>
+  1>
+  1>
+  ClassMngrScheduleImportRules.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportRules.lib
+  ClassMngrCalendarImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrCalendarImportParser.lib
+  1>
+  1>
+  1>
+  1>
+  ClassMngrNextCalendarUi.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextCalendarUi.lib
+  ClassMngrScheduleImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportParser.lib
+  ClassMngrAboutPresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrAboutPresentation.lib
+  1>
+  ClassMngrUpdateOperations.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrUpdateOperations.lib
+  ClassMngrNextUpdateAdapters.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUpdateAdapters.lib
+  ClassMngrSpeakingEvalReportEngine.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalReportEngine.lib
+  1>
+  ClassMngrSpeakingEvalPowerPointAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalPowerPointAdapter.lib
+  1>
+  ClassMngrTeacherImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrTeacherImportParser.lib
+  1>
+  ClassMngrNextStartupUpdates.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextStartupUpdates.lib
+  ClassMngrSchedulePdfRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePdfRenderer.lib
+  ClassMngrNextScheduleOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextScheduleOutput.lib
+  ClassMngrQtZipArchiveReadAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtZipArchiveReadAdapter.lib
+  ClassMngrNextSpeakingEvaluationOutput.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextSpeakingEvaluationOutput.lib
+  1>
+  1>
+  ClassMngrSubPrepShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSubPrepShared.lib
+  ClassMngrNext.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNext.exe
+  1>
+  1>
+  1>
+  1>
+  ClassMngrCore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrCore.dir\Debug\ClassMngrCore.lib
+  ClassMngrData.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrData.dir\Debug\ClassMngrData.lib
+  ClassMngrAppServices.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrAppServices.dir\Debug\ClassMngrAppServices.lib
+  ClassMngrLegacyPdfComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrLegacyPdfComposition.dir\Debug\ClassMngrLegacyPdfComposition.lib
+  ClassMngrFeatures.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFeatures.dir\Debug\ClassMngrFeatures.lib
+  ClassMngrLegacyCalendarArchiveComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrLegacyCalendarArchiveComposition.lib
+  1>
+  1>
+  ClassMngrSchedulePrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePrint.lib
+  ClassMngrUiShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUiShared.dir\Debug\ClassMngrUiShared.lib
+  1>
+  ClassMngrRuntime.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRuntime.lib
+  1>Automatic MOC for target ClassMngrNextClassesNavigatorPageTests
+  ClassMngrNextClassesNavigatorPageTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextClassesNavigatorPageTests.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  1>
+  1>
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  1>
+  1>
+  1>
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  1>
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  1>
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  1>
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  1>
+  1>
+  1>
+  ClassMngrNextWorkspaceDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextWorkspaceDomain.lib
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  1>
+  ClassMngrNextWorkspace.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrNextWorkspace.dir\Debug\ClassMngrNextWorkspace.lib
+  1>
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  1>Automatic MOC and UIC for target ClassMngrNextClassesNavigatorWorkspaceStoreTests
+  ClassMngrFontManager.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFontManager.lib
+  1>
+  1>
+  ClassMngrClassTransferSupport.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrClassTransferSupport.lib
+  1>
+  ClassMngrWorkbookReader.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkbookReader.lib
+  ClassMngrQtZipArchiveReadAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtZipArchiveReadAdapter.lib
+  1>
+  1>
+  ClassMngrScheduleImportRules.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportRules.lib
+  1>
+  ClassMngrCalendarImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrCalendarImportParser.lib
+  1>
+  ClassMngrTeacherImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrTeacherImportParser.lib
+  ClassMngrQtPdfGeneration.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfGeneration.lib
+  1>
+  ClassMngrUpdateOperations.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrUpdateOperations.lib
+  ClassMngrRosterTemplateRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRosterTemplateRenderer.lib
+  ClassMngrNextUpdateAdapters.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUpdateAdapters.lib
+  1>
+  1>
+  1>
+  ClassMngrSchedulePdfRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePdfRenderer.lib
+  1>
+  ClassMngrAppServices.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrAppServices.dir\Debug\ClassMngrAppServices.lib
+  ClassMngrCore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrCore.dir\Debug\ClassMngrCore.lib
+  ClassMngrData.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrData.dir\Debug\ClassMngrData.lib
+  1>
+  1>
+  ClassMngrNextCalendarUi.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextCalendarUi.lib
+  1>
+  ClassMngrScheduleImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportParser.lib
+  ClassMngrFeatures.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFeatures.dir\Debug\ClassMngrFeatures.lib
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  1>
+  1>
+  ClassMngrSpeakingEvalReportEngine.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalReportEngine.lib
+  ClassMngrUiShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUiShared.dir\Debug\ClassMngrUiShared.lib
+  ClassMngrSpeakingEvalPowerPointAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalPowerPointAdapter.lib
+  1>
+  ClassMngrSubPrepShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSubPrepShared.lib
+  1>
+  ClassMngrSchedulePrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePrint.lib
+  1>
+  ClassMngrAboutPresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrAboutPresentation.lib
+  ClassMngrLegacyPdfComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrLegacyPdfComposition.dir\Debug\ClassMngrLegacyPdfComposition.lib
+  ClassMngrLegacyCalendarArchiveComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrLegacyCalendarArchiveComposition.lib
+  1>
+  ClassMngrRuntime.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRuntime.lib
+  ClassMngrNextClassesNavigatorWorkspaceStoreTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextClassesNavigatorWorkspaceStoreTests.exe
+MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+
+  Checking File Globs
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrFontManager_resources_1.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFontManager_resources_1.dir\Debug\ClassMngrFontManager_resources_1.lib
+  1>
+  1>Automatic MOC and UIC for target ClassMngrNextPlatformApplicationServicesClassVisibilityPreferencesPortTests
+  ClassMngrUpdater.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdater.dir\Debug\ClassMngrUpdater.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  ClassMngrProcessMemory.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrProcessMemory.lib
+  1>
+  ClassMngrSettings.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrSettings.dir\Debug\ClassMngrSettings.lib
+  1>
+  ClassMngrQtPdfPrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfPrint.lib
+  1>
+  ClassMngrUpdatePresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUpdatePresentation.dir\Debug\ClassMngrUpdatePresentation.lib
+  ClassMngrFontManager.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFontManager.lib
+  1>
+  1>
+  1>
+  ClassMngrFileNameUtils.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrFileNameUtils.lib
+  ClassMngrColorValidation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrColorValidation.lib
+  ClassMngrWorkbookReader.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkbookReader.lib
+  1>
+  ClassMngrSQLiteSnapshot.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSQLiteSnapshot.lib
+  ClassMngrDomain.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrDomain.dir\Debug\ClassMngrDomain.lib
+  1>
+  1>
+  ClassMngrQtZipArchiveReadAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtZipArchiveReadAdapter.lib
+  ClassMngrCalendarImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrCalendarImportParser.lib
+  ClassMngrQtPdfGeneration.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrQtPdfGeneration.lib
+  1>
+  ClassMngrRosterTemplateRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRosterTemplateRenderer.lib
+  1>
+  ClassMngrScheduleImportRules.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportRules.lib
+  1>
+  ClassMngrTeacherImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrTeacherImportParser.lib
+  ClassMngrUpdateOperations.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrUpdateOperations.lib
+  ClassMngrNextUpdateAdapters.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextUpdateAdapters.lib
+  1>
+  1>
+  1>
+  ClassMngrAppServices.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrAppServices.dir\Debug\ClassMngrAppServices.lib
+  ClassMngrData.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrData.dir\Debug\ClassMngrData.lib
+  1>
+  1>
+  ClassMngrCore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrCore.dir\Debug\ClassMngrCore.lib
+  ClassMngrFeatures.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrFeatures.dir\Debug\ClassMngrFeatures.lib
+  1>
+  1>
+  ClassMngrOnScreenKeyboard.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrOnScreenKeyboard.dir\Debug\ClassMngrOnScreenKeyboard.lib
+  ClassMngrStudentName.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrStudentName.dir\Debug\ClassMngrStudentName.lib
+  1>
+  1>
+  1>
+  ClassMngrAboutPresentation.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrAboutPresentation.lib
+  ClassMngrClassTransferSupport.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrClassTransferSupport.lib
+  ClassMngrSignature.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSignature.lib
+  1>
+  ClassMngrUiShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrUiShared.dir\Debug\ClassMngrUiShared.lib
+  ClassMngrDomainArchive.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrDomainArchive.lib
+  1>
+  1>
+  ClassMngrSpeakingEvalReportEngine.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalReportEngine.lib
+  ClassMngrSchedulePdfRenderer.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePdfRenderer.lib
+  ClassMngrSpeakingEvalPowerPointAdapter.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSpeakingEvalPowerPointAdapter.lib
+  1>
+  ClassMngrWorkspaceStore.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrWorkspaceStore.lib
+  1>
+  ClassMngrNextCalendarUi.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextCalendarUi.lib
+  1>
+  ClassMngrSubPrepShared.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSubPrepShared.lib
+  1>
+  ClassMngrSchedulePrint.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrSchedulePrint.lib
+  1>
+  ClassMngrScheduleImportParser.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrScheduleImportParser.lib
+  ClassMngrLegacyPdfComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\ClassMngrLegacyPdfComposition.dir\Debug\ClassMngrLegacyPdfComposition.lib
+  ClassMngrLegacyCalendarArchiveComposition.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrLegacyCalendarArchiveComposition.lib
+  1>
+  ClassMngrRuntime.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrRuntime.lib
+  Building Custom Rule D:/Git/ClassMngr-cpp/CMakeLists.txt
+  mocs_compilation_Debug.cpp
+  next_platform_application_services_class_visibility_preferences_port_tests.cpp
+  resource_catalog.cpp
+  resource_cache.cpp
+  resource_diagnostics.cpp
+  resource_loader.cpp
+  resource_root_resolver.cpp
+  ClassMngrNextPlatformApplicationServicesClassVisibilityPreferencesPortTests.vcxproj -> D:\Git\ClassMngr-cpp\build\windows-x64-debug\Debug\ClassMngrNextPlatformApplicationServicesClassVisibilityPreferencesPortTests.exe

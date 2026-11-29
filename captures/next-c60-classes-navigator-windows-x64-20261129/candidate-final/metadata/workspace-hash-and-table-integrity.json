@@ -1,0 +1,21 @@
+{
+    "sourceFixturePath":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+    "sourceFixtureSha256BeforeAndAfter":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "workspaceCopyPath":  "runtime/behavior/workspace/large-classes-visual.tps",
+    "workspaceCopyInitialSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "workspaceCopyFinalSha256":  "4efc8065fe054bc5d35e79629da7fc300e8e699306c3b57df6a1d427f091b108",
+    "sourceAndCopyInitiallyMatched":  true,
+    "sourceFixtureUnchanged":  true,
+    "tableFingerprintsMatchExcept":  [
+                                         "app_settings"
+                                     ],
+    "changedTables":  [
+                          "app_settings"
+                      ],
+    "sourceScope":  null,
+    "finalWorkspaceScope":  "active_schedule",
+    "classes":  96,
+    "classesWithoutRegularRows":  0,
+    "classesWithoutNonemptyRegularTimes":  0,
+    "recordedAtUtc":  "2026-11-28T23:38:15.7369303Z"
+}

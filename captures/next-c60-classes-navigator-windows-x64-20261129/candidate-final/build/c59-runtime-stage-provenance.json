@@ -1,0 +1,15 @@
+{
+  "taskId": "P10-C59-WIN64-CANDIDATE",
+  "configuration": "Debug",
+  "standardExecutable": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\Debug\\ClassMngrNext.exe",
+  "standardExecutableSha256": "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64",
+  "stagedExecutable": "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r2\\runtime-stage\\bin\\ClassMngrNext.exe",
+  "stagedExecutableSha256": "EEFF0BD5B5D62600484A5C2134F9B1B2BE8D718A10578B86490EE21869544D64",
+  "resourceInstallPrefix": "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r2\\runtime-stage\\bin",
+  "resourceRoot": "D:\\Git\\ClassMngr-cpp\\captures\\next-c59-schedule-preferences-windows-x64-20261129-retry-r2\\runtime-stage\\bin\\resources",
+  "resourceCatalogSha256": "5CC0E0D61E051634B9BDFBACA30F158DB0D1B860110D22C3CDEDBBD25B679D64",
+  "installLog": "logs/install-current-resources.log",
+  "auditLog": "logs/audit-current-resource-stage.log",
+  "audit": "Audited staged ClassMngrNext resources: 198 files, 192 SHA-256 checks, 5 generated QM files, 2 QML catalog keys.",
+  "installedAtUtc": "2026-11-28T20:48:05.3009374+00:00"
+}

@@ -1,0 +1,17 @@
+{
+    "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\runtime\\next\\runs\\all-proof-relaunch\\screenshots\\classes-en_US-light-all-proof-relaunch.png",
+    "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+    "returnValue":  true,
+    "windowHandle":  "0x5B0830",
+    "pid":  6964,
+    "bounds":  [
+                   1271,
+                   562,
+                   2569,
+                   1509
+               ],
+    "pixelWidth":  1298,
+    "pixelHeight":  947,
+    "sha256":  "8bb753061b5fb3af54cf8a6a7be09cf8beb04d6e7b7421229c024a7a0488917b",
+    "bytes":  152693
+}

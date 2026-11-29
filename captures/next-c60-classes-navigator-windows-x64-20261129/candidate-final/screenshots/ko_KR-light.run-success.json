@@ -1,0 +1,21 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "ko_KR-light",
+    "runId":  "classes-all",
+    "pid":  9356,
+    "classesPageVisible":  true,
+    "scopeControlAutomationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorVisibilityScope",
+    "scopeControlName":  "",
+    "scopeControlValue":  "모든 수업",
+    "scopeControlSelection":  [
+
+                              ],
+    "classListAutomationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+    "classListNamedChildCount":  11,
+    "capturePath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\ko_KR-light\\runs\\classes-all\\screenshots\\classes-ko_KR-light-classes-all.png",
+    "captureSha256":  "9ced6982981bcb326ec0bd92d165d11176e2314484f7d432e8d7d03a32126c91",
+    "capturePixelWidth":  1298,
+    "capturePixelHeight":  947,
+    "scopeChanged":  true,
+    "requestedScope":  "AllClasses"
+}

@@ -1,0 +1,17 @@
+﻿{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "attemptRoot":  "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6",
+    "attemptRootAbsentBefore":  true,
+    "legacyRunId":  "scope-proof-en_US-light",
+    "sharedDerivedWorkspace":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\workspace\\derived-large-classes-visual.tps",
+    "sharedDerivedWorkspaceSha256Before":  "15e8e672da3540596712da4c6ff3e205e8cb6355b22b71a11411631e98d7bc51",
+    "sourceFixtureSha256Before":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "legacyExecutableSha256":  "7cf3b81353cd111a4338c2d8637708d0719bfa794939d83ee8ce2fb95b484ffc",
+    "previousAttempts":  [
+                             "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2",
+                             "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r3",
+                             "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r4",
+                             "captures/next-c60-classes-navigator-windows-x64-20261129-derived-scope-r5"
+                         ],
+    "atUtc":  "2026-11-29T00:46:28.7456808+00:00"
+}

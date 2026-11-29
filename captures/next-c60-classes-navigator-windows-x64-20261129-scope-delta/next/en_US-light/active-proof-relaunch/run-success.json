@@ -1,0 +1,21 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "en_US-light",
+    "runId":  "active-proof-relaunch",
+    "pid":  35160,
+    "classesPageVisible":  true,
+    "scopeControlAutomationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorVisibilityScope",
+    "scopeControlName":  "",
+    "scopeControlValue":  "Active Schedule",
+    "scopeControlSelection":  [
+
+                              ],
+    "classListAutomationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+    "classListNamedChildCount":  12,
+    "capturePath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\runtime\\next\\runs\\active-proof-relaunch\\screenshots\\classes-en_US-light-active-proof-relaunch.png",
+    "captureSha256":  "571dd84472ff64b9b02a4f0841a8f135d02fa8a1f5b953694345f01cf7ecfd2c",
+    "capturePixelWidth":  1298,
+    "capturePixelHeight":  947,
+    "scopeChanged":  false,
+    "requestedScope":  "Keep"
+}

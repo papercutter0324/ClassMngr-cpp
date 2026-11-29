@@ -1,0 +1,43 @@
+﻿{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "testProject":  "build/windows-x64-debug",
+    "command":  "ctest --test-dir build/windows-x64-debug -C Debug --output-on-failure -R \"ClassMngrNextApplicationClassDayFilterPolicyTests|ClassMngrNextClassesNavigatorPageTests|ClassMngrNextClassesNavigatorWorkspaceStoreTests|ClassMngrNextPlatformApplicationServicesClassVisibilityPreferencesPortTests\"",
+    "tests":  [
+                  {
+                      "result":  "Passed",
+                      "name":  "ClassMngrNextApplicationClassDayFilterPolicyTests",
+                      "id":  307,
+                      "seconds":  0.02
+                  },
+                  {
+                      "result":  "Passed",
+                      "name":  "ClassMngrNextClassesNavigatorPageTests",
+                      "id":  337,
+                      "seconds":  9.18
+                  },
+                  {
+                      "result":  "Passed",
+                      "name":  "ClassMngrNextClassesNavigatorWorkspaceStoreTests",
+                      "id":  349,
+                      "seconds":  2.38
+                  },
+                  {
+                      "result":  "Passed",
+                      "name":  "ClassMngrNextPlatformApplicationServicesClassVisibilityPreferencesPortTests",
+                      "id":  609,
+                      "seconds":  0.39
+                  }
+              ],
+    "count":  4,
+    "passed":  4,
+    "failed":  0,
+    "skipped":  0,
+    "totalSeconds":  12.04,
+    "visualCaptureCTest":  {
+                               "run":  false,
+                               "name":  "ClassMngrNextClassesNavigatorVisualCaptureTests",
+                               "id":  345,
+                               "reason":  "Fixed output directory was excluded from this candidate."
+                           },
+    "fullSuiteRun":  false
+}

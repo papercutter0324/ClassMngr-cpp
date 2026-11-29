@@ -1,0 +1,22 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "application":  "Legacy ClassMngr",
+    "executable":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\Debug\\ClassMngr.exe",
+    "executableSha256":  "7cf3b81353cd111a4338c2d8637708d0719bfa794939d83ee8ce2fb95b484ffc",
+    "pid":  42388,
+    "childSettingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\legacy-comparison\\settings-r7",
+    "settingsIniPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\legacy-comparison\\settings-r7\\PaperCloud\\ClassMngr.ini",
+    "settingsIniSha256Before":  "ce95b7c0a6cf7236e57bc61e85df8b008987c85624aaea1d75830835df405dc0",
+    "settingsIniSha256After":  "0646aedacdcb7c41a9a81a57793044c560b8b3c3e35c91b65c8f7b467cd4418a",
+    "workspacePath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\legacy-comparison\\workspace-r7\\large-classes-visual.tps",
+    "workspaceSha256Before":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "workspaceSha256After":  "7e2dc690189f96d2b19798a788532ecb25b1f64bd3f7c94eb4528db7e7a42bca",
+    "sourceFixturePath":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+    "sourceFixtureSha256Before":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "sourceFixtureSha256After":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "sourceFixtureUnchanged":  true,
+    "workspaceCloneMatchesSourceBefore":  true,
+    "processStopped":  true,
+    "exitCode":  -1,
+    "finishedAtUtc":  "2026-11-28T23:54:13.3691797+00:00"
+}

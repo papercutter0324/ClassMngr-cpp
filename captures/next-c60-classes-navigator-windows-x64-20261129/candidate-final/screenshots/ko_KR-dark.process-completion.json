@@ -1,0 +1,35 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "ko_KR-dark",
+    "runId":  "classes-all",
+    "pid":  26372,
+    "processStopped":  true,
+    "exitCode":  0,
+    "closeMainWindowReturned":  true,
+    "forceKilled":  false,
+    "workspaceSha256Before":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "workspaceSha256After":  "7f0c36105622d87a2fd84c603baf879924902c2ddfc2960ffab444a5e7c322b2",
+    "workspaceUnchanged":  false,
+    "settingsIniSha256Before":  "8d8a423f150fca4fce47ccb9fddf01156d1552a392364a9d366e51385f93d9db",
+    "settingsIniSha256After":  "196e55c227989801017646e41cd5d837c7ae8cbca478e0bbf5f23ad5e2087591",
+    "settingsIniPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\ko_KR-dark\\settings\\PaperCloud\\ClassMngr.ini",
+    "childSettingsRootVerified":  true,
+    "screenshot":  {
+                       "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\ko_KR-dark\\runs\\classes-all\\screenshots\\classes-ko_KR-dark-classes-all.png",
+                       "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                       "returnValue":  true,
+                       "windowHandle":  "0x30B0BD4",
+                       "pid":  26372,
+                       "bounds":  [
+                                      1271,
+                                      562,
+                                      2569,
+                                      1509
+                                  ],
+                       "pixelWidth":  1298,
+                       "pixelHeight":  947,
+                       "sha256":  "a143df02f11e31b2549e4eb5ff2b4bb0665c8fda92a19eeecb52930cf32192f3",
+                       "bytes":  140526
+                   },
+    "completedAtUtc":  "2026-11-28T23:39:28.0161139Z"
+}

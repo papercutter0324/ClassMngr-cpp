@@ -1,0 +1,98 @@
+[
+    {
+        "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\preferences-active-initial.png",
+        "method":  "PID-verified PrintWindow flags=2",
+        "hwnd":  "0xE70470",
+        "pid":  24540,
+        "bounds":  [
+                       1486,
+                       662,
+                       2670,
+                       1627
+                   ],
+        "pixelWidth":  1184,
+        "pixelHeight":  965,
+        "sha256":  "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+        "bytes":  84950
+    },
+    {
+        "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\classes-active-initial.png",
+        "method":  "PID-verified PrintWindow flags=2",
+        "hwnd":  "0x6D0C68",
+        "pid":  24540,
+        "bounds":  [
+                       -9,
+                       -9,
+                       3849,
+                       2109
+                   ],
+        "pixelWidth":  3858,
+        "pixelHeight":  2118,
+        "sha256":  "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+        "bytes":  230549
+    },
+    {
+        "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\preferences-all-selected.png",
+        "method":  "PID-verified PrintWindow flags=2",
+        "hwnd":  "0x3D0A5C",
+        "pid":  24540,
+        "bounds":  [
+                       1486,
+                       662,
+                       2670,
+                       1627
+                   ],
+        "pixelWidth":  1184,
+        "pixelHeight":  965,
+        "sha256":  "4f0d06beec67eae228a22b25a6f66d3880b5df5d4ac3352260ff7f88e0ecf00f",
+        "bytes":  84940
+    },
+    {
+        "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\classes-all-selected.png",
+        "method":  "PID-verified PrintWindow flags=2",
+        "hwnd":  "0x6D0C68",
+        "pid":  24540,
+        "bounds":  [
+                       -9,
+                       -9,
+                       3849,
+                       2109
+                   ],
+        "pixelWidth":  3858,
+        "pixelHeight":  2118,
+        "sha256":  "aa84a4c7265cceb6743619c4806a0b487b8246513d8713ca22cf30086fdc6aa8",
+        "bytes":  230389
+    },
+    {
+        "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\preferences-active-restored.png",
+        "method":  "PID-verified PrintWindow flags=2",
+        "hwnd":  "0x730B92",
+        "pid":  24540,
+        "bounds":  [
+                       1486,
+                       662,
+                       2670,
+                       1627
+                   ],
+        "pixelWidth":  1184,
+        "pixelHeight":  965,
+        "sha256":  "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+        "bytes":  84950
+    },
+    {
+        "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\classes-active-restored.png",
+        "method":  "PID-verified PrintWindow flags=2",
+        "hwnd":  "0x6D0C68",
+        "pid":  24540,
+        "bounds":  [
+                       -9,
+                       -9,
+                       3849,
+                       2109
+                   ],
+        "pixelWidth":  3858,
+        "pixelHeight":  2118,
+        "sha256":  "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+        "bytes":  230549
+    }
+]

@@ -1,0 +1,448 @@
+{
+  "taskId": "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+  "fixture": {
+    "sourceSha256": "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "derivedFinalSha256": "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900",
+    "classCount": 96,
+    "regularScheduleRows": 760,
+    "classesWithoutRegularRows": 1,
+    "targetClassId": 96,
+    "targetClass": "Heavy Fixture Class 096",
+    "targetRegularRows": 0,
+    "integrityCheck": "ok",
+    "foreignKeyCheck": [],
+    "targetLabel": "M2 Level 01 • No time",
+    "schemaProof": {
+      "taskId": "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+      "readOnlyQueries": [
+        "SELECT count(*) FROM classes",
+        "SELECT count(*) FROM class_info",
+        "SELECT count(*) FROM class_times",
+        "SELECT count(*) FROM class_times WHERE class_id = 96",
+        "SELECT count(*) FROM testing_classes WHERE class_id = 96",
+        "SELECT count(*) FROM class_intensive_times",
+        "SELECT count(*) FROM class_intensive_times WHERE class_id = 96",
+        "PRAGMA integrity_check",
+        "PRAGMA foreign_key_check"
+      ],
+      "sourceFixture": {
+        "path": "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-scope-delta\\fixture\\source-original.tps",
+        "sha256": "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+        "classes": 96,
+        "classInfo": 96,
+        "regularRows": 768,
+        "class96RegularRows": 8,
+        "class96TestingRows": 0,
+        "intensiveRows": 24,
+        "class96IntensiveRows": 0,
+        "integrityCheck": [
+          "ok"
+        ],
+        "foreignKeyCheck": [],
+        "tableFingerprints": {
+          "app_settings": {
+            "rowCount": 12,
+            "sha256": "12fb76661c6658f5748cf1c184d21b032f1ceb12f12b0fbf3eec9cec65cfe9c4"
+          },
+          "calendar_events": {
+            "rowCount": 180,
+            "sha256": "95dba7ad9928027a4beaddf98407093f5dab9a90923d1cb8c631039af426acbb"
+          },
+          "campuses": {
+            "rowCount": 3,
+            "sha256": "7d781a1c3f17196dded1373096a50d82f23a8ab4360f874c2a5fed2f53035ed2"
+          },
+          "class_info": {
+            "rowCount": 96,
+            "sha256": "35a8640287bbf5bf7d0ad798edf0f896e9847fc79a2ce624984cabbbc7f14750"
+          },
+          "class_intensive_times": {
+            "rowCount": 24,
+            "sha256": "41f184b9f7a1fc9a9d5a7abe67a807b1265cc4fb66cf16b7fc930ce08ca5cf66"
+          },
+          "class_times": {
+            "rowCount": 768,
+            "sha256": "06e070b7ec0a098d475aec44b004422a5f649589781cf19b343d3ff861eb53ff"
+          },
+          "classes": {
+            "rowCount": 96,
+            "sha256": "22f88f46fe2c6d5160f28cfb638ccdc126a2a75858a53725012075e8ea14e9bb"
+          },
+          "gs_team": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "intensive_slot_states": {
+            "rowCount": 5,
+            "sha256": "eff2fd4f80e1144925f554ca4641b9b7cf30976f2700817b9f84e497cd381ba7"
+          },
+          "native_english_teachers": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "roster_columns": {
+            "rowCount": 288,
+            "sha256": "6d72b36ba4e8db1e01a0e417ac0acaa6fd5f5dcf9d5bdb7287fe9d9873164473"
+          },
+          "roster_data": {
+            "rowCount": 7200,
+            "sha256": "ef8861330825eb670d0d550a51e390bd5603b8bfd33e1c5291e8c7ed03a0467f"
+          },
+          "schedule_testing_blocks": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "speaking_eval_data": {
+            "rowCount": 600,
+            "sha256": "f51e068e50ed2eb96a7baca6d40aeb7d07baf8b6ff170cbda1f81e3dc2ff2a5a"
+          },
+          "speaking_evaluations": {
+            "rowCount": 20,
+            "sha256": "60e9f995be7dcf1f8f38a94a62c792d73fcd210ed3ca6526ff223c51d30f1c3a"
+          },
+          "teachers": {
+            "rowCount": 24,
+            "sha256": "1f1ed0e795309f5bd19f2d80b931a0fa2f9c8c337cb2f4f77db4781031654392"
+          },
+          "testing_classes": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "class96Identity": [
+          96,
+          "Heavy Fixture Class 096",
+          "M2",
+          "Level 01"
+        ]
+      },
+      "derivedFinal": {
+        "path": "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-scope-delta\\fixture\\derived-workspace-final.tps",
+        "sha256": "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900",
+        "classes": 96,
+        "classInfo": 96,
+        "regularRows": 760,
+        "class96RegularRows": 0,
+        "class96TestingRows": 0,
+        "intensiveRows": 24,
+        "class96IntensiveRows": 0,
+        "integrityCheck": [
+          "ok"
+        ],
+        "foreignKeyCheck": [],
+        "tableFingerprints": {
+          "app_settings": {
+            "rowCount": 17,
+            "sha256": "377e59834de80c48601e63b3ba04ef4042098827cb6296cc16d4e4a651c7e114"
+          },
+          "calendar_events": {
+            "rowCount": 180,
+            "sha256": "95dba7ad9928027a4beaddf98407093f5dab9a90923d1cb8c631039af426acbb"
+          },
+          "campuses": {
+            "rowCount": 3,
+            "sha256": "7d781a1c3f17196dded1373096a50d82f23a8ab4360f874c2a5fed2f53035ed2"
+          },
+          "class_info": {
+            "rowCount": 96,
+            "sha256": "35a8640287bbf5bf7d0ad798edf0f896e9847fc79a2ce624984cabbbc7f14750"
+          },
+          "class_intensive_times": {
+            "rowCount": 24,
+            "sha256": "41f184b9f7a1fc9a9d5a7abe67a807b1265cc4fb66cf16b7fc930ce08ca5cf66"
+          },
+          "class_times": {
+            "rowCount": 760,
+            "sha256": "1ac81ac10c9453693d2caaf5d66ddd97a8d3fca36e08800b5edb03518b5cf384"
+          },
+          "classes": {
+            "rowCount": 96,
+            "sha256": "22f88f46fe2c6d5160f28cfb638ccdc126a2a75858a53725012075e8ea14e9bb"
+          },
+          "gs_team": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "intensive_slot_states": {
+            "rowCount": 5,
+            "sha256": "eff2fd4f80e1144925f554ca4641b9b7cf30976f2700817b9f84e497cd381ba7"
+          },
+          "native_english_teachers": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "roster_columns": {
+            "rowCount": 288,
+            "sha256": "6d72b36ba4e8db1e01a0e417ac0acaa6fd5f5dcf9d5bdb7287fe9d9873164473"
+          },
+          "roster_data": {
+            "rowCount": 7200,
+            "sha256": "ef8861330825eb670d0d550a51e390bd5603b8bfd33e1c5291e8c7ed03a0467f"
+          },
+          "schedule_testing_blocks": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "speaking_eval_data": {
+            "rowCount": 600,
+            "sha256": "f51e068e50ed2eb96a7baca6d40aeb7d07baf8b6ff170cbda1f81e3dc2ff2a5a"
+          },
+          "speaking_evaluations": {
+            "rowCount": 20,
+            "sha256": "60e9f995be7dcf1f8f38a94a62c792d73fcd210ed3ca6526ff223c51d30f1c3a"
+          },
+          "teachers": {
+            "rowCount": 24,
+            "sha256": "1f1ed0e795309f5bd19f2d80b931a0fa2f9c8c337cb2f4f77db4781031654392"
+          },
+          "testing_classes": {
+            "rowCount": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "class96Identity": [
+          96,
+          "Heavy Fixture Class 096",
+          "M2",
+          "Level 01"
+        ]
+      },
+      "derivedAfterOriginalDelete": {
+        "classes": 96,
+        "classInfoRows": 96,
+        "regularRows": 760,
+        "class96RegularRows": 0,
+        "classesWithoutRegularRows": 1,
+        "intensiveRows": 24,
+        "classIntensiveTimesSha256": "41f184b9f7a1fc9a9d5a7abe67a807b1265cc4fb66cf16b7fc930ce08ca5cf66",
+        "integrityCheck": [
+          "ok"
+        ],
+        "foreignKeyCheck": []
+      },
+      "class96TestingRowsAbsentInSourceAndDerived": true,
+      "classIntensiveScheduleUnchangedSinceOriginalDerivation": true,
+      "expectedVisibleTabCountsWithoutDayFilter": {
+        "active_schedule": 95,
+        "all_classes": 96
+      }
+    }
+  },
+  "next": [
+    {
+      "runId": "all-proof",
+      "requestedScope": "AllClasses",
+      "uiScopeValue": "All Classes",
+      "targetCount": 1,
+      "targetNames": [
+        "M2 Level 01 • No time"
+      ],
+      "databaseScope": "all_classes",
+      "databaseClasses": 96,
+      "databaseRegularRows": 760,
+      "databaseClassesWithoutRegularRows": 1,
+      "targetRegularRows": 0,
+      "integrityCheck": [
+        "ok"
+      ],
+      "processStopped": true,
+      "exitCode": 0,
+      "workspaceSha256Before": "c5f78d495ba0963170695c2395f9c00c26bed18a00ba38fe1b74c0b419006e3e",
+      "workspaceSha256After": "18779fbe147c4385376eb5c0ea9ee502bcf66ba8ade5144732871e021b0f7b8a",
+      "screenshotSha256": "f71816658ae2c3cd3842c0a3ba1cee9ee507050f1f61a5a9bc02527e5628abe1",
+      "pixelWidth": 1298,
+      "pixelHeight": 947
+    },
+    {
+      "runId": "all-proof-relaunch",
+      "requestedScope": "Keep",
+      "uiScopeValue": "All Classes",
+      "targetCount": 1,
+      "targetNames": [
+        "M2 Level 01 • No time"
+      ],
+      "databaseScope": "all_classes",
+      "databaseClasses": 96,
+      "databaseRegularRows": 760,
+      "databaseClassesWithoutRegularRows": 1,
+      "targetRegularRows": 0,
+      "integrityCheck": [
+        "ok"
+      ],
+      "processStopped": true,
+      "exitCode": 0,
+      "workspaceSha256Before": "18779fbe147c4385376eb5c0ea9ee502bcf66ba8ade5144732871e021b0f7b8a",
+      "workspaceSha256After": "18779fbe147c4385376eb5c0ea9ee502bcf66ba8ade5144732871e021b0f7b8a",
+      "screenshotSha256": "8bb753061b5fb3af54cf8a6a7be09cf8beb04d6e7b7421229c024a7a0488917b",
+      "pixelWidth": 1298,
+      "pixelHeight": 947
+    },
+    {
+      "runId": "active-proof",
+      "requestedScope": "ActiveSchedule",
+      "uiScopeValue": "Active Schedule",
+      "targetCount": 0,
+      "targetNames": [],
+      "databaseScope": "active_schedule",
+      "databaseClasses": 96,
+      "databaseRegularRows": 760,
+      "databaseClassesWithoutRegularRows": 1,
+      "targetRegularRows": 0,
+      "integrityCheck": [
+        "ok"
+      ],
+      "processStopped": true,
+      "exitCode": 0,
+      "workspaceSha256Before": "18779fbe147c4385376eb5c0ea9ee502bcf66ba8ade5144732871e021b0f7b8a",
+      "workspaceSha256After": "5f40e60018a946c1209ee2c08641f433220e922043245e2d9d4b94cfd1123cd1",
+      "screenshotSha256": "794639276665e8a97148333fab80edd06102800fd69563d5a7cf32e421efe6ff",
+      "pixelWidth": 1298,
+      "pixelHeight": 947
+    },
+    {
+      "runId": "active-proof-relaunch",
+      "requestedScope": "Keep",
+      "uiScopeValue": "Active Schedule",
+      "targetCount": 0,
+      "targetNames": [],
+      "databaseScope": "active_schedule",
+      "databaseClasses": 96,
+      "databaseRegularRows": 760,
+      "databaseClassesWithoutRegularRows": 1,
+      "targetRegularRows": 0,
+      "integrityCheck": [
+        "ok"
+      ],
+      "processStopped": true,
+      "exitCode": 0,
+      "workspaceSha256Before": "5f40e60018a946c1209ee2c08641f433220e922043245e2d9d4b94cfd1123cd1",
+      "workspaceSha256After": "5f40e60018a946c1209ee2c08641f433220e922043245e2d9d4b94cfd1123cd1",
+      "screenshotSha256": "571dd84472ff64b9b02a4f0841a8f135d02fa8a1f5b953694345f01cf7ecfd2c",
+      "pixelWidth": 1298,
+      "pixelHeight": 947
+    }
+  ],
+  "legacy": {
+    "application": "Legacy ClassMngr",
+    "runId": "scope-proof-en_US-light",
+    "settingsRoot": "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\settings",
+    "childEnvironmentVerified": true,
+    "mainWindowGeometry": {
+      "method": "PID-owned UIA WindowPattern.SetWindowVisualState(Maximized)",
+      "pid": 24540,
+      "hwnd": "0x6C0C68",
+      "hwndPid": 24540,
+      "boundsBefore": [
+        1117,
+        362,
+        2723,
+        1709
+      ],
+      "boundsAfter": [
+        -9,
+        -9,
+        3849,
+        2109
+      ],
+      "confirmedMaximized": true,
+      "atUtc": "2026-11-29T00:46:38.2734518+00:00"
+    },
+    "scopeTransitions": [
+      {
+        "pageCapture": "active-initial",
+        "expectedScope": "active_schedule",
+        "allClassesRadio": "Off",
+        "activeScheduleRadio": "On",
+        "targetTabCount": 0,
+        "targetTabNames": [],
+        "targetTabIsOffscreen": null,
+        "tabCount": 95,
+        "targetPresenceMatchedExpected": true,
+        "databaseScope": "active_schedule",
+        "databaseRegularRows": 760,
+        "databaseClassesWithoutRegularRows": 1,
+        "targetRegularRows": 0,
+        "integrityCheck": [
+          "ok"
+        ],
+        "screenshotSha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+        "pixelWidth": 3858,
+        "pixelHeight": 2118
+      },
+      {
+        "pageCapture": "all-selected",
+        "expectedScope": "all_classes",
+        "allClassesRadio": "On",
+        "activeScheduleRadio": "Off",
+        "targetTabCount": 1,
+        "targetTabNames": [
+          "M2 Level 01 • No time"
+        ],
+        "targetTabIsOffscreen": false,
+        "tabCount": 96,
+        "targetPresenceMatchedExpected": true,
+        "databaseScope": "all_classes",
+        "databaseRegularRows": 760,
+        "databaseClassesWithoutRegularRows": 1,
+        "targetRegularRows": 0,
+        "integrityCheck": [
+          "ok"
+        ],
+        "screenshotSha256": "aa84a4c7265cceb6743619c4806a0b487b8246513d8713ca22cf30086fdc6aa8",
+        "pixelWidth": 3858,
+        "pixelHeight": 2118
+      },
+      {
+        "pageCapture": "active-restored",
+        "expectedScope": "active_schedule",
+        "allClassesRadio": "Off",
+        "activeScheduleRadio": "On",
+        "targetTabCount": 0,
+        "targetTabNames": [],
+        "targetTabIsOffscreen": null,
+        "tabCount": 95,
+        "targetPresenceMatchedExpected": true,
+        "databaseScope": "active_schedule",
+        "databaseRegularRows": 760,
+        "databaseClassesWithoutRegularRows": 1,
+        "targetRegularRows": 0,
+        "integrityCheck": [
+          "ok"
+        ],
+        "screenshotSha256": "7bc5db70b9fef3ac78487d400a376860171bcaba90205fa138fad7187e0163ec",
+        "pixelWidth": 3858,
+        "pixelHeight": 2118
+      }
+    ],
+    "processStopped": true,
+    "exitCode": 0,
+    "sourceFixtureSha256Before": "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "sourceFixtureSha256After": "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "workspaceSha256Before": "15e8e672da3540596712da4c6ff3e205e8cb6355b22b71a11411631e98d7bc51",
+    "workspaceSha256After": "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900"
+  },
+  "ctest": {
+    "count": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "ids": [
+      307,
+      337,
+      349,
+      609
+    ],
+    "visualCapture345Run": false,
+    "fullSuiteRun": false
+  },
+  "previousCandidatePackage": {
+    "path": "captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final",
+    "fileCount": 95,
+    "sha256sumEntries": 94,
+    "allChecksumsVerified": true,
+    "attemptRootsR1ThroughR6Preserved": true,
+    "ctest345OutputDirectoryTouched": false
+  },
+  "trackedDiff": [],
+  "verifiedAtUtc": "2026-11-29T01:03:53.6277266+00:00"
+}

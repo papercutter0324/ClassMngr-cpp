@@ -4,6 +4,42 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-29 - Candidate 60 Windows x64 Classes Navigator visibility scope
+
+Accepted C60 after independent review for focused Windows x64 visibility-scope
+behavior and workspace persistence. No production source or test files changed.
+The standard `build/windows-x64-debug` Debug build succeeded for
+`ClassMngrNextResourcePackage`, `ClassMngrNext`, and the policy, page,
+workspace-store, and class-visibility preference-port test targets. The first
+two build attempts were denied access; the same standard-folder build succeeded
+under reviewed elevated execution. CTests #307, #337, #349, and #609 passed
+4/4 in 12.04 seconds; the independent review reran those four tests by stable
+name and passed 4/4 in 10.96 seconds. CTest #345, which writes to the fixed
+Classes Navigator visual-capture directory, and the full suite were not run.
+
+On an isolated copy of the 96-class workspace, Next showed Active Schedule by
+default, then persisted `all_classes` and `active_schedule` across separate
+process relaunches. Four Next captures cover en_US/ko_KR and light/dark at
+1298×947. The ko_KR-light visual-only run began with a workspace file hash
+different from the source fixture; its non-`app_settings` table fingerprints
+matched the source, so it supports language/theme and selected-scope appearance,
+not a byte-identical workspace seed. Persistence is established by the
+separate behavior run. See the [candidate evidence package](../../captures/next-c60-classes-navigator-windows-x64-20261129/candidate-final/).
+
+The supplemental behavior package uses a disposable derived workspace. It
+removes only class 96's eight Regular `class_times` rows, preserving all 96
+classes, 760 Regular rows, and 24 Intensive rows. The source fixture stayed
+unchanged; SQLite integrity passed and the foreign-key check was empty. With
+Regular selected and no day filters, both Next and Legacy showed 95 classes in
+Active Schedule (omitting `M2 Level 01 • No time`) and 96 in All Classes
+(including it). Next persisted both scopes across relaunch. Legacy radio and
+Classes-page captures verify the same scope change and persistence on this
+single en_US/light fixture. The [scope-delta evidence package](../../captures/next-c60-classes-navigator-windows-x64-20261129-scope-delta/)
+contains the derived-fixture record and captures. Legacy captures are maximized
+at 3858×2118 and its Preferences captures are 1184×965; no whole-page or
+pixel-parity claim is made. The worktree source fixture and user workspace were
+not modified.
+
 ### 2026-11-29 - Candidate 59 Windows x64 Schedule page-owned Preferences
 
 Accepted C59 after independent review for focused Windows x64 Schedule

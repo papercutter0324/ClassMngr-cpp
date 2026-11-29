@@ -1,0 +1,17 @@
+{
+    "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\en_US-dark\\runs\\classes-all\\screenshots\\classes-en_US-dark-classes-all.png",
+    "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+    "returnValue":  true,
+    "windowHandle":  "0x1F0A5C",
+    "pid":  3920,
+    "bounds":  [
+                   1271,
+                   562,
+                   2569,
+                   1509
+               ],
+    "pixelWidth":  1298,
+    "pixelHeight":  947,
+    "sha256":  "d152fb67c2d54d9fc95be3cd86071085f03e5f03a88241dc5999d8bc1bb71970",
+    "bytes":  152577
+}

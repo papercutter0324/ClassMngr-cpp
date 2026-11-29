@@ -1,0 +1,5 @@
+{
+    "error":  "Expected one visible UIA target name=\u0027Close\u0027 type=\u0027ControlType.Button\u0027 id=\u0027\u0027 for PID 42388; found 3.",
+    "stack":  "at Find-Name, D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\legacy-comparison\\legacy_compare.ps1: line 23\r\nat \u003cScriptBlock\u003e, D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\legacy-comparison\\legacy_compare.ps1: line 49",
+    "atUtc":  "2026-11-28T23:54:01.2965598+00:00"
+}

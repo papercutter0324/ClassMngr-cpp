@@ -1,0 +1,26 @@
+[
+    {
+        "handle":  5768958,
+        "processId":  42388,
+        "ownerHandle":  4524560,
+        "visible":  true,
+        "className":  "Qt6120dQWindowIcon",
+        "title":  "Preferences",
+        "left":  1486,
+        "top":  662,
+        "right":  2670,
+        "bottom":  1627
+    },
+    {
+        "handle":  4524560,
+        "processId":  42388,
+        "ownerHandle":  0,
+        "visible":  true,
+        "className":  "Qt6120dQWindowIcon",
+        "title":  "ClassMngr",
+        "left":  1117,
+        "top":  362,
+        "right":  2723,
+        "bottom":  1709
+    }
+]

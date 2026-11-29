@@ -1,0 +1,35 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "behavior",
+    "runId":  "scope-all-first",
+    "pid":  42556,
+    "processStopped":  true,
+    "exitCode":  0,
+    "closeMainWindowReturned":  true,
+    "forceKilled":  false,
+    "workspaceSha256Before":  "5fd8c5f5ba7248fabf37b14d002d11ff2e45274a25c0213d6f353b12021f5ff7",
+    "workspaceSha256After":  "7f0c36105622d87a2fd84c603baf879924902c2ddfc2960ffab444a5e7c322b2",
+    "workspaceUnchanged":  false,
+    "settingsIniSha256Before":  "6a63a853d432973ba093ac270810f77b136eeb79e7474299612ede61f2cdd986",
+    "settingsIniSha256After":  "6a63a853d432973ba093ac270810f77b136eeb79e7474299612ede61f2cdd986",
+    "settingsIniPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\behavior\\settings\\PaperCloud\\ClassMngr.ini",
+    "childSettingsRootVerified":  true,
+    "screenshot":  {
+                       "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\behavior\\runs\\scope-all-first\\screenshots\\classes-behavior-scope-all-first.png",
+                       "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                       "returnValue":  true,
+                       "windowHandle":  "0x490B92",
+                       "pid":  42556,
+                       "bounds":  [
+                                      1271,
+                                      562,
+                                      2569,
+                                      1509
+                                  ],
+                       "pixelWidth":  1298,
+                       "pixelHeight":  947,
+                       "sha256":  "2196ab475b7a970f332fc1de5d045f550764a859c21210b53da91805facb2180",
+                       "bytes":  155402
+                   },
+    "completedAtUtc":  "2026-11-28T23:33:32.2941823Z"
+}

@@ -1,0 +1,22 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "application":  "Legacy ClassMngr",
+    "pid":  24540,
+    "processStopped":  true,
+    "exitCode":  0,
+    "executableSha256":  "7cf3b81353cd111a4338c2d8637708d0719bfa794939d83ee8ce2fb95b484ffc",
+    "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\settings",
+    "childSettingsRootVerified":  true,
+    "settingsIniSha256Before":  "67436adb759cd40645af4481ef5ebafb4f8053499ff10ba00cd1e014cde15152",
+    "settingsIniSha256After":  "67436adb759cd40645af4481ef5ebafb4f8053499ff10ba00cd1e014cde15152",
+    "workspaceSha256Before":  "15e8e672da3540596712da4c6ff3e205e8cb6355b22b71a11411631e98d7bc51",
+    "workspaceSha256After":  "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900",
+    "sourceFixtureSha256Before":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "sourceFixtureSha256After":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "sourceFixtureUnchanged":  true,
+    "finalWorkspaceScope":  "active_schedule",
+    "finalWorkspaceIntegrity":  [
+                                    "ok"
+                                ],
+    "completedAtUtc":  "2026-11-29T00:49:16.2017891+00:00"
+}

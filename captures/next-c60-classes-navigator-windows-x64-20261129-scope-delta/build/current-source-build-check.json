@@ -1,0 +1,14 @@
+﻿{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "head":  "81e4c6e94248f91c8c7a456b818a3dd771964664",
+    "trackedDiff":  [
+
+                    ],
+    "sourceFixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "derivedWorkspaceFinalSha256":  "909666b14ecbbc11f6e7203c6c2ad1da11172f6923146542d7926b6665256900",
+    "nextExecutableSha256":  "eeff0bd5b5d62600484a5c2134f9b1b2be8d718a10578b86490ee21869544d64",
+    "legacyExecutableSha256":  "7cf3b81353cd111a4338c2d8637708d0719bfa794939d83ee8ce2fb95b484ffc",
+    "buildDirectory":  "build/windows-x64-debug",
+    "noSourceOrTestChanges":  true,
+    "currentCommitMatchesAcceptedBuild":  "81e4c6e94248f91c8c7a456b818a3dd771964664"
+}

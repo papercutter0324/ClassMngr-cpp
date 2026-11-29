@@ -1,0 +1,17 @@
+{
+    "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\behavior\\runs\\scope-active-change\\screenshots\\classes-behavior-scope-active-change.png",
+    "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+    "returnValue":  true,
+    "windowHandle":  "0x360C66",
+    "pid":  21352,
+    "bounds":  [
+                   1271,
+                   562,
+                   2569,
+                   1509
+               ],
+    "pixelWidth":  1298,
+    "pixelHeight":  947,
+    "sha256":  "45e951e3c395d1b2457e99b2359161dda1a114df11dae4ca51758fef46d98f77",
+    "bytes":  155903
+}

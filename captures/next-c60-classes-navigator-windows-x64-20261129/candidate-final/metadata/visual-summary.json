@@ -1,0 +1,63 @@
+﻿{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "captures":  [
+                     {
+                         "context":  "en_US-light",
+                         "requestedScope":  "AllClasses",
+                         "visibleScopeValue":  "All Classes",
+                         "localeTextObserved":  "All Classes",
+                         "uiNamedListItems":  12,
+                         "workspaceScope":  "all_classes",
+                         "classCount":  96,
+                         "classesWithoutRegularRows":  0,
+                         "pixelWidth":  1298,
+                         "pixelHeight":  947,
+                         "sha256":  "2196ab475b7a970f332fc1de5d045f550764a859c21210b53da91805facb2180",
+                         "captureMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)"
+                     },
+                     {
+                         "context":  "en_US-dark",
+                         "requestedScope":  "AllClasses",
+                         "visibleScopeValue":  "All Classes",
+                         "localeTextObserved":  "All Classes",
+                         "uiNamedListItems":  12,
+                         "workspaceScope":  "all_classes",
+                         "classCount":  96,
+                         "classesWithoutRegularRows":  0,
+                         "pixelWidth":  1298,
+                         "pixelHeight":  947,
+                         "sha256":  "d152fb67c2d54d9fc95be3cd86071085f03e5f03a88241dc5999d8bc1bb71970",
+                         "captureMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)"
+                     },
+                     {
+                         "context":  "ko_KR-light",
+                         "requestedScope":  "AllClasses",
+                         "visibleScopeValue":  "ëª¨ë“  ìˆ˜ì—…",
+                         "localeTextObserved":  "모든 수업",
+                         "uiNamedListItems":  11,
+                         "workspaceScope":  "all_classes",
+                         "classCount":  96,
+                         "classesWithoutRegularRows":  0,
+                         "pixelWidth":  1298,
+                         "pixelHeight":  947,
+                         "sha256":  "9ced6982981bcb326ec0bd92d165d11176e2314484f7d432e8d7d03a32126c91",
+                         "captureMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)"
+                     },
+                     {
+                         "context":  "ko_KR-dark",
+                         "requestedScope":  "AllClasses",
+                         "visibleScopeValue":  "ëª¨ë“  ìˆ˜ì—…",
+                         "localeTextObserved":  "모든 수업",
+                         "uiNamedListItems":  11,
+                         "workspaceScope":  "all_classes",
+                         "classCount":  96,
+                         "classesWithoutRegularRows":  0,
+                         "pixelWidth":  1298,
+                         "pixelHeight":  947,
+                         "sha256":  "a143df02f11e31b2549e4eb5ff2b4bb0665c8fda92a19eeecb52930cf32192f3",
+                         "captureMethod":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)"
+                     }
+                 ],
+    "renderedRowsExpectedToDiffer":  false,
+    "reason":  "The large fixture has no classes without regular schedule rows; scope changes have no eligible rows to add/remove in this dataset."
+}

@@ -1,0 +1,66 @@
+{
+    "name":  "active-restored",
+    "allClassesState":  "Off",
+    "activeScheduleState":  "On",
+    "allClasses":  {
+                       "automationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationAllClasses",
+                       "name":  "All Classes",
+                       "controlType":  "ControlType.RadioButton",
+                       "className":  "QRadioButton",
+                       "frameworkId":  "Qt",
+                       "processId":  24540,
+                       "nativeWindowHandle":  0,
+                       "isEnabled":  true,
+                       "isOffscreen":  false,
+                       "helpText":  "",
+                       "value":  "",
+                       "selection":  [
+
+                                     ],
+                       "rectangle":  {
+                                         "x":  1561,
+                                         "y":  868,
+                                         "width":  1033,
+                                         "height":  28
+                                     }
+                   },
+    "activeSchedule":  {
+                           "automationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationActiveSchedule",
+                           "name":  "Active Schedule",
+                           "controlType":  "ControlType.RadioButton",
+                           "className":  "QRadioButton",
+                           "frameworkId":  "Qt",
+                           "processId":  24540,
+                           "nativeWindowHandle":  0,
+                           "isEnabled":  true,
+                           "isOffscreen":  false,
+                           "helpText":  "",
+                           "value":  "",
+                           "selection":  [
+
+                                         ],
+                           "rectangle":  {
+                                             "x":  1561,
+                                             "y":  912,
+                                             "width":  1033,
+                                             "height":  28
+                                         }
+                       },
+    "capture":  {
+                    "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\runs\\scope-proof-en_US-light\\screenshots\\preferences-active-restored.png",
+                    "method":  "PID-verified PrintWindow flags=2",
+                    "hwnd":  "0x730B92",
+                    "pid":  24540,
+                    "bounds":  [
+                                   1486,
+                                   662,
+                                   2670,
+                                   1627
+                               ],
+                    "pixelWidth":  1184,
+                    "pixelHeight":  965,
+                    "sha256":  "ade154bf409ba2412b955f8b2c2d9a26258cb44d19df266b96e7d375262fcd7c",
+                    "bytes":  84950
+                },
+    "atUtc":  "2026-11-29T00:48:45.5732099+00:00"
+}

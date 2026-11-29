@@ -1,0 +1,13 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "capturedAtUtc":  "2026-11-28T23:08:43.0374469Z",
+    "branch":  "Qt-Rewrite",
+    "revision":  "81e4c6e94248f91c8c7a456b818a3dd771964664",
+    "evidenceRootCreatedAfterAbsentCheck":  true,
+    "sourceFixture":  "docs/qt-rewrite/visual-baseline/release/large-classes-visual-states/generated-large-classes-visual.tps",
+    "sourceFixtureBytes":  622592,
+    "sourceFixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+    "settingsRootEnvironmentVariablePresent":  false,
+    "userRegistrySettingsKeyPresent":  false,
+    "ctest345OutputFilesBefore":  null
+}

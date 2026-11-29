@@ -1,0 +1,902 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "ko_KR-light",
+    "runId":  "classes-all",
+    "pid":  9356,
+    "mainWindowHandle":  "0x500548",
+    "mainWindowTitle":  "ClassMngr Next",
+    "mainWindowRect":  [
+                           1271,
+                           562,
+                           2569,
+                           1509
+                       ],
+    "startupNavigationItems":  [
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "내 작업 공간",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  711,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "일정",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  748,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "캘린더",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  786,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "내 수업",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  823,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "수업",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  861,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "말하기 평가",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  898,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "수업 전송",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  936,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "대체 수업 준비",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  973,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "공동 교사",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  1011,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "캠퍼스 직원",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  1048,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "유용한 링크",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  1086,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "캠퍼스 디렉터리",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  1123,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "초기 설정",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  1161,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "문서",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1307,
+                                                         "y":  1198,
+                                                         "width":  285,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "안내서",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1322,
+                                                         "y":  1236,
+                                                         "width":  270,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "수업 계획",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1337,
+                                                         "y":  1273,
+                                                         "width":  255,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "PowerPoint 단축키",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1337,
+                                                         "y":  1311,
+                                                         "width":  255,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "수업 템플릿",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1322,
+                                                         "y":  1348,
+                                                         "width":  270,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "말하기 / 쓰기",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1337,
+                                                         "y":  1386,
+                                                         "width":  255,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "기능 / TBL",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1337,
+                                                         "y":  1423,
+                                                         "width":  255,
+                                                         "height":  37
+                                                     }
+                                   },
+                                   {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                       "name":  "학생 주도 활동",
+                                       "controlType":  "ControlType.TreeItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  1337,
+                                                         "y":  1461,
+                                                         "width":  255,
+                                                         "height":  37
+                                                     }
+                                   }
+                               ],
+    "classesNavigationTarget":  {
+                                    "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree",
+                                    "name":  "수업",
+                                    "controlType":  "ControlType.TreeItem",
+                                    "className":  "",
+                                    "frameworkId":  "Qt",
+                                    "processId":  9356,
+                                    "nativeWindowHandle":  0,
+                                    "isEnabled":  true,
+                                    "isOffscreen":  false,
+                                    "helpText":  "",
+                                    "value":  "",
+                                    "selection":  [
+
+                                                  ],
+                                    "rectangle":  {
+                                                      "x":  1307,
+                                                      "y":  861,
+                                                      "width":  285,
+                                                      "height":  37
+                                                  }
+                                },
+    "page":  {
+                 "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage",
+                 "name":  "",
+                 "controlType":  "ControlType.Group",
+                 "className":  "QWidget",
+                 "frameworkId":  "Qt",
+                 "processId":  9356,
+                 "nativeWindowHandle":  0,
+                 "isEnabled":  true,
+                 "isOffscreen":  false,
+                 "helpText":  "",
+                 "value":  "",
+                 "selection":  [
+
+                               ],
+                 "rectangle":  {
+                                   "x":  1617,
+                                   "y":  641,
+                                   "width":  942,
+                                   "height":  858
+                               }
+             },
+    "scopeControl":  {
+                         "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorVisibilityScope",
+                         "name":  "",
+                         "controlType":  "ControlType.ComboBox",
+                         "className":  "QComboBox",
+                         "frameworkId":  "Qt",
+                         "processId":  9356,
+                         "nativeWindowHandle":  0,
+                         "isEnabled":  true,
+                         "isOffscreen":  false,
+                         "helpText":  "",
+                         "value":  "모든 수업",
+                         "selection":  [
+
+                                       ],
+                         "rectangle":  {
+                                           "x":  2022,
+                                           "y":  717,
+                                           "width":  181,
+                                           "height":  47
+                                       }
+                     },
+    "scopeControlDescendants":  [
+
+                                ],
+    "scopeDropdownEvidence":  null,
+    "scopeAction":  {
+                        "action":  "select-class-visibility-scope",
+                        "requested":  "AllClasses",
+                        "optionIndex":  0,
+                        "selectedOptionName":  "모든 수업",
+                        "method":  "PID-verified PostMessage to visible QComboBox popup",
+                        "pid":  9356,
+                        "popupHwnd":  "0x4307E4",
+                        "popupRect":  [
+                                          2023,
+                                          764,
+                                          2204,
+                                          864
+                                      ],
+                        "option":  {
+                                       "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorVisibilityScope.QComboBoxListView",
+                                       "name":  "모든 수업",
+                                       "controlType":  "ControlType.ListItem",
+                                       "className":  "",
+                                       "frameworkId":  "Qt",
+                                       "processId":  9356,
+                                       "nativeWindowHandle":  0,
+                                       "isEnabled":  true,
+                                       "isOffscreen":  false,
+                                       "helpText":  "",
+                                       "value":  "",
+                                       "selection":  [
+
+                                                     ],
+                                       "rectangle":  {
+                                                         "x":  2025,
+                                                         "y":  766,
+                                                         "width":  176,
+                                                         "height":  47
+                                                     }
+                                   },
+                        "screenCenter":  [
+                                             2113,
+                                             790
+                                         ],
+                        "clientCenter":  [
+                                             90,
+                                             26
+                                         ],
+                        "messages":  [
+                                         {
+                                             "message":  "WM_MOUSEMOVE",
+                                             "succeeded":  true,
+                                             "win32Error":  0
+                                         },
+                                         {
+                                             "message":  "WM_LBUTTONDOWN",
+                                             "succeeded":  true,
+                                             "win32Error":  0
+                                         },
+                                         {
+                                             "message":  "WM_LBUTTONUP",
+                                             "succeeded":  true,
+                                             "win32Error":  0
+                                         }
+                                     ],
+                        "previousValue":  "활성 일정",
+                        "atUtc":  "2026-11-28T23:39:17.4583459Z",
+                        "after":  {
+                                      "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorVisibilityScope",
+                                      "name":  "",
+                                      "controlType":  "ControlType.ComboBox",
+                                      "className":  "QComboBox",
+                                      "frameworkId":  "Qt",
+                                      "processId":  9356,
+                                      "nativeWindowHandle":  0,
+                                      "isEnabled":  true,
+                                      "isOffscreen":  false,
+                                      "helpText":  "",
+                                      "value":  "모든 수업",
+                                      "selection":  [
+
+                                                    ],
+                                      "rectangle":  {
+                                                        "x":  2022,
+                                                        "y":  717,
+                                                        "width":  181,
+                                                        "height":  47
+                                                    }
+                                  }
+                    },
+    "requestedScope":  "AllClasses",
+    "classListControl":  {
+                             "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                             "name":  "",
+                             "controlType":  "ControlType.List",
+                             "className":  "QListView",
+                             "frameworkId":  "Qt",
+                             "processId":  9356,
+                             "nativeWindowHandle":  0,
+                             "isEnabled":  true,
+                             "isOffscreen":  false,
+                             "helpText":  "",
+                             "value":  "",
+                             "selection":  [
+                                               "E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01"
+                                           ],
+                             "rectangle":  {
+                                               "x":  1647,
+                                               "y":  950,
+                                               "width":  375,
+                                               "height":  520
+                                           }
+                         },
+    "classListNamedDescendants":  [
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 01",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  952,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 02 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 17",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1000,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 02 • W/Th 5:00; Th/F 6:00; M/F 3:00; M/T 4:00 • Teacher 09",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1047,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 02 • W/Th 5:00; Th/F 6:00; M/F 3:00; M/T 4:00 • Teacher 01",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1095,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 02 • W/Th 5:00; Th/F 6:00; M/F 3:00; M/T 4:00 • Teacher 17",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1142,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 06 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 05",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1190,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 06 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 21",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1237,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 06 • Th/F 5:00; M/F 6:00; M/T 3:00; T/W 4:00 • Teacher 13",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1285,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 06 • W/Th 5:00; Th/F 6:00; M/F 3:00; M/T 4:00 • Teacher 05",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1332,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 06 • W/Th 5:00; Th/F 6:00; M/F 3:00; M/T 4:00 • Teacher 21",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1380,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      },
+                                      {
+                                          "automationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+                                          "name":  "E4 Level 02 • T/W 5:00; W/Th 6:00; Th/F 3:00; M/F 4:00 • Teacher 09",
+                                          "controlType":  "ControlType.ListItem",
+                                          "className":  "",
+                                          "frameworkId":  "Qt",
+                                          "processId":  9356,
+                                          "nativeWindowHandle":  0,
+                                          "isEnabled":  true,
+                                          "isOffscreen":  false,
+                                          "helpText":  "",
+                                          "value":  "",
+                                          "selection":  [
+
+                                                        ],
+                                          "rectangle":  {
+                                                            "x":  1650,
+                                                            "y":  1427,
+                                                            "width":  778,
+                                                            "height":  47
+                                                        }
+                                      }
+                                  ],
+    "observedAtUtc":  "2026-11-28T23:39:18.2259154Z"
+}

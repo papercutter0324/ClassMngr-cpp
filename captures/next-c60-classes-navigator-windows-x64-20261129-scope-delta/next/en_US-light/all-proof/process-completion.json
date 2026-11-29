@@ -1,0 +1,35 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "en_US-light",
+    "runId":  "all-proof",
+    "pid":  34792,
+    "processStopped":  true,
+    "exitCode":  0,
+    "closeMainWindowReturned":  true,
+    "forceKilled":  false,
+    "workspaceSha256Before":  "c5f78d495ba0963170695c2395f9c00c26bed18a00ba38fe1b74c0b419006e3e",
+    "workspaceSha256After":  "18779fbe147c4385376eb5c0ea9ee502bcf66ba8ade5144732871e021b0f7b8a",
+    "workspaceUnchanged":  false,
+    "settingsIniSha256Before":  "49140e0005adfecbf5f4b2787ba5ac9c32a3db6068d22793f0831c59d6c40779",
+    "settingsIniSha256After":  "49140e0005adfecbf5f4b2787ba5ac9c32a3db6068d22793f0831c59d6c40779",
+    "settingsIniPath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\runtime\\next\\settings\\PaperCloud\\ClassMngr.ini",
+    "childSettingsRootVerified":  true,
+    "screenshot":  {
+                       "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\runtime\\next\\runs\\all-proof\\screenshots\\classes-en_US-light-all-proof.png",
+                       "method":  "PrintWindow flags=2 (PW_RENDERFULLCONTENT)",
+                       "returnValue":  true,
+                       "windowHandle":  "0x600B92",
+                       "pid":  34792,
+                       "bounds":  [
+                                      1271,
+                                      562,
+                                      2569,
+                                      1509
+                                  ],
+                       "pixelWidth":  1298,
+                       "pixelHeight":  947,
+                       "sha256":  "f71816658ae2c3cd3842c0a3ba1cee9ee507050f1f61a5a9bc02527e5628abe1",
+                       "bytes":  152307
+                   },
+    "completedAtUtc":  "2026-11-29T00:19:08.4178576Z"
+}

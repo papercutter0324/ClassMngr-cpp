@@ -1,0 +1,21 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "context":  "behavior",
+    "runId":  "scope-all-relaunch",
+    "pid":  10360,
+    "classesPageVisible":  true,
+    "scopeControlAutomationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorVisibilityScope",
+    "scopeControlName":  "",
+    "scopeControlValue":  "All Classes",
+    "scopeControlSelection":  [
+
+                              ],
+    "classListAutomationId":  "QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classesNavigatorPage.classesNavigatorContentSplitter.QWidget.classesNavigatorClassList",
+    "classListNamedChildCount":  12,
+    "capturePath":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\behavior\\runs\\scope-all-relaunch\\screenshots\\classes-behavior-scope-all-relaunch.png",
+    "captureSha256":  "b4cae0d10bd78e784385b0ffb57d8798f09b630327d61f0222fcfdffe14c2b29",
+    "capturePixelWidth":  1298,
+    "capturePixelHeight":  947,
+    "scopeChanged":  false,
+    "requestedScope":  "Keep"
+}

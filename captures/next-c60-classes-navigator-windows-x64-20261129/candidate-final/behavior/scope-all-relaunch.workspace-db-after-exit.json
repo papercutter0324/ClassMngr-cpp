@@ -1,0 +1,96 @@
+{
+  "workspace": "captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\behavior\\workspace\\large-classes-visual.tps",
+  "classesNavigationVisibilityScope": "all_classes",
+  "classCount": 96,
+  "regularScheduleRows": 768,
+  "classesWithoutRegularRows": 0,
+  "classesWithoutNonemptyRegularTimes": 0,
+  "emptyRegularRows": 0,
+  "appSettingsKeys": [
+    "classes_navigation_class_selection_reset_policy",
+    "classes_navigation_day_filter_reset_policy",
+    "classes_navigation_visibility_scope",
+    "custom_colors",
+    "myInfo/campus",
+    "myInfo/name",
+    "myInfo/zoomLoginId",
+    "myInfo/zoomNotAvailable",
+    "myInfo/zoomPassword",
+    "schedule_display_mode",
+    "schedule_show_all_hours_v2",
+    "schedule_show_korean_teacher_english_names",
+    "schedule_show_weekends",
+    "schedule_testing_affects_m1",
+    "schedule_use_24h"
+  ],
+  "tableFingerprints": {
+    "app_settings": {
+      "rowCount": 15,
+      "sha256": "7df6ef71f77b4ceac1f35c57fb9e1fc32e8f833379df04158ffd1d4e2323d5b5"
+    },
+    "calendar_events": {
+      "rowCount": 180,
+      "sha256": "95dba7ad9928027a4beaddf98407093f5dab9a90923d1cb8c631039af426acbb"
+    },
+    "campuses": {
+      "rowCount": 3,
+      "sha256": "7d781a1c3f17196dded1373096a50d82f23a8ab4360f874c2a5fed2f53035ed2"
+    },
+    "class_info": {
+      "rowCount": 96,
+      "sha256": "35a8640287bbf5bf7d0ad798edf0f896e9847fc79a2ce624984cabbbc7f14750"
+    },
+    "class_intensive_times": {
+      "rowCount": 24,
+      "sha256": "41f184b9f7a1fc9a9d5a7abe67a807b1265cc4fb66cf16b7fc930ce08ca5cf66"
+    },
+    "class_times": {
+      "rowCount": 768,
+      "sha256": "06e070b7ec0a098d475aec44b004422a5f649589781cf19b343d3ff861eb53ff"
+    },
+    "classes": {
+      "rowCount": 96,
+      "sha256": "22f88f46fe2c6d5160f28cfb638ccdc126a2a75858a53725012075e8ea14e9bb"
+    },
+    "gs_team": {
+      "rowCount": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "intensive_slot_states": {
+      "rowCount": 5,
+      "sha256": "eff2fd4f80e1144925f554ca4641b9b7cf30976f2700817b9f84e497cd381ba7"
+    },
+    "native_english_teachers": {
+      "rowCount": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "roster_columns": {
+      "rowCount": 288,
+      "sha256": "6d72b36ba4e8db1e01a0e417ac0acaa6fd5f5dcf9d5bdb7287fe9d9873164473"
+    },
+    "roster_data": {
+      "rowCount": 7200,
+      "sha256": "ef8861330825eb670d0d550a51e390bd5603b8bfd33e1c5291e8c7ed03a0467f"
+    },
+    "schedule_testing_blocks": {
+      "rowCount": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "speaking_eval_data": {
+      "rowCount": 600,
+      "sha256": "f51e068e50ed2eb96a7baca6d40aeb7d07baf8b6ff170cbda1f81e3dc2ff2a5a"
+    },
+    "speaking_evaluations": {
+      "rowCount": 20,
+      "sha256": "60e9f995be7dcf1f8f38a94a62c792d73fcd210ed3ca6526ff223c51d30f1c3a"
+    },
+    "teachers": {
+      "rowCount": 24,
+      "sha256": "1f1ed0e795309f5bd19f2d80b931a0fa2f9c8c337cb2f4f77db4781031654392"
+    },
+    "testing_classes": {
+      "rowCount": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

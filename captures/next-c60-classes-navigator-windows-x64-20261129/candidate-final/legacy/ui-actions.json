@@ -1,0 +1,160 @@
+[
+    {
+        "action":  "launch",
+        "pid":  42388,
+        "mainHwnd":  "0x440A10",
+        "mainHwndPid":  42388,
+        "childSettingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129\\runtime\\legacy-comparison\\settings-r7",
+        "atUtc":  "2026-11-28T23:53:17.4996238+00:00"
+    },
+    {
+        "label":  "Open Classes page",
+        "pid":  42388,
+        "targetAutomationId":  "QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree",
+        "targetName":  "Classes",
+        "controlType":  "ControlType.TreeItem",
+        "targetRectangle":  [
+                                1167,
+                                486,
+                                126,
+                                26
+                            ],
+        "hwnd":  "0x440A10",
+        "hwndPid":  42388,
+        "clientPoint":  [
+                            104,
+                            99
+                        ],
+        "messages":  [
+                         "WM_MOUSEMOVE",
+                         "WM_LBUTTONDOWN",
+                         "WM_LBUTTONUP"
+                     ],
+        "messageReturns":  [
+                               true,
+                               true,
+                               true
+                           ],
+        "atUtc":  "2026-11-28T23:53:31.0514026+00:00"
+    },
+    {
+        "label":  "Open Edit menu",
+        "pid":  42388,
+        "targetAutomationId":  "QApplication.MainWindow.menubar.QAction",
+        "targetName":  "Edit",
+        "controlType":  "ControlType.MenuItem",
+        "targetRectangle":  [
+                                1178,
+                                400,
+                                56,
+                                35
+                            ],
+        "hwnd":  "0x440A10",
+        "hwndPid":  42388,
+        "clientPoint":  [
+                            80,
+                            18
+                        ],
+        "messages":  [
+                         "WM_MOUSEMOVE",
+                         "WM_LBUTTONDOWN",
+                         "WM_LBUTTONUP"
+                     ],
+        "messageReturns":  [
+                               true,
+                               true,
+                               true
+                           ],
+        "atUtc":  "2026-11-28T23:53:32.4758831+00:00"
+    },
+    {
+        "label":  "Open Preferences dialog",
+        "pid":  42388,
+        "targetAutomationId":  "QApplication.MainWindow.menubar.QAction.QMenu.preferencesAction",
+        "targetName":  "Preferences...",
+        "controlType":  "ControlType.MenuItem",
+        "targetRectangle":  [
+                                1180,
+                                631,
+                                278,
+                                37
+                            ],
+        "hwnd":  "0x440A10",
+        "hwndPid":  0,
+        "clientPoint":  [
+                            193,
+                            250
+                        ],
+        "messages":  [
+                         "WM_MOUSEMOVE",
+                         "WM_LBUTTONDOWN",
+                         "WM_LBUTTONUP"
+                     ],
+        "messageReturns":  [
+                               true,
+                               true,
+                               true
+                           ],
+        "atUtc":  "2026-11-28T23:53:34.4044440+00:00"
+    },
+    {
+        "label":  "Open Navigation Bar tab",
+        "pid":  42388,
+        "targetAutomationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_tabbar",
+        "targetName":  "Navigation Bar",
+        "controlType":  "ControlType.TabItem",
+        "targetRectangle":  [
+                                2311,
+                                722,
+                                206,
+                                46
+                            ],
+        "hwnd":  "0x5806FE",
+        "hwndPid":  42388,
+        "clientPoint":  [
+                            919,
+                            45
+                        ],
+        "messages":  [
+                         "WM_MOUSEMOVE",
+                         "WM_LBUTTONDOWN",
+                         "WM_LBUTTONUP"
+                     ],
+        "messageReturns":  [
+                               true,
+                               true,
+                               true
+                           ],
+        "atUtc":  "2026-11-28T23:53:34.7460949+00:00"
+    },
+    {
+        "label":  "Select All Classes",
+        "pid":  42388,
+        "targetAutomationId":  "QApplication.preferencesDialog.preferencesTabs.qt_tabwidget_stackedwidget.preferencesNavigationTab.QGroupBox.QGroupBox.preferencesNavigationAllClasses",
+        "targetName":  "All Classes",
+        "controlType":  "ControlType.RadioButton",
+        "targetRectangle":  [
+                                1561,
+                                868,
+                                1033,
+                                28
+                            ],
+        "hwnd":  "0x5806FE",
+        "hwndPid":  42388,
+        "clientPoint":  [
+                            583,
+                            182
+                        ],
+        "messages":  [
+                         "WM_MOUSEMOVE",
+                         "WM_LBUTTONDOWN",
+                         "WM_LBUTTONUP"
+                     ],
+        "messageReturns":  [
+                               true,
+                               true,
+                               true
+                           ],
+        "atUtc":  "2026-11-28T23:53:59.8638791+00:00"
+    }
+]

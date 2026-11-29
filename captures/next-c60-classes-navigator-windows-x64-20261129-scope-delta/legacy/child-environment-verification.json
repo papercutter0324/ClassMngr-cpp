@@ -1,0 +1,13 @@
+{
+    "taskId":  "P10-C60-CLASSES-NAVIGATOR-WIN64-CANDIDATE",
+    "application":  "Legacy ClassMngr",
+    "pid":  24540,
+    "executable":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-debug\\Debug\\ClassMngr.exe",
+    "executableSha256":  "7cf3b81353cd111a4338c2d8637708d0719bfa794939d83ee8ce2fb95b484ffc",
+    "settingsRootExpected":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\settings",
+    "settingsRootReadFromChildPeb":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r6\\runtime\\legacy\\settings",
+    "verifiedByPebReadProcessMemory":  true,
+    "workspace":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c60-classes-navigator-windows-x64-20261129-derived-scope-r2\\workspace\\derived-large-classes-visual.tps",
+    "workspaceSha256AtLaunch":  "15e8e672da3540596712da4c6ff3e205e8cb6355b22b71a11411631e98d7bc51",
+    "observedAtUtc":  "2026-11-29T00:46:38.2979707+00:00"
+}
