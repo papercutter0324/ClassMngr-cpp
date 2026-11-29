@@ -4,6 +4,18 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-30 - Candidate 61 Windows x64 profile dialogs (Computer Use approval timeout)
+
+The supported Computer Use workflow (`@oai/sky` via `node_repl`) was attempted
+once for `build/windows-x64-debug/Debug/ClassMngrNext.exe` after the skill
+guidance and required confirmations. The tool returned “Computer Use app
+approval timed out.” After reinitializing `@oai/sky`, a read-only check found no
+matching ClassMngrNext app or window. No UI input was sent; no workflow output
+or evidence artifact was produced. The app-specific registry subtree remained
+absent. C61 remains blocked before C62; Open cancel/open and focused tests
+remain verified, while Save As, Export, and interrupted recovery remain
+unqualified.
+
 ### 2026-11-30 - Candidate 61 Windows x64 profile dialogs (blocked follow-up)
 
 A fresh authorized Computer Use attempt launched the Windows x64 Debug

@@ -4,7 +4,7 @@
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Current, blocked - Open cancel/open and focused tests are verified; Save As, Export, and interrupted recovery remain unqualified pending a targetable ClassMngrNext window. |
+| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Current, blocked - Open cancel/open and focused tests are verified; the latest supported Computer Use attempt timed out before a targetable ClassMngrNext window. Save As, Export, and interrupted recovery remain unqualified. |
 | Candidate 62 - Windows signature-image picker | Queued - Verify picker interaction and persistence. |
 | Candidate 63 - Windows Teacher Birthday popup | Queued - Verify interaction and placement. |
 | Candidate 64 - Schedule long-entry hover and row order | Queued - Compare hover/accessibility behavior and row ordering. |

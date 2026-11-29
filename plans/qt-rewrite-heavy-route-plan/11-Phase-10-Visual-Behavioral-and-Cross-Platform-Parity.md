@@ -38,8 +38,9 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-30
-- Current note: Phase 10 is Blocked because the fresh Computer Use attempt did
-  not expose a targetable ClassMngrNext window. C61 remains the current
+- Current note: Phase 10 is Blocked after the supported Computer Use attempt
+  for C61 timed out awaiting app approval; a read-only check after reinitializing
+  the tool found no matching ClassMngrNext window. C61 remains the current
   candidate before C62. Open cancel/open and focused tests are verified; Save
   As, Export, and interrupted recovery remain unqualified. Candidates C62-C76
   remain queued; discovery is due at C75, and no following batch has been
