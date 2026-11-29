@@ -761,11 +761,35 @@ noCandidatesAndCandidateCancelStopBeforeDirtyResolution()
     QCOMPARE(request.defaultActionId->value(), std::string("cancel"));
     QCOMPARE(request.escapeActionId->value(), std::string("cancel"));
     QCOMPARE(request.actions.size(), std::size_t(3));
-    QVERIFY(request.informativeText.find("Teacher.tps") != std::string::npos);
-    QVERIFY(request.informativeText.find(
-                canceled.recovery.candidates.front().sourcePath.value()
-                )
-        != std::string::npos);
+    QVERIFY(request.informativeText.empty());
+    QVERIFY(request.informativeTextSourceText.has_value());
+    const std::string informativeTextTemplate =
+        "Candidates were found in:\n%1\n\n"
+        "Target and recovery-copy paths:\n\n%2";
+    QCOMPARE(request.informativeTextSourceText->source,
+             informativeTextTemplate);
+    QCOMPARE(request.informativeTextSourceText->arguments.size(),
+             std::size_t(2));
+    const auto& canceledPromptDirectory =
+        request.informativeTextSourceText->arguments.at(0);
+    QVERIFY(canceledPromptDirectory.kind
+            == Application::PromptTextArgumentKind::Literal);
+    QCOMPARE(canceledPromptDirectory.value,
+             canceled.recovery.activeDirectory.value());
+    const auto& canceledPromptCandidates =
+        request.informativeTextSourceText->arguments.at(1);
+    QVERIFY(canceledPromptCandidates.kind
+            == Application::PromptTextArgumentKind::Literal);
+    QCOMPARE(canceled.recovery.candidates.size(), std::size_t(2));
+    QCOMPARE(canceledPromptCandidates.value,
+             std::string("Teacher.tps\n")
+                 + canceled.recovery.candidates.at(0).targetPath.value()
+                 + "\n"
+                 + canceled.recovery.candidates.at(0).sourcePath.value()
+                 + "\n\nOther Teacher.tps\n"
+                 + canceled.recovery.candidates.at(1).targetPath.value()
+                 + "\n"
+                 + canceled.recovery.candidates.at(1).sourcePath.value());
     QCOMPARE(canceled.dialog.saveRequests.size(), std::size_t(0));
     QCOMPARE(canceled.prompt.unsavedRequests.size(), std::size_t(0));
     QCOMPARE(canceled.recovery.copyCalls, 0);
@@ -813,12 +837,32 @@ selectionShowsPathsUsesSafeCancelAndRetriesExistingDestination()
     QCOMPARE(harness.dialog.saveRequests.front().defaultSuffix,
              std::string("tps"));
     QVERIFY(!harness.dialog.saveRequests.front().confirmOverwrite);
-    QVERIFY(harness.prompt.candidateRequests.front().informativeText.find(
-                second.sourcePath.value()
-                ) != std::string::npos);
-    QVERIFY(harness.prompt.candidateRequests.front().informativeText.find(
-                second.targetPath.value()
-                ) != std::string::npos);
+    const auto& candidatePrompt =
+        harness.prompt.candidateRequests.front();
+    QVERIFY(candidatePrompt.informativeText.empty());
+    QVERIFY(candidatePrompt.informativeTextSourceText.has_value());
+    const std::string informativeTextTemplate =
+        "Candidates were found in:\n%1\n\n"
+        "Target and recovery-copy paths:\n\n%2";
+    QCOMPARE(candidatePrompt.informativeTextSourceText->source,
+             informativeTextTemplate);
+    QCOMPARE(candidatePrompt.informativeTextSourceText->arguments.size(),
+             std::size_t(2));
+    const auto& candidatePromptDirectory =
+        candidatePrompt.informativeTextSourceText->arguments.at(0);
+    QVERIFY(candidatePromptDirectory.kind
+            == Application::PromptTextArgumentKind::Literal);
+    QCOMPARE(candidatePromptDirectory.value, utf8(directory));
+    const auto& candidatePromptPaths =
+        candidatePrompt.informativeTextSourceText->arguments.at(1);
+    QVERIFY(candidatePromptPaths.kind
+            == Application::PromptTextArgumentKind::Literal);
+    QCOMPARE(candidatePromptPaths.value,
+             std::string("First.tps\n")
+                 + first.targetPath.value() + "\n" + first.sourcePath.value()
+                 + "\n\nSecond.tps\n"
+                 + second.targetPath.value() + "\n"
+                 + second.sourcePath.value());
     QVERIFY(!harness.recovery.createdPaths.empty());
     QVERIFY(harness.notifications.requests.size() >= 1);
     QCOMPARE(harness.notifications.requests.front().severity,
