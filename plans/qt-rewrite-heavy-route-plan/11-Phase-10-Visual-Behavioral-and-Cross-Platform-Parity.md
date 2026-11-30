@@ -37,38 +37,20 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Depends on: Phases 7 through 9
 - Blocks: Final release qualification
 - Owner: Unassigned
-- Last updated: 2026-11-30
-- Current note: At the user's direction, defer UI-dependent Candidates 61–63
-  until the end-of-phase exit gate while continuing independently verifiable
-  work. All three remain unaccepted. C61 still needs live Save As, Export, and
-  interrupted-recovery evidence. C62 still needs live Legacy/Next signature
-  picker interaction and persistence; the default current-source build failed
-  at `ZERO_CHECK` with FileTracker `E_ACCESSDENIED`, while the elevated attempt
-  is incomplete and existing executables have unverified provenance. C63's
-  offscreen captures can verify popup content/layout, but actual Windows desktop
-  placement remains open. C64 is accepted on its scoped offscreen criteria;
-  C65 is accepted on its scoped Legacy/Next accessibility criteria. C65's
-  focused tests passed 3/3 per app and Legacy passed 62/62, while the full Next
-  executable had two failures with no pre-change baseline to establish cause.
-  Those failures remain unresolved. C66 is accepted on its scoped artifact-level
-  criteria. Its 19-page old-reference/Legacy/Next pixel comparison matched;
-  native printing and external PDF-reader behavior remain outside that scope.
-  C67 is deferred to the end-of-phase exit gate and remains unaccepted: the real
-  path opens modal `PdfPrintDialog::exec()`/`QPrintDialog::exec()`, and this
-  Windows host has no configured printer or port. Existing print tests use
-  test hooks or PDF output and do not qualify native printing; no job was
-  submitted. C68 is also deferred and unaccepted: real PowerPoint COM
-  activation failed three times with HRESULT `0x80070520` before an app HWND/PID
-  or deck open, and no PDFs were produced. C69 is next on resume and has not
-  started; the user directed work to stop for handoff. C70–C76 remain in the
-  active batch, with next-batch discovery due at C75. See the [progress
-  log](11-Phase-10-Progress-Log.md) for evidence-integrity limits. Phase 9
-  remains incomplete, and the cross-platform Phase 10 exit gate remains
-  open.
-  Other page-owned preference surfaces, Schedule table-header clipping in the
-  C56 English screenshots, macOS x86_64 runtime, and broader parity gaps remain
-  open. See the [current slice-batch tracker](Current-Slice-Batches.md) for
-  live scope.
+- Last updated: 2026-12-01
+- Current note: At user direction, UI-dependent C61–C63 and C67–C68 are reopened
+  for attempts before the Phase 10 exit gate. C61's isolated live-app attempt is
+  blocked by Computer Use targetability/approval; no UI input or screenshot was
+  produced, so product behavior remains unobserved. Save As, Export, and
+  interrupted recovery remain unattempted, and C61 remains unaccepted. C62 is
+  next; C63 and C67–C68 remain queued and unaccepted. C64–C66 remain accepted on
+  their scoped criteria. C69 has not started. See the [progress
+  log](11-Phase-10-Progress-Log.md) for C61 attempt evidence and integrity
+  limits. Phase 9 remains incomplete, and the cross-platform Phase 10 exit gate
+  remains open. Other page-owned preference surfaces, Schedule table-header
+  clipping in the C56 English screenshots, macOS x86_64 runtime, and broader
+  parity gaps remain open. See the [current slice-batch
+  tracker](Current-Slice-Batches.md) for live scope.
 
 ### Slice batches
 

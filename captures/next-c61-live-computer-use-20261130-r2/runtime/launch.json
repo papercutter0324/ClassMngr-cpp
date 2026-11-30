@@ -1,0 +1,21 @@
+﻿{
+    "taskId":  "c61_live_workflows",
+    "launchTimeUtc":  "2026-11-30T14:48:39.5427470Z",
+    "pid":  34484,
+    "expectedExecutable":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\stage\\bin\\ClassMngrNext.exe",
+    "expectedExecutableSha256":  "58fe7ecf73f0066be8dfd8b227ef58395de2c76331ec7aca99b3a7283a39f01c",
+    "processStillRunning":  true,
+    "processPath":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\stage\\bin\\ClassMngrNext.exe",
+    "processStartTime":  "2026-11-30T14:48:34.4918992Z",
+    "mainWindowTitle":  "ClassMngr Next",
+    "mainWindowHandle":  984848,
+    "environment":  {
+                        "LOCALAPPDATA":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile\\Local",
+                        "HOME":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile\\Home",
+                        "CLASSMNGR_SETTINGS_ROOT":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\settings",
+                        "APPDATA":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile\\Roaming",
+                        "USERPROFILE":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile"
+                    },
+    "settingsIniHashAfterLaunch":  "66c57dafec5c7bebc1ce488a4da63f53a423bf64b67129b31e3d5bf01c0e98e8",
+    "registrySubtreePresentAfterLaunch":  false
+}

@@ -78,22 +78,19 @@ PowerPoint PID 11792 remained unchanged. The ownership guard/test build and
 focused policy test passed 3/3, but they do not qualify the real handoff. If
 COM creates a process but HWND resolution fails, the script aborts without
 quitting because ownership is unproven; a leftover new process is possible but
-was not observed. See the [C68 evidence package](../../captures/next-c68-powerpoint-com-handoff-windows-x64-20261130/README.md).
+was not observed. Its earlier evidence package is not present in this checkout.
 The user directed work to stop here; C69 is next on resume and is not started.
 
-C62's current-source attempt is recorded under
-`captures/next-c62-signature-picker-windows-x64-20261130/`. The default
-`build/windows-x64-debug` Debug build failed at `ZERO_CHECK` with MSBuild
-FileTracker `E_ACCESSDENIED` (exit code 1; see the [standard build log](../../captures/next-c62-signature-picker-windows-x64-20261130/build/logs/standard-build.log)
-and [exit record](../../captures/next-c62-signature-picker-windows-x64-20261130/build/logs/standard-build.exit-code.txt)).
-The [elevated retry log](../../captures/next-c62-signature-picker-windows-x64-20261130/build/logs/elevated-build.log)
-has no build summary or exit record and ends during compilation. `ClassMngr.exe` and
+C62's 2026-11-30 current-source attempt is historical; its package is not
+present in this checkout. The default `build/windows-x64-debug` Debug build
+failed at `ZERO_CHECK` with MSBuild
+FileTracker `E_ACCESSDENIED` (exit code 1). Its elevated retry log had no build
+summary or exit record and ended during compilation. `ClassMngr.exe` and
 `ClassMngrNext.exe` are present, but their timestamps and hashes do not prove
 that they came from a successful build of the current source. The preflight
 reported UI Automation assemblies absent; no picker screenshots or interaction
 outputs were produced. Therefore the Legacy and Next cancel/select/preview and
 saved-profile persistence flows remain unobserved, and C62 remains unaccepted.
-See the [attempt package](../../captures/next-c62-signature-picker-windows-x64-20261130/).
 
 ### 2026-11-30 - Candidate 61 Windows x64 UIA build preflight (blocked)
 
@@ -2500,3 +2497,34 @@ C34 outputs were unchanged; the fixed #331 output path remained absent and
 #331 was not run. See the [C44 run report](../../artifacts/phase10/p10-win-c44-subprep-information-output-20261128/run-report.md),
 [renderer repair evidence](../../artifacts/phase10/p10-win-c44-subprep-information-output-20261128/repair-evidence-20261128/),
 and [bootstrap resource-access diagnosis](../../artifacts/phase10/p10-win-c44-subprep-information-output-20261128/bootstrap-slot-diagnosis-20261128/).
+
+### 2026-12-01 - C61 live workflow attempt blocked; C62 next
+
+At source HEAD `7748212c4742dd4a0244483d8ed30895847e18f7`, the original
+Computer Use attempt staged and launched the isolated app. Independent
+integrity review matched all 12 listed-file hashes and all 198 staged resource
+hashes. The staged app and Next build executable both hash to
+`58fe7ecf73f0066be8dfd8b227ef58395de2c76331ec7aca99b3a7283a39f01c`.
+Review noted two metadata caveats: `launchTimeUtc` is 5.05 seconds after
+`processStartTime`, and `final-isolation-check.json` has no `taskId`.
+
+The first isolated process had a nonzero HWND, but `sky.list_apps` and
+`list_windows` exposed no targetable Next window, so no workflow input was sent.
+The retry's `sky.launch_app` targeted a temporary launcher that would set the
+isolated environment; app approval timed out and no child was spawned. A
+replacement Tester in a fresh agent also found no targetable Next window and
+stopped before direct launch because `LaunchAppInput` cannot pass the
+isolation environment; launching without it could use ordinary user settings.
+The original user-profile copy
+remained unchanged and the package registry subtree remained absent. The
+replacement package includes a `SHA256SUMS.txt` manifest for its three listed
+files, verified by its Tester. No UI action or screenshot was produced. This is
+a Computer Use/session limitation; no product behavior was observed. Save As,
+Export, and interrupted recovery
+remain unattempted, so C61 is unaccepted. See the [original r2 attempt
+package](../../captures/next-c61-live-computer-use-20261130-r2/README.md) and
+[replacement attempt package](../../captures/next-c61-live-computer-use-20261201-r1/README.md).
+
+At the latest user direction, C62 is next after this blocked attempt; C63 and
+C67–C68 are also reopened/queued for attempts. C64–C66 remain accepted on their
+scoped criteria. C69 has not started.

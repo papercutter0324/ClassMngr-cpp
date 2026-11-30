@@ -1,0 +1,23 @@
+﻿{
+    "taskId":  "c61_live_workflows",
+    "checkedAtUtc":  "2026-11-30T14:48:12.6098897Z",
+    "stageFileCount":  198,
+    "expectedRuntimeFileCount":  198,
+    "generatedSources":  {
+                             "translations":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\generated\\ClassMngrNext\\assets\\translations",
+                             "resourceAssets":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\generated\\ClassMngrNext\\Resources",
+                             "resourceCatalog":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\generated\\ClassMngrNext\\resource-catalog.json"
+                         },
+    "buildOnlyManifestExcluded":  "resource-manifest.json",
+    "missing":  [
+
+                ],
+    "extra":  [
+
+              ],
+    "mismatched":  [
+
+                   ],
+    "allResourcesMatch":  true,
+    "stageInventorySha256":  "b5a34ca22b3305e28e863dbb4988b1cddeb3beac01f800d5a8fa0d208274ab47"
+}

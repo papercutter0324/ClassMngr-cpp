@@ -5,21 +5,21 @@
 - Overall status: In progress
 - Default route: Heavy route
 - Branch scope: Qt-Rewrite
-- Last updated: 2026-11-30
+- Last updated: 2026-12-01
 - Current milestone: Phase 9 remains In progress and is not Complete. P9-17
   plateau and P9-18 cold cleanup remain failed and unaccepted for Phase 14.
   User deferred the remaining Phase 9 work to Phase 14 after Phase 13: P9-19
   plateau cleanup, conditional P9-20, P9-21, the full Windows x64 Debug CTest,
   and final packaged Release exit gates. None is accepted by deferral. Preserve
-  current Maps page retention and the original thresholds and formulas. The
-  user authorized Phase 10 to start after a passing focused Windows x64 Release
-  precheck. Phase 10 is In progress and stopped after Candidate 68 by user
-  direction. Candidates 61–63, 67, and 68 are deferred to the end-of-phase exit
-  gate and remain unaccepted; C69 is next on resume and has not started. Phase 9
-  remains incomplete. That precheck is not
-  a Phase 9 final Release gate.
-  Phase 14 remains Not started
-  until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
+  current Maps page retention and the original thresholds and formulas. Phase 9
+  remains incomplete; its focused Windows x64 Release precheck is not a final
+  Release gate. Phase 10 is In progress. At user direction, UI-dependent C61–C63
+  and C67–C68 are reopened for attempts before exit. C61 was attempted but is
+  blocked by Computer Use targetability/approval: no UI input or screenshot was
+  produced, so product behavior remains unobserved. Save As, Export, and
+  interrupted recovery remain unattempted; C61 is unaccepted. C62 is next; C63
+  and C67–C68 are queued. C64–C66 remain accepted on scoped criteria, and C69
+  has not started. Phase 14 remains Not started until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
   [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
   plan](15-Phase-14-Windows-Memory-Leak-Attribution.md).

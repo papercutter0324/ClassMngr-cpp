@@ -1,0 +1,44 @@
+﻿{
+    "taskId":  "c61_live_workflows",
+    "checkedAtUtc":  "2026-11-30T15:09:41.4955723Z",
+    "runtime":  "@oai/sky via node_repl",
+    "inventoryAfterLaunchAttempt":  {
+                                        "targetableNextWindows":  0,
+                                        "listWindowsCount":  12,
+                                        "targetableNextApps":  0
+                                    },
+    "supportedLaunchApi":  {
+                               "documentedProperties":  [
+                                                            "app"
+                                                        ],
+                               "environmentArgumentsSupported":  false,
+                               "documentedType":  "LaunchAppInput",
+                               "reference":  "computer-use/docs/api.md:50-52"
+                           },
+    "isolatedLauncher":  {
+                             "path":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\runtime\\ClassMngrNextIsolatedLauncher.exe",
+                             "sha256":  "b5606b8a458993e34a6c4153f653811e5562310f362fa756f631fb4f8cbfaf31",
+                             "directAppLaunchAttempted":  false,
+                             "builtUnder":  "runtime/"
+                         },
+    "skyLaunchAttempt":  {
+                             "app":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\runtime\\ClassMngrNextIsolatedLauncher.exe",
+                             "result":  "Computer Use app approval timed out",
+                             "launcherErrorCreated":  false,
+                             "childRecordCreated":  false
+                         },
+    "postconditions":  {
+                           "nextProcesses":  [
+
+                                             ],
+                           "registrySubtreePresent":  false,
+                           "outputFileCount":  0,
+                           "profileCopyMatchesFixture":  true,
+                           "sourceFixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                           "profileCopySha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f"
+                       },
+    "uiActionsSent":  0,
+    "screenshotsCaptured":  0,
+    "result":  "The package-local launcher was not started because sky.launch_app approval timed out. No isolated Next window was returned. The documented launch API has no environment override, and launching the staged app directly from this runtime could use ordinary user settings. No app UI actions were sent.",
+    "candidateStatus":  "C61 remains unqualified."
+}

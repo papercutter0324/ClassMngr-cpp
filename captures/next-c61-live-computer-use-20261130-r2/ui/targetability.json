@@ -1,0 +1,62 @@
+﻿{
+    "taskId":  "c61_live_workflows",
+    "checkedAtUtc":  "2026-11-30T14:51:08.756Z",
+    "computerUseRuntime":  "@oai/sky via node_repl",
+    "listWindowsCount":  11,
+    "targetableNextWindowCount":  0,
+    "targetableNextWindows":  [
+
+                              ],
+    "classMngrAppEntries":  [
+                                {
+                                    "id":  "C:\\Users\\wfelt\\AppData\\Local\\Programs\\ClassMngr\\ClassMngr.exe",
+                                    "windowCount":  0
+                                }
+                            ],
+    "isolatedProcessBeforeClose":  {
+                                       "settingsRoot":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\settings",
+                                       "pid":  34484,
+                                       "mainWindowTitle":  "ClassMngr Next",
+                                       "processStillRunningBeforeClose":  true,
+                                       "pathMatchesStagedBinary":  true,
+                                       "mainWindowHandle":  984848,
+                                       "executable":  "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\stage\\bin\\ClassMngrNext.exe",
+                                       "sha256":  "58fe7ecf73f0066be8dfd8b227ef58395de2c76331ec7aca99b3a7283a39f01c"
+                                   },
+    "closeout":  {
+                     "registrySubtreePresent":  false,
+                     "closeMainWindowReturned":  true,
+                     "processExited":  true
+                 },
+    "isolation":  {
+                      "settingsIniSha256AfterLaunch":  "2b628129c6cce6379645f7bf49157404fae56cc3995595d93ac2ec4e67c08e22",
+                      "outputDirectoryContents":  [
+
+                                                  ],
+                      "profileCopySha256AfterClose":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                      "profileFixtureSha256":  "dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f",
+                      "profileCopyMatchesFixture":  true,
+                      "isolatedUserProfileFiles":  [
+
+                                                   ],
+                      "userProfileRoots":  {
+                                               "LOCALAPPDATA":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile\\Local",
+                                               "HOME":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile\\Home",
+                                               "CLASSMNGR_SETTINGS_ROOT":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\settings",
+                                               "APPDATA":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile\\Roaming",
+                                               "USERPROFILE":  "D:\\Git\\ClassMngr-cpp\\captures\\next-c61-live-computer-use-20261130-r2\\isolated-user-profile"
+                                           },
+                      "activeProfileDirectoryContents":  [
+                                                             "source.tps"
+                                                         ]
+                  },
+    "uiEvidence":  {
+                       "screenshotsCaptured":  0,
+                       "workflowActionsSent":  0,
+                       "workflowActions":  [
+
+                                           ],
+                       "captureFailure":  "No ClassMngr Next Window was returned by sky.list_windows() or sky.list_apps(). The running isolated process had a nonzero main-window handle and title via process inventory, but no Window object was available for supported Computer Use capture or input."
+                   },
+    "outcome":  "Blocked by unavailable Computer Use window target. No Save As, Export, or interrupted recovery workflow was accepted or observed."
+}

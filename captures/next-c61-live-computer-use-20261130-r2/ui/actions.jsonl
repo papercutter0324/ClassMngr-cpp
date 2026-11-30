@@ -1,0 +1,1 @@
+﻿{"taskId":"c61_live_workflows","step":"live-targetability-check","method":"sky.list_windows and sky.list_apps via node_repl","targetableNextWindowCount":0,"workflowInputSent":false,"postcondition":"isolated process was gracefully closed without UI interaction; profile hash unchanged"}

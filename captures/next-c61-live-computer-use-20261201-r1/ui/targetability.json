@@ -1,0 +1,18 @@
+{
+  "taskId": "c61_live_replacement",
+  "observedAt": "2026-12-01T00:23:00.919+09:00",
+  "method": "@oai/sky: sky.list_apps() and sky.list_windows()",
+  "matchingApps": [],
+  "matchingWindows": [],
+  "inventoryCounts": {
+    "apps": 40,
+    "windows": 14
+  },
+  "launchAttempted": false,
+  "uiInputSent": false,
+  "screenshotsCaptured": 0,
+  "saveAsAttempted": false,
+  "exportAttempted": false,
+  "interruptedRecoveryAttempted": false,
+  "stopReason": "The documented sky.launch_app input accepts only an app identifier or executable path and cannot pass CLASSMNGR_SETTINGS_ROOT, LOCALAPPDATA, APPDATA, or other isolated process environment. Launching the absent app would therefore use ordinary user settings/data."
+}

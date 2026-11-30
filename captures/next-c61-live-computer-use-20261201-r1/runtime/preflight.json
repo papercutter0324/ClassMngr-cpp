@@ -1,0 +1,10 @@
+﻿{
+  "taskId": "c61_live_replacement",
+  "checkoutHead": "7748212c4742dd4a0244483d8ed30895847e18f7",
+  "executable": "D:\\Git\\ClassMngr-cpp\\build\\windows-x64-ninja-debug\\stage\\bin\\ClassMngrNext.exe",
+  "executableSha256": "58fe7ecf73f0066be8dfd8b227ef58395de2c76331ec7aca99b3a7283a39f01c",
+  "launchApiEvidence": "C:\\Users\\wfelt\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.1120.50957\\docs\\api.md:50-52 (LaunchAppInput has one app field)",
+  "settingsIsolationEvidence": "src/core/settingsmanager.cpp:29-56 (CLASSMNGR_SETTINGS_ROOT is read from process environment; when empty, default QSettings location is used)",
+  "additionalAppDataEvidence": "src/next/bootstrap/application_bootstrap.cpp:862-868 (campus data path derives from QStandardPaths::AppDataLocation)",
+  "decision": "Do not launch because the documented interface cannot establish the isolated settings and app-data roots."
+}
