@@ -32,9 +32,43 @@ workflow artifacts stayed under `build/computer-use-test/profiles/next/`.
 The Next launch record named the expected staged executable, and the app and
 launcher were confirmed stopped after the run.
 
-C62 and C63 remain unaccepted after their prior attempts; their user-requested
-retries using the dedicated runtime are pending, with C62 next. C64–C68 remain
-as previously recorded; the Phase 10 exit gate remains open.
+C62's user-requested retry using the dedicated runtime is next. C63 remains
+unaccepted after its prior attempt and is pending. C64–C68 remain as previously
+recorded; the Phase 10 exit gate remains open.
+
+### 2026-12-01 - C62 signature-image picker retry passed; C63 retry next
+
+C62's published workflow passed in both isolated Next and Legacy: cancel the
+picker, select the dedicated signature fixture, observe its preview, save the
+disposable profile, and close/reopen that profile with the preview intact. C62
+is accepted on these scoped gates. See the [C62 retry evidence package](../../captures/next-c62-signature-picker-computer-use-20261201-r2/README.md).
+
+The Legacy profile grew from 622,592 bytes (SHA-256
+`DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F`) to
+626,688 bytes (SHA-256
+`131133D01E60E8B44D3E3845BE049BE2B5EAA309BBCFA61AA74B4CF4BFCD0400`) after
+signature save; its source fixture remained unchanged. The final Next profile
+is 626,688 bytes (SHA-256
+`57C7CFFB184FC746F57FAA1D6838D759676718DA2D1F4BFAED211F777798B8DD`). Its
+pre-open hash was not captured, but the pre-selection screenshot shows an empty
+signature preview; the independent reviewer found no acceptance gap. Both
+fixture copies are 6,338 bytes with SHA-256
+`2DD91BA9A4C5622835CF3D7CFD209F6AEF82E79A9EB691A4FE31C9A6CFEB27DE`, and the
+source profile remained unchanged.
+
+Next reported a QSettings AccessError when remembering the picker directory;
+Legacy showed no corresponding warning. The default QSettings preference
+adapter is separate from the isolated settings root. Read-only post-run checks
+found no files in either host PaperCloud AppData directory and no
+`HKCU\Software\PaperCloud\ClassMngr` key. The first Legacy screenshot was
+misbound to VS Code, but no profile input occurred; the confirmed child was
+closed and a fresh isolated Legacy launch was targeted before input. All
+launcher and app PIDs were stopped after the run. The 17-file package manifest
+and both JSON files passed independent review. No automated tests were run.
+
+C63 remains unaccepted after its prior blocked attempt. Its user-requested retry
+using the dedicated runtime is next; C64–C68 remain as previously recorded.
+The Phase 10 exit gate remains open.
 
 ### 2026-11-30 - User-directed C61 deferral; Candidate 62 current
 

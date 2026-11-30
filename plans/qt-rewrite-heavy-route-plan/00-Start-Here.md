@@ -20,13 +20,16 @@
   a QSettings AccessError for dialog-directory preference persistence (no
   successful host registry write) and an `Open` label while the Export filename
   was empty; the label changed to `Save` after a filename was entered. These
-  observations remain documented but did not fail the stated C61 gates. C62 was
-  attempted but blocked before launch because Computer Use exposed no targetable
-  Next or Legacy window and cannot provide the required isolated settings/data
-  roots. No picker workflow was observed; C62 remains unaccepted and its
-  requested retry is pending. C63 was attempted but blocked before launch: no
-  targetable Legacy or Next window was available, so no birthday popup was
-  observed. C63 remains unaccepted and its requested retry is pending. C67 was
+  observations remain documented but did not fail the stated C61 gates. C62's
+  Cancel, fixture selection/preview, Save, and close/reopen persistence gates
+  passed in both isolated Next and Legacy; C62 is accepted on its published
+  Phase 10 criteria. Next showed a separate QSettings AccessError for dialog
+  directory preference persistence, but the host registry key remained absent.
+  The first Legacy screenshot was misbound to VS Code; no profile input occurred
+  before a fresh isolated launch was correctly targeted. C63 was attempted but
+  blocked before launch: no targetable Legacy or Next window was available, so
+  no birthday popup was observed. C63 remains unaccepted and its requested
+  retry is pending. C67 was
   attempted but blocked before a native print dialog could open: no targetable
   app window was available, and printer queue usability remains unverified. No
   print job was submitted; C67 is unaccepted. C68 is next. C64–C66 remain

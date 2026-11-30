@@ -1,0 +1,154 @@
+{
+  "taskId": "C62",
+  "evidencePackage": "captures/next-c62-signature-picker-computer-use-20261201-r2",
+  "route": "Heavy computer-use execution using isolated launchers",
+  "appOrder": [
+    "next",
+    "legacy"
+  ],
+  "method": "Computer Use skill via @oai/sky through node_repl; every user-visible input followed a fresh target state",
+  "events": [
+    {
+      "sequence": 1,
+      "variant": "next",
+      "action": "launch_and_containment_gate",
+      "result": "wrapper launch record names isolated Next child PID 4360 at build/computer-use-test/next/bin/ClassMngrNext.exe; settings, temp, appdata, userprofile and home environment point under profiles/next; inputIdleObserved=false; a fresh window list, activation and screenshot/tree confirmed ClassMngr Next window 463030 before input; startup writes stayed under profiles/next"
+    },
+    {
+      "sequence": 2,
+      "variant": "next",
+      "action": "open_disposable_profile",
+      "path": "build/computer-use-test/profiles/next/outputs/c62-next-profile.tps",
+      "result": "profile opened; My Details signature card showed No signature image added",
+      "screenshot": "screenshots/next-profile-opened.jpg"
+    },
+    {
+      "sequence": 3,
+      "variant": "next",
+      "action": "cancel_signature_picker",
+      "dialogTitle": "Choose Signature Image",
+      "defaultDirectory": "C:/Users/wfelt/OneDrive/Pictures",
+      "input": "clicked Cancel after a fresh target screenshot showed the test fixture folder; no host item was selected or saved",
+      "result": "picker closed; preview still says No signature image added",
+      "screenshot": "screenshots/next-cancelled-preview.jpg"
+    },
+    {
+      "sequence": 4,
+      "variant": "next",
+      "action": "navigate_picker_to_fixture",
+      "dialogTitle": "Choose Signature Image",
+      "path": "build/computer-use-test/profiles/next/fixtures",
+      "result": "fresh state showed signature-test.png listed; dialog-only crop saved",
+      "screenshot": "screenshots/next-picker-fixture-folder.jpg"
+    },
+    {
+      "sequence": 5,
+      "variant": "next",
+      "action": "select_signature_fixture",
+      "observedAt": "2026-11-30T17:22:40.952Z",
+      "path": "build/computer-use-test/profiles/next/fixtures/signature-test.png",
+      "input": "selected visible row and clicked Open",
+      "result": "black signature image rendered in white preview",
+      "screenshot": "screenshots/next-signature-preview.jpg"
+    },
+    {
+      "sequence": 6,
+      "variant": "next",
+      "action": "save_profile",
+      "observedAt": "2026-11-30T17:23:02.078Z",
+      "input": "File > Save",
+      "result": "status reported no unsaved workspace changes",
+      "screenshot": "screenshots/next-saved-preview.jpg"
+    },
+    {
+      "sequence": 7,
+      "variant": "next",
+      "action": "close_and_reopen_profile",
+      "observedAt": "2026-11-30T17:24:00.834Z",
+      "path": "build/computer-use-test/profiles/next/outputs/c62-next-profile.tps",
+      "result": "same disposable copy reopened; signature image remained visible; status showed QSettings AccessError warning for file-dialog directory preference",
+      "screenshot": "screenshots/next-reopened-preview.jpg"
+    },
+    {
+      "sequence": 8,
+      "variant": "next",
+      "action": "close_app",
+      "result": "closed profile then File > Exit; later CUA enumeration and process lookup showed no Next app or launcher process"
+    },
+    {
+      "sequence": 9,
+      "variant": "legacy",
+      "action": "initial_launch_attempt",
+      "result": "first isolated Legacy child PID 28780 was closed via File > Exit after initial screenshot targeted VS Code; no profile input occurred in that attempt"
+    },
+    {
+      "sequence": 10,
+      "variant": "legacy",
+      "action": "launch_and_containment_gate",
+      "result": "fresh isolated wrapper launch record names child PID 30204 at build/computer-use-test/legacy/ClassMngr.exe; settings, temp, appdata, userprofile and home environment point under profiles/legacy; inputIdleObserved=true; fresh window list, activation and screenshot/tree confirmed Legacy ClassMngr window 15863178 before input; startup writes stayed under profiles/legacy"
+    },
+    {
+      "sequence": 11,
+      "variant": "legacy",
+      "action": "open_disposable_profile_and_signature_card",
+      "observedAt": "2026-11-30T17:31:24.380Z",
+      "path": "build/computer-use-test/profiles/legacy/outputs/c62-legacy-profile.tps",
+      "result": "profile opened; initial signature preview says No signature image added",
+      "screenshot": "screenshots/legacy-profile-opened.jpg"
+    },
+    {
+      "sequence": 12,
+      "variant": "legacy",
+      "action": "cancel_signature_picker",
+      "observedAt": "2026-11-30T17:31:45.673Z",
+      "dialogTitle": "Choose Signature Image",
+      "defaultDirectory": "C:/Users/wfelt/OneDrive/Pictures",
+      "input": "pressed Escape; no host item was selected or saved",
+      "result": "picker canceled; signature preview remained No signature image added",
+      "screenshot": "screenshots/legacy-cancelled-preview.jpg"
+    },
+    {
+      "sequence": 13,
+      "variant": "legacy",
+      "action": "navigate_picker_to_fixture",
+      "dialogTitle": "Choose Signature Image",
+      "path": "build/computer-use-test/profiles/legacy/fixtures",
+      "result": "fresh state showed signature-test.png listed; dialog-only crop saved",
+      "screenshot": "screenshots/legacy-picker-fixture-folder.jpg"
+    },
+    {
+      "sequence": 14,
+      "variant": "legacy",
+      "action": "select_signature_fixture",
+      "observedAt": "2026-11-30T17:33:00.214Z",
+      "path": "build/computer-use-test/profiles/legacy/fixtures/signature-test.png",
+      "input": "accessibility row click was unavailable; fresh state re-confirmed exact folder and focused filename field; typed signature-test.png and pressed Return",
+      "result": "black signature image rendered in white preview",
+      "screenshot": "screenshots/legacy-signature-preview.jpg"
+    },
+    {
+      "sequence": 15,
+      "variant": "legacy",
+      "action": "save_profile",
+      "observedAt": "2026-11-30T17:33:19.825Z",
+      "input": "File > Save",
+      "result": "save completed on disposable profile",
+      "screenshot": "screenshots/legacy-saved-preview.jpg"
+    },
+    {
+      "sequence": 16,
+      "variant": "legacy",
+      "action": "close_and_reopen_profile",
+      "observedAt": "2026-11-30T17:34:17.722Z",
+      "path": "build/computer-use-test/profiles/legacy/outputs/c62-legacy-profile.tps",
+      "result": "same disposable copy reopened; signature fixture remained visible",
+      "screenshot": "screenshots/legacy-reopened-preview.jpg"
+    },
+    {
+      "sequence": 17,
+      "variant": "legacy",
+      "action": "close_app",
+      "result": "closed profile then File > Exit; later CUA enumeration and process lookup showed no Legacy app or launcher process"
+    }
+  ]
+}

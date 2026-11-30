@@ -1,0 +1,188 @@
+{
+  "taskId": "C62",
+  "evidencePackage": "captures/next-c62-signature-picker-computer-use-20261201-r2",
+  "generatedAt": "2026-12-01",
+  "verificationResult": "passed",
+  "acceptanceSurface": {
+    "variants": [
+      "next",
+      "legacy"
+    ],
+    "requiredWorkflow": [
+      "picker Cancel",
+      "select signature-test.png",
+      "observe preview",
+      "save disposable profile",
+      "close and reopen same profile, confirm preview persists"
+    ],
+    "outcome": "All required workflow steps passed in both isolated variants."
+  },
+  "execution": {
+    "method": "Computer Use skill using @oai/sky via node_repl",
+    "runtimeRoot": "build/computer-use-test",
+    "appOrder": [
+      "next",
+      "legacy"
+    ],
+    "profileSource": "captures/next-c61-profile-file-workflows-windows-x64-20261129-final/profiles/active/open-base.tps",
+    "fullProcessRestartDuringWorkflow": false,
+    "userInputOnlyAfterFreshTargetAndScreenshotMatched": true,
+    "launcherCallsInitiallyReportedNoTargetableWindow": true,
+    "recovery": "Fresh list_windows, rehydration/activation and a fresh screenshot/tree identified the actual target window before app input."
+  },
+  "variants": {
+    "next": {
+      "launcher": "build/computer-use-test/launchers/next/ClassMngrNextIsolatedLauncher.exe",
+      "launchRecord": "build/computer-use-test/profiles/next/launch-record.json",
+      "launcherPid": 39620,
+      "childPid": 4360,
+      "childExecutable": "build/computer-use-test/next/bin/ClassMngrNext.exe",
+      "childWorkingDirectory": "build/computer-use-test/next/bin",
+      "inputIdleObserved": false,
+      "cuaWindow": {
+        "id": 463030,
+        "title": "ClassMngr Next",
+        "screenshotAndTreeMatchedBeforeInput": true
+      },
+      "startupWrites": [
+        "build/computer-use-test/profiles/next/launch-record.json",
+        "build/computer-use-test/profiles/next/settings/PaperCloud/ClassMngr.ini"
+      ],
+      "profile": {
+        "path": "build/computer-use-test/profiles/next/outputs/c62-next-profile.tps",
+        "finalLength": 626688,
+        "finalSHA256": "57C7CFFB184FC746F57FAA1D6838D759676718DA2D1F4BFAED211F777798B8DD",
+        "initialSHA256": null,
+        "initialHashNote": "Not captured before the profile was first opened in this task sequence."
+      },
+      "fixture": {
+        "path": "build/computer-use-test/profiles/next/fixtures/signature-test.png",
+        "length": 6338,
+        "SHA256": "2DD91BA9A4C5622835CF3D7CFD209F6AEF82E79A9EB691A4FE31C9A6CFEB27DE"
+      },
+      "picker": {
+        "dialogTitle": "Choose Signature Image",
+        "defaultDirectory": "C:/Users/wfelt/OneDrive/Pictures",
+        "cancelInput": "Clicked Cancel; empty preview confirmed.",
+        "selectedFixturePath": "build/computer-use-test/profiles/next/fixtures/signature-test.png",
+        "previewObserved": true,
+        "save": "File > Save",
+        "closeReopenPersistence": true
+      },
+      "settingsIniRecentAndLast": "Both resolve to the disposable c62-next-profile.tps under profiles/next.",
+      "screenshots": [
+        "screenshots/next-startup.jpg",
+        "screenshots/next-profile-opened.jpg",
+        "screenshots/next-cancelled-preview.jpg",
+        "screenshots/next-picker-fixture-folder.jpg",
+        "screenshots/next-signature-preview.jpg",
+        "screenshots/next-saved-preview.jpg",
+        "screenshots/next-reopened-preview.jpg",
+        "screenshots/next-signature-before.jpg"
+      ]
+    },
+    "legacy": {
+      "launcher": "build/computer-use-test/launchers/legacy/ClassMngrLegacyIsolatedLauncher.exe",
+      "launchRecord": "build/computer-use-test/profiles/legacy/launch-record.json",
+      "launcherPid": 32932,
+      "childPid": 30204,
+      "childExecutable": "build/computer-use-test/legacy/ClassMngr.exe",
+      "childWorkingDirectory": "build/computer-use-test/legacy",
+      "inputIdleObserved": true,
+      "cuaWindow": {
+        "id": 15863178,
+        "title": "ClassMngr",
+        "screenshotAndTreeMatchedBeforeInput": true
+      },
+      "priorMisboundChild": {
+        "launcherPid": 12788,
+        "childPid": 28780,
+        "closedCleanly": true,
+        "noProfileInput": true
+      },
+      "startupWrites": [
+        "build/computer-use-test/profiles/legacy/launch-record.json",
+        "build/computer-use-test/profiles/legacy/settings/PaperCloud/ClassMngr.ini"
+      ],
+      "profile": {
+        "path": "build/computer-use-test/profiles/legacy/outputs/c62-legacy-profile.tps",
+        "initialLength": 622592,
+        "initialSHA256": "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+        "finalLength": 626688,
+        "finalSHA256": "131133D01E60E8B44D3E3845BE049BE2B5EAA309BBCFA61AA74B4CF4BFCD0400"
+      },
+      "fixture": {
+        "path": "build/computer-use-test/profiles/legacy/fixtures/signature-test.png",
+        "length": 6338,
+        "SHA256": "2DD91BA9A4C5622835CF3D7CFD209F6AEF82E79A9EB691A4FE31C9A6CFEB27DE"
+      },
+      "picker": {
+        "dialogTitle": "Choose Signature Image",
+        "defaultDirectory": "C:/Users/wfelt/OneDrive/Pictures",
+        "cancelInput": "Pressed Escape; empty preview confirmed.",
+        "selectedFixturePath": "build/computer-use-test/profiles/legacy/fixtures/signature-test.png",
+        "previewObserved": true,
+        "save": "File > Save",
+        "closeReopenPersistence": true
+      },
+      "settingsIniRecentAndLast": "Both resolve to the disposable c62-legacy-profile.tps under profiles/legacy.",
+      "screenshots": [
+        "screenshots/legacy-profile-opened.jpg",
+        "screenshots/legacy-cancelled-preview.jpg",
+        "screenshots/legacy-picker-fixture-folder.jpg",
+        "screenshots/legacy-signature-preview.jpg",
+        "screenshots/legacy-saved-preview.jpg",
+        "screenshots/legacy-reopened-preview.jpg"
+      ]
+    }
+  },
+  "integrity": {
+    "sourceProfile": {
+      "path": "captures/next-c61-profile-file-workflows-windows-x64-20261129-final/profiles/active/open-base.tps",
+      "length": 622592,
+      "SHA256": "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+      "unchangedByWorkflow": true
+    },
+    "hostSettingsRoots": [
+      {
+        "path": "C:/Users/wfelt/AppData/Roaming/PaperCloud/ClassMngr",
+        "filesAfter": 0
+      },
+      {
+        "path": "C:/Users/wfelt/AppData/Local/PaperCloud/ClassMngr",
+        "filesAfter": 0
+      }
+    ],
+    "registryProductKey": {
+      "path": "HKCU/Software/PaperCloud/ClassMngr",
+      "presentAfter": false
+    },
+    "stoppedPids": [
+      4360,
+      39620,
+      12788,
+      28780,
+      32932,
+      30204
+    ],
+    "remainingProcessesAtFinalCheck": []
+  },
+  "warnings": [
+    {
+      "variant": "next",
+      "message": "The profile directory could not be remembered: Unable to save file dialog directory preference: QSettings AccessError (settings could not be written).",
+      "observation": "Shown in the application status after reopening the profile. Application settings and recent/last profile paths remained under profiles/next; host settings roots and registry product key remained empty/absent."
+    },
+    {
+      "variant": "legacy",
+      "message": null,
+      "observation": "No QSettings AccessError was visible or recorded during the Legacy workflow."
+    }
+  ],
+  "limitations": [
+    "Next profile output baseline hash was not captured before its first open in this task sequence; final after-save hash is reported. Legacy baseline was captured before opening and matched the source profile hash.",
+    "Legacy file-dialog accessibility row click was unavailable. A fresh state confirmed the fixture directory, focused filename field, and visible signature-test.png; typing that exact filename and pressing Return opened the fixture.",
+    "The first screenshot returned for each app launch was not always bound to the target window. No profile input occurred until a fresh target list plus activation and screenshot/tree identified the expected ClassMngr window."
+  ],
+  "independentReviewRequested": true
+}
