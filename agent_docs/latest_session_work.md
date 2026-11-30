@@ -1,12 +1,13 @@
 # Latest Session Work
 
-## Current handoff — Phase 10 Candidate 68 current; C61–C63 and C67 deferred — 2026-11-30
+## Handoff — Phase 10 stopped after C68; C69 next on resume — 2026-11-30
 
 Deployment ID: `phase10-visual-parity`; route: Heavy. Candidates 57–60 in the
 active supplemental Windows x64 batch are accepted. At the user's direction,
 UI-dependent Candidates 61–63 are deferred to the end of Phase 10 so other
 candidates can proceed; all remain unaccepted. C64–C66 are accepted; C61–C63
-and C67 are deferred and unaccepted; C68 is current. C61 still needs
+and C67–C68 are deferred and unaccepted. The user asked to stop after creating
+this handoff. C69 is next on resume and has not started. C61 still needs
 Save As, Export, and interrupted recovery; C62 still needs live Legacy/Next
 signature-image picker and persistence workflows. C63's offscreen captures can
 review popup content/layout, but its actual Windows screen placement remains
@@ -51,6 +52,24 @@ dialogs, and this host reports no configured printer queue or port. Existing
 test hooks do not verify that native path; no print job was submitted. See
 the Phase 10 progress log for the source inspection and environment inventory.
 
+C68's evidence is under
+`captures/next-c68-powerpoint-com-handoff-windows-x64-20261130/README.md`. The
+PowerPoint ownership guard and policy test built; the policy test passed 3/3.
+Three real COM activation attempts failed with HRESULT `0x80070520` before a
+PowerPoint application object or deck was available. No PDFs were created; the
+pre-existing hidden PID 11792 remained unchanged. The script refuses active
+ROT instances and only hides/quits a PID proven new. If a new process starts
+but its HWND cannot be mapped, it aborts without quitting it, which could
+leave that new process running. Real Office output and cleanup remain
+unverified, so C68 is unaccepted and deferred.
+
+On resume, start C69 from its controlled-process gap: `UpdateInstaller::launch`
+uses `QProcess::startDetached`, but current tests do not launch an installer or
+observe child exit. Build a disposable console helper that writes a marker and
+exits, then verify launch, exit, missing-path, and invalid-executable behavior
+without a visible desktop. If exit-code observation needs a production seam,
+make it explicit. No C69 source or test work has started.
+
 The existing C61 focused run passed CTests #260, #261, #321, #322, #323, #324,
 and #616 (7/7) on the prior C61 package source. The new current-source UIA
 attempt is recorded under
@@ -72,9 +91,9 @@ The new UIA attempt files are not covered by the prior package manifest. A
 separate r2 attempt directory contains six uncovered files that were not
 inspected; preserve them until their purpose is established.
 
-The repository branch is `Qt-Rewrite`; local commits include `af28761c` for C61 deferral, `9bb5b954` for the C61–C63 deferral/C64 handoff, `f935864f` for C64, `3710af54` for C65, and `abe3947f` for C66. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
+The repository branch is `Qt-Rewrite`; local commits include `af28761c` for C61 deferral, `9bb5b954` for the C61–C63 deferral/C64 handoff, `f935864f` for C64, `3710af54` for C65, `abe3947f` for C66, and `74dcdbde` for C67. C68's guard/test changes are included in the C68 deferral checkpoint. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and remains unpushed. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
 
-Continue with C68, then work remaining candidates that can be fully verified without desktop interaction. Revisit C61–C63 and C67 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
+This handoff stops work. On resume, begin C69 as described above. Revisit C61–C63 and C67–C68 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
 ## Prior paused handoff — Phase 10 Batch 1 macOS follow-up after Candidate 20 — 2026-11-26 (superseded)
 
 Deployment ID: `qtphase10-macos-20261126`; route: Heavy. At that handoff, the

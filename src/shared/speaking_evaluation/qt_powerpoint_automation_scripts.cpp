@@ -134,12 +134,106 @@ function Add-Signature(
 $data = Get-Content -LiteralPath $args[0] -Raw | ConvertFrom-Json
 $pptxPath = [string]$data.pptxPath
 Write-Output ("ClassMngr PowerPoint batch export: $pptxPath")
+
+Add-Type -TypeDefinition @"
+using System;
+using System.Runtime.InteropServices;
+
+public static class ClassMngrPowerPointWindowProcessLookup {
+    [DllImport("user32.dll", SetLastError = true)]
+    public static extern uint GetWindowThreadProcessId(
+        IntPtr windowHandle,
+        out uint processId
+    );
+}
+"@
+
+function Get-PowerPointProcessId($application) {
+    $windowHandle = [IntPtr]([long]$application.HWND)
+    if ($windowHandle -eq [IntPtr]::Zero) {
+        throw 'PowerPoint did not expose a window handle for ownership verification.'
+    }
+
+    [uint32]$processId = 0
+    $threadId = [ClassMngrPowerPointWindowProcessLookup]::GetWindowThreadProcessId(
+        $windowHandle,
+        [ref]$processId
+    )
+    if ($threadId -eq 0 -or $processId -eq 0) {
+        throw 'Windows could not resolve the PowerPoint application window to a process.'
+    }
+    return [int]$processId
+}
+
+function Test-IsNewPowerPointProcess(
+    [int]$processId,
+    [int[]]$preExistingProcessIds
+) {
+    return $processId -gt 0 `
+        -and $preExistingProcessIds -notcontains $processId
+}
+
+$preExistingPowerPointProcessIds = @(
+    Get-Process -Name POWERPNT -ErrorAction SilentlyContinue |
+        ForEach-Object { [int]$_.Id }
+)
+Write-Output (
+    'ClassMngr PowerPoint pre-existing process IDs: [{0}]' `
+        -f ($preExistingPowerPointProcessIds -join ',')
+)
+
 $ppt = $null
+$pptProcessId = 0
+$pptOwned = $false
 $presentation = $null
 $canceled = $false
 
 try {
+    $activePowerPoint = $null
+    try {
+        $activePowerPoint =
+            [System.Runtime.InteropServices.Marshal]::GetActiveObject(
+                'PowerPoint.Application'
+            )
+    }
+    catch [System.Runtime.InteropServices.COMException] {
+        if ($_.Exception.ErrorCode -ne -2147221021) {
+            throw
+        }
+    }
+
+    if ($null -ne $activePowerPoint) {
+        try {
+            $activePowerPointProcessId =
+                Get-PowerPointProcessId $activePowerPoint
+            throw (
+                'An active PowerPoint COM instance belongs to PID {0}; refusing to reuse it.' `
+                    -f $activePowerPointProcessId
+            )
+        }
+        finally {
+            [void][System.Runtime.InteropServices.Marshal]::ReleaseComObject(
+                $activePowerPoint
+            )
+        }
+    }
+
     $ppt = New-Object -ComObject PowerPoint.Application
+    $pptProcessId = Get-PowerPointProcessId $ppt
+    if (-not (Test-IsNewPowerPointProcess `
+            $pptProcessId `
+            $preExistingPowerPointProcessIds)) {
+        throw (
+            'PowerPoint COM activation resolved to pre-existing or invalid PID {0}; refusing to open presentations or change its visibility.' `
+                -f $pptProcessId
+        )
+    }
+    $pptOwned = $true
+    Write-Output (
+        "ClassMngr PowerPoint owned process ID: $pptProcessId"
+    )
+    $ppt.Visible = $false
+
     $firstGradeColumn = [int]$data.firstGradeColumn
     $grey = [int]$data.neutralFill
     $yellow = 65535
@@ -246,12 +340,25 @@ try {
     }
 }
 finally {
-    if ($null -ne $presentation) {
-        $presentation.Saved = $true
-        $presentation.Close()
+    try {
+        if ($null -ne $presentation) {
+            $presentation.Saved = $true
+            $presentation.Close()
+        }
     }
-    if ($null -ne $ppt) {
-        $ppt.Quit()
+    finally {
+        if ($null -ne $ppt) {
+            try {
+                if ($pptOwned) {
+                    $ppt.Quit()
+                }
+            }
+            finally {
+                [void][System.Runtime.InteropServices.Marshal]::ReleaseComObject(
+                    $ppt
+                )
+            }
+        }
     }
 }
 

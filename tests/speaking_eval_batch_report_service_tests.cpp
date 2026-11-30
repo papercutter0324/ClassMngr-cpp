@@ -3,6 +3,7 @@
 #include "core/qt_pdf_generation_adapter.h"
 #include "core/fontmanager.h"
 #include "shared/speaking_evaluation/qt_powerpoint_automation_adapter.h"
+#include "shared/speaking_evaluation/qt_powerpoint_automation_scripts.h"
 #include "shared/speaking_evaluation/qt_powerpoint_automation_workspace.h"
 #include "features/speaking_eval/services/speaking_eval_ai_batch_response_parser.h"
 #include "features/speaking_eval/services/speaking_eval_report_data_assembler.h"
@@ -637,6 +638,7 @@ private slots:
     void powerPointAvailabilityMessageIsAvailable();
     void mixedPowerPointTemplatesAreRejected();
     void generatedAssetsMatchSvgSourcesWhenEnabled();
+    void powerPointOwnershipPolicyRejectsPreExistingProcessIds();
     void powerPointRendererCreatesReadablePdfWhenAvailable_data();
     void powerPointRendererCreatesReadablePdfWhenAvailable();
     void powerPointBatchCancellationLeavesNoFilesWhenAvailable();
@@ -7681,6 +7683,93 @@ void SpeakingEvalBatchReportServiceTests::
                 )
             )
         );
+}
+
+void SpeakingEvalBatchReportServiceTests::
+    powerPointOwnershipPolicyRejectsPreExistingProcessIds()
+{
+#ifdef Q_OS_WIN
+    const QString script = QtSpeakingEvalPowerPointScripts::windowsScript();
+    const QString helperStartMarker =
+        QStringLiteral("function Test-IsNewPowerPointProcess(");
+    const QString helperEndMarker =
+        QStringLiteral("$preExistingPowerPointProcessIds = @(");
+    const int helperStart = script.indexOf(helperStartMarker);
+    const int helperEnd = script.indexOf(helperEndMarker, helperStart);
+    QVERIFY(helperStart >= 0);
+    QVERIFY(helperEnd > helperStart);
+
+    const QString decisionScript =
+        script.mid(helperStart, helperEnd - helperStart)
+        + QStringLiteral(
+            "$rejectsExisting = -not (Test-IsNewPowerPointProcess "
+            "-processId 11792 -preExistingProcessIds @(11792, 19000))\n"
+            "$acceptsNew = Test-IsNewPowerPointProcess "
+            "-processId 19001 -preExistingProcessIds @(11792)\n"
+            "$rejectsUnknown = -not (Test-IsNewPowerPointProcess "
+            "-processId 0 -preExistingProcessIds @())\n"
+            "if (-not ($rejectsExisting -and $acceptsNew -and $rejectsUnknown)) { "
+            "throw 'PowerPoint process ownership decision failed.' }\n"
+            "Write-Output 'PowerPoint ownership policy passed.'\n"
+            );
+
+    QString powerShell =
+        QStandardPaths::findExecutable(QStringLiteral("powershell.exe"));
+    if (powerShell.isEmpty())
+    {
+        powerShell =
+            QStandardPaths::findExecutable(QStringLiteral("powershell"));
+    }
+    if (powerShell.isEmpty())
+    {
+        QSKIP("PowerShell is required to verify the PowerPoint ownership policy.");
+    }
+
+    QTemporaryDir temporaryDirectory;
+    QVERIFY(temporaryDirectory.isValid());
+    const QString scriptPath =
+        QDir(temporaryDirectory.path()).filePath(QStringLiteral("ownership.ps1"));
+    QFile scriptFile(scriptPath);
+    QVERIFY(scriptFile.open(QIODevice::WriteOnly | QIODevice::NewOnly));
+    QCOMPARE(
+        scriptFile.write(decisionScript.toUtf8()),
+        decisionScript.toUtf8().size()
+        );
+    scriptFile.close();
+
+    QProcess process;
+    process.start(
+        powerShell,
+        {
+            QStringLiteral("-NoLogo"),
+            QStringLiteral("-NoProfile"),
+            QStringLiteral("-NonInteractive"),
+            QStringLiteral("-ExecutionPolicy"),
+            QStringLiteral("Bypass"),
+            QStringLiteral("-File"),
+            scriptPath
+        }
+        );
+    QVERIFY2(process.waitForStarted(), qPrintable(process.errorString()));
+    if (!process.waitForFinished(10000))
+    {
+        process.kill();
+        process.waitForFinished();
+        QFAIL("PowerShell did not finish the ownership policy check.");
+    }
+    QVERIFY2(
+        process.exitStatus() == QProcess::NormalExit
+            && process.exitCode() == 0,
+        qPrintable(QString::fromLocal8Bit(process.readAllStandardError()))
+        );
+    QVERIFY(
+        process.readAllStandardOutput().contains(
+            "PowerPoint ownership policy passed."
+            )
+        );
+#else
+    QSKIP("PowerPoint COM ownership is verified on Windows only.");
+#endif
 }
 
 void SpeakingEvalBatchReportServiceTests::

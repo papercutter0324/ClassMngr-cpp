@@ -14,16 +14,16 @@ remain queued in the existing active batch. Do not create a next batch before
 discovery is due at C75, and do not interpret this sequencing exception as
 removing C61 from Phase 10.
 
-### 2026-11-30 - C61–C63 and C67 UI deferrals; C64–C66 accepted; Candidate 68 current
+### 2026-11-30 - C61–C63, C67–C68 deferrals; C64–C66 accepted; C69 next on resume
 
 The user directed that UI-dependent candidates be deferred to the end of Phase
 10 while work that can be fully verified now proceeds. Candidates 61–63 remain
 unaccepted and mandatory before Phase 10 exits. C64–C66 are accepted on their
-scoped criteria. C67 is also deferred by the user's direction to defer
-UI-dependent work; Candidate 68 is now current. The prior C61 and C62
-build/UI attempts did not qualify their outstanding workflows. For C63,
-offscreen captures can establish popup content and layout, but not its actual
-Windows desktop position.
+scoped criteria. C67 was deferred as UI-dependent. C68 is deferred after the
+failed COM activation, and the user directed a handoff and stop; C69 is next
+on resume and has not started. The prior C61 and C62 build/UI attempts did not
+qualify their outstanding workflows. For C63, offscreen captures can establish
+popup content and layout, but not its actual Windows desktop position.
 
 The focused C64 offscreen test passed 3/3 (exit code 0). The full SchedulePage
 executable reported 17 passed and 2 failed (exit code 2):
@@ -70,6 +70,16 @@ Spooler service was running. Existing print tests inject a dialog hook or
 write PDF output and do not verify the native controlled-destination workflow.
 No print job was submitted. Revisit C67 when both a targetable print dialog
 and controlled destination are available.
+
+C68 is deferred to the Phase 10 exit gate and remains unaccepted. Real
+PowerPoint COM activation failed three times with HRESULT `0x80070520` before
+an app HWND/PID or deck open. No PDFs were produced, and the pre-existing
+PowerPoint PID 11792 remained unchanged. The ownership guard/test build and
+focused policy test passed 3/3, but they do not qualify the real handoff. If
+COM creates a process but HWND resolution fails, the script aborts without
+quitting because ownership is unproven; a leftover new process is possible but
+was not observed. See the [C68 evidence package](../../captures/next-c68-powerpoint-com-handoff-windows-x64-20261130/README.md).
+The user directed work to stop here; C69 is next on resume and is not started.
 
 C62's current-source attempt is recorded under
 `captures/next-c62-signature-picker-windows-x64-20261130/`. The default

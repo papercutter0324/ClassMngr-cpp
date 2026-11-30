@@ -57,8 +57,11 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   path opens modal `PdfPrintDialog::exec()`/`QPrintDialog::exec()`, and this
   Windows host has no configured printer or port. Existing print tests use
   test hooks or PDF output and do not qualify native printing; no job was
-  submitted. Candidate 68 is current; C69–C76 remain in the active batch, with
-  next-batch discovery due at C75. See the [progress
+  submitted. C68 is also deferred and unaccepted: real PowerPoint COM
+  activation failed three times with HRESULT `0x80070520` before an app HWND/PID
+  or deck open, and no PDFs were produced. C69 is next on resume and has not
+  started; the user directed work to stop for handoff. C70–C76 remain in the
+  active batch, with next-batch discovery due at C75. See the [progress
   log](11-Phase-10-Progress-Log.md) for evidence-integrity limits. Phase 9
   remains incomplete, and the cross-platform Phase 10 exit gate remains
   open.
