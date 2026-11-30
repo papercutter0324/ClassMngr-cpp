@@ -32,8 +32,10 @@
 #include <QEvent>
 #include <QFile>
 #include <QFontDatabase>
+#include <QFontMetrics>
 #include <QFontMetricsF>
 #include <QGroupBox>
+#include <QHelpEvent>
 #include <QLabel>
 #include <QLineEdit>
 #include <QMenu>
@@ -43,6 +45,7 @@
 #include <QSqlQuery>
 #include <QTableView>
 #include <QToolButton>
+#include <QToolTip>
 #include <QTemporaryDir>
 #include <QTimer>
 #include <QTranslator>
@@ -50,10 +53,12 @@
 #include <QtTest/QtTest>
 
 #include <algorithm>
+#include <array>
 #include <functional>
 #include <memory>
 #include <optional>
 #include <string>
+#include <tuple>
 #include <utility>
 
 using namespace ClassMngr::Next;
@@ -607,6 +612,7 @@ class SchedulePageTests final : public QObject
 
 private slots:
     void controlsPersistModesPreferencesAndTestingDisplay();
+    void longEntryHoverDisclosureRetainsAccessibleTextAndOrderedRows();
     void plainTestingAssignmentRowsFitAndResizeWithAvailableWidth();
     void plainTestingAssignmentRoomPrefixUsesLocaleTranslation();
     void saveFailuresKeepVisibleAndPersistedDisplayState();
@@ -758,6 +764,167 @@ void SchedulePageTests::controlsPersistModesPreferencesAndTestingDisplay()
     const auto m1PreferenceSaved = Platform::readSchedulePageAtPath(path);
     QVERIFY(m1PreferenceSaved);
     QVERIFY(!m1PreferenceSaved.value().displayPreferences.testingAffectsM1);
+}
+
+void SchedulePageTests::longEntryHoverDisclosureRetainsAccessibleTextAndOrderedRows()
+{
+    QTemporaryDir temporary;
+    QVERIFY(temporary.isValid());
+    const QString path = createTemporaryWorkspace(
+        temporary, QStringLiteral("long-entry-hover-order.tps"),
+        QStringLiteral("Long Entry Teacher"));
+    QVERIFY(!path.isEmpty());
+
+    const QString alphaTeacher = QStringLiteral(
+        "Teacher Alpha with an intentionally long name that exceeds a narrow schedule cell");
+    const QString mangoTeacher = QStringLiteral(
+        "Teacher Mango with an intentionally long name that exceeds a narrow schedule cell");
+    const QString zuluTeacher = QStringLiteral(
+        "Teacher Zulu with an intentionally long name that exceeds a narrow schedule cell");
+    {
+        WorkspaceStore store;
+        QVERIFY(store.openExisting(path));
+        QSqlQuery clearSchedule(store.database());
+        QVERIFY(clearSchedule.exec(QStringLiteral("DELETE FROM class_times")));
+        QVERIFY(clearSchedule.exec(QStringLiteral(
+            "DELETE FROM class_intensive_times")));
+
+        QSqlQuery renameClass(store.database());
+        QVERIFY(renameClass.prepare(QStringLiteral(
+            "UPDATE classes SET name=? WHERE id=?")));
+        const QStringList classNames{
+            QStringLiteral("Zulu Long Entry"),
+            QStringLiteral("Alpha Long Entry"),
+            QStringLiteral("Mango Long Entry")
+        };
+        for (int index = 0; index < classNames.size(); ++index)
+        {
+            renameClass.bindValue(0, classNames.at(index));
+            renameClass.bindValue(1, index + 1);
+            QVERIFY(renameClass.exec());
+        }
+
+        QSqlQuery updateTeacher(store.database());
+        QVERIFY(updateTeacher.prepare(QStringLiteral(R"(
+            UPDATE teachers
+            SET teacher_kr=?, teacher_en=?, preferred_name=?, room_number=?
+            WHERE id=?
+        )")));
+        const std::array<std::tuple<int, QString, QString>, 3> teachers{{
+            {1, zuluTeacher, QStringLiteral("301")},
+            {2, alphaTeacher, QStringLiteral("302")},
+            {3, mangoTeacher, QStringLiteral("303")}
+        }};
+        for (const auto& [id, name, room] : teachers)
+        {
+            updateTeacher.bindValue(0, name);
+            updateTeacher.bindValue(1, name);
+            updateTeacher.bindValue(2, name);
+            updateTeacher.bindValue(3, room);
+            updateTeacher.bindValue(4, id);
+            QVERIFY(updateTeacher.exec());
+        }
+
+        QSqlQuery addSchedule(store.database());
+        QVERIFY(addSchedule.prepare(QStringLiteral(R"(
+            INSERT INTO class_times (class_id, day, start_time, end_time)
+            VALUES (?, 'Monday', ?, ?)
+        )")));
+        const std::array<std::tuple<int, QString, QString>, 4> scheduleRows{{
+            {4, QStringLiteral("9:00 AM"), QStringLiteral("9:50 AM")},
+            {1, QStringLiteral("3:00 PM"), QStringLiteral("3:50 PM")},
+            {2, QStringLiteral("3:00 PM"), QStringLiteral("3:50 PM")},
+            {3, QStringLiteral("3:00 PM"), QStringLiteral("3:50 PM")}
+        }};
+        for (const auto& [id, start, end] : scheduleRows)
+        {
+            addSchedule.bindValue(0, id);
+            addSchedule.bindValue(1, start);
+            addSchedule.bindValue(2, end);
+            QVERIFY(addSchedule.exec());
+        }
+    }
+    QVERIFY(Platform::saveScheduleDisplayPreferencesAtPath(path, {
+        .use24HourTime = false,
+        .showEnglishNames = true,
+        .showWeekends = false,
+        .showAllIntensiveHours = false,
+        .testingAffectsM1 = true
+    }));
+
+    PageFixture fixture;
+    QVERIFY(fixture.initialize(path));
+    Ui::SchedulePage* const page = fixture.schedule;
+    QVERIFY(page);
+    Ui::SchedulePageModel* const model = page->model();
+    QTableView* const table = page->scheduleTable();
+    QVERIFY(model);
+    QVERIFY(table);
+
+    int previousStartMinute = -1;
+    QStringList orderedTimes;
+    for (int row = 0; row < model->rowCount(); ++row)
+    {
+        const Ui::SchedulePageRow* const scheduleRow = model->rowAt(row);
+        QVERIFY(scheduleRow);
+        QVERIFY(scheduleRow->startMinute > previousStartMinute);
+        previousStartMinute = scheduleRow->startMinute;
+        orderedTimes.append(scheduleRow->timeRangeLabel);
+    }
+
+    const auto longEntry = findCell(model, [](const Ui::SchedulePageCell& cell) {
+        return cell.day == QStringLiteral("Monday")
+            && cell.startMinute == 15 * 60;
+    });
+    QVERIFY(longEntry.has_value());
+    const Ui::SchedulePageCell* const cell = model->cellAt(
+        longEntry->row(), longEntry->column());
+    QVERIFY(cell);
+    QCOMPARE(cell->entries.size(), std::size_t(3));
+    QCOMPARE(cell->entries.at(0).classId, classId(2));
+    QCOMPARE(cell->entries.at(1).classId, classId(3));
+    QCOMPARE(cell->entries.at(2).classId, classId(1));
+
+    const QModelIndex index = model->index(longEntry->row(), longEntry->column());
+    const QString expectedText = QStringList{
+        alphaTeacher + QStringLiteral(" 302"),
+        QStringLiteral("E5 - Level 03"),
+        mangoTeacher + QStringLiteral(" 303"),
+        QStringLiteral("M1 - Level 04"),
+        zuluTeacher + QStringLiteral(" 301"),
+        QStringLiteral("E4 - Level 02")
+    }.join(QLatin1Char('\n'));
+    const QString accessibleText = model->data(
+        index, Qt::AccessibleTextRole).toString();
+    const QString tooltipText = model->data(index, Qt::ToolTipRole).toString();
+    QCOMPARE(accessibleText, expectedText);
+    QCOMPARE(tooltipText, expectedText);
+
+    const int wideColumnWidth = table->columnWidth(index.column());
+    fixture.host->resize(720, 768);
+    QApplication::processEvents();
+    const int narrowColumnWidth = table->columnWidth(index.column());
+    QVERIFY(narrowColumnWidth < wideColumnWidth);
+    QVERIFY(QFontMetrics(table->font()).horizontalAdvance(alphaTeacher)
+            > narrowColumnWidth - 12);
+    const QRect cellRect = table->visualRect(index);
+    QVERIFY(cellRect.isValid());
+    QVERIFY(!cellRect.isEmpty());
+    QTest::mouseMove(table->viewport(), cellRect.center(), 10);
+    QHelpEvent tooltipEvent(
+        QEvent::ToolTip,
+        cellRect.center(),
+        table->viewport()->mapToGlobal(cellRect.center()));
+    QApplication::sendEvent(table->viewport(), &tooltipEvent);
+    QVERIFY(QToolTip::isVisible());
+    QCOMPARE(QToolTip::text(), expectedText);
+    QToolTip::hideText();
+
+    qInfo().noquote() << QStringLiteral(
+        "C64 verified ascending schedule rows: %1; long cell entry IDs in display order: 2, 3, 1; "
+        "hover tooltip and accessible text expose the complete ordered text (%2 characters).")
+        .arg(orderedTimes.join(QStringLiteral(" | ")))
+        .arg(expectedText.size());
 }
 
 void SchedulePageTests::plainTestingAssignmentRowsFitAndResizeWithAvailableWidth()

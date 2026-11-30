@@ -46,8 +46,11 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   at `ZERO_CHECK` with FileTracker `E_ACCESSDENIED`, while the elevated attempt
   is incomplete and existing executables have unverified provenance. C63's
   offscreen captures can verify popup content/layout, but actual Windows desktop
-  placement remains open. Candidate 64 is current; C65–C76 remain in the active
-  batch, with next-batch discovery due at C75. See the [progress
+  placement remains open. C64 is accepted on its scoped offscreen criteria;
+  its focused test passed 3/3, while the broader SchedulePage executable had
+  two failures and no pre-change baseline proves attribution. Candidate 65 is
+  current; C66–C76 remain in the active batch, with next-batch discovery due at
+  C75. See the [progress
   log](11-Phase-10-Progress-Log.md) for evidence-integrity limits. Phase 9
   remains incomplete, and the cross-platform Phase 10 exit gate remains
   open.

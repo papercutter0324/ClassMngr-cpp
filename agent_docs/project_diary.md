@@ -1,5 +1,9 @@
 # Project Diary
 
+### Phase 10 Candidate 64 Schedule hover and order — 2026-11-30
+
+C64 is accepted for its scoped offscreen Qt behavior. The focused test confirms ascending schedule rows, deterministic same-slot entry order, complete tooltip/accessibility text, and tooltip disclosure after a synthesized mouse move and `QHelpEvent`; see `captures/next-c64-schedule-hover-order-windows-x64-20261130/`. The full SchedulePage target exited 2 with 17 passed and 2 failed: the existing row-resize assertion and the platform font-family assertion. The C64 case passed in that run; no pre-change baseline proves the cause of the other failures, so retain them as open suite failures rather than attributing them as a fact.
+
 ### Phase 10 UI-dependent candidate deferral — 2026-11-30
 
 At the user's direction, defer UI-dependent Candidates 61–63 to the Phase 10 exit gate while continuing with verifiable work. C61's Save As, Export, and interrupted-recovery flows and C62's Legacy/Next signature-image picker and persistence flows still need live production-app evidence. For C63, offscreen captures can establish dialog content and layout, but actual Windows screen placement remains open. Keep all three explicitly unaccepted and revisit them before the phase exits. Focused CTests are contract evidence only. A default `ZERO_CHECK` FileTracker access-denied error can be execution-context related; it is not proof of a product defect or stale tracking state without the denied path. An elevated retry that clears `ZERO_CHECK` but has no build exit remains incomplete. Keep raw evidence immutable when checksum or index metadata disagrees, and resolve provenance before relying on those manifests.
