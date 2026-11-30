@@ -1,0 +1,11 @@
+{
+    "log":  "legacy-ninja-build-vcvars.log",
+    "startedAt":  "2026-12-01T00:42:30.1438275+09:00",
+    "command":  "vcvars64.bat x64 environment; cmake --build build/windows-x64-ninja-debug --target ClassMngr",
+    "exitCodeFile":  "legacy-ninja-build-vcvars.exit-code.txt",
+    "taskId":  "c62_live_picker_attempt",
+    "target":  "ClassMngr Debug",
+    "sourceHead":  "ccf00d748fe5a34b9e8c7ec1066699cc5dd2fcdd",
+    "exitCode":  0,
+    "endedAt":  "2026-12-01T00:43:22.8402144+09:00"
+}

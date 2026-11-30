@@ -1,0 +1,18 @@
+{
+  "taskId": "c62_live_picker_attempt",
+  "method": "Computer Use sky.list_apps() and sky.list_windows()",
+  "observedApps": [
+    "VS Code window",
+    "installed Legacy app entry with no window"
+  ],
+  "nextWindowTargetable": false,
+  "legacyWindowTargetable": false,
+  "launchAttempted": false,
+  "uiInputSent": false,
+  "screenshotsCaptured": 0,
+  "signaturePickerCancelAttempted": false,
+  "signaturePickerSelectAttempted": false,
+  "previewAttempted": false,
+  "savedProfilePersistenceAttempted": false,
+  "stopReason": "LaunchApp accepts only an app identifier or executable path and cannot set CLASSMNGR_SETTINGS_ROOT or the isolated Next app-data root. Launching without these roots could use ordinary user settings/data."
+}

@@ -2528,3 +2528,29 @@ package](../../captures/next-c61-live-computer-use-20261130-r2/README.md) and
 At the latest user direction, C62 is next after this blocked attempt; C63 and
 C67–C68 are also reopened/queued for attempts. C64–C66 remain accepted on their
 scoped criteria. C69 has not started.
+
+### 2026-12-01 - C62 signature-image picker attempt blocked before launch
+
+At repository HEAD `ccf00d748fe5a34b9e8c7ec1066699cc5dd2fcdd`, the current-source
+Legacy Ninja Debug build initially failed with exit 2 because the shell did not
+have the MSVC standard-header environment. Retrying after initializing the VS
+x64 developer environment with `vcvars64.bat` passed (exit 0), linking at
+Ninja step 236/237. The resulting `build/windows-x64-ninja-debug/ClassMngr.exe`
+SHA-256 is
+`3bf452ed9faa3cfb0191a57f1560f0ac1db458954297ce5c4981339a9fd1562f`. The
+staged Next Debug executable remains tied to application source HEAD
+`7748212c4742dd4a0244483d8ed30895847e18f7`, with SHA-256
+`58fe7ecf73f0066be8dfd8b227ef58395de2c76331ec7aca99b3a7283a39f01c`.
+
+The Computer Use inventory exposed no targetable Next or Legacy window. Its
+`LaunchApp` input accepts only an app id/path and cannot supply
+`CLASSMNGR_SETTINGS_ROOT` or the isolated Next app-data root. To avoid using the
+ordinary user settings/data, the Tester stopped before launching either app.
+No UI input, screenshot, cancel/select/preview interaction, or saved-profile
+persistence workflow was produced. The package contains the two Legacy build
+attempts, executable provenance, and targetability result; its nine hashes and
+both JSON files passed independent review. C62 remains blocked and unaccepted.
+See the [C62 attempt package](../../captures/next-c62-signature-picker-computer-use-20261201-r1/README.md).
+
+At this point C63 is next; C67–C68 are queued for attempts. C64–C66 remain
+accepted on their scoped criteria. C69 has not started.

@@ -42,12 +42,15 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   for attempts before the Phase 10 exit gate. C61's isolated live-app attempt is
   blocked by Computer Use targetability/approval; no UI input or screenshot was
   produced, so product behavior remains unobserved. Save As, Export, and
-  interrupted recovery remain unattempted, and C61 remains unaccepted. C62 is
-  next; C63 and C67–C68 remain queued and unaccepted. C64–C66 remain accepted on
-  their scoped criteria. C69 has not started. See the [progress
-  log](11-Phase-10-Progress-Log.md) for C61 attempt evidence and integrity
-  limits. Phase 9 remains incomplete, and the cross-platform Phase 10 exit gate
-  remains open. Other page-owned preference surfaces, Schedule table-header
+  interrupted recovery remain unattempted, and C61 remains unaccepted. C62 was
+  attempted but blocked before launch: Computer Use exposed no targetable Next
+  or Legacy window, and its launch API cannot provide the isolated settings/data
+  roots required to avoid the ordinary user profile. No picker workflow was
+  observed, so C62 is unaccepted. C63 is next; C67–C68 remain queued and
+  unaccepted. C64–C66 remain accepted on their scoped criteria. C69 has not
+  started. See the [progress log](11-Phase-10-Progress-Log.md) for C61/C62
+  attempt evidence and integrity limits. Phase 9 remains incomplete, and the
+  cross-platform Phase 10 exit gate remains open. Other page-owned preference surfaces, Schedule table-header
   clipping in the C56 English screenshots, macOS x86_64 runtime, and broader
   parity gaps remain open. See the [current slice-batch
   tracker](Current-Slice-Batches.md) for live scope.

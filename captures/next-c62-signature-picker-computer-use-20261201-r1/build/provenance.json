@@ -1,0 +1,23 @@
+{
+  "taskId": "c62_live_picker_attempt",
+  "currentRepositoryHead": "ccf00d748fe5a34b9e8c7ec1066699cc5dd2fcdd",
+  "legacy": {
+    "buildTarget": "ClassMngr Debug",
+    "buildCommand": "cmake --build build/windows-x64-ninja-debug --target ClassMngr",
+    "initialAttemptExitCode": 2,
+    "initialFailure": "MSVC standard headers were unavailable without a VS developer environment",
+    "retryEnvironment": "vcvars64.bat x64",
+    "retryExitCode": 0,
+    "executable": "build/windows-x64-ninja-debug/ClassMngr.exe",
+    "sha256": "3bf452ed9faa3cfb0191a57f1560f0ac1db458954297ce5c4981339a9fd1562f"
+  },
+  "next": {
+    "applicationSourceHead": "7748212c4742dd4a0244483d8ed30895847e18f7",
+    "executable": "build/windows-x64-ninja-debug/stage/bin/ClassMngrNext.exe",
+    "sha256": "58fe7ecf73f0066be8dfd8b227ef58395de2c76331ec7aca99b3a7283a39f01c",
+    "qtRuntimeDllsColocated": true
+  },
+  "uiWorkflowsAttempted": false,
+  "testsRun": false,
+  "sourceFilesChanged": false
+}

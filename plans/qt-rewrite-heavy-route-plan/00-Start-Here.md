@@ -17,9 +17,12 @@
   and C67–C68 are reopened for attempts before exit. C61 was attempted but is
   blocked by Computer Use targetability/approval: no UI input or screenshot was
   produced, so product behavior remains unobserved. Save As, Export, and
-  interrupted recovery remain unattempted; C61 is unaccepted. C62 is next; C63
-  and C67–C68 are queued. C64–C66 remain accepted on scoped criteria, and C69
-  has not started. Phase 14 remains Not started until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
+  interrupted recovery remain unattempted; C61 is unaccepted. C62 was attempted
+  but blocked before launch because Computer Use exposed no targetable Next or
+  Legacy window and cannot provide the required isolated settings/data roots.
+  No picker workflow was observed; C62 is unaccepted. C63 is next; C67–C68 are
+  queued. C64–C66 remain accepted on scoped criteria, and C69 has not started.
+  Phase 14 remains Not started until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
   [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
   plan](15-Phase-14-Windows-Memory-Leak-Attribution.md).

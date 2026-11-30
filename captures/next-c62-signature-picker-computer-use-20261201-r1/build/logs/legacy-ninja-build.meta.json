@@ -1,0 +1,11 @@
+{
+    "log":  "legacy-ninja-build.log",
+    "startedAt":  "2026-12-01T00:41:13.3867699+09:00",
+    "command":  "cmake --build build/windows-x64-ninja-debug --target ClassMngr",
+    "exitCodeFile":  "legacy-ninja-build.exit-code.txt",
+    "taskId":  "c62_live_picker_attempt",
+    "target":  "ClassMngr Debug",
+    "sourceHead":  "ccf00d748fe5a34b9e8c7ec1066699cc5dd2fcdd",
+    "exitCode":  2,
+    "endedAt":  "2026-12-01T00:41:36.0741828+09:00"
+}
