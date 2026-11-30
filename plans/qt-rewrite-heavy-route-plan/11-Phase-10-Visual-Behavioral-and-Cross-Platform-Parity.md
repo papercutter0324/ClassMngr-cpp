@@ -53,8 +53,12 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   Those failures remain unresolved. C66 is accepted on its scoped artifact-level
   criteria. Its 19-page old-reference/Legacy/Next pixel comparison matched;
   native printing and external PDF-reader behavior remain outside that scope.
-  Candidate 67 is current; C68–C76 remain in the active batch, with next-batch
-  discovery due at C75. See the [progress
+  C67 is deferred to the end-of-phase exit gate and remains unaccepted: the real
+  path opens modal `PdfPrintDialog::exec()`/`QPrintDialog::exec()`, and this
+  Windows host has no configured printer or port. Existing print tests use
+  test hooks or PDF output and do not qualify native printing; no job was
+  submitted. Candidate 68 is current; C69–C76 remain in the active batch, with
+  next-batch discovery due at C75. See the [progress
   log](11-Phase-10-Progress-Log.md) for evidence-integrity limits. Phase 9
   remains incomplete, and the cross-platform Phase 10 exit gate remains
   open.

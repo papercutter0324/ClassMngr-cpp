@@ -1,5 +1,9 @@
 # Project Diary
 
+### Phase 10 Candidate 67 native printing deferral — 2026-11-30
+
+C67 is deferred to the Phase 10 exit gate and remains unaccepted. The production Windows print path opens modal `PdfPrintDialog::exec()` / `QPrintDialog::exec()`, and the host has no configured printer queue or port. Existing test hooks and PDF-output tests bypass the native dialog and do not establish the controlled-destination workflow. The Spooler is running, but no print job was submitted. Revisit when a targetable dialog and controlled destination are available.
+
 ### Phase 10 Candidate 66 Legacy Sub Prep text — 2026-11-30
 
 C66 is accepted after fixing the Legacy Sub Prep text map in the production package path used by `SubPrepPage`. Legacy Sub Prep now uses the existing source-aware finalizer; Legacy roster text and print/folder ports remain on their Legacy behavior, while Next finalizes both PDFs. The tracked Legacy Sub Prep reference changed only in text mapping, from 82,020 bytes to 87,044 bytes; all 19 rendered pages match the old reference and Next output. The focused artifact test passed 3/3 and verifies readable extracted text, zero private-use/tab characters, 13 `4:00` and 4 `E1 - Level 1` search hits, and exact selected text. Full package-service tests passed 17/17. See `captures/next-c66-legacy-subprep-copy-search-windows-x64-20261130/`.

@@ -14,12 +14,13 @@ remain queued in the existing active batch. Do not create a next batch before
 discovery is due at C75, and do not interpret this sequencing exception as
 removing C61 from Phase 10.
 
-### 2026-11-30 - C61–C63 UI deferral; C64–C66 accepted; Candidate 67 current
+### 2026-11-30 - C61–C63 and C67 UI deferrals; C64–C66 accepted; Candidate 68 current
 
 The user directed that UI-dependent candidates be deferred to the end of Phase
 10 while work that can be fully verified now proceeds. Candidates 61–63 remain
 unaccepted and mandatory before Phase 10 exits. C64–C66 are accepted on their
-scoped criteria, and Candidate 67 is now current. The prior C61 and C62
+scoped criteria. C67 is also deferred by the user's direction to defer
+UI-dependent work; Candidate 68 is now current. The prior C61 and C62
 build/UI attempts did not qualify their outstanding workflows. For C63,
 offscreen captures can establish popup content and layout, but not its actual
 Windows desktop position.
@@ -59,6 +60,16 @@ hits with exact selected text. Focused tests passed 3/3 and the full package
 service suite passed 17/17 (exit code 0). This artifact review does not verify
 external PDF-reader behavior or native printing. See the [C66 evidence
 package](../../captures/next-c66-legacy-subprep-copy-search-windows-x64-20261130/README.md).
+
+C67 is deferred to the Phase 10 exit gate and remains unaccepted. The Windows
+production path opens modal `PdfPrintDialog::exec()` and `QPrintDialog::exec()`
+([single-document path](../../src/ui/shared/printing/pdf_print_service.cpp:670),
+[batch path](../../src/ui/shared/printing/pdf_print_service.cpp:914)). The
+read-only host inventory found no configured printer queues or ports; the
+Spooler service was running. Existing print tests inject a dialog hook or
+write PDF output and do not verify the native controlled-destination workflow.
+No print job was submitted. Revisit C67 when both a targetable print dialog
+and controlled destination are available.
 
 C62's current-source attempt is recorded under
 `captures/next-c62-signature-picker-windows-x64-20261130/`. The default
