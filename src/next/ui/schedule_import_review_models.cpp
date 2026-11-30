@@ -340,7 +340,9 @@ QVariant ScheduleImportTeacherReviewModel::data(
             return {};
         }
     }
-    if (role != Qt::DisplayRole)
+    if (role != Qt::DisplayRole
+        && role != Qt::AccessibleTextRole
+        && role != Qt::ToolTipRole)
     {
         return {};
     }
@@ -552,7 +554,9 @@ QVariant ScheduleImportClassReviewModel::data(
         }
         return {};
     }
-    if (role != Qt::DisplayRole)
+    if (role != Qt::DisplayRole
+        && role != Qt::AccessibleTextRole
+        && role != Qt::ToolTipRole)
     {
         return {};
     }

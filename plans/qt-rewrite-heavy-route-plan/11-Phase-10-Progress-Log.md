@@ -14,12 +14,12 @@ remain queued in the existing active batch. Do not create a next batch before
 discovery is due at C75, and do not interpret this sequencing exception as
 removing C61 from Phase 10.
 
-### 2026-11-30 - C61–C63 UI deferral; C64 accepted; Candidate 65 current
+### 2026-11-30 - C61–C63 UI deferral; C64–C65 accepted; Candidate 66 current
 
 The user directed that UI-dependent candidates be deferred to the end of Phase
 10 while work that can be fully verified now proceeds. Candidates 61–63 remain
-unaccepted and mandatory before Phase 10 exits. C64 is accepted on its scoped
-offscreen criteria, and Candidate 65 is now current. The prior C61 and C62
+unaccepted and mandatory before Phase 10 exits. C64 and C65 are accepted on
+their scoped criteria, and Candidate 66 is now current. The prior C61 and C62
 build/UI attempts did not qualify their outstanding workflows. For C63,
 offscreen captures can establish popup content and layout, but not its actual
 Windows desktop position.
@@ -31,6 +31,19 @@ executable reported 17 passed and 2 failed (exit code 2):
 proves whether these failures are attributable to C64; do not label them
 unrelated or environmental. The independent review accepted C64 only against
 its scoped criteria. See the [C64 evidence package](../../captures/next-c64-schedule-hover-order-windows-x64-20261130/README.md).
+
+C65 is accepted for the scoped Legacy and Next Schedule Import review
+accessibility criteria. Its focused Next and Legacy tests each passed 3/3
+(exit code 0), and the full Legacy executable passed 62/62 (exit code 0). The
+full Next executable reported 17 passed and 2 failed (exit code 2):
+`timeoutAndCanceledLateParseResultsAreDiscarded` and
+`bootstrapScheduleImportUsesSessionGatewayAndRejectsUnavailableGateway`. No
+pre-change baseline establishes their cause; keep both failures unresolved.
+The reviewed Next cells expose accessible and tooltip text, and Tab now leaves
+the grids so keyboard traversal reaches the review table. Separate delegates
+fix the editor-ownership warnings. The Legacy color button was already
+accessible; the candidate adds a keyboard test for it. See the [C65 evidence
+package](../../captures/next-c65-schedule-import-accessibility-windows-x64-20261130/README.md).
 
 C62's current-source attempt is recorded under
 `captures/next-c62-signature-picker-windows-x64-20261130/`. The default

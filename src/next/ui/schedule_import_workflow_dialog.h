@@ -153,7 +153,8 @@ private:
     ScheduleImportCandidatePreviewModel* m_previewModel = nullptr;
     ScheduleImportTeacherReviewModel* m_teacherModel = nullptr;
     ScheduleImportClassReviewModel* m_classModel = nullptr;
-    std::unique_ptr<ScheduleImportChoiceDelegate> m_choiceDelegate;
+    std::unique_ptr<ScheduleImportChoiceDelegate> m_teacherChoiceDelegate;
+    std::unique_ptr<ScheduleImportChoiceDelegate> m_classChoiceDelegate;
     std::unique_ptr<ScheduleImportReviewMapping> m_mapping;
     std::unique_ptr<ScheduleImportWorkbook> m_workbook;
     std::optional<Application::ScheduleImportApplyFailure> m_lastApplyFailure;

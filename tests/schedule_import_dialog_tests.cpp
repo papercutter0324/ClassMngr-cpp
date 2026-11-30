@@ -33,6 +33,7 @@
 #include <QCheckBox>
 #include <QComboBox>
 #include <QColor>
+#include <QColorDialog>
 #include <QDialogButtonBox>
 #include <QEvent>
 #include <QFile>
@@ -134,6 +135,7 @@ private slots:
     void compactMeetingTextUsesCanonicalWeekdayLabels();
     void classDifferencesNormalizeSpacedTimesAndEscapeRawFallbacks();
     void reviewWarningsUseDedicatedTab();
+    void classColorControlSupportsKeyboardAccess();
     void intensiveModeChoiceReflectsExistingSchedule();
     void regularPreviewShowsFullEssayGrid();
     void possibleMatchIsPreselectedForUpdate();
@@ -3033,6 +3035,76 @@ void ScheduleImportDialogTests
         Qt::ScrollBarAlwaysOff
         );
     QVERIFY(warningScrollArea->isAncestorOf(acknowledgement));
+}
+
+void ScheduleImportDialogTests::classColorControlSupportsKeyboardAccess()
+{
+    ApplicationServices services;
+    const auto profile = openScheduleImportReviewProfile(services);
+    QVERIFY(profile);
+    const Result<Teacher> teacher = services.teacherService()->teacher(7);
+    QVERIFY(teacher);
+
+    ScheduleImportReviewDialog review(
+        &services,
+        classSkipRequest(*teacher));
+    QVERIFY(review.prepare());
+    review.show();
+    QCoreApplication::processEvents();
+
+    auto* const colorButton = review.findChild<QPushButton*>(
+        QStringLiteral("scheduleImportClassColor_0"));
+    auto* const action = review.findChild<QComboBox*>(
+        QStringLiteral("scheduleImportClassAction_0"));
+    auto* const buttonBox = review.findChild<QDialogButtonBox*>();
+    QVERIFY(colorButton);
+    QVERIFY(action);
+    QVERIFY(buttonBox);
+    QVERIFY(colorButton->isVisible());
+    QVERIFY(colorButton->focusPolicy() != Qt::NoFocus);
+    QVERIFY(!colorButton->toolTip().trimmed().isEmpty());
+    QCOMPARE(colorButton->accessibleName(), colorButton->toolTip());
+
+    auto* const cancel = buttonBox->button(QDialogButtonBox::Cancel);
+    QVERIFY(cancel);
+    cancel->setFocus(Qt::TabFocusReason);
+    QTRY_VERIFY_WITH_TIMEOUT(review.focusWidget() == cancel, 1000);
+
+    QSet<QWidget*> visitedFocusWidgets;
+    bool colorReachedByTab = false;
+    QStringList keyboardFocusPath;
+    for (int step = 0; step < 64; ++step)
+    {
+        QWidget* const focused = review.focusWidget();
+        if (!focused || visitedFocusWidgets.contains(focused))
+        {
+            break;
+        }
+        visitedFocusWidgets.insert(focused);
+        keyboardFocusPath.append(focused->objectName());
+        if (focused == colorButton)
+        {
+            colorReachedByTab = true;
+            break;
+        }
+        QTest::keyClick(focused, Qt::Key_Tab);
+        QCoreApplication::processEvents();
+    }
+    QVERIFY2(colorReachedByTab,
+             qPrintable(keyboardFocusPath.join(QStringLiteral(" -> "))));
+
+    bool colorDialogOpenedFromKeyboard = false;
+    QTimer::singleShot(0, qApp, [&colorDialogOpenedFromKeyboard] {
+        auto* const colorDialog = qobject_cast<QColorDialog*>(
+            QApplication::activeModalWidget());
+        if (colorDialog)
+        {
+            colorDialogOpenedFromKeyboard = true;
+            colorDialog->reject();
+        }
+    });
+    QTest::keyClick(colorButton, Qt::Key_Space);
+    QVERIFY(colorDialogOpenedFromKeyboard);
 }
 
 void ScheduleImportDialogTests

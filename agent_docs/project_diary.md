@@ -1,5 +1,9 @@
 # Project Diary
 
+### Phase 10 Candidate 65 Schedule Import review accessibility — 2026-11-30
+
+C65 is accepted on scoped Legacy and Next accessibility evidence. Next review cells now expose displayed content through tooltip and accessible-text roles. Keyboard traversal exposed a Tab focus trap in the review grids; disabling grid Tab-key navigation makes the class review table reachable, and separate class/teacher delegates remove editor-ownership warnings. The focused Next and Legacy tests passed 3/3 each; full Legacy passed 62/62. Full Next ended 17/2 with failures in `timeoutAndCanceledLateParseResultsAreDiscarded` and `bootstrapScheduleImportUsesSessionGatewayAndRejectsUnavailableGateway`; no pre-change baseline establishes their cause. See `captures/next-c65-schedule-import-accessibility-windows-x64-20261130/`.
+
 ### Phase 10 Candidate 64 Schedule hover and order — 2026-11-30
 
 C64 is accepted for its scoped offscreen Qt behavior. The focused test confirms ascending schedule rows, deterministic same-slot entry order, complete tooltip/accessibility text, and tooltip disclosure after a synthesized mouse move and `QHelpEvent`; see `captures/next-c64-schedule-hover-order-windows-x64-20261130/`. The full SchedulePage target exited 2 with 17 passed and 2 failed: the existing row-resize assertion and the platform font-family assertion. The C64 case passed in that run; no pre-change baseline proves the cause of the other failures, so retain them as open suite failures rather than attributing them as a fact.

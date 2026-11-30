@@ -13,7 +13,7 @@
   and final packaged Release exit gates. None is accepted by deferral. Preserve
   current Maps page retention and the original thresholds and formulas. The
   user authorized Phase 10 to start after a passing focused Windows x64 Release
-  precheck. Phase 10 is In progress at Candidate 65 by user direction;
+  precheck. Phase 10 is In progress at Candidate 66 by user direction;
   UI-dependent Candidates 61–63 are deferred to the end-of-phase exit gate and
   remain unaccepted. Phase 9 remains incomplete. That precheck is not
   a Phase 9 final Release gate.

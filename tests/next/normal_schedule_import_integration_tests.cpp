@@ -43,6 +43,7 @@
 #include <QFontDatabase>
 #include <QFontInfo>
 #include <QFontMetrics>
+#include <QHelpEvent>
 #include <QImage>
 #include <QJsonArray>
 #include <QJsonDocument>
@@ -68,6 +69,7 @@
 #include <QSqlQuery>
 #include <QSysInfo>
 #include <QTableView>
+#include <QToolTip>
 #include <QScrollBar>
 #include <QTemporaryDir>
 #include <QTimer>
@@ -1132,6 +1134,7 @@ class NormalScheduleImportIntegrationTests final : public QObject
 private slots:
     void initTestCase();
     void normalImportUsesExactWorkspacePathAndRollsBackThenRetries();
+    void scheduleImportReviewSupportsTooltipsAndKeyboardEditing();
     void nonDefaultSheetAndBlockApplyOnlyAfterDiagnosticsAcknowledgement();
     void intensiveImportPreservesOrClearsAbsentSchedulesByTypedMode();
     void overlappingWorkbookPresentsReviewConflict();
@@ -1318,6 +1321,163 @@ normalImportUsesExactWorkspacePathAndRollsBackThenRetries()
     QCOMPARE(SettingsManager::instance().getLastFile(),
         QStringLiteral("schedule-import-last-sentinel.tps"));
     QVERIFY(!QFileInfo::exists(m_setupRecoveryJournalPath));
+}
+
+void NormalScheduleImportIntegrationTests::
+scheduleImportReviewSupportsTooltipsAndKeyboardEditing()
+{
+    QTemporaryDir temporary;
+    QVERIFY(temporary.isValid());
+    const auto importedUser = firstVisibleUser(scheduleFixturePath());
+    QVERIFY(importedUser.has_value());
+
+    const QString workspace = temporary.filePath(
+        QStringLiteral("review-accessibility.tps"));
+    QString error;
+    QVERIFY2(createWorkspace(workspace, *importedUser, &error),
+             qPrintable(error));
+
+    ScheduleImportPageFixture fixture;
+    QVERIFY(fixture.initialize(workspace));
+    Ui::ScheduleImportWorkflowDialog* const dialog = fixture.openImport();
+    QVERIFY(dialog);
+    QVERIFY(fixture.selectWorkbookAndRead(dialog));
+    QTRY_VERIFY_WITH_TIMEOUT(dialog->sheetCombo()->count() > 0, 10000);
+    QVERIFY(fixture.continueToReview(dialog));
+    QTRY_VERIFY_WITH_TIMEOUT(dialog->classTable()->model()->rowCount() > 0,
+                             10000);
+
+    QTableView* const classTable = dialog->classTable();
+    QTableView* const teacherTable = dialog->teacherTable();
+    QStackedWidget* const pages = dialog->findChild<QStackedWidget*>(
+        QStringLiteral("nextScheduleImportPages"));
+    QTableView* const previewTable = dialog->findChild<QTableView*>(
+        QStringLiteral("nextScheduleImportPreviewTable"));
+    QVERIFY(classTable);
+    QVERIFY(teacherTable);
+    QVERIFY(pages);
+    QVERIFY(previewTable);
+    QCOMPARE(pages->currentWidget()->objectName(),
+             QStringLiteral("nextScheduleImportReviewPage"));
+    QVERIFY(classTable->isVisible());
+
+    const auto descriptiveRolesMatchDisplay = [](
+        const QAbstractItemModel* model) {
+        if (!model || model->rowCount() == 0)
+        {
+            return false;
+        }
+        for (int row = 0; row < model->rowCount(); ++row)
+        {
+            for (int column = 0; column < model->columnCount(); ++column)
+            {
+                const QModelIndex index = model->index(row, column);
+                const QString display = index.data(Qt::DisplayRole).toString();
+                if (index.data(Qt::AccessibleTextRole).toString() != display
+                    || index.data(Qt::ToolTipRole).toString() != display)
+                {
+                    return false;
+                }
+            }
+        }
+        return true;
+    };
+    QVERIFY(descriptiveRolesMatchDisplay(classTable->model()));
+    QVERIFY(descriptiveRolesMatchDisplay(teacherTable->model()));
+    QVERIFY(descriptiveRolesMatchDisplay(previewTable->model()));
+
+    const QModelIndex classIndex = classTable->model()->index(
+        0, Ui::ScheduleImportClassReviewModel::ClassColumn);
+    const QString expectedTooltip =
+        classIndex.data(Qt::DisplayRole).toString();
+    QVERIFY(!expectedTooltip.isEmpty());
+    classTable->scrollTo(classIndex);
+    QCoreApplication::processEvents();
+    const QRect cellRect = classTable->visualRect(classIndex);
+    QVERIFY(cellRect.isValid());
+    QVERIFY(!cellRect.isEmpty());
+    QTest::mouseMove(classTable->viewport(), cellRect.center(), 10);
+    QHelpEvent tooltipEvent(
+        QEvent::ToolTip,
+        cellRect.center(),
+        classTable->viewport()->mapToGlobal(cellRect.center()));
+    QApplication::sendEvent(classTable->viewport(), &tooltipEvent);
+    QVERIFY(QToolTip::isVisible());
+    QCOMPARE(QToolTip::text(), expectedTooltip);
+    QToolTip::hideText();
+
+    auto* const cancel = dialog->findChild<QPushButton*>(
+        QStringLiteral("nextScheduleImportCancel"));
+    QVERIFY(cancel);
+    cancel->setFocus(Qt::TabFocusReason);
+    QTRY_VERIFY_WITH_TIMEOUT(dialog->focusWidget() == cancel, 1000);
+
+    bool classTableReachedByTab = false;
+    QStringList keyboardFocusPath;
+    for (int step = 0; step < 64; ++step)
+    {
+        QWidget* const focused = dialog->focusWidget();
+        if (!focused)
+        {
+            break;
+        }
+        const QModelIndex focusedIndex =
+            qobject_cast<QTableView*>(focused)
+                ? qobject_cast<QTableView*>(focused)->currentIndex()
+                : QModelIndex{};
+        keyboardFocusPath.append(QStringLiteral("%1[%2,%3]")
+            .arg(focused->objectName())
+            .arg(focusedIndex.row())
+            .arg(focusedIndex.column()));
+        if (focused == classTable || classTable->isAncestorOf(focused))
+        {
+            classTableReachedByTab = true;
+            break;
+        }
+        QTest::keyClick(focused, Qt::Key_Tab);
+        QCoreApplication::processEvents();
+    }
+    QVERIFY2(classTableReachedByTab,
+             qPrintable(keyboardFocusPath.join(QStringLiteral(" -> "))));
+
+    QWidget* keyboardFocus = dialog->focusWidget();
+    QVERIFY(keyboardFocus);
+    QTest::keyClick(keyboardFocus, Qt::Key_Home);
+    QCoreApplication::processEvents();
+    QCOMPARE(classTable->currentIndex().row(), 0);
+    QCOMPARE(classTable->currentIndex().column(),
+             Ui::ScheduleImportClassReviewModel::ClassColumn);
+    keyboardFocus = dialog->focusWidget();
+    QVERIFY(keyboardFocus);
+    QTest::keyClick(keyboardFocus, Qt::Key_Right);
+    QTest::keyClick(keyboardFocus, Qt::Key_Right);
+    QCoreApplication::processEvents();
+
+    const QModelIndex actionIndex = classTable->model()->index(
+        0, Ui::ScheduleImportClassReviewModel::ActionColumn);
+    QCOMPARE(classTable->currentIndex(), actionIndex);
+    QTest::keyClick(keyboardFocus, Qt::Key_F2);
+    QComboBox* const choiceEditor = classTable->findChild<QComboBox*>(
+        QStringLiteral("scheduleImportChoiceEditor"));
+    QTRY_VERIFY_WITH_TIMEOUT(choiceEditor && choiceEditor->isVisible()
+                             && choiceEditor->hasFocus(), 1000);
+    QVERIFY(choiceEditor->count() > 1);
+    QTest::keyClick(choiceEditor, Qt::Key_Home);
+    QTest::keyClick(choiceEditor, Qt::Key_Down);
+    QVERIFY(choiceEditor->currentIndex() > 0);
+    const QVariant keyboardChoice = choiceEditor->currentData();
+    QTest::keyClick(choiceEditor, Qt::Key_Tab);
+    QTRY_COMPARE_WITH_TIMEOUT(
+        classTable->model()->data(actionIndex, Qt::EditRole),
+        keyboardChoice,
+        1000);
+
+    qInfo().noquote() << QStringLiteral(
+        "C65 verified review table accessible/tooltip text for all displayed cells; "
+        "the class-cell tooltip is visible, Tab reaches the table, and F2 plus "
+        "arrow/Tab keys change and commit its choice editor.");
+    dialog->reject();
+    QTRY_VERIFY_WITH_TIMEOUT(dialog->isHidden(), 1000);
 }
 
 void NormalScheduleImportIntegrationTests::

@@ -531,6 +531,7 @@ void ScheduleImportWorkflowDialog::buildUi()
     m_previewTable->setObjectName(QStringLiteral("nextScheduleImportPreviewTable"));
     m_previewTable->setSelectionMode(QAbstractItemView::NoSelection);
     m_previewTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
+    m_previewTable->setTabKeyNavigation(false);
     m_previewTable->setWordWrap(false);
     m_previewTable->verticalHeader()->setVisible(false);
     m_previewTable->verticalHeader()->setDefaultSectionSize(28);
@@ -553,6 +554,7 @@ void ScheduleImportWorkflowDialog::buildUi()
     m_classTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     m_classTable->setEditTriggers(QAbstractItemView::DoubleClicked
                                   | QAbstractItemView::EditKeyPressed);
+    m_classTable->setTabKeyNavigation(false);
     m_classTable->verticalHeader()->setVisible(false);
     m_classTable->verticalHeader()->setDefaultSectionSize(34);
     m_classModel = new ScheduleImportClassReviewModel(m_classTable);
@@ -565,6 +567,7 @@ void ScheduleImportWorkflowDialog::buildUi()
     m_teacherTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     m_teacherTable->setEditTriggers(QAbstractItemView::DoubleClicked
                                     | QAbstractItemView::EditKeyPressed);
+    m_teacherTable->setTabKeyNavigation(false);
     m_teacherTable->verticalHeader()->setVisible(false);
     m_teacherTable->verticalHeader()->setDefaultSectionSize(34);
     m_teacherModel = new ScheduleImportTeacherReviewModel(m_teacherTable);
@@ -595,17 +598,23 @@ void ScheduleImportWorkflowDialog::buildUi()
     buttons->addWidget(m_primaryButton);
     root->addLayout(buttons);
 
-    m_choiceDelegate = std::make_unique<ScheduleImportChoiceDelegate>();
+    m_teacherChoiceDelegate = std::make_unique<ScheduleImportChoiceDelegate>();
+    m_classChoiceDelegate = std::make_unique<ScheduleImportChoiceDelegate>();
     m_teacherTable->setItemDelegateForColumn(
-        ScheduleImportTeacherReviewModel::ActionColumn, m_choiceDelegate.get());
+        ScheduleImportTeacherReviewModel::ActionColumn,
+        m_teacherChoiceDelegate.get());
     m_teacherTable->setItemDelegateForColumn(
-        ScheduleImportTeacherReviewModel::TargetColumn, m_choiceDelegate.get());
+        ScheduleImportTeacherReviewModel::TargetColumn,
+        m_teacherChoiceDelegate.get());
     m_teacherTable->setItemDelegateForColumn(
-        ScheduleImportTeacherReviewModel::RoomColumn, m_choiceDelegate.get());
+        ScheduleImportTeacherReviewModel::RoomColumn,
+        m_teacherChoiceDelegate.get());
     m_classTable->setItemDelegateForColumn(
-        ScheduleImportClassReviewModel::ActionColumn, m_choiceDelegate.get());
+        ScheduleImportClassReviewModel::ActionColumn,
+        m_classChoiceDelegate.get());
     m_classTable->setItemDelegateForColumn(
-        ScheduleImportClassReviewModel::TargetColumn, m_choiceDelegate.get());
+        ScheduleImportClassReviewModel::TargetColumn,
+        m_classChoiceDelegate.get());
 
     connect(m_browseButton, &QPushButton::clicked, this,
             [this] { chooseWorkbook(); });

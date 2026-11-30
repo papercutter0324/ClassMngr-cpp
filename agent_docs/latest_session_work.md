@@ -1,12 +1,12 @@
 # Latest Session Work
 
-## Current handoff — Phase 10 Candidate 65 current; C61–C63 deferred — 2026-11-30
+## Current handoff — Phase 10 Candidate 66 current; C61–C63 deferred — 2026-11-30
 
 Deployment ID: `phase10-visual-parity`; route: Heavy. Candidates 57–60 in the
 active supplemental Windows x64 batch are accepted. At the user's direction,
 UI-dependent Candidates 61–63 are deferred to the end of Phase 10 so other
-candidates can proceed; all remain unaccepted. C64 is accepted and C65 is
-current. C61 still needs
+candidates can proceed; all remain unaccepted. C64 and C65 are accepted; C66
+is current. C61 still needs
 Save As, Export, and interrupted recovery; C62 still needs live Legacy/Next
 signature-image picker and persistence workflows. C63's offscreen captures can
 review popup content/layout, but its actual Windows screen placement remains
@@ -21,6 +21,17 @@ C64 test. No pre-change baseline establishes why those broader failures occur;
 retain them without attributing cause. The C64 test sends a mouse move and a
 Qt `QHelpEvent` to the table viewport and confirms the complete accessible and
 tooltip text. This does not establish native desktop or screen-reader behavior.
+
+C65's evidence is under
+`captures/next-c65-schedule-import-accessibility-windows-x64-20261130/`. The
+focused Next and Legacy tests each passed 3/3. Full Legacy passed 62/62; full
+Next reported 17 passed/2 failed (exit 2) on
+`timeoutAndCanceledLateParseResultsAreDiscarded` and
+`bootstrapScheduleImportUsesSessionGatewayAndRejectsUnavailableGateway`.
+There is no pre-change baseline to attribute the Next failures. The Next
+keyboard path now reaches the review class table and edits/commits its action;
+the Legacy color control is reachable by Tab and opens with Space. This is
+offscreen Qt evidence only, not native screen-reader or physical desktop proof.
 
 The existing C61 focused run passed CTests #260, #261, #321, #322, #323, #324,
 and #616 (7/7) on the prior C61 package source. The new current-source UIA
@@ -43,9 +54,9 @@ The new UIA attempt files are not covered by the prior package manifest. A
 separate r2 attempt directory contains six uncovered files that were not
 inspected; preserve them until their purpose is established.
 
-The repository branch is `Qt-Rewrite`; local commits include `af28761c` for C61 deferral and `9bb5b954` for the C61–C63 deferral/C64 handoff. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
+The repository branch is `Qt-Rewrite`; local commits include `af28761c` for C61 deferral, `9bb5b954` for the C61–C63 deferral/C64 handoff, and `f935864f` for C64. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
 
-Continue with C65, then work remaining candidates that can be fully verified without desktop interaction. Revisit C61–C63 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
+Continue with C66, then work remaining candidates that can be fully verified without desktop interaction. Revisit C61–C63 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
 ## Prior paused handoff — Phase 10 Batch 1 macOS follow-up after Candidate 20 — 2026-11-26 (superseded)
 
 Deployment ID: `qtphase10-macos-20261126`; route: Heavy. At that handoff, the
