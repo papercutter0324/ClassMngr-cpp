@@ -1,0 +1,75 @@
+{
+  "task_id": "c61_live_workflows_retry",
+  "candidate": "C61",
+  "candidate_disposition": "Not accepted by this verification package; main review is needed for the Export button-label mismatch, and real interruption-based recovery generation was not exercised.",
+  "scope": ["Save As", "Export", "interrupted-recovery candidate discovery and restore"],
+  "outcome": {
+    "save_as": "Completed through the application UI; output was later reopened successfully in the app.",
+    "export": "Output was created through the UI. The empty-name dialog showed Open despite checked-out source configuring a save dialog; after typing c61-export.tps, the primary action changed to Save and was activated. Main review is needed; acceptance is not claimed.",
+    "recovery": "Seeded candidate discovered and restored through the application UI; real interruption and recovery-file generation were not exercised."
+  },
+  "preflight": {
+    "runtime_folder": "Parent-reported runtime verification passed. Independently checked the Next stage copy against staged hashes and DLL manifest before launch: 1,827 files matched; 220 DLL entries checked without hash errors.",
+    "launcher": {"path": "build/computer-use-test/launchers/next/ClassMngrNextIsolatedLauncher.exe", "size_bytes": 7680, "sha256": "F4EF219E5EC60B055845E4146E9725E54A6B99E263EC49C115789D707D745E83", "expected_child": "build/computer-use-test/next/bin/ClassMngrNext.exe"},
+    "application": {"path": "build/computer-use-test/next/bin/ClassMngrNext.exe", "size_bytes": 44766208, "sha256": "58FE7ECF73F0066BE8DFD8B227EF58395DE2C76331EC7ACA99B3A7283A39F01C"},
+    "launch_record": {
+      "path": "build/computer-use-test/profiles/next/launch-record.json",
+      "sha256": "AC2B93291047BA4824471C140E3E088BCA34AE5859B70BE68513158569276911",
+      "launcher_pid": 25532,
+      "child_pid": 28500,
+      "child_executable": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\next\\bin\\ClassMngrNext.exe",
+      "input_idle_observed": false,
+      "environment_roots": {"CLASSMNGR_SETTINGS_ROOT": "build/computer-use-test/profiles/next/settings", "APPDATA": "build/computer-use-test/profiles/next/appdata/roaming", "LOCALAPPDATA": "build/computer-use-test/profiles/next/appdata/local", "TEMP": "build/computer-use-test/profiles/next/temp", "TMP": "build/computer-use-test/profiles/next/temp", "USERPROFILE": "build/computer-use-test/profiles/next", "HOME": "build/computer-use-test/profiles/next/home"}
+    },
+    "launch_observation": "sky.launch_app initially reported no targetable window. Later CUA list_windows found the rendered ClassMngr Next child window (id 34410020); accessibility tree and screenshot showed the app. No UI input was sent before the window appeared."
+  },
+  "fixture": {
+    "source_path": "captures/next-c61-profile-file-workflows-windows-x64-20261129-final/profiles/active/open-base.tps",
+    "source_size_bytes": 622592,
+    "source_sha256": "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "isolated_copy": "build/computer-use-test/profiles/next/outputs/c61-source-profile.tps",
+    "isolated_copy_sha256": "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F",
+    "untouched_after_workflows": true
+  },
+  "outputs": [
+    {"role": "Save As output", "path": "build/computer-use-test/profiles/next/outputs/c61-save-as.tps", "size_bytes": 622592, "sha256": "DAD367E5132F7AFDB35E3AE36ADC95DDD5E32DFE99B29B53F945775543B06C99", "equals_source_byte_for_byte": false, "reopened_in_app": true},
+    {"role": "Export output", "path": "build/computer-use-test/profiles/next/outputs/c61-export.tps", "size_bytes": 622592, "sha256": "DAD367E5132F7AFDB35E3AE36ADC95DDD5E32DFE99B29B53F945775543B06C99", "equals_save_as_byte_for_byte": true, "reopened_in_app_directly": false},
+    {"role": "Seeded recovery candidate", "path": "build/computer-use-test/profiles/next/outputs/.c61-recovery-target.tps.workspace-create-12345678-1234-1234-1234-123456789012.recovery", "size_bytes": 622592, "sha256": "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F", "created_as": "Deterministic test copy of the source fixture using the observed hidden recovery naming pattern; not emitted by a crash/interruption."},
+    {"role": "Recovered target", "path": "build/computer-use-test/profiles/next/outputs/c61-recovery-target.tps", "size_bytes": 622592, "sha256": "DADD8DCFB7ABBBB291E5975286413CF1C489C793C8E640D33C181112DF38835F", "equals_candidate_and_source_byte_for_byte": true, "opened_in_app_after_restore": true}
+  ],
+  "byte_comparison": {
+    "source_vs_save_as_and_export": {
+      "same_length": true,
+      "differing_byte_count": 5,
+      "differing_offsets_and_values_hex": [{"offset":27,"source":"08","output":"01"},{"offset":43,"source":"43","output":"01"},{"offset":95,"source":"08","output":"01"},{"offset":98,"source":"95","output":"99"},{"offset":99,"source":"CC","output":"B1"}],
+      "interpretation": "Byte-level difference only; semantic meaning was not established. Save As and Export are identical to each other."
+    },
+    "source_vs_recovery_candidate_and_target": {"differing_byte_count": 0, "interpretation": "Candidate and restored target exactly match the source fixture."}
+  },
+  "export_dialog_label_review": {
+    "screenshot": "screenshots/export-dialog.jpg",
+    "observed": "Dialog title was Export Teacher Profile, but with empty filename the primary action was labeled Open.",
+    "after_filename": "After typing c61-export.tps, the primary action changed to Save. That action was activated and the export file was created.",
+    "checked_out_source_head": "3e4bff84",
+    "source_expectation": "WorkspaceExportFlow requests saveFile with title Export Teacher Profile and .tps filter (src/next/application/workspace_export_flow.h:68-75). QtFileDialogPresenter configures QFileDialog::AcceptSave and QFileDialog::AnyFile (src/next/ui/qt_file_dialog_presenter.cpp:348-349). The focused flow test checks export purpose/title/filter/suffix (tests/next_workspace_export_flow_tests.cpp:278-284).",
+    "phase_acceptance": "00-Start-Here.md and the Phase 10 plan state Save As, Export, and interrupted recovery are required and C61 remains unaccepted. They do not specify a primary-button label criterion; the current note still says these workflows are unattempted.",
+    "assessment": "Observed UI-label mismatch / possible defect. This run does not establish whether the runtime binary matches the checked-out source or why the empty-name dialog showed Open. C61 is not marked accepted; main review is needed."
+  },
+  "observed_warning": {
+    "category": "file-dialog preference persistence failure",
+    "message": "The profile directory could not be remembered: Unable to save file dialog directory preference: QSettings AccessError (settings could not be written).",
+    "recovery_message": "The recovered profile opened, but its directory could not be remembered: Unable to save file dialog directory preference: QSettings AccessError (settings could not be written).",
+    "settings_file": "build/computer-use-test/profiles/next/settings/PaperCloud/ClassMngr.ini",
+    "settings_file_size_at_final_inspection_bytes": 658,
+    "classification": "Observed failure to remember the dialog directory. Save As and Export outputs were created; do not describe preference persistence as successful."
+  },
+  "containment": {
+    "observed_picker_default": "C:\\Users\\wflet\\OneDrive\\Documents",
+    "selection_behavior": "Initial picker showed host Documents. Absolute destinations under build/computer-use-test/profiles/next/outputs were typed for reads/writes; no host Documents file was selected or written.",
+    "observed_startup_and_workflow_writes": "Launcher environment and inspected profile tree place app settings, redirected app data, fixture, and outputs beneath build/computer-use-test/profiles/next. Parent independently checked likely host PaperCloud/ClassMngr data locations and reported no new matching files. Scoped checks only; not OS-wide tracing."
+  },
+  "screenshots": ["screenshots/app-initial-setup.jpg", "screenshots/save-as-dialog.jpg", "screenshots/export-dialog.jpg", "screenshots/export-result.jpg", "screenshots/recovery-candidate-prompt.jpg", "screenshots/recovery-save-dialog.jpg", "screenshots/recovery-result.jpg"],
+  "shutdown": {"actions": ["Ctrl+F4 closed recovered profile", "Alt+F4 closed Next app"], "cua_test_windows_remaining": 0, "launcher_pid_25532": "stopped", "child_pid_28500": "stopped"},
+  "methods": ["Computer Use @oai/sky: list_windows, get_window_state, press_key, click, type_text", "PowerShell Get-FileHash and Get-Process", "PowerShell byte-by-byte comparison of source and outputs"],
+  "limitations": ["No real crash/interruption was induced; only discovery and restore of a seeded candidate were observed.", "Export output was not reopened directly. Its bytes equal the Save As output, which was reopened successfully.", "No OS-wide filesystem tracing; confinement relies on launcher environment, inspected profile tree, explicit picker destinations, and scoped host-path checks.", "No automated tests were run."]
+}

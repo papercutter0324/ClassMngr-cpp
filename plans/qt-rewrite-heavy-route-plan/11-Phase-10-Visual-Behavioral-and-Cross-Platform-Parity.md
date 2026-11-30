@@ -39,20 +39,24 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Owner: Unassigned
 - Last updated: 2026-12-01
 - Current note: At user direction, UI-dependent C61–C63 and C67–C68 are reopened
-  for attempts before the Phase 10 exit gate. C61's isolated live-app attempt is
-  blocked by Computer Use targetability/approval; no UI input or screenshot was
-  produced, so product behavior remains unobserved. Save As, Export, and
-  interrupted recovery remain unattempted, and C61 remains unaccepted. C62 was
-  attempted but blocked before launch: Computer Use exposed no targetable Next
-  or Legacy window, and its launch API cannot provide the isolated settings/data
-  roots required to avoid the ordinary user profile. No picker workflow was
-  observed, so C62 is unaccepted. C63 was attempted but blocked before launch:
-  no targetable Legacy or Next window was available, so popup placement remains
-  unobserved. C63 is unaccepted. C67 was attempted but blocked before a native
-  print dialog could open because no targetable app window was available and
-  printer queue usability remains unverified. No print job was submitted, so
-  C67 is unaccepted; C68 is next. C64–C66 remain accepted on their scoped
-  criteria. C69 has not started. See the [progress
+  for attempts before the Phase 10 exit gate. C61's Save As, Export, and seeded
+  interrupted-recovery workflows passed on the isolated Next runtime; C61 is
+  accepted on its published Phase 10 gates. The run separately observed a
+  QSettings AccessError for dialog-directory preference persistence (no
+  successful host registry write) and an `Open` label while the Export filename
+  was empty; the label changed to `Save` after a filename was entered. These
+  observations remain documented but did not fail the stated C61 gates. C62
+  was attempted but blocked before launch: Computer Use exposed no targetable
+  Next or Legacy window, and its launch API cannot provide the isolated
+  settings/data roots required to avoid the ordinary user profile. No picker
+  workflow was observed; C62 remains unaccepted and its requested retry is
+  pending. C63 was attempted but blocked before launch: no targetable Legacy or
+  Next window was available, so popup placement remains unobserved. C63 remains
+  unaccepted and its requested retry is pending. C67 was attempted but blocked
+  before a native print dialog could open because no targetable app window was
+  available and printer queue usability remains unverified. No print job was
+  submitted, so C67 is unaccepted; C68 is next. C64–C66 remain accepted on their
+  scoped criteria. C69 has not started. See the [progress
   log](11-Phase-10-Progress-Log.md) for C61–C67 attempt evidence and integrity
   limits. Phase 9 remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference surfaces, Schedule table-header

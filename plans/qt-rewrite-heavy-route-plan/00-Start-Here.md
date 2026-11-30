@@ -14,19 +14,23 @@
   current Maps page retention and the original thresholds and formulas. Phase 9
   remains incomplete; its focused Windows x64 Release precheck is not a final
   Release gate. Phase 10 is In progress. At user direction, UI-dependent C61–C63
-  and C67–C68 are reopened for attempts before exit. C61 was attempted but is
-  blocked by Computer Use targetability/approval: no UI input or screenshot was
-  produced, so product behavior remains unobserved. Save As, Export, and
-  interrupted recovery remain unattempted; C61 is unaccepted. C62 was attempted
-  but blocked before launch because Computer Use exposed no targetable Next or
-  Legacy window and cannot provide the required isolated settings/data roots.
-  No picker workflow was observed; C62 is unaccepted. C63 was attempted but
-  blocked before launch: no targetable Legacy or Next window was available, so
-  no birthday popup was observed. C63 is unaccepted. C67 was attempted but
-  blocked before a native print dialog could open: no targetable app window was
-  available, and printer queue usability remains unverified. No print job was
-  submitted; C67 is unaccepted. C68 is next. C64–C66 remain accepted on scoped
-  criteria, and C69 has not started.
+  and C67–C68 are reopened for attempts before exit. C61's Save As, Export, and
+  seeded interrupted-recovery workflows passed on the isolated Next runtime;
+  C61 is accepted on its published Phase 10 gates. The run separately observed
+  a QSettings AccessError for dialog-directory preference persistence (no
+  successful host registry write) and an `Open` label while the Export filename
+  was empty; the label changed to `Save` after a filename was entered. These
+  observations remain documented but did not fail the stated C61 gates. C62 was
+  attempted but blocked before launch because Computer Use exposed no targetable
+  Next or Legacy window and cannot provide the required isolated settings/data
+  roots. No picker workflow was observed; C62 remains unaccepted and its
+  requested retry is pending. C63 was attempted but blocked before launch: no
+  targetable Legacy or Next window was available, so no birthday popup was
+  observed. C63 remains unaccepted and its requested retry is pending. C67 was
+  attempted but blocked before a native print dialog could open: no targetable
+  app window was available, and printer queue usability remains unverified. No
+  print job was submitted; C67 is unaccepted. C68 is next. C64–C66 remain
+  accepted on scoped criteria, and C69 has not started.
   Phase 14 remains Not started until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
   [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14

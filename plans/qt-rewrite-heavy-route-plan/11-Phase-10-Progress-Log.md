@@ -4,6 +4,38 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-01 - C61 isolated workflow retry passed; C62 retry next
+
+The user requested retries of C61–C63 using the dedicated Computer Use runtime.
+C61's published workflow gates passed through the isolated Next UI: Save As
+created a profile that reopened successfully, Export created a byte-identical
+profile output, and the app discovered and restored a seeded interrupted-
+recovery candidate. C61 is accepted on these scoped workflow gates. See the
+[C61 retry evidence package](../../captures/next-c61-live-computer-use-20261201-r2/README.md).
+
+Two separate UI/persistence observations remain recorded. The Export dialog
+initially labeled its action `Open` with an empty filename, then changed it to
+`Save` after a filename was entered; the save succeeded, source configures
+`QFileDialog::AcceptSave`, and Phase 10 does not define this button-label state
+as a criterion. The app also reported `QSettings AccessError` when remembering
+the file-dialog directory. The directory-preference adapter uses default
+`QSettings` outside `CLASSMNGR_SETTINGS_ROOT`; a read-only post-run check found
+no successful write under `HKCU\Software\PaperCloud\ClassMngr`. This remains
+an unresolved preference-persistence/isolation issue, separate from C61's
+published gates.
+
+The recovery candidate was seeded and restored; the run did not generate a
+recovery artifact through a live crash/interruption. The Phase 10 gate requires
+exercising the recovery workflow and does not require crash-time artifact
+generation. No OS-wide filesystem tracing was performed; observed app and
+workflow artifacts stayed under `build/computer-use-test/profiles/next/`.
+The Next launch record named the expected staged executable, and the app and
+launcher were confirmed stopped after the run.
+
+C62 and C63 remain unaccepted after their prior attempts; their user-requested
+retries using the dedicated runtime are pending, with C62 next. C64–C68 remain
+as previously recorded; the Phase 10 exit gate remains open.
+
 ### 2026-11-30 - User-directed C61 deferral; Candidate 62 current
 
 The user directed that C61's remaining Windows profile-dialog workflows be
