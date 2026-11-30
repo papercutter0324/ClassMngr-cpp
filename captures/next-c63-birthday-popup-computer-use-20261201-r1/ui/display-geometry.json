@@ -1,0 +1,18 @@
+{
+  "observedReadOnly": true,
+  "popupObserved": false,
+  "displays": [
+    {
+      "name": "DISPLAY2",
+      "origin": { "x": 0, "y": 0 },
+      "screen": { "width": 3072, "height": 1728 },
+      "workArea": { "width": 3072, "height": 1680 }
+    },
+    {
+      "name": "DISPLAY1",
+      "origin": { "x": 3840, "y": 1136 },
+      "screen": { "width": 2560, "height": 1440 },
+      "workArea": { "width": 2560, "height": 1392 }
+    }
+  ]
+}

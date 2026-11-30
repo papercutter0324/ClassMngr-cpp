@@ -2554,3 +2554,19 @@ See the [C62 attempt package](../../captures/next-c62-signature-picker-computer-
 
 At this point C63 is next; C67–C68 are queued for attempts. C64–C66 remain
 accepted on their scoped criteria. C69 has not started.
+
+### 2026-12-01 - C63 Teacher Birthday popup placement blocked before launch
+
+The fresh Computer Use `sky.list_apps()` and `sky.list_windows()` inventory
+showed the installed Legacy ClassMngr entry was not running and had no windows;
+no Next app entry or window was present. The launch API cannot supply the
+isolated settings/data roots required to avoid the ordinary user profile, so
+the Tester stopped before launching either app. No popup, UI input, or
+screenshot was produced. Desktop coordinates are read-only host geometry and
+do not establish popup placement. C63 remains blocked and unaccepted. See the
+[C63 attempt package](../../captures/next-c63-birthday-popup-computer-use-20261201-r1/README.md).
+
+The package records the existing birthday `QMenu` code paths and display
+geometry. It used the C62 current-source Legacy and Next build provenance; no
+build was run for C63. C67 is next and C68 remains queued. C64–C66 remain
+accepted on their scoped criteria; C69 has not started.

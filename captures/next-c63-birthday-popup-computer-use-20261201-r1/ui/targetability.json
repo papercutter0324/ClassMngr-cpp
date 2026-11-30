@@ -1,0 +1,15 @@
+{
+  "taskId": "c63_birthday_popup_attempt",
+  "method": "Computer Use sky.list_apps() and sky.list_windows()",
+  "observedApps": [
+    "installed Legacy ClassMngr entry, not running and no windows",
+    "no Next app entry or window"
+  ],
+  "legacyWindowTargetable": false,
+  "nextWindowTargetable": false,
+  "launchAttempted": false,
+  "popupOpened": false,
+  "uiInputSent": false,
+  "screenshotsCaptured": 0,
+  "stopReason": "No ClassMngr app window was targetable, and LaunchApp cannot set the isolated settings/data roots required for a safe app launch."
+}
