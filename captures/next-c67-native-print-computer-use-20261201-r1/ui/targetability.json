@@ -1,0 +1,20 @@
+{
+  "taskId": "c67_native_print_attempt",
+  "method": "Computer Use sky.list_apps() and sky.list_windows()",
+  "legacyAppEntry": {
+    "present": true,
+    "displayName": "ClassMngr",
+    "isRunning": false,
+    "windows": []
+  },
+  "nextAppEntryPresent": false,
+  "nextWindowCount": 0,
+  "classMngrWindowTargetable": false,
+  "classMngrNextWindowTargetable": false,
+  "launchAttempted": false,
+  "nativePrintDialogOpened": false,
+  "uiInputSent": false,
+  "screenshotsCaptured": 0,
+  "printJobSubmitted": false,
+  "stopReason": "No targetable ClassMngr app window was available. LaunchApp cannot pass the isolated settings/data roots required for a safe app launch."
+}

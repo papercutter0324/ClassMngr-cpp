@@ -48,10 +48,13 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   roots required to avoid the ordinary user profile. No picker workflow was
   observed, so C62 is unaccepted. C63 was attempted but blocked before launch:
   no targetable Legacy or Next window was available, so popup placement remains
-  unobserved. C63 is unaccepted; C67 is next and C68 remains queued. C64–C66
-  remain accepted on their scoped criteria. C69 has not started. See the
-  [progress log](11-Phase-10-Progress-Log.md) for C61–C63 attempt evidence and
-  integrity limits. Phase 9 remains incomplete, and the
+  unobserved. C63 is unaccepted. C67 was attempted but blocked before a native
+  print dialog could open because no targetable app window was available and
+  printer queue usability remains unverified. No print job was submitted, so
+  C67 is unaccepted; C68 is next. C64–C66 remain accepted on their scoped
+  criteria. C69 has not started. See the [progress
+  log](11-Phase-10-Progress-Log.md) for C61–C67 attempt evidence and integrity
+  limits. Phase 9 remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference surfaces, Schedule table-header
   clipping in the C56 English screenshots, macOS x86_64 runtime, and broader
   parity gaps remain open. See the [current slice-batch

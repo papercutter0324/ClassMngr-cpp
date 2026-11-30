@@ -2570,3 +2570,19 @@ The package records the existing birthday `QMenu` code paths and display
 geometry. It used the C62 current-source Legacy and Next build provenance; no
 build was run for C63. C67 is next and C68 remains queued. C64–C66 remain
 accepted on their scoped criteria; C69 has not started.
+
+### 2026-12-01 - C67 native printing blocked before dialog
+
+The fresh Computer Use inventory showed the installed Legacy `ClassMngr` entry
+was not running and had no windows; no Next app entry or window was present.
+Neither app was launched because the launch API cannot supply the isolated
+settings/data environment needed to avoid the ordinary user profile. No native
+print dialog, UI input, screenshot, or print job was produced. C67 remains
+blocked and unaccepted. The registry lists Microsoft Print to PDF on
+`PORTPROMPT:` and OneNote on `nul:` with the Spooler running; `Get-Printer` and
+`Win32_Printer` queries returned access denied. Queue usability is therefore
+unverified, no physical printer is known, and the controlled PDF destination
+was not exercised. See the [C67 attempt package](../../captures/next-c67-native-print-computer-use-20261201-r1/README.md).
+
+C68 is next; C64–C66 remain accepted on their scoped criteria. C69 has not
+started.

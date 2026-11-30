@@ -1,0 +1,17 @@
+{
+  "taskId": "c67_native_print_attempt",
+  "method": "Read-only host registry, Spooler, and printer query inventory",
+  "spoolerRunning": true,
+  "registeredQueues": [
+    { "name": "Microsoft Print to PDF", "port": "PORTPROMPT:", "virtual": true },
+    { "name": "OneNote", "port": "nul:", "virtual": true }
+  ],
+  "queries": {
+    "Get-Printer": "access denied",
+    "Win32_Printer": "access denied"
+  },
+  "queueUsabilityVerified": false,
+  "physicalPrinterKnown": false,
+  "controlledPdfDestinationExercised": false,
+  "printJobSubmitted": false
+}

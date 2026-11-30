@@ -22,8 +22,11 @@
   Legacy window and cannot provide the required isolated settings/data roots.
   No picker workflow was observed; C62 is unaccepted. C63 was attempted but
   blocked before launch: no targetable Legacy or Next window was available, so
-  no birthday popup was observed. C63 is unaccepted; C67 is next and C68 is
-  queued. C64–C66 remain accepted on scoped criteria, and C69 has not started.
+  no birthday popup was observed. C63 is unaccepted. C67 was attempted but
+  blocked before a native print dialog could open: no targetable app window was
+  available, and printer queue usability remains unverified. No print job was
+  submitted; C67 is unaccepted. C68 is next. C64–C66 remain accepted on scoped
+  criteria, and C69 has not started.
   Phase 14 remains Not started until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
   [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
