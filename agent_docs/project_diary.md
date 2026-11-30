@@ -1,8 +1,8 @@
 # Project Diary
 
-### Phase 10 C61 Windows file-dialog deferral — 2026-11-30
+### Phase 10 UI-dependent candidate deferral — 2026-11-30
 
-The user directed that C61's unqualified Save As, Export, and interrupted-recovery workflows be revisited at the end of Phase 10 while independent candidates proceed. Keep C61 explicitly unaccepted and return to it before the phase exit gate. Focused file-dialog CTests are contract evidence only; the remaining workflow gates require visible production-app actions and verified outputs. A default `ZERO_CHECK` FileTracker access-denied error can be execution-context related; it is not proof of a product defect or stale tracking state without the denied path. An elevated retry that clears `ZERO_CHECK` but has no build exit remains incomplete. Keep raw evidence immutable when checksum or index metadata disagrees, and resolve provenance before relying on those manifests.
+At the user's direction, defer UI-dependent Candidates 61–63 to the Phase 10 exit gate while continuing with verifiable work. C61's Save As, Export, and interrupted-recovery flows and C62's Legacy/Next signature-image picker and persistence flows still need live production-app evidence. For C63, offscreen captures can establish dialog content and layout, but actual Windows screen placement remains open. Keep all three explicitly unaccepted and revisit them before the phase exits. Focused CTests are contract evidence only. A default `ZERO_CHECK` FileTracker access-denied error can be execution-context related; it is not proof of a product defect or stale tracking state without the denied path. An elevated retry that clears `ZERO_CHECK` but has no build exit remains incomplete. Keep raw evidence immutable when checksum or index metadata disagrees, and resolve provenance before relying on those manifests.
 
 ### Phase 10 Candidate 39 macOS follow-up — 2026-11-27
 

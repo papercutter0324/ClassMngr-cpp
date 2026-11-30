@@ -4,10 +4,10 @@
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Deferred by user to the end-of-phase exit gate; unaccepted. Open cancel/open and focused tests are verified. Save As, Export, and interrupted recovery still require live production-app evidence before Phase 10 can complete. Computer Use timed out. The default current-source build failed before compilation at `ZERO_CHECK`; an elevated retry passed `ZERO_CHECK` and compiled several libraries, then ended during workspace-store compilation without an exit record. Cause remains unconfirmed; see the Phase 10 progress log. Existing C61 package checksum/index mismatches remain unresolved. |
-| Candidate 62 - Windows signature-image picker | Current - Verify picker interaction and persistence. |
-| Candidate 63 - Windows Teacher Birthday popup | Queued - Verify interaction and placement. |
-| Candidate 64 - Schedule long-entry hover and row order | Queued - Compare hover/accessibility behavior and row ordering. |
+| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Deferred by user to the Phase 10 exit gate; unaccepted. Open cancel/open and focused tests are verified. Save As, Export, and interrupted recovery still require live production-app evidence. Computer Use did not expose a targetable app; the default current-source build failed at `ZERO_CHECK`/FileTracker `E_ACCESSDENIED`, while the elevated retry is incomplete. Existing executable provenance and C61 package checksum/index mismatches remain unresolved; see the Phase 10 progress log. |
+| Candidate 62 - Windows signature-image picker | Deferred by user to the Phase 10 exit gate; unaccepted. Default current-source build failed at `ZERO_CHECK`/FileTracker `E_ACCESSDENIED`; elevated build log is incomplete and existing executables have unverified provenance. No UIA or picker workflow evidence was produced. Live Legacy/Next picker interaction and persistence remain required; see the Phase 10 progress log. |
+| Candidate 63 - Windows Teacher Birthday popup | Deferred by user to the Phase 10 exit gate; unaccepted. Offscreen tests/captures can review dialog content and layout, but actual Windows screen placement remains unverified. |
+| Candidate 64 - Schedule long-entry hover and row order | Current - Verify hover disclosure, accessible text, and entry ordering with offscreen Qt evidence. Existing tests do not establish hover interaction or the relevant ordering. |
 | Candidate 65 - Schedule Import review accessibility | Queued - Verify review tooltip and keyboard accessibility. |
 | Candidate 66 - Legacy Sub Prep PDF copy/search | Queued - Verify correctness, including used tab-delimited fields. |
 | Candidate 67 - Windows native printing | Queued - Verify print workflow and settings on a controlled destination. |

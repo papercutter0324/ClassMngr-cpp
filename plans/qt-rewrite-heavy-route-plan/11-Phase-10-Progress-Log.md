@@ -14,6 +14,29 @@ remain queued in the existing active batch. Do not create a next batch before
 discovery is due at C75, and do not interpret this sequencing exception as
 removing C61 from Phase 10.
 
+### 2026-11-30 - C61–C63 UI deferral; Candidate 64 current
+
+The user directed that UI-dependent candidates be deferred to the end of Phase
+10 while work that can be fully verified now proceeds. Candidates 61–63 remain
+unaccepted and mandatory before Phase 10 exits. Candidate 64 is now current.
+The prior C61 and C62 build/UI attempts did not qualify their outstanding
+workflows. For C63, offscreen captures can establish popup content and layout,
+but not its actual Windows desktop position.
+
+C62's current-source attempt is recorded under
+`captures/next-c62-signature-picker-windows-x64-20261130/`. The default
+`build/windows-x64-debug` Debug build failed at `ZERO_CHECK` with MSBuild
+FileTracker `E_ACCESSDENIED` (exit code 1; see the [standard build log](../../captures/next-c62-signature-picker-windows-x64-20261130/build/logs/standard-build.log)
+and [exit record](../../captures/next-c62-signature-picker-windows-x64-20261130/build/logs/standard-build.exit-code.txt)).
+The [elevated retry log](../../captures/next-c62-signature-picker-windows-x64-20261130/build/logs/elevated-build.log)
+has no build summary or exit record and ends during compilation. `ClassMngr.exe` and
+`ClassMngrNext.exe` are present, but their timestamps and hashes do not prove
+that they came from a successful build of the current source. The preflight
+reported UI Automation assemblies absent; no picker screenshots or interaction
+outputs were produced. Therefore the Legacy and Next cancel/select/preview and
+saved-profile persistence flows remain unobserved, and C62 remains unaccepted.
+See the [attempt package](../../captures/next-c62-signature-picker-windows-x64-20261130/).
+
 ### 2026-11-30 - Candidate 61 Windows x64 UIA build preflight (blocked)
 
 C61's current-source UIA/build preflight is recorded under

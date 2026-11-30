@@ -1,13 +1,15 @@
 # Latest Session Work
 
-## Current handoff — Phase 10 Candidate 62 current; C61 deferred — 2026-11-30
+## Current handoff — Phase 10 Candidate 64 current; C61–C63 deferred — 2026-11-30
 
 Deployment ID: `phase10-visual-parity`; route: Heavy. Candidates 57–60 in the
 active supplemental Windows x64 batch are accepted. At the user's direction,
-C61 is deferred to the end of Phase 10 so other candidates can proceed; it
-remains unaccepted. C62 is current for discovery. C61's Open cancel/open flows
-and focused CTests are verified; Save As, Export, and interrupted recovery
-still require live production-app evidence before the phase can exit.
+UI-dependent Candidates 61–63 are deferred to the end of Phase 10 so other
+candidates can proceed; all remain unaccepted. C64 is current. C61 still needs
+Save As, Export, and interrupted recovery; C62 still needs live Legacy/Next
+signature-image picker and persistence workflows. C63's offscreen captures can
+review popup content/layout, but its actual Windows screen placement remains
+open.
 
 The existing C61 focused run passed CTests #260, #261, #321, #322, #323, #324,
 and #616 (7/7) on the prior C61 package source. The new current-source UIA
@@ -24,15 +26,15 @@ processes were gone and the workers could have been shared; no termination ran.
 
 No Computer Use or Node REPL tool surfaced in this session, and the tool
 controls did not provide a way to enable it. A targetable interactive Windows
-app is still required to complete C61. Before relying on the prior C61 evidence
+app is still required to complete C61–C63's live UI gates. Before relying on the prior C61 evidence
 packages, resolve the verified README/checksum and prompt-log/index mismatches.
 The new UIA attempt files are not covered by the prior package manifest. A
 separate r2 attempt directory contains six uncovered files that were not
 inspected; preserve them until their purpose is established.
 
-The repository branch is `Qt-Rewrite`, HEAD `06bba4d9de51332681c12bc5c5fd6ac2e622ea91`; the cached `origin/Qt-Rewrite` ref matched at inspection, but the live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
+The repository branch is `Qt-Rewrite`, HEAD `af28761c`; cached `origin/Qt-Rewrite` is at `06bba4d9`, so the local branch is ahead by the C61 documentation checkpoint. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
 
-Resume C62 discovery, then continue through the active batch's independent candidates. Revisit C61 before Phase 10 exits with a successful current-source standard Debug build and a targetable UI; verify the exact Save As destination and profile, complete and inspect Export, then exercise interrupted recovery. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
+Continue C64 with offscreen Qt hover/accessibility/row-order evidence and then work remaining candidates that can be fully verified without desktop interaction. Revisit C61–C63 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
 ## Prior paused handoff — Phase 10 Batch 1 macOS follow-up after Candidate 20 — 2026-11-26 (superseded)
 
 Deployment ID: `qtphase10-macos-20261126`; route: Heavy. At that handoff, the
