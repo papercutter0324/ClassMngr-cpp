@@ -1,0 +1,155 @@
+{
+  "taskId": "C63",
+  "candidate": "Windows Teacher Birthday popup",
+  "observedDateLocal": "2026-12-01",
+  "route": "heavy",
+  "sourceFixture": {
+    "path": "captures/next-c60-classes-navigator-windows-x64-20261129/runtime/behavior/workspace/large-classes-visual.tps",
+    "byteLength": 622592,
+    "sha256": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108"
+  },
+  "disposableFixtures": {
+    "next": {
+      "path": "build/computer-use-test/profiles/next/outputs/c63-large-classes.tps",
+      "byteLength": 622592,
+      "sha256Before": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108",
+      "sha256After": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108"
+    },
+    "legacy": {
+      "path": "build/computer-use-test/profiles/legacy/outputs/c63-large-classes.tps",
+      "byteLength": 622592,
+      "sha256Before": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108",
+      "sha256After": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108"
+    }
+  },
+  "displayGeometry": [
+    {
+      "device": "DISPLAY1",
+      "primary": false,
+      "bounds": {
+        "x": 3840,
+        "y": 1136,
+        "width": 2560,
+        "height": 1440
+      },
+      "workingArea": {
+        "x": 3840,
+        "y": 1136,
+        "width": 2560,
+        "height": 1392
+      }
+    },
+    {
+      "device": "DISPLAY2",
+      "primary": true,
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 3072,
+        "height": 1728
+      },
+      "workingArea": {
+        "x": 0,
+        "y": 0,
+        "width": 3072,
+        "height": 1680
+      }
+    }
+  ],
+  "hostContainmentChecks": {
+    "appDataDirectories": [
+      {
+        "path": "C:/Users/wfelt/AppData/Roaming/PaperCloud/ClassMngr",
+        "exists": true,
+        "files": []
+      },
+      {
+        "path": "C:/Users/wfelt/AppData/Local/PaperCloud/ClassMngr",
+        "exists": true,
+        "files": []
+      }
+    ],
+    "registryKey": {
+      "path": "HKCU/Software/PaperCloud/ClassMngr",
+      "present": false
+    },
+    "note": "Checked before UI input for each variant and again after the runs."
+  },
+  "variants": {
+    "next": {
+      "wrapper": "build/computer-use-test/launchers/next/ClassMngrNextIsolatedLauncher.exe",
+      "launchRecordFile": "launch-record-next.json",
+      "launchRecordSha256": "D6038E6CBBA39474A879BB4D7B401442C58AA07B9CA741CB6FFEF1E7D3F00866",
+      "launcherPid": 44180,
+      "childPid": 8284,
+      "childExecutable": "D:/git/classmngr-cpp/build/computer-use-test/next/bin/ClassMngrNext.exe",
+      "childWorkingDirectory": "D:/git/classmngr-cpp/build/computer-use-test/next/bin",
+      "inputIdleObserved": false,
+      "environmentRoots": {
+        "CLASSMNGR_SETTINGS_ROOT": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next/settings",
+        "APPDATA": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next/appdata/roaming",
+        "LOCALAPPDATA": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next/appdata/local",
+        "TEMP": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next/temp",
+        "TMP": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next/temp",
+        "USERPROFILE": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next",
+        "HOME": "D:/git/classmngr-cpp/build/computer-use-test/profiles/next/home"
+      },
+      "profileFilesObserved": [
+        "launch-record.json",
+        "settings/PaperCloud/ClassMngr.ini",
+        "appdata/local/Microsoft/Windows/Explorer/iconcache_*.db",
+        "appdata/local/Microsoft/Windows/Explorer/thumbcache_*.db"
+      ],
+      "copiedSettingsFile": {
+        "file": "settings-next-ClassMngr.ini",
+        "byteLength": 896,
+        "sha256": "C83163F3B3BADC7354B64C00270DD4EAFD569D269DE60A020F400ED36907B619"
+      },
+      "initialTarget": {
+        "app": "ClassMngrNext.exe",
+        "windowTitle": "ClassMngr Next",
+        "exactWindowObserved": true,
+        "screenshotTreeMatched": true
+      },
+      "finalProcessState": "launcher and child stopped"
+    },
+    "legacy": {
+      "wrapper": "build/computer-use-test/launchers/legacy/ClassMngrLegacyIsolatedLauncher.exe",
+      "launchRecordFile": "launch-record-legacy.json",
+      "launchRecordSha256": "A6CBB776E6D1F74AA5376AD36BE9B5593EC94F1203DB1B98E16B99E377C103D5",
+      "launcherPid": 45000,
+      "childPid": 27340,
+      "childExecutable": "D:/git/classmngr-cpp/build/computer-use-test/legacy/ClassMngr.exe",
+      "childWorkingDirectory": "D:/git/classmngr-cpp/build/computer-use-test/legacy",
+      "inputIdleObserved": true,
+      "environmentRoots": {
+        "CLASSMNGR_SETTINGS_ROOT": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy/settings",
+        "APPDATA": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy/appdata/roaming",
+        "LOCALAPPDATA": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy/appdata/local",
+        "TEMP": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy/temp",
+        "TMP": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy/temp",
+        "USERPROFILE": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy",
+        "HOME": "D:/git/classmngr-cpp/build/computer-use-test/profiles/legacy/home"
+      },
+      "profileFilesObserved": [
+        "launch-record.json",
+        "settings/PaperCloud/ClassMngr.ini",
+        "fixtures/signature-test.png",
+        "outputs/c62-legacy-profile.tps",
+        "outputs/c63-large-classes.tps"
+      ],
+      "copiedSettingsFile": {
+        "file": "settings-legacy-ClassMngr.ini",
+        "byteLength": 467,
+        "sha256": "44B56B2D5D512018B6C2C84D7EF0D85F100AC31BCA2604877A96F19430FAFB09"
+      },
+      "initialTarget": {
+        "app": "ClassMngr.exe",
+        "windowTitle": "ClassMngr",
+        "exactWindowObserved": true,
+        "screenshotTreeMatched": true
+      },
+      "finalProcessState": "launcher and child stopped"
+    }
+  }
+}

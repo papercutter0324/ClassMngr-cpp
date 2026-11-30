@@ -1,0 +1,17 @@
+{
+  "variant": "next",
+  "launcherPid": 44180,
+  "childPid": 8284,
+  "childExecutable": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\next\\bin\\ClassMngrNext.exe",
+  "childWorkingDirectory": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\next\\bin",
+  "inputIdleObserved": false,
+  "environment": {
+    "CLASSMNGR_SETTINGS_ROOT": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next\\settings",
+    "APPDATA": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next\\appdata\\roaming",
+    "LOCALAPPDATA": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next\\appdata\\local",
+    "TEMP": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next\\temp",
+    "TMP": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next\\temp",
+    "USERPROFILE": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next",
+    "HOME": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\next\\home"
+  }
+}

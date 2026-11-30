@@ -1,0 +1,138 @@
+{
+  "taskId": "C63",
+  "status": "accepted",
+  "publishedPlacementGate": "accepted",
+  "closeInteraction": "partial/unverified for Next; verified for Legacy",
+  "summary": "The published C63 Windows popup-placement gate passed: both variants showed the Birthday popup immediately below the field with aligned left edges and no clipping. Next dismissal/discard could not be fully verified after the user-input guard, although its process later stopped and its staged workspace hash remained unchanged.",
+  "noDateSelection": {
+    "testerSelectedDate": false,
+    "nextCaveat": "Birthday later read December 2 during the guarded interval. The cause was not attributed. No tester date-selection input was sent; the workspace hash did not change."
+  },
+  "placement": {
+    "next": {
+      "windowTitle": "ClassMngr Next",
+      "display": "DISPLAY1",
+      "window": {
+        "virtualOrigin": {
+          "x": 4237,
+          "y": 1336
+        },
+        "width": 1564,
+        "height": 1112
+      },
+      "birthdayFieldApproxWindowRelative": {
+        "x": 516,
+        "y": 414,
+        "width": 207,
+        "height": 39
+      },
+      "popupExactWindowRelative": {
+        "x": 515,
+        "y": 453,
+        "width": 415,
+        "height": 246
+      },
+      "popupVirtualOrigin": {
+        "x": 4752,
+        "y": 1789
+      },
+      "relativePlacement": "Left edges align; popup opens immediately below the field.",
+      "overlapsConnectivityCard": true,
+      "clippedInObservedWindowOrWorkArea": false,
+      "appearance": "Translucent; underlying Connectivity controls and text show through.",
+      "screenshots": [
+        "next-popup-full-window.jpg",
+        "next-popup-calendar-region.jpg"
+      ],
+      "accessibilityTree": "next-popup-accessibility.txt"
+    },
+    "legacy": {
+      "windowTitle": "ClassMngr",
+      "display": "DISPLAY1",
+      "window": {
+        "virtualOrigin": {
+          "x": 4484,
+          "y": 1281
+        },
+        "width": 1272,
+        "height": 1072
+      },
+      "birthdayFieldApproxWindowRelative": {
+        "x": 399,
+        "y": 369,
+        "width": 193,
+        "height": 39
+      },
+      "popupExactWindowRelative": {
+        "x": 399,
+        "y": 407,
+        "width": 242,
+        "height": 197
+      },
+      "popupVirtualOrigin": {
+        "x": 4883,
+        "y": 1688
+      },
+      "relativePlacement": "Left edges align; popup opens immediately below the field.",
+      "overlapsConnectivityCard": true,
+      "clippedInObservedWindowOrWorkArea": false,
+      "appearance": "Opaque; underlying Connectivity controls are not visible through it.",
+      "screenshots": [
+        "legacy-popup-full-window.jpg",
+        "legacy-popup-calendar-region.jpg"
+      ],
+      "accessibilityTree": "legacy-popup-accessibility.txt",
+      "afterEscape": {
+        "screenshot": "legacy-after-escape.jpg",
+        "accessibilityTree": "legacy-after-escape-accessibility.txt",
+        "popupAbsent": true,
+        "birthdayValue": "Not set"
+      }
+    }
+  },
+  "displayAndWorkArea": [
+    {
+      "device": "DISPLAY1",
+      "primary": false,
+      "bounds": {
+        "x": 3840,
+        "y": 1136,
+        "width": 2560,
+        "height": 1440
+      },
+      "workingArea": {
+        "x": 3840,
+        "y": 1136,
+        "width": 2560,
+        "height": 1392
+      }
+    },
+    {
+      "device": "DISPLAY2",
+      "primary": true,
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 3072,
+        "height": 1728
+      },
+      "workingArea": {
+        "x": 0,
+        "y": 0,
+        "width": 3072,
+        "height": 1680
+      }
+    }
+  ],
+  "fileHashes": {
+    "source": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108",
+    "nextDisposable": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108",
+    "legacyDisposable": "4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108"
+  },
+  "measurementNote": "Popup dimensions and origins are screenshot metadata. Birthday field bounds are approximate visual measurements. No numeric placement tolerance was specified or applied.",
+  "limitations": [
+    "Next Escape dismissal and a verified Discard click were not observed because the Computer Use guard detected user input and later modal actions reported unusable state.",
+    "After the guarded interval Next Birthday read December 2; its cause was not attributed. No tester date-selection action was sent and the profile file hash did not change.",
+    "The calendar is represented in the screenshots but not as a calendar node in either accessibility tree."
+  ]
+}

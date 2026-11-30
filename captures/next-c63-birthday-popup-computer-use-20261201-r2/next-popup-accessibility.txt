@@ -1,0 +1,107 @@
+Window: "ClassMngr Next", App: ClassMngrNext.exe.
+	0 window (settable, string) ClassMngr Next Secondary Actions: Raise ID: QApplication.classMngrNextApplicationShell
+		1 title bar (settable, string) Value: ClassMngr Next
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Maximize
+			6 button Close
+		7 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget
+			8 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost
+				9 pane (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget
+					233 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage
+						234 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea
+							235 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport
+								236 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget
+									237 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.QWidget
+										238 text Teacher Information for Teacher 01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.QWidget.pageTitle
+										239 button (settable, string) Korean Keyboard ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.QWidget.teacherProfileKoreanKeyboardButton
+										240 text View and manage teacher details. ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.QWidget.pageSubtitle
+									241 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm
+										242 custom (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard
+											243 text Teacher Details ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.sectionTitle
+											244 text English Name ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.teacherEnLabel
+											245 text field (edit) (settable, string) Value: Teacher 01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.teacherEnEdit
+											246 text Enter a valid value. ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.teacherEnValidationMessage
+											247 text Korean Name ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.teacherKrLabel
+											248 text field (edit) (settable, string) Value: Teacher 01 KR ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.teacherKrEdit
+											249 text Enter a valid value. Enter a valid value. ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.teacherKrValidationMessage
+											250 text Preferred Spelling ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.preferredRomanizationLabel
+											251 text field (edit) (settable, string) Value: Teacher-01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.preferredRomanizationEdit
+											252 text Enter a valid value. ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.preferredRomanizationValidationMessage
+											253 text Preferred Name ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.preferredNameLabel
+											254 combo box (settable, string) Value: Teacher 01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.preferredNameCombo
+											255 text Room Number ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.roomNumberLabel
+											256 text field (edit) (settable, string) Value: 301 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.roomNumberEdit
+											257 text Birthday ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.birthdayLabel
+											258 text field (edit) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.birthdayEdit
+											260 text Phone Number ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.phoneNumberLabel
+											261 text field (edit) (settable, string) Value: 010-2000-0001 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileDetailsCard.phoneNumberEdit
+										262 custom (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard
+											263 text Connectivity ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.sectionTitle
+											264 text Internet Type ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.internetTypeLabel
+											265 combo box (settable, string) Value: LAN ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.internetTypeCombo
+											266 text WiFi Name ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.wifiNameLabel
+											267 text field (edit) (settable, string) Value: HeavyFixture-WiFi-01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.wifiNameEdit
+											268 text WiFi Password ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.wifiPasswordLabel
+											269 text field (edit) (settable, string) Value: fixture-only ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.wifiPasswordEdit
+											270 text Projection Type ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.projectionTypeLabel
+											271 combo box (settable, string) Value: Zoom ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.projectionTypeCombo
+											272 text Zoom ID ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.zoomIdLabel
+											273 text field (edit) (settable, string) Value: heavy-fixture-01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.zoomIdEdit
+											274 text Zoom Password ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.zoomPasswordLabel
+											275 text field (edit) (settable, string) Value: fixture-only ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileConnectivityCard.zoomPasswordEdit
+										276 custom (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileNotesCard
+											277 text Notes ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileNotesCard.sectionTitle
+											278 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileNotesCard.QWidget
+												279 text field (edit) (settable, string) Value: Synthetic large startup fixture teacher. ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileNotesCard.QWidget.teacherNotesEdit
+													280 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.teacherProfileScrollArea.qt_scrollarea_viewport.QWidget.teacherProfileForm.teacherProfileNotesCard.QWidget.teacherNotesEdit.qt_scrollarea_viewport
+						281 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.QWidget
+							282 text Fix the highlighted errors before saving. ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextPageHost.QStackedWidget.classMngrNextTeacherProfilePage.QWidget.teacherProfileSaveStatus
+			50 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel
+				51 group (settable, string) ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.QWidget
+					52 button (settable, string) Back ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.QWidget.classMngrNextNavigationBack
+					53 button (disabled, settable, string) Forward ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.QWidget.classMngrNextNavigationForward
+				54 tree (settable, string) ClassMngr Next navigation ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					283 tree item (selectable, settable, string) My Workspace ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					284 tree item (selectable, settable, string) Schedule ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					285 tree item (selectable, settable, string) Calendar ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					286 tree item (selectable, settable, string) My Classes ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					287 tree item (selectable, settable, string) Classes ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					288 tree item (selectable, settable, string) Speaking Evaluation ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					289 tree item (selectable, settable, string) Class Transfer ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					290 tree item (selectable, settable, string) Sub Prep ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					291 tree item (selectable, settable, string) Co-Teachers ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					292 tree item (selectable, settable, string) Campus Staff ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					293 tree item (selectable, settable, string) Korean Teachers ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					294 tree item (selectable, settable, string) Teacher 01 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					295 tree item (selectable, settable, string) Teacher 02 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					296 tree item (selectable, settable, string) Teacher 03 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					297 tree item (selectable, settable, string) Teacher 04 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					298 tree item (selectable, settable, string) Teacher 05 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					299 tree item (selectable, settable, string) Teacher 06 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					300 tree item (selectable, settable, string) Teacher 07 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					301 tree item (selectable, settable, string) Teacher 08 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					302 tree item (selectable, settable, string) Teacher 09 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					303 tree item (selectable, settable, string) Teacher 10 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					304 tree item (selectable, settable, string) Teacher 11 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					305 tree item (selectable, settable, string) Teacher 12 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					306 tree item (selectable, settable, string) Teacher 13 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					307 tree item (selectable, settable, string) Teacher 14 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					308 tree item (selectable, settable, string) Teacher 15 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					309 tree item (selectable, settable, string) Teacher 16 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					310 tree item (selectable, settable, string) Teacher 17 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					311 tree item (selectable, settable, string) Teacher 18 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					312 tree item (selectable, settable, string) Teacher 19 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					313 tree item (selectable, settable, string) Teacher 20 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					314 tree item (selectable, settable, string) Teacher 21 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+					315 tree item (selectable, settable, string) Teacher 22 ID: QApplication.classMngrNextApplicationShell.QWidget.classMngrNextNavigationPanel.classMngrNextNavigationTree
+		76 menu bar (settable, string) ID: QApplication.classMngrNextApplicationShell.QMenuBar
+			77 menu item (settable, string) File ID: QApplication.classMngrNextApplicationShell.QMenuBar.QAction
+			78 menu item (settable, string) Edit ID: QApplication.classMngrNextApplicationShell.QMenuBar.QAction
+			79 menu item (settable, string) Teachers ID: QApplication.classMngrNextApplicationShell.QMenuBar.QAction
+			80 menu item (settable, string) Help ID: QApplication.classMngrNextApplicationShell.QMenuBar.QAction
+
+Document text: ```
+Synthetic large startup fixture teacher.
+```

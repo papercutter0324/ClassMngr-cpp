@@ -1,0 +1,105 @@
+Window: "ClassMngr", App: ClassMngr.exe.
+	0 window (settable, string) ClassMngr Secondary Actions: Raise ID: QApplication.MainWindow
+		1 title bar (settable, string) Value: ClassMngr
+			2 menu bar System ID: MenuBar
+				3 menu item System
+			4 button Minimize
+			5 button Maximize
+			6 button Close
+		7 group (settable, string) ID: QApplication.MainWindow.centralwidget
+			8 custom (settable, string) ID: QApplication.MainWindow.centralwidget.splitter
+				9 pane (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget
+					234 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage
+						235 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.QWidget
+						236 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea
+							237 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport
+								238 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent
+									239 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.PageHeader
+										240 text Teacher Information for Teacher 01 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.PageHeader.pageTitle
+										241 text View and manage teacher details. ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.PageHeader.pageSubtitle
+										242 button (settable, string) Korean Keyboard ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.PageHeader.teacherInfoKoreanKeyboardButton
+									243 custom (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard
+										244 text Teacher Details ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.sectionTitle
+										245 text English Name ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										246 text Korean Name ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										247 text Preferred Spelling ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										248 text Preferred Name ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										249 text field (edit) (settable, string) Value: Teacher 01 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.teacherEnEdit
+										250 text field (edit) (settable, string) Value: Teacher 01 KR ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.teacherKrEdit
+										251 text field (edit) (settable, string) Value: Teacher-01 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.preferredRomanizationEdit
+										252 combo box (settable, string) Value: Teacher 01 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.preferredNameCombo
+										253 text Room Number ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										254 text Birthday ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										255 text Phone Number ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										256 text field (edit) (settable, string) Value: 301 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.roomNumberEdit
+										257 text field (edit) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.birthdayEdit
+										258 text field (edit) (settable, string) Value: 010-2000-0001 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.phoneNumberEdit
+									259 custom (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard
+										260 text Connectivity ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.sectionTitle
+										261 text Internet Type ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										262 text WiFi Name ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										263 text WiFi Password ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										264 combo box (settable, string) Value: LAN ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.internetTypeCombo
+										265 text field (edit) (settable, string) Value: HeavyFixture-WiFi-01 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.wifiNameEdit
+										266 text field (edit) (settable, string) Value: fixture-only ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.wifiPasswordEdit
+										267 text Projection Type ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										268 text Zoom ID ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										269 text Zoom Password ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.QLabel
+										270 combo box (settable, string) Value: Zoom ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.projectionTypeCombo
+										271 text field (edit) (settable, string) Value: heavy-fixture-01 ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.zoomIdEdit
+										272 text field (edit) (settable, string) Value: fixture-only ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.zoomPasswordEdit
+									273 custom (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard
+										274 text Notes ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.sectionTitle
+										275 text field (edit) (settable, string) Value: Synthetic large startup fixture teacher. ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.teacherNotesEdit
+											276 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.pagesWidget.TeacherInfoPage.pageScrollArea.qt_scrollarea_viewport.pageScrollContent.TeacherSectionCard.teacherNotesEdit.qt_scrollarea_viewport
+				104 group (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget
+					105 tree (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						199 tree item (selectable, settable, string) My Workspace ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						200 tree item (selectable, settable, string) Classes ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						201 tree item (selectable, settable, string) Sub Prep ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						202 tree item (selectable, settable, string) Co-Teachers ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						203 tree item (selectable, settable, string) Campus Staff ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						204 tree item (selectable, settable, string) Korean Teachers ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						205 tree item (selectable, settable, string) Teacher 01 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						206 tree item (selectable, settable, string) Teacher 02 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						207 tree item (selectable, settable, string) Teacher 03 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						208 tree item (selectable, settable, string) Teacher 04 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						209 tree item (selectable, settable, string) Teacher 05 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						210 tree item (selectable, settable, string) Teacher 06 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						211 tree item (selectable, settable, string) Teacher 07 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						212 tree item (selectable, settable, string) Teacher 08 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						213 tree item (selectable, settable, string) Teacher 09 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						214 tree item (selectable, settable, string) Teacher 10 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						215 tree item (selectable, settable, string) Teacher 11 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						216 tree item (selectable, settable, string) Teacher 12 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						217 tree item (selectable, settable, string) Teacher 13 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						218 tree item (selectable, settable, string) Teacher 14 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						219 tree item (selectable, settable, string) Teacher 15 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						220 tree item (selectable, settable, string) Teacher 16 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						221 tree item (selectable, settable, string) Teacher 17 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						222 tree item (selectable, settable, string) Teacher 18 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						223 tree item (selectable, settable, string) Teacher 19 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						224 tree item (selectable, settable, string) Teacher 20 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						225 tree item (selectable, settable, string) Teacher 21 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						226 tree item (selectable, settable, string) Teacher 22 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						227 tree item (selectable, settable, string) Teacher 23 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						228 tree item (selectable, settable, string) Teacher 24 ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						229 tree item (selectable, settable, string) Native English Teachers ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						230 tree item (selectable, settable, string) GS Team ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						231 tree item (selectable, settable, string) Documents ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						232 tree item (selectable, settable, string) Useful Links ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+						233 tree item (selectable, settable, string) Campus Directory ID: QApplication.MainWindow.centralwidget.splitter.sidebarWidget.sidebarTree
+				114 thumb (settable, string) ID: QApplication.MainWindow.centralwidget.splitter.qt_splithandle_
+		115 menu bar (settable, string) ID: QApplication.MainWindow.menubar
+			116 menu item (settable, string) File ID: QApplication.MainWindow.menubar.QAction
+			117 menu item (settable, string) Edit ID: QApplication.MainWindow.menubar.QAction
+			118 menu item (settable, string) Classes ID: QApplication.MainWindow.menubar.QAction
+			119 menu item (settable, string) Teachers ID: QApplication.MainWindow.menubar.QAction
+			120 menu item (disabled, settable, string) Print / Export ID: QApplication.MainWindow.menubar.QAction
+			121 menu item (settable, string) Help ID: QApplication.MainWindow.menubar.QAction
+		122 status bar ID: QApplication.MainWindow.statusbar
+			123 thumb (settable, string) ID: QApplication.MainWindow.statusbar.QSizeGrip
+
+Document text: ```
+Synthetic large startup fixture teacher.
+```

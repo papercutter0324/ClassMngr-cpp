@@ -66,9 +66,38 @@ closed and a fresh isolated Legacy launch was targeted before input. All
 launcher and app PIDs were stopped after the run. The 17-file package manifest
 and both JSON files passed independent review. No automated tests were run.
 
-C63 remains unaccepted after its prior blocked attempt. Its user-requested retry
-using the dedicated runtime is next; C64–C68 remain as previously recorded.
-The Phase 10 exit gate remains open.
+At the end of C62's retry, C63 remained unaccepted after its prior blocked
+attempt and the dedicated-runtime retry was next. C64–C68 remained as previously
+recorded. The Phase 10 exit gate remained open.
+
+### 2026-12-01 - C63 Windows Teacher Birthday popup placement passed
+
+The user's requested C63 retry observed the Birthday calendar popup live in both
+isolated Next and Legacy on Windows. Both popups appeared immediately below the
+Birthday field with aligned left edges and no clipping. The published C63 gate
+requires actual Windows popup placement; it defines no numeric placement or
+style tolerance. C63 is accepted on this scoped gate. See the [C63 retry
+evidence package](../../captures/next-c63-birthday-popup-computer-use-20261201-r2/README.md).
+
+Next's popup measured 415x246 and was translucent; Legacy's measured 242x197
+and was opaque. Both overlapped the Connectivity card. These visual differences
+are recorded without a style-parity criterion. Legacy Escape dismissed the
+popup and Birthday remained Not set. Next dismissal and discard were not
+verified after the Computer Use user-input guard. A Next click hit the
+clear-icon, changing the Birthday value in memory from February 2 to Not set;
+December 2 was later observed during the guarded interval. No tester
+date-selection input or Save was sent, the disposable workspace hash remained
+unchanged, and the Next process later stopped. No verified Escape/Discard click
+is claimed. This close-state limitation is separate from the accepted popup-
+placement gate.
+
+Both 622,592-byte disposable workspace copies remained at source SHA-256
+`4EFC8065FE054BC5D35E79629DA7FC300E8E699306C3B57DF6A1D427F091B108`. The
+host PaperCloud AppData directories contained no files, the HKCU product key
+was absent, and all app/launcher processes stopped. The package contains 16
+integrity-checked payloads; all five JSON files parsed successfully. No
+automated tests were run. C67 remains blocked and C68 remains queued; C64–C66
+remain accepted and C69 has not started. The Phase 10 exit gate remains open.
 
 ### 2026-11-30 - User-directed C61 deferral; Candidate 62 current
 

@@ -1,0 +1,17 @@
+{
+  "variant": "legacy",
+  "launcherPid": 45000,
+  "childPid": 27340,
+  "childExecutable": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\legacy\\ClassMngr.exe",
+  "childWorkingDirectory": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\legacy",
+  "inputIdleObserved": true,
+  "environment": {
+    "CLASSMNGR_SETTINGS_ROOT": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy\\settings",
+    "APPDATA": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy\\appdata\\roaming",
+    "LOCALAPPDATA": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy\\appdata\\local",
+    "TEMP": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy\\temp",
+    "TMP": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy\\temp",
+    "USERPROFILE": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy",
+    "HOME": "D:\\git\\classmngr-cpp\\build\\computer-use-test\\profiles\\legacy\\home"
+  }
+}

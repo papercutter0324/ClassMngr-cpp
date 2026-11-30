@@ -51,10 +51,16 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   Phase 10 criteria. Next showed a separate QSettings AccessError for dialog-
   directory preference persistence, but the host registry key remained absent.
   The first Legacy screenshot was misbound to VS Code; no profile input occurred
-  before a fresh isolated launch was correctly targeted. C63 was attempted but
-  blocked before launch: no targetable Legacy or Next window was available, so
-  popup placement remains unobserved. C63 remains unaccepted and its requested
-  retry is pending. C67 was attempted but blocked
+  before a fresh isolated launch was correctly targeted. C63's published
+  Windows popup-placement gate passed in both Next and Legacy: each live
+  calendar appeared immediately below the Birthday field, aligned to its left
+  edge, and unclipped. Next measured 415x246/translucent; Legacy 242x197/opaque;
+  no size or style criterion is specified. Next dismissal and discard remain
+  unverified after the Computer Use user-input guard. Its in-memory Birthday
+  value changed during the guarded interval, but no tester date-selection input
+  or Save was sent and the workspace hash stayed unchanged. Legacy was
+  dismissed with Escape and remained Not set. C63 is accepted on the published
+  popup-placement gate. C67 was attempted but blocked
   before a native print dialog could open because no targetable app window was
   available and printer queue usability remains unverified. No print job was
   submitted, so C67 is unaccepted; C68 is next. C64–C66 remain accepted on their

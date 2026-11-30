@@ -1,0 +1,71 @@
+{
+  "taskId": "C63",
+  "actions": [
+    {
+      "sequence": 1,
+      "variant": "next",
+      "action": "Launch wrapper and select target",
+      "result": "The wrapper initially reported no targetable window. A fresh app list found the exact Next child window; screenshot and accessibility tree matched before UI input."
+    },
+    {
+      "sequence": 2,
+      "variant": "next",
+      "action": "Open test workspace and reach Teacher 01",
+      "result": "The isolated C63 workspace was open. Campus Staff and Korean Teachers were expanded and Teacher 01 profile was selected."
+    },
+    {
+      "sequence": 3,
+      "variant": "next",
+      "action": "Click Birthday control",
+      "result": "The first click hit the QLineEdit clear icon, changing the in-memory field from February 2 to Not set. Clicking the field then opened the calendar. This was not saved; the workspace file hash stayed unchanged."
+    },
+    {
+      "sequence": 4,
+      "variant": "next",
+      "action": "Observe calendar",
+      "result": "Popup visibly open with field and popup together; both screenshots and the matching app accessibility tree were captured. No date-selection action was sent."
+    },
+    {
+      "sequence": 5,
+      "variant": "next",
+      "action": "Dismiss attempt and recovery",
+      "result": "Three Escape attempts returned 'user input was detected in this window; call get_window_state before continuing'. After user clearance, the first refreshed target state showed a VS Code screenshot while the tree still described ClassMngr Next. A new exact list_windows selection and activation restored a matching Next screenshot/tree. The popup was absent and Birthday read December 2. The tester did not send date input during the guarded interval."
+    },
+    {
+      "sequence": 6,
+      "variant": "next",
+      "action": "Close without saving",
+      "result": "Close showed an Unsaved Changes dialog. Discard index was unavailable in cached state; after a fresh state, screenshot-coordinate click reported 'window is not a usable app window'. Later list_apps/list_windows had no Next window and read-only process checks showed launcher and child stopped. The C63 fixture hash stayed unchanged. Do not claim verified Discard click."
+    },
+    {
+      "sequence": 7,
+      "variant": "legacy",
+      "action": "Launch wrapper and select target",
+      "result": "The wrapper initially reported no targetable window and list_apps returned no child entry. Launch record identified child PID 27340 at legacy/ClassMngr.exe with isolated profile roots. Fresh list_windows found exactly one matching window; screenshot and tree matched."
+    },
+    {
+      "sequence": 8,
+      "variant": "legacy",
+      "action": "Open the disposable workspace",
+      "result": "The picker opened in isolated profiles/legacy/outputs. The focused File name field showed the exact absolute path D:/Git/ClassMngr-cpp/build/computer-use-test/profiles/legacy/outputs/c63-large-classes.tps. The Open element click was unavailable; after fresh state confirmed the path, Return closed the picker and the fixture profile was displayed."
+    },
+    {
+      "sequence": 9,
+      "variant": "legacy",
+      "action": "Select Teacher 01",
+      "result": "Campus Staff and Korean Teachers were expanded. The visible Teacher 01 row was selected from the current screenshot; the resulting screenshot/tree identified Teacher Information for Teacher 01 and Birthday Not set."
+    },
+    {
+      "sequence": 10,
+      "variant": "legacy",
+      "action": "Open and dismiss calendar",
+      "result": "Clicking Birthday opened the visible calendar. Full-window and popup-region screenshots plus the app accessibility tree were saved. Escape dismissed the popup; refreshed state showed only the app screenshot and Birthday remained Not set. No date was selected."
+    },
+    {
+      "sequence": 11,
+      "variant": "legacy",
+      "action": "Close and verify",
+      "result": "Title-bar Close exited without an unsaved-changes prompt. Fresh app enumeration had no ClassMngr window; child and launcher were stopped. The workspace hash remained unchanged, host AppData paths had no files, and the registry key was absent."
+    }
+  ]
+}
