@@ -107,7 +107,8 @@ struct Result
 // Takes ownership of this operation snapshot and releases its Sub Prep
 // information-sheet input immediately after that PDF is rendered.
 [[nodiscard]] Result generate(Request request);
-// Next owns the source-aware roster text-map finalization path.
+// Both package-generation routes finalize the Sub Prep text map. Next also
+// finalizes roster text maps while preserving rendered pages.
 [[nodiscard]] Result generateForNext(Request request);
 [[nodiscard]] Result generate(
     Request request,

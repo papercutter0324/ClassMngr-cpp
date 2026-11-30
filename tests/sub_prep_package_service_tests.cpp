@@ -2104,15 +2104,40 @@ void SubPrepPackageServiceTests
     QVERIFY2(beforeResult.status == RosterTemplateRenderer::Status::Sent,
         qPrintable(beforeResult.message));
 
+    const QString legacyPackageRoot = QDir(temporaryRoot.path()).filePath(
+        QStringLiteral("legacy-package"));
     const QString packageRoot = QDir(temporaryRoot.path()).filePath(QStringLiteral("next-package"));
     const auto pdfGeneration = makeQtPdfGenerationPort();
-    const auto subPrepRequest = heavySubPrepRequest();
-    const QString legacySubPrepPath = temporaryRoot.filePath(
-        QStringLiteral("Legacy Sub Prep.pdf"));
-    const auto legacySubPrepResult = SubPrepPrintService::saveSubPrepPdf(
-        *pdfGeneration, subPrepRequest, legacySubPrepPath, fonts.ui);
-    QVERIFY2(legacySubPrepResult.status == SubPrepPrintService::Status::Sent,
-        qPrintable(legacySubPrepResult.message));
+    auto legacyPackageRequest = heavyPackageRequest(legacyPackageRoot);
+    using namespace ClassMngr::Next::Application;
+    const auto selectedDate =
+        ClassMngr::Next::Domain::GregorianDate::fromComponents(2026, 7, 21);
+    QVERIFY(selectedDate);
+    SubPrepGenerationPlanRequest legacyPlanRequest;
+    legacyPlanRequest.selectedDates = {*selectedDate};
+    legacyPlanRequest.selectedClassIds = legacyPackageRequest.selectedClassIds;
+    legacyPlanRequest.selectedScheduleWeekdays = {SubPrepWeekday::Tuesday};
+    legacyPlanRequest.mode = ScheduleViewMode::Regular;
+    legacyPlanRequest.createFolder = legacyPackageRequest.createFolder;
+    legacyPlanRequest.folderLabel = utf8String(legacyPackageRequest.userName);
+    legacyPlanRequest.hasNonEmptyFolderLabel =
+        !legacyPackageRequest.userName.trimmed().isEmpty();
+    legacyPlanRequest.targetRootReady =
+        !legacyPackageRequest.targetRoot.trimmed().isEmpty();
+    legacyPlanRequest.replaceExisting = legacyPackageRequest.replaceExisting;
+    const auto legacyPlan = planSubPrepGeneration(legacyPlanRequest);
+    QVERIFY(legacyPlan.isValid());
+    QVERIFY(legacyPlan.plan);
+    const auto legacyPackageResult = SubPrepPackageService::generate(
+        *pdfGeneration, std::move(legacyPackageRequest),
+        *legacyPlan.plan, fonts);
+    QVERIFY2(legacyPackageResult.status
+            == SubPrepPackageService::Status::Completed,
+        qPrintable(legacyPackageResult.message));
+    QVERIFY(!legacyPackageResult.documentPaths.isEmpty());
+    const QString legacySubPrepPath = legacyPackageResult.documentPaths.first();
+    QCOMPARE(QFileInfo(legacySubPrepPath).fileName(),
+        QStringLiteral("Sub Prep.pdf"));
     const auto generated = SubPrepPackageService::generateForNext(
         *pdfGeneration, heavyPackageRequest(packageRoot), fonts);
     QVERIFY2(generated.status == SubPrepPackageService::Status::Completed,
@@ -2137,6 +2162,8 @@ void SubPrepPackageServiceTests
     QCOMPARE(legacySubPrep.load(legacySubPrepPath), QPdfDocument::Error::None);
     QCOMPARE(nextSubPrep.load(generated.documentPaths.first()), QPdfDocument::Error::None);
     QCOMPARE(nextSubPrep.pageCount(), legacySubPrep.pageCount());
+    QString legacySubPrepExtracted;
+    QStringList legacySubPrepPageTexts;
     QString subPrepExtracted;
     QStringList subPrepPageTexts;
     for (int page = 0; page < nextSubPrep.pageCount(); ++page)
@@ -2167,6 +2194,10 @@ void SubPrepPackageServiceTests
             qPrintable(QStringLiteral(
                 "Sub Prep raster differs from Legacy on page %1.")
                 .arg(page + 1)));
+        const QString legacyPageText = legacySubPrep.getAllText(page).text();
+        legacySubPrepPageTexts.append(legacyPageText);
+        legacySubPrepExtracted += legacyPageText;
+        legacySubPrepExtracted += QLatin1Char('\n');
         const QString pageText = nextSubPrep.getAllText(page).text();
         subPrepPageTexts.append(pageText);
         subPrepExtracted += pageText;
@@ -2176,6 +2207,37 @@ void SubPrepPackageServiceTests
     QVERIFY(subPrepExtracted.contains(QStringLiteral("E1 - Level 1")));
     QVERIFY(subPrepExtracted.contains(
         QStringLiteral("E1 Level 1 (Tues 4:00 PM) - 25 Students")));
+    QCOMPARE(legacySubPrepExtracted.simplified(), subPrepExtracted.simplified());
+    QVERIFY(legacySubPrepExtracted.contains(QStringLiteral("4:00")));
+    QVERIFY(legacySubPrepExtracted.contains(QStringLiteral("E1 - Level 1")));
+    const int legacyTabCount = legacySubPrepExtracted.count(QLatin1Char('\t'));
+    if (!evidenceRoot.isEmpty())
+    {
+        QFile extractedText(QDir(evidenceRoot).filePath(
+            QStringLiteral("legacy-subprep-extracted-text.txt")));
+        QVERIFY(extractedText.open(QIODevice::WriteOnly | QIODevice::Text));
+        const QByteArray encodedText = legacySubPrepExtracted.toUtf8();
+        QCOMPARE(extractedText.write(encodedText), encodedText.size());
+        extractedText.close();
+    }
+    qInfo().noquote() << QStringLiteral(
+        "C66 Legacy Sub Prep text from %1 pages has %2 U+0009 characters; first page: %3")
+        .arg(legacySubPrep.pageCount())
+        .arg(legacyTabCount)
+        .arg(legacySubPrepPageTexts.value(0).left(700));
+    for (const QChar character : legacySubPrepExtracted)
+    {
+        const ushort code = character.unicode();
+        QVERIFY2(!(code >= 0xE000 && code <= 0xF8FF),
+            "Legacy Sub Prep text contains a private-use code point.");
+        if (character.category() == QChar::Other_Control)
+        {
+            QVERIFY2(character == QLatin1Char('\t')
+                    || character == QLatin1Char('\n')
+                    || character == QLatin1Char('\r'),
+                "Legacy Sub Prep text contains an unexpected control code.");
+        }
+    }
     for (const QChar character : subPrepExtracted)
     {
         const ushort code = character.unicode();
@@ -2306,6 +2368,76 @@ void SubPrepPackageServiceTests
                 QCOMPARE(pageWords.mid(0, wordCount),
                     contextWords.mid(0, wordCount));
             }
+        }
+    }
+
+    for (const QString& query : {
+             QStringLiteral("4:00"), QStringLiteral("E1 - Level 1")})
+    {
+        QPdfSearchModel search;
+        search.setDocument(&legacySubPrep);
+        bool queryStarted = false;
+        bool queryFinished = false;
+        QObject::connect(&search, &QPdfSearchModel::statusChanged,
+            &search, [&queryStarted, &queryFinished](QPdfSearchModel::Status status) {
+                if (status == QPdfSearchModel::Status::Searching)
+                {
+                    queryStarted = true;
+                }
+                else if (status == QPdfSearchModel::Status::Finished
+                    && queryStarted)
+                {
+                    queryFinished = true;
+                }
+            });
+        search.setSearchString(query);
+        QTRY_VERIFY_WITH_TIMEOUT(
+            queryStarted && queryFinished
+                && search.status() == QPdfSearchModel::Status::Finished,
+            5000);
+
+        QHash<int, QList<int>> expectedPositionsByPage;
+        int expectedHitCount = 0;
+        for (int page = 0; page < legacySubPrepPageTexts.size(); ++page)
+        {
+            const QString& pageText = legacySubPrepPageTexts.at(page);
+            int from = 0;
+            while (true)
+            {
+                const int position = pageText.indexOf(query, from);
+                if (position < 0)
+                {
+                    break;
+                }
+                expectedPositionsByPage[page].append(position);
+                ++expectedHitCount;
+                from = position + qMax(1, query.size());
+            }
+        }
+        QVERIFY2(expectedHitCount > 0, qPrintable(query));
+        QCOMPARE(search.count(), expectedHitCount);
+        QHash<int, int> expectedOrdinalByPage;
+        for (int resultNumber = 0; resultNumber < search.count(); ++resultNumber)
+        {
+            const QModelIndex resultIndex = search.index(resultNumber, 0);
+            const int page = search.data(resultIndex,
+                static_cast<int>(QPdfSearchModel::Role::Page)).toInt();
+            const int resultOrdinal = search.data(resultIndex,
+                static_cast<int>(QPdfSearchModel::Role::IndexOnPage)).toInt();
+            QVERIFY(page >= 0 && page < legacySubPrep.pageCount());
+            QCOMPARE(resultOrdinal, expectedOrdinalByPage.value(page, 0));
+            expectedOrdinalByPage[page] = resultOrdinal + 1;
+
+            const QPdfLink link = search.resultAtIndex(resultNumber);
+            QVERIFY(link.isValid());
+            QCOMPARE(link.page(), page);
+            QVERIFY(!link.rectangles().isEmpty());
+            const QList<int> pageOccurrences = expectedPositionsByPage.value(page);
+            QVERIFY(resultOrdinal >= 0 && resultOrdinal < pageOccurrences.size());
+            const QPdfSelection selection = legacySubPrep.getSelectionAtIndex(
+                page, pageOccurrences.at(resultOrdinal), query.size());
+            QVERIFY(selection.isValid());
+            QCOMPARE(selection.text(), query);
         }
     }
 

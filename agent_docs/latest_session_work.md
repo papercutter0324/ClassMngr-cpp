@@ -1,12 +1,12 @@
 # Latest Session Work
 
-## Current handoff — Phase 10 Candidate 66 current; C61–C63 deferred — 2026-11-30
+## Current handoff — Phase 10 Candidate 67 current; C61–C63 deferred — 2026-11-30
 
 Deployment ID: `phase10-visual-parity`; route: Heavy. Candidates 57–60 in the
 active supplemental Windows x64 batch are accepted. At the user's direction,
 UI-dependent Candidates 61–63 are deferred to the end of Phase 10 so other
-candidates can proceed; all remain unaccepted. C64 and C65 are accepted; C66
-is current. C61 still needs
+candidates can proceed; all remain unaccepted. C64–C66 are accepted; C67 is
+current. C61 still needs
 Save As, Export, and interrupted recovery; C62 still needs live Legacy/Next
 signature-image picker and persistence workflows. C63's offscreen captures can
 review popup content/layout, but its actual Windows screen placement remains
@@ -33,6 +33,19 @@ keyboard path now reaches the review class table and edits/commits its action;
 the Legacy color control is reachable by Tab and opens with Space. This is
 offscreen Qt evidence only, not native screen-reader or physical desktop proof.
 
+C66's evidence is under
+`captures/next-c66-legacy-subprep-copy-search-windows-x64-20261130/`. The
+production Legacy package path now finalizes Sub Prep text; Legacy roster text
+and print/folder ports are unchanged. The updated reference Sub Prep PDF is
+87,044 bytes with SHA-256
+`8DE7931C459508880874E880C69F1FDC16CEBA2D66678A4292DDB062E753A312`; the
+prior 82,020-byte PDF and old extracted text are preserved in attempt-06. All
+19 page rasters match the old reference and Next output. Focused artifact
+verification passed 3/3, full package-service tests passed 17/17, and search/
+selection returned 13 `4:00` hits and 4 `E1 - Level 1` hits with exact text.
+This verifies Qt PDF extraction/search on this host, not every external PDF
+reader or native print behavior.
+
 The existing C61 focused run passed CTests #260, #261, #321, #322, #323, #324,
 and #616 (7/7) on the prior C61 package source. The new current-source UIA
 attempt is recorded under
@@ -54,9 +67,9 @@ The new UIA attempt files are not covered by the prior package manifest. A
 separate r2 attempt directory contains six uncovered files that were not
 inspected; preserve them until their purpose is established.
 
-The repository branch is `Qt-Rewrite`; local commits include `af28761c` for C61 deferral, `9bb5b954` for the C61–C63 deferral/C64 handoff, and `f935864f` for C64. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
+The repository branch is `Qt-Rewrite`; local commits include `af28761c` for C61 deferral, `9bb5b954` for the C61–C63 deferral/C64 handoff, `f935864f` for C64, and `3710af54` for C65. The live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
 
-Continue with C66, then work remaining candidates that can be fully verified without desktop interaction. Revisit C61–C63 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
+Continue with C67, then work remaining candidates that can be fully verified without desktop interaction. Revisit C61–C63 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
 ## Prior paused handoff — Phase 10 Batch 1 macOS follow-up after Candidate 20 — 2026-11-26 (superseded)
 
 Deployment ID: `qtphase10-macos-20261126`; route: Heavy. At that handoff, the

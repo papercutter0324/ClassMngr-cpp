@@ -54,6 +54,12 @@ struct GeneratedPackage
     QStringList relativeDocumentPaths;
 };
 
+struct PdfTextFinalizationPolicy final
+{
+    bool finalizeSubPrepText = false;
+    bool finalizeRosterText = false;
+};
+
 struct TextProjectionCounts
 {
     qint64 sourceUtf8Bytes = 0;
@@ -741,7 +747,7 @@ GeneratedPackage generateAt(
     Request& request,
     const ClassMngr::Next::Application::SubPrepGenerationPlan& plan,
     const QString& packageDirectory,
-    const bool finalizeText
+    const PdfTextFinalizationPolicy& textFinalization
     )
 {
     if (!QDir().mkpath(packageDirectory))
@@ -762,7 +768,7 @@ GeneratedPackage generateAt(
             request.subPrep,
             subPrepPath,
             outputFonts.ui,
-            finalizeText
+            textFinalization.finalizeSubPrepText
             );
 
     if (subPrepResult.status != SubPrepPrintService::Status::Sent)
@@ -845,7 +851,7 @@ GeneratedPackage generateAt(
                     request.rosterTemplate,
                     selectedExtraColumns,
                 request.perClassOrientation,
-                finalizeText
+                textFinalization.finalizeRosterText
                     );
 
             if (rosterResult.status != DocumentOutputStatus::Sent)
@@ -868,7 +874,7 @@ GeneratedPackage generateAt(
                 request.rosterTemplate,
                 {},
                 QPageLayout::Portrait,
-                finalizeText
+                textFinalization.finalizeRosterText
                 );
 
         if (rosterResult.status != DocumentOutputStatus::Sent)
@@ -1190,7 +1196,8 @@ static Result generateWithPlan(
     Request request,
     const ClassMngr::Next::Application::SubPrepGenerationPlan& plan,
     const RosterTemplateRenderer::Fonts& outputFonts,
-    const bool finalizeText
+    const PdfTextFinalizationPolicy& textFinalization,
+    const bool useNextPorts
     );
 
 Result generate(
@@ -1207,7 +1214,12 @@ Result generate(
     }
 
     return generateWithPlan(
-        pdfGeneration, std::move(request), *planned.plan, outputFonts, false);
+        pdfGeneration, std::move(request), *planned.plan, outputFonts,
+        PdfTextFinalizationPolicy{
+            .finalizeSubPrepText = true,
+            .finalizeRosterText = false
+        },
+        false);
 }
 
 Result generateForNext(
@@ -1240,7 +1252,12 @@ Result generateForNext(
     }
 
     return generateWithPlan(
-        pdfGeneration, std::move(request), *planned.plan, outputFonts, true);
+        pdfGeneration, std::move(request), *planned.plan, outputFonts,
+        PdfTextFinalizationPolicy{
+            .finalizeSubPrepText = true,
+            .finalizeRosterText = true
+        },
+        true);
 }
 
 static Result generateWithPlan(
@@ -1248,7 +1265,8 @@ static Result generateWithPlan(
     Request request,
     const ClassMngr::Next::Application::SubPrepGenerationPlan& plan,
     const RosterTemplateRenderer::Fonts& outputFonts,
-    const bool finalizeText
+    const PdfTextFinalizationPolicy& textFinalization,
+    const bool useNextPorts
     )
 {
     const bool createFolder = plan.output.createFolder;
@@ -1321,7 +1339,7 @@ static Result generateWithPlan(
         const GeneratedPackage generated =
             generateAt(
                 pdfGeneration, outputFonts, request, plan,
-                stagingDirectory.path(), finalizeText);
+                stagingDirectory.path(), textFinalization);
         if (!generated.success)
         {
             return failed(generated.message);
@@ -1388,7 +1406,7 @@ static Result generateWithPlan(
         const GeneratedPackage generated =
             generateAt(
                 pdfGeneration, outputFonts, request, plan,
-                printOnlyDirectory->path(), finalizeText);
+                printOnlyDirectory->path(), textFinalization);
         if (!generated.success)
         {
             return failed(generated.message);
@@ -1411,7 +1429,7 @@ static Result generateWithPlan(
 
     if (printPaperCopies)
     {
-        if (finalizeText)
+        if (useNextPorts)
         {
             try
             {
@@ -1490,7 +1508,7 @@ static Result generateWithPlan(
     {
         const QUrl packageUrl = QUrl::fromLocalFile(packageDirectory);
         bool opened = false;
-        if (finalizeText)
+        if (useNextPorts)
         {
             try
             {
@@ -1560,6 +1578,11 @@ Result generate(
     )
 {
     return generateWithPlan(
-        pdfGeneration, std::move(request), plan, outputFonts, false);
+        pdfGeneration, std::move(request), plan, outputFonts,
+        PdfTextFinalizationPolicy{
+            .finalizeSubPrepText = true,
+            .finalizeRosterText = false
+        },
+        false);
 }
 }

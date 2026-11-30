@@ -14,12 +14,12 @@ remain queued in the existing active batch. Do not create a next batch before
 discovery is due at C75, and do not interpret this sequencing exception as
 removing C61 from Phase 10.
 
-### 2026-11-30 - C61–C63 UI deferral; C64–C65 accepted; Candidate 66 current
+### 2026-11-30 - C61–C63 UI deferral; C64–C66 accepted; Candidate 67 current
 
 The user directed that UI-dependent candidates be deferred to the end of Phase
 10 while work that can be fully verified now proceeds. Candidates 61–63 remain
-unaccepted and mandatory before Phase 10 exits. C64 and C65 are accepted on
-their scoped criteria, and Candidate 66 is now current. The prior C61 and C62
+unaccepted and mandatory before Phase 10 exits. C64–C66 are accepted on their
+scoped criteria, and Candidate 67 is now current. The prior C61 and C62
 build/UI attempts did not qualify their outstanding workflows. For C63,
 offscreen captures can establish popup content and layout, but not its actual
 Windows desktop position.
@@ -44,6 +44,21 @@ the grids so keyboard traversal reaches the review table. Separate delegates
 fix the editor-ownership warnings. The Legacy color button was already
 accessible; the candidate adds a keyboard test for it. See the [C65 evidence
 package](../../captures/next-c65-schedule-import-accessibility-windows-x64-20261130/README.md).
+
+C66 is accepted on scoped artifact-level criteria. Both Legacy
+`SubPrepPackageService::generate` overloads now finalize Sub Prep text using a
+named policy; Legacy roster output and print ports remain unchanged, while
+Next finalizes both PDFs. The tracked Legacy Sub Prep PDF reference changed
+from 82,020 bytes, SHA-256
+`5AFEFED7BEB326F31968183195B398DB99360A64CDF0E693CBB3125AA42BB6C9`, to
+87,044 bytes, SHA-256
+`8DE7931C459508880874E880C69F1FDC16CEBA2D66678A4292DDB062E753A312`; the
+roster entry is untouched. All 19 pages were pixel-equal across the old
+reference, Legacy, and Next PDFs. Search found 13 `4:00` and 4 `E1 - Level 1`
+hits with exact selected text. Focused tests passed 3/3 and the full package
+service suite passed 17/17 (exit code 0). This artifact review does not verify
+external PDF-reader behavior or native printing. See the [C66 evidence
+package](../../captures/next-c66-legacy-subprep-copy-search-windows-x64-20261130/README.md).
 
 C62's current-source attempt is recorded under
 `captures/next-c62-signature-picker-windows-x64-20261130/`. The default

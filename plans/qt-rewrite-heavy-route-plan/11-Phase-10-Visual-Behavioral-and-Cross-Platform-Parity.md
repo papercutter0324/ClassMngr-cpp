@@ -50,8 +50,11 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   C65 is accepted on its scoped Legacy/Next accessibility criteria. C65's
   focused tests passed 3/3 per app and Legacy passed 62/62, while the full Next
   executable had two failures with no pre-change baseline to establish cause.
-  Those failures remain unresolved. Candidate 66 is current; C67–C76 remain in
-  the active batch, with next-batch discovery due at C75. See the [progress
+  Those failures remain unresolved. C66 is accepted on its scoped artifact-level
+  criteria. Its 19-page old-reference/Legacy/Next pixel comparison matched;
+  native printing and external PDF-reader behavior remain outside that scope.
+  Candidate 67 is current; C68–C76 remain in the active batch, with next-batch
+  discovery due at C75. See the [progress
   log](11-Phase-10-Progress-Log.md) for evidence-integrity limits. Phase 9
   remains incomplete, and the cross-platform Phase 10 exit gate remains
   open.

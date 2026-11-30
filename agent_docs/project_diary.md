@@ -1,5 +1,9 @@
 # Project Diary
 
+### Phase 10 Candidate 66 Legacy Sub Prep text — 2026-11-30
+
+C66 is accepted after fixing the Legacy Sub Prep text map in the production package path used by `SubPrepPage`. Legacy Sub Prep now uses the existing source-aware finalizer; Legacy roster text and print/folder ports remain on their Legacy behavior, while Next finalizes both PDFs. The tracked Legacy Sub Prep reference changed only in text mapping, from 82,020 bytes to 87,044 bytes; all 19 rendered pages match the old reference and Next output. The focused artifact test passed 3/3 and verifies readable extracted text, zero private-use/tab characters, 13 `4:00` and 4 `E1 - Level 1` search hits, and exact selected text. Full package-service tests passed 17/17. See `captures/next-c66-legacy-subprep-copy-search-windows-x64-20261130/`.
+
 ### Phase 10 Candidate 65 Schedule Import review accessibility — 2026-11-30
 
 C65 is accepted on scoped Legacy and Next accessibility evidence. Next review cells now expose displayed content through tooltip and accessible-text roles. Keyboard traversal exposed a Tab focus trap in the review grids; disabling grid Tab-key navigation makes the class review table reachable, and separate class/teacher delegates remove editor-ownership warnings. The focused Next and Legacy tests passed 3/3 each; full Legacy passed 62/62. Full Next ended 17/2 with failures in `timeoutAndCanceledLateParseResultsAreDiscarded` and `bootstrapScheduleImportUsesSessionGatewayAndRejectsUnavailableGateway`; no pre-change baseline establishes their cause. See `captures/next-c65-schedule-import-accessibility-windows-x64-20261130/`.
