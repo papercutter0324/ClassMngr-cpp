@@ -4,8 +4,8 @@
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Current, blocked - Open cancel/open and focused tests are verified; the latest supported Computer Use attempt timed out before a targetable ClassMngrNext window. Save As, Export, and interrupted recovery remain unqualified. |
-| Candidate 62 - Windows signature-image picker | Queued - Verify picker interaction and persistence. |
+| Candidate 61 - Windows profile file dialogs (Qt widget backend) | Deferred by user to the end-of-phase exit gate; unaccepted. Open cancel/open and focused tests are verified. Save As, Export, and interrupted recovery still require live production-app evidence before Phase 10 can complete. Computer Use timed out. The default current-source build failed before compilation at `ZERO_CHECK`; an elevated retry passed `ZERO_CHECK` and compiled several libraries, then ended during workspace-store compilation without an exit record. Cause remains unconfirmed; see the Phase 10 progress log. Existing C61 package checksum/index mismatches remain unresolved. |
+| Candidate 62 - Windows signature-image picker | Current - Verify picker interaction and persistence. |
 | Candidate 63 - Windows Teacher Birthday popup | Queued - Verify interaction and placement. |
 | Candidate 64 - Schedule long-entry hover and row order | Queued - Compare hover/accessibility behavior and row ordering. |
 | Candidate 65 - Schedule Import review accessibility | Queued - Verify review tooltip and keyboard accessibility. |

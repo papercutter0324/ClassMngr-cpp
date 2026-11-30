@@ -13,8 +13,10 @@
   and final packaged Release exit gates. None is accepted by deferral. Preserve
   current Maps page retention and the original thresholds and formulas. The
   user authorized Phase 10 to start after a passing focused Windows x64 Release
-  precheck. Phase 10 is Blocked at current candidate C61 while Phase 9 remains
-  incomplete. That precheck is not a Phase 9 final Release gate.
+  precheck. Phase 10 is In progress at Candidate 62 by user direction; C61's
+  remaining profile-dialog workflows are deferred to the end-of-phase exit
+  gate and remain unaccepted. Phase 9 remains incomplete. That precheck is not
+  a Phase 9 final Release gate.
   Phase 14 remains Not started
   until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
   [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
@@ -48,7 +50,7 @@
 | 8 | 09-Phase-8-Platform-and-Output-Adapters.md | Complete | Heavy | 2, 3, 7 |
 | 8a | 09.5-Phase-8a-CI-Failure-and-QWARN-Triage.md | Complete | Heavy | 8 |
 | 9 | 10-Phase-9-Windows-Memory-Hardening.md | In progress | Heavy | 4–8 |
-| 10 | 11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md | Blocked | Heavy | 7–9 |
+| 10 | 11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md | In progress | Heavy | 7–9 |
 | 11 | 12-Phase-11-Test-Restructuring-and-Release-Gates.md | Not started | Heavy | 0–10 |
 | 12 | 13-Phase-12-Beta-Cutover-and-Legacy-Removal.md | Not started | Heavy | 10, 11 |
 | 13 | 14-Phase-13-Post-Release-Maintenance.md | Not started | Heavy | 12 |

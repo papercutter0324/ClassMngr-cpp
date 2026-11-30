@@ -32,23 +32,30 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 
 ## Status
 
-- Status: Blocked
+- Status: In progress
 - Default route: Heavy
 - Depends on: Phases 7 through 9
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-11-30
-- Current note: Phase 10 is Blocked after the supported Computer Use attempt
-  for C61 timed out awaiting app approval; a read-only check after reinitializing
-  the tool found no matching ClassMngrNext window. C61 remains the current
-  candidate before C62. Open cancel/open and focused tests are verified; Save
-  As, Export, and interrupted recovery remain unqualified. Candidates C62-C76
-  remain queued; discovery is due at C75, and no following batch has been
-  discovered. Other page-owned preference surfaces, Schedule table-header
-  clipping in the C56 English screenshots, macOS x86_64 runtime, and broader
-  cross-platform parity gaps remain open. See the [current slice-batch
-  tracker](Current-Slice-Batches.md) for live scope and the [Phase 10 progress
-  log](11-Phase-10-Progress-Log.md) for historical evidence.
+- Current note: At the user's direction, continue independent work at C62 and
+  defer C61's remaining Windows profile-dialog workflows until the end-of-phase
+  exit gate. C61 is unaccepted: Save As, Export, and interrupted recovery still
+  require live production-app evidence before Phase 10 can complete. C62 is
+  current; C63-C76 remain in the active batch, with next-batch discovery due at
+  C75. The Computer Use attempt timed out without a target window. The default
+  current-source build failed before compilation at `ZERO_CHECK` with
+  FileTracker `E_ACCESSDENIED`; the elevated retry passed `ZERO_CHECK` and
+  compiled several libraries, then ended during workspace-store compilation
+  without an exit record. The denied path and cause remain unconfirmed; this
+  pattern is consistent with an execution-context access issue. See the
+  [progress log](11-Phase-10-Progress-Log.md) for evidence-integrity limits.
+  Phase 9 remains incomplete, and the cross-platform Phase 10 exit gate remains
+  open.
+  Other page-owned preference surfaces, Schedule table-header clipping in the
+  C56 English screenshots, macOS x86_64 runtime, and broader parity gaps remain
+  open. See the [current slice-batch tracker](Current-Slice-Batches.md) for
+  live scope.
 
 ### Slice batches
 

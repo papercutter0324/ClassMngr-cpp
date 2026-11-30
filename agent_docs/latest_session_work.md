@@ -1,142 +1,38 @@
 # Latest Session Work
 
-## Current handoff — Phase 10 Windows x64 follow-up — 2026-11-26
+## Current handoff — Phase 10 Candidate 62 current; C61 deferred — 2026-11-30
 
-The user resumed Phase 10 for Windows x64 and requested a local commit after
-each slice. Phase 10 remains In Progress. Candidates 21–22 and the new
-Candidate 24 bounded Windows x64 evidence is recorded in the current slice
-tracker and committed as 2ad30f2c (Phase10 - Verify Windows x64 Campus
-Directory). Its focused Campus Directory CTest and capability-gated Admin
-navigation slot passed. Its offscreen capture run produced 40 C41 route images
-and 12 C46 menu/authorized/read-only images across four locale/theme pairs.
-All 52 PNGs decoded and all nine source-input hashes match. Details, manifests,
-and logs are under
-`artifacts/phase10/p10-win-c24-campus-directory-20261126/`. No product or test
-source changed.
+Deployment ID: `phase10-visual-parity`; route: Heavy. Candidates 57–60 in the
+active supplemental Windows x64 batch are accepted. At the user's direction,
+C61 is deferred to the end of Phase 10 so other candidates can proceed; it
+remains unaccepted. C62 is current for discovery. C61's Open cancel/open flows
+and focused CTests are verified; Save As, Export, and interrupted recovery
+still require live production-app evidence before the phase can exit.
 
-The Computer Use connector is unavailable in this session, so no visible
-installed-app interaction was attempted. Continue with current-source Windows
-x64 work and record the remaining native and cross-host limits accurately.
-Candidate 2 is not accepted, and Phase 10's Windows ARM64, macOS, native
-interaction, and cross-host gates remain open. No push was requested.
+The existing C61 focused run passed CTests #260, #261, #321, #322, #323, #324,
+and #616 (7/7) on the prior C61 package source. The new current-source UIA
+attempt is recorded under
+`captures/next-c61-profile-file-workflows-windows-x64-20261129-final/ui/actual-app-uia-r1-20261130/`.
+The default standard Debug build failed in `ZERO_CHECK` with FileTracker
+`E_ACCESSDENIED` (exit 1). The elevated retry passed `ZERO_CHECK` and compiled
+into workspace code, but its log ends without a build exit code.
+`ClassMngrNext.exe` was absent, so no app launched and no
+Save As, Export, or recovery action or output was produced. Six MSBuild
+node-reuse workers later exited; the final inventory found zero MSBuild
+processes. Auto-review rejected their explicit termination because the parent
+processes were gone and the workers could have been shared; no termination ran.
 
-Candidate 25's bounded Windows x64 Class Transfer run is complete. The Debug
-build exited 0 for the workflow-test and capture targets; the focused Next
-workflow CTest passed 1/1 in 46.35 seconds. Final offscreen capture produced
-24 readable Legacy/Next PNGs across four locale/theme pairs and three states,
-with all ten source-input hashes matching. The first missing-glyph capture is
-preserved as diagnostic only; the test-only font registration correction is
-committed as ad46ba41. Evidence, logs, and captures are under
-`artifacts/phase10/p10-win-c25-class-transfer-20261126/`. This is observational
-evidence with no pixel-parity or native Windows UI claim. Candidate 11's
-installed-runtime geometry/font follow-up remains separate and open.
+No Computer Use or Node REPL tool surfaced in this session, and the tool
+controls did not provide a way to enable it. A targetable interactive Windows
+app is still required to complete C61. Before relying on the prior C61 evidence
+packages, resolve the verified README/checksum and prompt-log/index mismatches.
+The new UIA attempt files are not covered by the prior package manifest. A
+separate r2 attempt directory contains six uncovered files that were not
+inspected; preserve them until their purpose is established.
 
-Candidate 26's current-source Windows x64 Classes Analytics run is complete.
-The Debug build exited 0; the focused Navigator page CTest passed 1/1 in 9.26
-seconds, and both selected Analytics QtTest cases exited 0. The final paired
-offscreen capture produced 16 readable 1024x768 Legacy/Next PNGs for All and
-Winter across four locale/theme pairs. All 16 source hashes match. The
-FileTracker and first default-QPA failures are retained as environment
-diagnostics; retries with artifact-local temp paths and registered offscreen
-settings passed. No product or test source changed and no pixel-parity or
-native-window claim is made. See
-`artifacts/phase10/p10-win-c26-classes-analytics-20261126/`. Candidate 11 and
-native/cross-host Phase 10 gates remain open.
+The repository branch is `Qt-Rewrite`, HEAD `06bba4d9de51332681c12bc5c5fd6ac2e622ea91`; the cached `origin/Qt-Rewrite` ref matched at inspection, but the live remote could not be queried. Two pre-existing deleted PDFs under the C44 generated-package-success directory remain untouched. The C57–C76 batch is incomplete and must remain unpushed until its candidates are finished or explicitly deferred. Phase 9 is still In Progress, so Phase 10's cross-platform exit gate also remains open.
 
-Candidate 27's current-source Windows x64 Classes Notes run is complete. The
-Debug build exited 0 for the page-test, WorkspaceStore-test, and capture
-targets. Both focused CTests passed 2/2 in 46.85 seconds; five Notes page
-cases and the path-actions transaction case each exited 0. The paired capture
-produced eight readable 1024x768 PNGs across four locale/theme pairs, and all
-17 source hashes match. The Legacy Save widget was found but hidden outside
-the crop in all four entries: English page height 843 with Save at y=816,
-Korean height 841 with Save at y=814. Next's Save Changes control is visible.
-No product or test source changed, and there is no pixel-parity or native
-window claim. See
-`artifacts/phase10/p10-win-c27-classes-notes-20261126/`. Candidate 11 and
-native/cross-host Phase 10 gates remain open.
-
-Candidate 28's current-source Windows x64 Details/Times and Co-Teacher run is
-complete. The Debug build exited 0 for the page-test, WorkspaceStore-test,
-and capture targets. Both focused CTests passed 2/2 in 56.94 seconds; five
-page cases and the path-actions transaction case each exited 0. The paired
-capture produced 16 readable 1024x768 PNGs across eight section/locale/theme
-entries, and all 17 source hashes match. The Legacy Level selector is blank
-while Next shows Level 02, matching the known fixture/catalog limitation.
-No product or test source changed and no parity or native-window claim is
-made. See
-`artifacts/phase10/p10-win-c28-classes-details-coteacher-20261126/`.
-Candidate 11 and native/cross-host Phase 10 gates remain open. Candidate 29
-discovery and execution are recorded below.
-
-Candidate 29 read-only discovery is complete at source HEAD `59ffb201`. It
-found no current Phase 10 Windows x64 Testing Classes artifact and confirmed
-the dedicated manager-test and capture registrations. Current capture source
-iterates four states, while the historical README and CMake comment describe
-three. The bounded Windows x64 Debug build, two focused CTests, and fresh
-paired capture are recorded below. Discovery evidence is in
-`artifacts/phase10/p10-win-c29-testing-classes-discovery-20261126/`.
-
-Candidate 29 execution at source HEAD `1cb3fa3a` passed the x64 Debug build
-and both focused CTests. The fresh capture contains 32 readable 1024x768
-images across four states; all 25 source hashes and 46 artifact inventory
-hashes match. Its current-source capture includes Roster even though historical
-Phase 7 materials describe three other states. No Roster acceptance, parity,
-or native Windows claim is made. See
-`artifacts/phase10/p10-win-c29-testing-classes-20261126/`. Candidate 11 and
-native/cross-host Phase 10 gates remain open. Candidate 30 discovery and
-execution follow.
-
-Candidate 30 discovery found existing Windows x64 Schedule page and capture
-evidence with 27/28 source inputs unchanged, matching page/capture binary
-hashes, and unchanged Schedule CMake target blocks. Its registered
-WorkspaceStore actions CTest had no built executable. Its current-source x64
-Debug build succeeded and the test passed 1/1 in 11.27 seconds. Together with
-the matching page/capture binaries, unchanged Schedule CMake blocks, and
-existing 38-record capture, this closes Candidate 30's bounded verification
-gap. See `artifacts/phase10/p10-win-c30-schedule-20261126/`. Candidate 11 and
-native/cross-host Phase 10 gates remain open; continue with read-only discovery
-for the next bounded Windows x64 slice.
-
-Candidate 31 discovery found current Windows x64 import evidence in
-`p10-win-34-font-capture-rerun-20261126/`: three focused CTests and both
-capture CTests passed; all 72 PNGs are checksummed. Current test sources and
-all three executables match the package, its CMake target block is unchanged,
-and no product source changed since its build baseline. No duplicate run is
-needed. Evidence is in
-`artifacts/phase10/p10-win-c31-schedule-import-discovery-20261126/`. Next is
-read-only discovery for the Candidate 32 Schedule output/printing scope.
-
-Candidate 32 discovery found the adjacent C51 PDF/adapter tests and output
-package, but no Candidate32 assignment-editor/output-options Windows capture.
-The current capture target supports `--c32`; the print-model test executable
-is absent, with five relevant CTest registrations identified. The next slice
-is a focused x64 Debug build, those tests, and a fresh direct `--c32` capture.
-Discovery evidence is in
-`artifacts/phase10/p10-win-c32-schedule-output-discovery-20261126/`.
-
-Candidate 32 execution is complete at source HEAD `2a45dd9e`. The four x64
-Debug targets built successfully; the five focused CTests passed 5/5 under
-Windows QPA. The separate offscreen PDF run failed and is retained as a
-renderer-specific diagnostic. A fresh Windows QPA `--c32` capture produced 12
-dialog images and one PDF preview, with eight pending-slot manager images
-referenced from Candidate 29. All 19 source hashes and manifest references
-match; English and Korean labels are readable in the reviewed samples. See
-`artifacts/phase10/p10-win-c32-schedule-output-20261126/`. No parity or native
-interaction claim is made. Candidate 11 and native/cross-host Phase 10 gates
-remain open; continue with read-only discovery for Candidate 33.
-
-Candidate 33 discovery is complete at source HEAD `8d3b1ea9`. The Phase 7
-Calendar events/preferences/month-grid package has 12 macOS-origin reference
-captures; Candidate 19's Windows Workspace Calendar evidence is a separate
-scope. Four focused CTest registrations were found, while the Legacy parity
-and Next WorkspaceStore executables are absent. The shared build capture
-directory already contains 59 files, so the execution slice will use a
-separate x64 Debug build directory and an artifact-local Legacy capture path.
-The baseline output hashes and discovery details are in
-`artifacts/phase10/p10-win-c33-calendar-discovery-20261126/`. Next is the
-bounded Candidate 33 Windows x64 build, test, and capture run.
-
+Resume C62 discovery, then continue through the active batch's independent candidates. Revisit C61 before Phase 10 exits with a successful current-source standard Debug build and a targetable UI; verify the exact Save As destination and profile, complete and inspect Export, then exercise interrupted recovery. At C75, begin discovering candidates beyond C76, including the Schedule table-header clipping noted in the tracker.
 ## Prior paused handoff — Phase 10 Batch 1 macOS follow-up after Candidate 20 — 2026-11-26 (superseded)
 
 Deployment ID: `qtphase10-macos-20261126`; route: Heavy. At that handoff, the

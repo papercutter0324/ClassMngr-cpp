@@ -1,5 +1,9 @@
 # Project Diary
 
+### Phase 10 C61 Windows file-dialog deferral — 2026-11-30
+
+The user directed that C61's unqualified Save As, Export, and interrupted-recovery workflows be revisited at the end of Phase 10 while independent candidates proceed. Keep C61 explicitly unaccepted and return to it before the phase exit gate. Focused file-dialog CTests are contract evidence only; the remaining workflow gates require visible production-app actions and verified outputs. A default `ZERO_CHECK` FileTracker access-denied error can be execution-context related; it is not proof of a product defect or stale tracking state without the denied path. An elevated retry that clears `ZERO_CHECK` but has no build exit remains incomplete. Keep raw evidence immutable when checksum or index metadata disagrees, and resolve provenance before relying on those manifests.
+
 ### Phase 10 Candidate 39 macOS follow-up — 2026-11-27
 
 Keep the current-source C39 captures separate from the older Phase 7 reference package. The current Speaking Evaluation page includes report controls added by C40, while the Korean batch-selection text now accurately describes the 25-candidate cap introduced after C39's original capture set. The C39 README disclaims pixel parity; document these expected content changes instead of treating PNG hash differences as a product failure. A macOS run validates only the macOS arm64 runtime leg even when its executables contain both universal slices. The C39 Windows x64 slice remains queued until a valid Windows runner can be dispatched.

@@ -4,6 +4,61 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-11-30 - User-directed C61 deferral; Candidate 62 current
+
+The user directed that C61's remaining Windows profile-dialog workflows be
+deferred to the end of Phase 10 so independent candidates can proceed. C61 is
+not accepted: Save As, Export, and interrupted recovery remain mandatory before
+the Phase 10 exit gate can pass. Candidate 62 is now current; Candidates 63–76
+remain queued in the existing active batch. Do not create a next batch before
+discovery is due at C75, and do not interpret this sequencing exception as
+removing C61 from Phase 10.
+
+### 2026-11-30 - Candidate 61 Windows x64 UIA build preflight (blocked)
+
+C61's current-source UIA/build preflight is recorded under
+`captures/next-c61-profile-file-workflows-windows-x64-20261129-final/ui/actual-app-uia-r1-20261130/`.
+Its preflight records checkout HEAD `06bba4d9`; the earlier C61 evidence package
+is pinned to `5ff68046`.
+The default `build/windows-x64-debug` attempt failed before compilation at
+`ZERO_CHECK` with FileTracker `E_ACCESSDENIED` and exit code 1
+(`build/build-app.log`). The denied path and cause are unconfirmed; this failure
+is consistent with an execution-context access issue. An elevated retry passed
+`ZERO_CHECK` and compiled several libraries, then ended during workspace-store
+compilation without a success/failure marker or exit code
+(`build/build-app-escalated.log`). That log is incomplete, not a build pass.
+The current Debug `ClassMngrNext.exe` was absent. No app launched,
+and no UIA actions, screenshots, Save As/Export/recovery outputs, or workflow
+acceptance evidence were produced. The disposable profile copy remained equal
+to the fixture at SHA-256
+`dadd8dcfb7abbbb291e5975286413cf1c489c793c8e640d33c181112df38835f`.
+
+Six MSBuild node-reuse workers were observed after the interrupted elevated
+attempt. Automatic review rejected their explicit termination because both
+parent processes had exited and the workers could be shared; no termination
+command ran. A subsequent read-only inventory found all six PIDs absent and
+zero MSBuild processes. No source or test files changed in this attempt.
+
+The earlier C61 package's focused CTests #260, #261, #321, #322, #323, #324,
+and #616 passed 7/7, and Open cancel/open remain evidenced. Those results are
+from the earlier package source and do not qualify the missing live flows.
+Computer Use/Node REPL was not available to enable in this session. Existing
+C61 package integrity issues remain: the final package README and
+`build/logs/canceled-prompt-values.txt` disagree with its checksum manifest,
+and the prompt log's 465 bytes differ from the 448 bytes indexed; the CUA
+attempt README also disagrees with its manifest. The new UIA attempt files are
+not covered by the previous manifest. A separate r2 attempt directory has six
+uncovered files that were not inspected. Preserve all payloads and do not
+regenerate manifests until provenance is resolved.
+
+The user has deferred C61 until the end-of-phase exit gate so other candidates
+can proceed. Before that gate, resume with a successful current-source build
+and targetable interactive app. Confirm the Save As destination and resulting
+profile, complete and inspect Export, and exercise interrupted recovery. See
+the [partial workflow package](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-final/),
+[prior Computer Use attempt](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1/),
+and [current UIA/build attempt](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-final/ui/actual-app-uia-r1-20261130/).
+
 ### 2026-11-30 - Candidate 61 Windows x64 profile dialogs (Computer Use approval timeout)
 
 The supported Computer Use workflow (`@oai/sky` via `node_repl`) was attempted
@@ -12,9 +67,10 @@ guidance and required confirmations. The tool returned “Computer Use app
 approval timed out.” After reinitializing `@oai/sky`, a read-only check found no
 matching ClassMngrNext app or window. No UI input was sent; no workflow output
 or evidence artifact was produced. The app-specific registry subtree remained
-absent. C61 remains blocked before C62; Open cancel/open and focused tests
-remain verified, while Save As, Export, and interrupted recovery remain
-unqualified.
+absent. At the time of this attempt, C61 remained blocked before C62. The
+later same-day user-directed sequence exception is recorded above. Open
+cancel/open and focused tests remain verified, while Save As, Export, and
+interrupted recovery remain unqualified.
 
 ### 2026-11-30 - Candidate 61 Windows x64 profile dialogs (blocked follow-up)
 
@@ -22,8 +78,10 @@ A fresh authorized Computer Use attempt launched the Windows x64 Debug
 ClassMngrNext.exe but did not expose a targetable window; a fresh listWindows
 call showed no Next window. No UI actions were performed and no files were
 created. Save As, Export, and interrupted recovery remain unqualified. C61
-remains current and blocked before C62; the verified Open cancel/open and
-focused-test results remain as recorded in the 2026-11-29 entry.
+was current and blocked before C62 at this point; the later same-day
+user-directed sequence exception is recorded above. The verified Open
+cancel/open and focused-test results remain as recorded in the 2026-11-29
+entry.
 
 ### 2026-11-29 - Candidate 61 Windows x64 profile dialogs (blocked, partial)
 
@@ -66,8 +124,10 @@ files and the existing #630 output's 77 files remained unchanged. See the
 [partial workflow package](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-final/)
 and [Computer Use blocker record](../../captures/next-c61-profile-file-workflows-windows-x64-20261129-cua-attempt-r1/).
 
-C61 is blocked pending Windows Computer Use app access. Resume it before C62;
-no later candidate has started.
+C61 was blocked pending Windows Computer Use app access. Its then-current
+resume-before-C62 instruction was superseded by the later 2026-11-30 user
+direction recorded above; the three live workflow gates remain mandatory at
+the end-of-phase exit gate.
 
 ### 2026-11-29 - Candidate 60 Windows x64 Classes Navigator visibility scope
 
