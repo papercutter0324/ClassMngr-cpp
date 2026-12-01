@@ -1,27 +1,29 @@
 # Project Progress
 
-## Current position - Phase 10 C77 handoff - 2026-12-01
+## Current position - Phase 10 C77/C78 handoff - 2026-12-02
 
-Deployment `phase10-qt-parity-2026-12-01` remains In Progress on Heavy.
-Candidates 57-66 and C69 are accepted on scoped criteria; C67, C68, and C70
-remain open and unaccepted. C71-C76 are open and unaccepted because this host
-cannot provide their required macOS x86_64, Linux GCC, native Windows ARM64,
-and cross-platform Preferences runtime evidence.
+Deployment `phase10-non-computer-use-20261201` completed its local Windows x64
+work on Heavy. C77 and C78 were independently accepted and committed separately:
+`d4c80746` fixes compact Schedule header fit, and `89f669cf` aligns the Next
+QSettings identity with Legacy and tests isolated remembered-directory
+persistence. These commits are local; this task did not push or dispatch a
+hosted workflow.
 
-C77 is queued after C75-start discovery. C56 English light/dark captures at
-1024x720 show the My Workspace schedule headers `Class / Teacher` and
-`Schedule Type` clipped. The current implementation is in
-[`my_workspace_page.cpp`](../src/next/ui/my_workspace_page.cpp), and current
-page tests are in [`my_workspace_page_tests.cpp`](../tests/next/my_workspace_page_tests.cpp).
-C77 implementation, testing, and fresh capture have not started. Resume with
-Legacy/Next comparison at 1024x720, English light/dark and Korean contexts, a
-focused header-fit assertion, and fresh screenshots.
+C77 captures and the focused geometry test confirm that `Class / Teacher` and
+`Schedule Type` fit at the 1024x720 content width shown in C56, across English
+light/dark and Korean light/dark. Its capture reserves the C56 sidebar/gutter
+width with a documented blank shell shim; it does not reproduce production
+navigation controls. C78's default-adapter round trip uses temporary INI
+UserScope/SystemScope paths and the production `PaperCloud` / `ClassMngr`
+identity. The live GUI picker was not relaunched after C78.
 
-The strongest C77 scope is the Schedule header clipping. C54 Korean profile
-prompts and Classes/Navigation Preferences remain secondary leads; defer broad
-output parity until a specific uncovered difference is identified. Phase 9
-remains incomplete, and Phase 10's cross-platform exit gate remains open. See
-the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
+C67, C68, and C70 remain open and unaccepted because their external print,
+PowerPoint, browser, and Explorer observations require Computer Use. C71-C76
+remain open for current-source macOS x86_64, Linux GCC, native Windows ARM64,
+and cross-platform Preferences runtime evidence unavailable on this host.
+Phase 9 is incomplete and Phase 10's cross-platform exit gate remains open.
+Resume with those required Computer Use sessions or platform runtimes; see the
+[Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
 and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
 
 ## Phase 8/8a exit-gate closeout — 2026-11-17

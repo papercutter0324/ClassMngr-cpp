@@ -1,5 +1,56 @@
 # Latest Session Work
 
+## Handoff - Phase 10 local non-Computer-Use work - 2026-12-02
+
+Deployment ID: `phase10-non-computer-use-20261201`; route: Heavy; branch:
+`Qt-Rewrite`. C77 and C78 are accepted on scoped Windows x64 criteria and
+committed separately: `d4c80746` (`Phase10 - C77 schedule header fit`) and
+`89f669cf` (`Phase10 - C78 QSettings identity`). No push or hosted workflow was
+requested or performed in this deployment. No Computer Use tool was used.
+
+### C77 - Schedule header fit
+
+The Next Schedule table applies compact column sizing at a header viewport of
+700 px or less. The focused geometry test uses packaged Inter weights and the
+production 14 pt font setting; it checks active style label areas, section
+bounds, and zero horizontal scroll. Independent verification passed the
+incremental standard Debug build, focused CTest 1/1, and a fresh offscreen
+capture run. Elevated filesystem access was required because normal sandbox
+processes could not read generated resources.
+
+Evidence: [README](../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md),
+[manifest](../captures/next-c77-schedule-header-fit-windows-x64-20261202/manifest.json).
+Four Next and four Legacy captures cover 1024x720 English light/dark and Korean
+light/dark. The Next captures report x=269, 755x688 PageHost, 627 px schedule
+card, 587 px header viewport, no horizontal scroll, and all target headers fit.
+Existing 1024x768 Schedule and Calendar gates remain valid. The outer captures
+reserve the C56 sidebar/gutter width with a documented blank shell shim; they
+do not show production navigation/menu controls.
+
+### C78 - Default QSettings identity
+
+Next now sets organization `PaperCloud` and application `ClassMngr` after
+QApplication construction and before bootstrap composition, matching Legacy
+and SettingsManager. The focused regression invokes that production setup and
+round-trips the default file-dialog directory adapter through temporary INI
+UserScope/SystemScope paths; the retained INI contains only the expected
+purpose key/value. Independent target builds and focused CTest passed 1/1 under
+elevated filesystem access; `git diff --check` passed. No registry or profile
+data was used. The live GUI picker was not relaunched after the fix.
+
+Evidence: [README](../captures/next-c78-qsettings-dialog-directory-identity-windows-x64-20261202/README.md).
+
+### Remaining Phase 10 work
+
+C67 and C68 still need native print and PowerPoint workflows. C70 still needs
+browser identity, full Explorer path, and HTTPS destination observations. These
+external UI steps require Computer Use. C71-C76 still need current-source
+macOS x86_64, Linux GCC, native Windows ARM64, or cross-platform Preferences
+runtime evidence unavailable on this host. Phase 9 remains incomplete and the
+Phase 10 cross-platform exit gate remains open. Resume with the required
+Computer Use session or platform runtimes; the current Phase 10 tracker records
+each open candidate. The C77-queued handoff below is now historical.
+
 ## Handoff - Phase 10 C77 queued; stop point - 2026-12-01
 
 Deployment ID: `phase10-qt-parity-2026-12-01`; route: Heavy; branch: `Qt-Rewrite`.

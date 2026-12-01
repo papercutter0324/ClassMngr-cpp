@@ -1,17 +1,25 @@
 # Project Diary
 
-### Phase 10 C77 handoff - 2026-12-01
+### Phase 10 C77/C78 completion - 2026-12-02
 
-C77 is queued, not implemented. The C56 English light/dark captures at 1024x720
-show clipped `Class / Teacher` and `Schedule Type` headers in My Workspace > My
-Schedule. Current Next sizing is in `src/next/ui/my_workspace_page.cpp`; existing
-coverage is in `tests/next/my_workspace_page_tests.cpp`, with no header-fit
-assertion. Resume with Legacy/Next captures at 1024x720, English light/dark and
-Korean contexts, a focused geometry assertion, and fresh screenshots. No C77
-source/test/build/capture work was done in this handoff. C75-start discovery
-selected this as the strongest bounded Windows x64 lead; the other leads remain
-listed in the Phase 10 progress log. Phase 9 and the Phase 10 exit gate remain
-open.
+C77's constrained Schedule table needed a focused geometry check using the
+packaged production font. The first test attempt used Qt's fallback font and
+failed its header width assertion even though the capture harness had loaded
+Inter. Keep focused UI tests and screenshot harnesses on the same typography
+setup; do not weaken clipping assertions to accommodate a mismatched fixture.
+The accepted 1024x720 captures used a source-grounded shell-width reservation
+based on C56 and documented that the navigation/menu controls were not drawn.
+
+Qt default `QSettings()` depends on the organization and application identity
+being set before settings-backed services are composed. The file-dialog
+adapter's regression test can exercise the production identity and default
+adapter without touching the host registry by forcing INI format, redirecting
+both UserScope/SystemScope paths to a temporary directory, and restoring all
+global settings afterward.
+
+C77 and C78 are independently accepted in local commits `d4c80746` and
+`89f669cf`. C78's scope is isolated persistence; its live GUI picker was not
+retested. Phase 9 and the cross-platform Phase 10 exit gate remain open.
 
 ### Phase 10 Candidate 76 Schedule Preferences matrix gap - 2026-12-01
 
