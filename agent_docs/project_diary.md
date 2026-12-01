@@ -1,5 +1,17 @@
 # Project Diary
 
+### Phase 10 Candidate 74 app-wide Preferences cross-platform matrix gap - 2026-12-01
+
+C74 remains open and unaccepted. C45 covers Windows x64 Debug: the capture
+manifest records General and Appearance in English/Korean and light/dark, and
+the progress log records focused persistence and visual checks. Phase 10 also
+requires Windows ARM64, macOS universal, and Linux GCC runtime rows. A read-only
+current-source Actions query returned only the unrelated Phase 4 Resource
+Install Layout run; the macOS/Linux release workflows do not provide the missing
+Preferences UI matrix. The available host cannot supply those three runtime
+rows. No workflow was dispatched and no build or test was run. C75 Calendar
+page-owned Preferences is next to assess.
+
 ### Phase 10 Candidate 73 Windows ARM64 native runtime gap - 2026-12-01
 
 C73 remains open and unaccepted. The current Windows host reports AMD64/X64.

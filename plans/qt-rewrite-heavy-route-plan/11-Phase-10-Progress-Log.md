@@ -2806,3 +2806,15 @@ release workflow](../../.github/workflows/windows-release.yml) use
 result. C73 requires current-source native ARM64 execution on Windows ARM64.
 No workflow was dispatched; no push, build, test, install, or source change
 was made. C74 App-wide Preferences cross-platform matrix is next to assess.
+### 2026-12-01 - Candidate 74 app-wide Preferences cross-platform matrix blocked
+
+C74 remains open and unaccepted. C45 supplies the accepted Windows x64 Debug
+row: its capture manifest records General and Appearance for English/Korean
+and light/dark, and the progress log records focused persistence and visual
+checks. The Phase 10 platform matrix also requires Windows ARM64, macOS
+universal, and Linux GCC, with visual and behavioral comparisons. A read-only
+current-source Actions query returned only the unrelated Phase 4 Resource
+Install Layout run. The macOS/Linux release workflows do not provide the
+Preferences UI matrix. The available host cannot supply those three runtime
+rows. No workflow was dispatched, and no build or test was run. C75 Calendar
+page-owned Preferences is next to assess.

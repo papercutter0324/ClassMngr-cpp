@@ -61,8 +61,10 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   this host has no Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase
   7 intake ran. C73 remains open and unaccepted: current-source evidence does not
   show native Windows ARM64 execution. The available workflows cross-build on
-  windows-2022, and this host reports AMD64/X64. C74 App-wide Preferences
-  cross-platform matrix is next to assess. Phase 9 remains incomplete, and the
+  windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted: C45 covers Windows x64 only.
+  Phase 10 also requires Windows ARM64, macOS universal, and Linux GCC; those
+  runtime environments are unavailable here. C75 Calendar page-owned
+  Preferences is next to assess. Phase 9 remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference
   surfaces, Schedule table-header clipping in the C56 English screenshots,
   macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake, printing,

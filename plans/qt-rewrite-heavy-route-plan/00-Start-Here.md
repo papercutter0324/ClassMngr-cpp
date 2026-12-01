@@ -32,8 +32,10 @@
   Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase 7 intake ran.
   C73 remains open and unaccepted: current-source evidence does not show native
   Windows ARM64 execution. The available workflows cross-build on windows-2022,
-  and this host reports AMD64/X64. C74 App-wide Preferences cross-platform
-  matrix is next to assess. See the
+  and this host reports AMD64/X64. C74 remains open and unaccepted: C45 covers Windows x64 only.
+  Phase 10 also requires Windows ARM64, macOS universal, and Linux GCC; those
+  runtime environments are unavailable here. C75 Calendar page-owned
+  Preferences is next to assess. See the
   [C70 handler attempt](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r1/)
   and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
   See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),

@@ -1,6 +1,6 @@
 # Latest Session Work
 
-## Handoff - Phase 10 Candidate 73 blocked; C74 matrix review next - 2026-12-01
+## Handoff - Phase 10 Candidate 74 blocked; C75 Preferences review next - 2026-12-01
 
 Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
 and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
@@ -30,8 +30,10 @@ runtime executed arm64 only. C72 remains open and unaccepted: WSL is absent;
 this host has no Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase
 7 intake ran. C73 remains open and unaccepted: current-source evidence does not
 show native Windows ARM64 execution. The available workflows cross-build on
-windows-2022, and this host reports AMD64/X64. C74 App-wide Preferences
-cross-platform matrix is next to assess. Phase 9 remains
+windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted: C45 covers Windows x64 only.
+Phase 10 also requires Windows ARM64, macOS universal, and Linux GCC; those
+runtime environments are unavailable here. C75 Calendar page-owned
+Preferences is next to assess. Phase 9 remains
 incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
 C61-C63 observations and the unaccepted C67-C68 workflows before exit.
 

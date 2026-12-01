@@ -25,8 +25,10 @@ runtime executed arm64 only. C72 remains open and unaccepted: this host has no
 Linux/WSL runtime, Linux GCC, or Qt 6.12 Linux kit; no container or VM is
 available. No Phase 7 intake ran. C73 remains open and unaccepted: current-source evidence
 does not show native Windows ARM64 execution. The available workflows cross-build
-on windows-2022, and this host reports AMD64/X64. C74 App-wide Preferences
-cross-platform matrix is next to assess. Revisit open UI-dependent
+on windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted: C45 covers Windows x64 only.
+Phase 10 also requires Windows ARM64, macOS universal, and Linux GCC; those
+runtime environments are unavailable here. C75 Calendar page-owned
+Preferences is next to assess. Revisit open UI-dependent
 details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
 
 Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS
