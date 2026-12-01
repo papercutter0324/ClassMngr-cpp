@@ -37,7 +37,7 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Depends on: Phases 7 through 9
 - Blocks: Final release qualification
 - Owner: Unassigned
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 - Current note: C61-C66 and C69 are accepted on their scoped criteria for the
   supplemental Windows x64 batch. C61-C63 passed their published workflow and
   popup-placement gates; C63 dismissal after the input guard remains an
@@ -68,11 +68,17 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
   rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
   Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
-  remain unverified. C77 Schedule table-header fit is next. Phase 9 remains incomplete, and the
+  remain unverified. C77 Schedule table-header fit is accepted on focused
+  Windows x64 criteria; its packaged-font test required elevated filesystem
+  access, and its captures use blank shell reservations rather than production
+  sidebar/menu controls. See the [C77 evidence package](../../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md).
+  C78 is next: a newly discovered, unstarted dialog-directory preference
+  persistence follow-up; proposed acceptance sets the `PaperCloud` organization
+  identity before composition and verifies the default adapter with temporary
+  INI paths and focused build/CTest. Phase 9 remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference
-  surfaces, Schedule table-header clipping in the C56 English screenshots,
-  macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake, printing,
-  and broader parity gaps remain open. See the [current slice-batch
+  surfaces, macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake,
+  printing, and broader parity gaps remain open. See the [current slice-batch
   tracker](Current-Slice-Batches.md) for live scope.
 
 ### Slice batches

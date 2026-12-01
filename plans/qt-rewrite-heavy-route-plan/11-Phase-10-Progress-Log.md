@@ -4,6 +4,44 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-02 - C77 Schedule header fit accepted; C78 discovered
+
+C77 is accepted on the focused Windows x64 header-fit criteria. At header
+viewports at or below 700 px, Next now sizes Day to 125 px, Time to 95 px,
+Room to 68 px, Schedule Type to its contents, and lets Class / Teacher stretch.
+A deferred resize handler reapplies compact sizing after the layout settles.
+The focused test loads all six packaged Inter weights through `ResourceLoader`,
+applies English normal 14 pt through `FontSizePresenter`, and confirms Qt
+resolves Inter before asserting header fit.
+
+Independent verification passed the incremental standard Debug build, focused
+CTest 1/1, and capture harness (exit 0). Access to generated packaged resources
+required elevated filesystem access because standard processes could not read
+them; the verification passed under that required access. The fresh
+[C77 evidence package](../../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md)
+contains 21 manifest scenarios, 29 images, and 35 checksum entries. Its four
+1024x720 Next captures report a 755x688 PageHost at x=269, 627 px card, 599 px
+table, and 587 px header viewport, with no horizontal scroll and all headers
+fitting. Legacy/Next pairs cover English and Korean light/dark. The package
+reserves blank shell geometry based on C56; it does not render the production
+sidebar or menu. Existing 1024x768 Schedule and Calendar evidence remains valid.
+The earlier 2026-12-01 package is retained as diagnostic only.
+
+C78 is the next non-Computer-Use candidate and has not started. C61/C62 host
+captures reported a Next `QSettings AccessError` for dialog-directory
+preference persistence. Discovery attributes it to `ApplicationBootstrap::run()`
+setting application name `ClassMngr` without an organization name before
+composition; Legacy and `SettingsManager` use `PaperCloud` / `ClassMngr`, which
+the default `QSettings()` adapter depends on. The adapter checks write status.
+Proposed bounded acceptance: set the production organization identity to
+`PaperCloud` before composition; test the default adapter's round trip under
+temporary INI paths using that identity, including a fresh adapter read,
+unchanged key names, and no host registry access; then run the focused standard
+build and CTest. No C78 code, tests, or builds have run.
+
+C67/C68 and C70-C76 remain open as recorded, as do the unresolved platform and
+Phase 10 exit gates. Phase 9 remains incomplete.
+
 ### 2026-12-01 - C61 isolated workflow retry passed; C62 retry next
 
 The user requested retries of C61–C63 using the dedicated Computer Use runtime.

@@ -1,6 +1,6 @@
 # Current Slice Batches
 
-## Active batch - Phase 10 supplemental Windows x64 (Candidates 57-76)
+## Active batch - Phase 10 supplemental Windows x64 (Candidates 57-77)
 
 | Slice | Status and scope / next action |
 | --- | --- |
@@ -20,11 +20,12 @@
 | Candidate 74 - App-wide Preferences cross-platform matrix | Attempted readiness review; blocked here and unaccepted. C45 supplies the Windows x64 Debug row (General/Appearance across English/Korean and light/dark). The Phase 10 matrix also requires Windows ARM64, macOS universal, and Linux GCC runtime rows; current-source remote builds do not provide the Preferences UI matrix, and those hosts are unavailable here. |
 | Candidate 75 - Calendar page-owned Preferences | Attempted readiness review; blocked here and unaccepted. Windows x64 evidence is in C33/C34; the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux GCC runtime rows, which are unavailable here. |
 | Candidate 76 - Schedule page-owned Preferences | Attempted readiness review; blocked here and unaccepted. C59 supplies focused Windows x64 Schedule Preferences behavior and popup visuals; the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux GCC runtime rows, which are unavailable here. |
+| Candidate 77 - Schedule table-header fit | Accepted on focused Windows x64 criteria. At header viewport <=700 px, Day/Time/Room are 125/95/68 px, Schedule Type sizes to contents, and Class / Teacher stretches; deferred resize reapplies sizing after layout settles. Incremental build and focused CTest passed 1/1; capture harness passed. Packaged-font test required elevated filesystem access. Evidence uses blank shell reservations from C56, not production sidebar/menu. Existing 1024x768 Schedule and Calendar gates remain valid; see [C77 evidence](../../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md) and progress log. |
 
-C75-start discovery is complete. Candidate 77 is queued to investigate the Schedule table-header clipping visible in the C56 English captures; C54 Korean profile prompts and Classes/Navigation Preferences remain secondary leads. Defer broad output parity until a specific uncovered difference is identified. See the Phase 10 progress log.
+C75-start discovery produced C77, now accepted. C54 Korean profile prompts and Classes/Navigation Preferences remain secondary leads. Defer broad output parity until a specific uncovered difference is identified. C78 is a newly discovered, unstarted Next dialog-directory preference follow-up from the C61/C62 QSettings AccessError; see the Phase 10 progress log.
 
-## Next batch - Phase 10 Windows x64 visual behavior (Candidate 77)
+## Next batch - Phase 10 Windows x64 preference persistence (Candidate 78)
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 77 - Schedule table-header fit | Queued - Reproduce the C56 clipping in My Workspace > My Schedule at 1024x720; compare Legacy and Next; capture English light/dark and Korean contexts; add a focused header-fit assertion and review fresh screenshots. This is a bounded Windows x64 visual slice, not the full platform matrix. |
+| Candidate 78 - Next dialog-directory preference persistence | Discovered; implementation not started. C61/C62 reported `QSettings AccessError`; discovery attributes it to Next omitting the `PaperCloud` organization identity before composition, while Legacy and `SettingsManager` use `PaperCloud` / `ClassMngr`. Proposed bounded scope: set the production organization identity before composition; add a default-adapter round-trip test using temporary INI paths and the production identity, confirming a fresh adapter reads the stored purpose directory, key names stay stable, and no host registry is touched; run focused standard build/CTest. This is a Windows x64 non-Computer-Use follow-up, not accepted work. |

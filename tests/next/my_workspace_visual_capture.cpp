@@ -25,28 +25,35 @@
 #include <QFileInfo>
 #include <QFrame>
 #include <QFont>
+#include <QFontMetrics>
 #include <QFontInfo>
 #include <QImage>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
+#include <QHeaderView>
+#include <QHBoxLayout>
 #include <QLayout>
 #include <QLocale>
 #include <QListWidget>
 #include <QListWidgetItem>
 #include <QPushButton>
+#include <QPalette>
 #include <QQuickWidget>
 #include <QScrollArea>
 #include <QScrollBar>
 #include <QSizePolicy>
+#include <QStyle>
 #include <QSqlQuery>
 #include <QSqlError>
 #include <QStackedWidget>
+#include <QStyleOptionHeader>
 #include <QTabBar>
 #include <QTableView>
 #include <QTemporaryDir>
 #include <QTranslator>
+#include <QVBoxLayout>
 
 #include <memory>
 #include <array>
@@ -63,6 +70,15 @@ namespace
 {
 
 constexpr QSize Viewport{1024, 768};
+constexpr QSize C77ScheduleViewport{1024, 720};
+constexpr int C77LeftShellMarginWidth = 8;
+constexpr int C77SidebarWidth = 254;
+constexpr int C77SplitterGutterWidth = 7;
+constexpr int C77TopShellStripHeight = 32;
+constexpr QSize C77PageHostViewport{
+    C77ScheduleViewport.width() - C77LeftShellMarginWidth - C77SidebarWidth
+        - C77SplitterGutterWidth,
+    C77ScheduleViewport.height() - C77TopShellStripHeight};
 
 int widgetCount(const QWidget* root)
 {
@@ -99,6 +115,103 @@ QJsonObject marginsJson(const QMargins& margins)
         {QStringLiteral("top"), margins.top()},
         {QStringLiteral("right"), margins.right()},
         {QStringLiteral("bottom"), margins.bottom()}
+    };
+}
+
+void configureC77ShellViewport(
+    QWidget& outerViewport,
+    QWidget& pageHost,
+    const QString& theme
+    )
+{
+    outerViewport.setObjectName(QStringLiteral("c77ConstrainedShellViewport"));
+    auto* const outerLayout = new QVBoxLayout(&outerViewport);
+    outerLayout->setContentsMargins(0, 0, 0, 0);
+    outerLayout->setSpacing(0);
+
+    const bool dark = theme == QStringLiteral("dark");
+    const QColor shellColor(dark
+        ? QStringLiteral("#202326") : QStringLiteral("#f5f4f1"));
+    const QColor gutterColor(dark
+        ? QStringLiteral("#4b5056") : QStringLiteral("#cbc9c2"));
+    const auto fill = [](QWidget* widget, const QColor& color)
+    {
+        QPalette palette = widget->palette();
+        palette.setColor(QPalette::Window, color);
+        widget->setPalette(palette);
+        widget->setAutoFillBackground(true);
+    };
+    fill(&outerViewport, shellColor);
+
+    auto* const topShellStrip = new QFrame(&outerViewport);
+    topShellStrip->setObjectName(QStringLiteral("c77TopShellStrip"));
+    topShellStrip->setFixedHeight(C77TopShellStripHeight);
+    fill(topShellStrip, shellColor);
+    outerLayout->addWidget(topShellStrip);
+
+    auto* const body = new QWidget(&outerViewport);
+    fill(body, shellColor);
+    auto* const bodyLayout = new QHBoxLayout(body);
+    bodyLayout->setContentsMargins(0, 0, 0, 0);
+    bodyLayout->setSpacing(0);
+
+    auto* const leftShellMargin = new QFrame(body);
+    leftShellMargin->setObjectName(QStringLiteral("c77LeftShellMargin"));
+    leftShellMargin->setFixedWidth(C77LeftShellMarginWidth);
+    fill(leftShellMargin, shellColor);
+    bodyLayout->addWidget(leftShellMargin);
+
+    auto* const sidebarReservation = new QFrame(body);
+    sidebarReservation->setObjectName(QStringLiteral("c77SidebarReservation"));
+    sidebarReservation->setFixedWidth(C77SidebarWidth);
+    fill(sidebarReservation, shellColor);
+    bodyLayout->addWidget(sidebarReservation);
+
+    auto* const splitterGutter = new QFrame(body);
+    splitterGutter->setObjectName(QStringLiteral("c77SplitterGutter"));
+    splitterGutter->setFixedWidth(C77SplitterGutterWidth);
+    fill(splitterGutter, gutterColor);
+    bodyLayout->addWidget(splitterGutter);
+
+    pageHost.setParent(body);
+    bodyLayout->addWidget(&pageHost);
+    outerLayout->addWidget(body, 1);
+    outerViewport.resize(C77ScheduleViewport);
+}
+
+QJsonObject c77ShellGeometry(
+    const QWidget& outerViewport,
+    const QWidget& pageHost,
+    const QWidget* scheduleCard,
+    const QWidget* scheduleTable
+    )
+{
+    const auto* const leftShellMargin = outerViewport.findChild<QFrame*>(
+        QStringLiteral("c77LeftShellMargin"));
+    const auto* const sidebarReservation = outerViewport.findChild<QFrame*>(
+        QStringLiteral("c77SidebarReservation"));
+    const auto* const splitterGutter = outerViewport.findChild<QFrame*>(
+        QStringLiteral("c77SplitterGutter"));
+    return {
+        {QStringLiteral("outerViewport"), sizeJson(C77ScheduleViewport)},
+        {QStringLiteral("leftShellMarginWidth"), C77LeftShellMarginWidth},
+        {QStringLiteral("sidebarReservationWidth"), C77SidebarWidth},
+        {QStringLiteral("splitterGutterWidth"), C77SplitterGutterWidth},
+        {QStringLiteral("topShellStripHeight"), C77TopShellStripHeight},
+        {QStringLiteral("pageHostSize"), sizeJson(C77PageHostViewport)},
+        {QStringLiteral("leftShellMarginBounds"),
+            geometryJson(leftShellMargin, &outerViewport)},
+        {QStringLiteral("sidebarReservationBounds"),
+            geometryJson(sidebarReservation, &outerViewport)},
+        {QStringLiteral("splitterGutterBounds"),
+            geometryJson(splitterGutter, &outerViewport)},
+        {QStringLiteral("pageHostBounds"), geometryJson(&pageHost, &outerViewport)},
+        {QStringLiteral("scheduleCardBounds"),
+            geometryJson(scheduleCard, &outerViewport)},
+        {QStringLiteral("scheduleTableBounds"),
+            geometryJson(scheduleTable, &outerViewport)},
+        {QStringLiteral("layoutBasis"), QStringLiteral(
+            "C56 en_US/ko_KR light/dark 1024x720 screenshots: the 8 px left shell margin is followed by a 254 px sidebar at x=8..261, a 7 px splitter/gutter at x=262..268, and the page at x=269. The capture reserves these widths and a 32 px top strip; it does not render the production navigation controls.")}
     };
 }
 
@@ -599,8 +712,18 @@ QJsonObject scrollAreaJson(const QScrollArea* scrollArea, const QWidget* origin)
     };
 }
 
-bool saveCapture(QWidget& page, const QString& path, QJsonObject* state, QString* error);
-bool saveCurrentCapture(QWidget& page, const QString& path, QJsonObject* state, QString* error);
+bool saveCapture(
+    QWidget& page,
+    const QString& path,
+    QJsonObject* state,
+    QString* error,
+    const QSize& viewport = Viewport);
+bool saveCurrentCapture(
+    QWidget& page,
+    const QString& path,
+    QJsonObject* state,
+    QString* error,
+    const QSize& viewport = Viewport);
 
 bool captureLowerUpcoming(
     QWidget& captureRoot,
@@ -884,9 +1007,14 @@ bool createWorkspaceFixture(
     return true;
 }
 
-bool saveCapture(QWidget& page, const QString& path, QJsonObject* state, QString* error)
+bool saveCapture(
+    QWidget& page,
+    const QString& path,
+    QJsonObject* state,
+    QString* error,
+    const QSize& viewport)
 {
-    page.resize(Viewport);
+    page.resize(viewport);
     page.show();
     QApplication::processEvents();
     if (QWidget* const focused = QApplication::focusWidget())
@@ -894,17 +1022,24 @@ bool saveCapture(QWidget& page, const QString& path, QJsonObject* state, QString
         focused->clearFocus();
     }
     QApplication::processEvents();
-    return saveCurrentCapture(page, path, state, error);
+    return saveCurrentCapture(page, path, state, error, viewport);
 }
 
-bool saveCurrentCapture(QWidget& page, const QString& path, QJsonObject* state, QString* error)
+bool saveCurrentCapture(
+    QWidget& page,
+    const QString& path,
+    QJsonObject* state,
+    QString* error,
+    const QSize& viewport)
 {
     const QImage image = page.grab().toImage();
-    const bool saved = image.size() == Viewport && image.save(path, "PNG");
+    const bool saved = image.size() == viewport && image.save(path, "PNG");
     if (!saved)
     {
         *error = QStringLiteral(
-            "Could not save a 1024x768 workspace capture at %1 (grabbed %2x%3, null=%4).")
+            "Could not save a %1x%2 workspace capture at %3 (grabbed %4x%5, null=%6).")
+            .arg(viewport.width())
+            .arg(viewport.height())
             .arg(path)
             .arg(image.width())
             .arg(image.height())
@@ -924,16 +1059,80 @@ bool saveCurrentCapture(QWidget& page, const QString& path, QJsonObject* state, 
         {QStringLiteral("sha256"), QString::fromLatin1(sha256)},
         {QStringLiteral("width"), image.width()},
         {QStringLiteral("height"), image.height()},
+        {QStringLiteral("viewport"),
+            QStringLiteral("%1x%2").arg(viewport.width()).arg(viewport.height())},
         {QStringLiteral("widgetCount"), widgetCount(&page)}
     };
     return true;
+}
+
+QJsonObject scheduleHeaderFitEvidence(const QTableView* const table, bool* fits)
+{
+    if (!table || !table->model() || !table->horizontalHeader())
+    {
+        *fits = false;
+        return {{QStringLiteral("error"),
+            QStringLiteral("Schedule table or horizontal header is unavailable.")}};
+    }
+
+    const QHeaderView* const header = table->horizontalHeader();
+    const QFontMetrics metrics(header->font());
+    QJsonArray targets;
+    bool allFit = table->horizontalScrollBar()->maximum() == 0;
+    for (const int section : {2, 4})
+    {
+        const QString label = table->model()->headerData(
+            section, Qt::Horizontal, Qt::DisplayRole).toString();
+        const int x = header->sectionViewportPosition(section);
+        const int sectionWidth = header->sectionSize(section);
+        const int textWidth = metrics.horizontalAdvance(label);
+        QStyleOptionHeader option;
+        option.initFrom(header);
+        option.orientation = Qt::Horizontal;
+        option.section = section;
+        option.text = label;
+        option.textAlignment = header->defaultAlignment();
+        option.rect = QRect(x, 0, sectionWidth, header->height());
+        const QRect labelRect = header->style()->subElementRect(
+            QStyle::SE_HeaderLabel, &option, header);
+        const bool inViewport = x >= 0
+            && x + sectionWidth <= header->viewport()->width();
+        const bool textFits = labelRect.width() >= textWidth;
+        const bool sectionFits = textFits && inViewport;
+        allFit = allFit && sectionFits;
+        targets.append(QJsonObject{
+            {QStringLiteral("section"), section},
+            {QStringLiteral("label"), label},
+            {QStringLiteral("x"), x},
+            {QStringLiteral("sectionWidth"), sectionWidth},
+            {QStringLiteral("textWidth"), textWidth},
+            {QStringLiteral("labelAreaBounds"), rectJson(labelRect)},
+            {QStringLiteral("labelAreaWidth"), labelRect.width()},
+            {QStringLiteral("withinHeaderViewport"), inViewport},
+            {QStringLiteral("textFitsStyleLabelArea"), textFits},
+            {QStringLiteral("fits"), sectionFits}
+        });
+    }
+    *fits = allFit;
+    return QJsonObject{
+        {QStringLiteral("fitAssertion"), QStringLiteral(
+            "For sections 2 and 4, font-metric text width must fit inside the active style's header-label rectangle, both sections must remain within the header viewport, and the table must have no horizontal scroll range.")},
+        {QStringLiteral("horizontalScrollMaximum"),
+            table->horizontalScrollBar()->maximum()},
+        {QStringLiteral("headerViewportWidth"), header->viewport()->width()},
+        {QStringLiteral("targets"), targets},
+        {QStringLiteral("allFit"), allFit}
+    };
 }
 
 bool captureLegacySchedule(
     const QString& databasePath,
     const QString& outputPath,
     QJsonObject* state,
-    QString* error
+    QString* error,
+    const QSize& viewport = Viewport,
+    const QString& theme = QStringLiteral("light"),
+    const bool constrainToC56Shell = false
     )
 {
     PlatformProcessMemorySnapshotProvider memoryProvider;
@@ -945,12 +1144,24 @@ bool captureLegacySchedule(
         *error = opened.error().diagnostic;
         return false;
     }
+    QWidget c77ShellRoot;
     MyWorkspacePage page(&services);
     page.setDatabaseOpen(true);
     page.openTab(WorkspaceTab::Schedule);
-    if (!saveCapture(page, outputPath, state, error))
+    QWidget& captureRoot = constrainToC56Shell
+        ? c77ShellRoot : page;
+    if (constrainToC56Shell)
+    {
+        configureC77ShellViewport(c77ShellRoot, page, theme);
+    }
+    if (!saveCapture(captureRoot, outputPath, state, error, viewport))
     {
         return false;
+    }
+    if (constrainToC56Shell)
+    {
+        (*state).insert(QStringLiteral("c77ShellGeometry"),
+            c77ShellGeometry(c77ShellRoot, page, nullptr, nullptr));
     }
     const ProcessMemorySnapshot active = memoryProvider.snapshot();
     const ScheduleWidgetRuntimeMetrics metrics = page.schedulePage()->runtimeMetrics();
@@ -1151,7 +1362,11 @@ bool captureNextSurface(
     const QString& outputPath,
     const QString& lowerOutputPath,
     QJsonObject* state,
-    QString* error
+    QString* error,
+    const QSize& viewport = Viewport,
+    const bool requireScheduleHeaderFit = false,
+    const bool constrainToC56Shell = false,
+    const QString& theme = QStringLiteral("light")
     )
 {
     WorkspaceStore store;
@@ -1164,6 +1379,7 @@ bool captureNextSurface(
 
     PlatformProcessMemorySnapshotProvider memoryProvider;
     const ProcessMemorySnapshot before = memoryProvider.snapshot();
+    QWidget c77ShellRoot;
     Ui::PageHost host(loader, preferences);
     Ui::MyWorkspacePage* nextPage = nullptr;
     int detailsReadCount = 0;
@@ -1229,8 +1445,18 @@ bool captureNextSurface(
         return false;
     }
 
-    host.resize(Viewport);
-    host.show();
+    QWidget& captureRoot = constrainToC56Shell
+        ? c77ShellRoot : host;
+    if (constrainToC56Shell)
+    {
+        configureC77ShellViewport(c77ShellRoot, host, theme);
+        c77ShellRoot.show();
+    }
+    else
+    {
+        host.resize(viewport);
+        host.show();
+    }
     QApplication::processEvents();
     auto* const tabs = nextPage->findChild<QTabBar*>(
         QStringLiteral("nextMyWorkspaceTabBar"));
@@ -1241,7 +1467,7 @@ bool captureNextSurface(
     }
     tabs->setCurrentIndex(tabIndex);
     QApplication::processEvents();
-    if (!saveCapture(host, outputPath, state, error))
+    if (!saveCapture(captureRoot, outputPath, state, error, viewport))
     {
         return false;
     }
@@ -1258,8 +1484,22 @@ bool captureNextSurface(
     const ProcessMemorySnapshot active = memoryProvider.snapshot();
     const auto* const scheduleTable = nextPage->findChild<QTableView*>(
         QStringLiteral("nextMyWorkspaceScheduleTable"));
+    if (requireScheduleHeaderFit
+        && (tabIndex != 1 || !scheduleTable || !scheduleTable->model()))
+    {
+        *error = QStringLiteral(
+            "The Next schedule table or model was unavailable for the C77 header-fit assertion.");
+        return false;
+    }
     const auto* const embeddedCalendar = nextPage->findChild<Ui::CalendarPage*>(
         QStringLiteral("nextMyWorkspaceEmbeddedCalendar"));
+    if (constrainToC56Shell && tabIndex == 1)
+    {
+        const QWidget* const scheduleCard = nextPage->findChild<QFrame*>(
+            QStringLiteral("nextMyWorkspaceScheduleCard"));
+        state->insert(QStringLiteral("c77ShellGeometry"),
+            c77ShellGeometry(c77ShellRoot, host, scheduleCard, scheduleTable));
+    }
     Ui::CalendarPageRuntimeMetrics activeCalendarMetrics;
     const QWidget* const embeddedCalendarGrid = embeddedCalendar
         ? embeddedCalendar->calendarViewWidget()
@@ -1319,6 +1559,29 @@ bool captureNextSurface(
     }
     if (tabIndex == 1 && scheduleTable && scheduleTable->model())
     {
+        bool headersFit = false;
+        const QJsonObject headerFit = scheduleHeaderFitEvidence(
+            scheduleTable, &headersFit);
+        state->insert(QStringLiteral("scheduleHeaderFit"), headerFit);
+        if (requireScheduleHeaderFit && !headersFit)
+        {
+            *error = QStringLiteral(
+                "The Next schedule headers do not fit inside their visible sections at %1x%2: %3")
+                .arg(viewport.width())
+                .arg(viewport.height())
+                .arg(QString::fromUtf8(QJsonDocument(headerFit)
+                    .toJson(QJsonDocument::Compact)));
+            writeDiagnosticJson(outputPath,
+                QStringLiteral("schedule-header-fit-failure.json"),
+                QJsonObject{
+                    {QStringLiteral("error"), *error},
+                    {QStringLiteral("viewport"),
+                        QStringLiteral("%1x%2")
+                            .arg(viewport.width()).arg(viewport.height())},
+                    {QStringLiteral("scheduleHeaderFit"), headerFit}
+                });
+            return false;
+        }
         const QString firstScheduleDay = scheduleTable->model()->data(
             scheduleTable->model()->index(0, 0)).toString();
         const QString expectedDay = locale == QStringLiteral("ko_KR")
@@ -1651,6 +1914,70 @@ int main(int argc, char* argv[])
                 const QString suffix = locale + QLatin1Char('_') + theme;
                 if (tabIndex == 1)
                 {
+                    const QString c77NextName = QStringLiteral(
+                        "c77_next_schedule_1024x720_") + suffix
+                        + QStringLiteral(".png");
+                    const QString c77LegacyName = QStringLiteral(
+                        "c77_legacy_schedule_1024x720_") + suffix
+                        + QStringLiteral(".png");
+                    const QString c77LegacyDatabase = temporaryDirectory.filePath(
+                        QStringLiteral("c77-legacy-") + suffix
+                            + QStringLiteral(".tps"));
+                    QFile::remove(c77LegacyDatabase);
+                    if (!QFile::copy(sourceDatabase, c77LegacyDatabase))
+                    {
+                        qCritical("Could not copy the C77 legacy schedule capture database");
+                        return 1;
+                    }
+
+                    QJsonObject c77NextState;
+                    if (!captureNextSurface(
+                            sourceDatabase,
+                            loader,
+                            preferences.model,
+                            locale,
+                            tabIndex,
+                            QDir(outputDirectory).filePath(c77NextName),
+                            QString{},
+                            &c77NextState,
+                            &error,
+                            C77ScheduleViewport,
+                            true,
+                            true,
+                            theme))
+                    {
+                        qCritical().noquote() << error;
+                        return 1;
+                    }
+                    c77NextState.insert(QStringLiteral("locale"), locale);
+                    c77NextState.insert(QStringLiteral("theme"), theme);
+                    c77NextState.insert(QStringLiteral("comparisonPair"), suffix);
+                    c77NextState.insert(QStringLiteral("stylesheet"), stylesheetInfo);
+                    c77NextState.insert(QStringLiteral("fontPresentation"),
+                        fontPreferenceEvidence(locale));
+                    captures.append(c77NextState);
+
+                    QJsonObject c77LegacyState;
+                    if (!captureLegacySchedule(
+                            c77LegacyDatabase,
+                            QDir(outputDirectory).filePath(c77LegacyName),
+                            &c77LegacyState,
+                            &error,
+                            C77ScheduleViewport,
+                            theme,
+                            true))
+                    {
+                        qCritical().noquote() << error;
+                        return 1;
+                    }
+                    c77LegacyState.insert(QStringLiteral("locale"), locale);
+                    c77LegacyState.insert(QStringLiteral("theme"), theme);
+                    c77LegacyState.insert(QStringLiteral("comparisonPair"), suffix);
+                    c77LegacyState.insert(QStringLiteral("stylesheet"), stylesheetInfo);
+                    c77LegacyState.insert(QStringLiteral("fontPresentation"),
+                        fontPreferenceEvidence(locale));
+                    captures.append(c77LegacyState);
+
                     QJsonObject scheduleState;
                     if (!captureNextSurface(
                             sourceDatabase,
@@ -1845,9 +2172,44 @@ int main(int argc, char* argv[])
 
     QJsonObject manifest{
         {QStringLiteral("viewport"), QStringLiteral("1024x768")},
+        {QStringLiteral("additionalC77ScheduleViewport"),
+            QStringLiteral("1024x720")},
         {QStringLiteral("style"), QStringLiteral("Fusion")},
         {QStringLiteral("checksumAlgorithm"), QStringLiteral("SHA-256")},
         {QStringLiteral("scenarioCount"), captures.size()},
+        {QStringLiteral("c77ScheduleHeaderFit"), QJsonObject{
+            {QStringLiteral("viewport"), QStringLiteral("1024x720")},
+            {QStringLiteral("contentWidthContext"), QJsonObject{
+                {QStringLiteral("outerViewport"), QStringLiteral("1024x720")},
+                {QStringLiteral("leftShellMarginWidth"), C77LeftShellMarginWidth},
+                {QStringLiteral("sidebarReservationWidth"), C77SidebarWidth},
+                {QStringLiteral("splitterGutterWidth"), C77SplitterGutterWidth},
+                {QStringLiteral("topShellStripHeight"), C77TopShellStripHeight},
+                {QStringLiteral("pageHostSize"), sizeJson(C77PageHostViewport)},
+                {QStringLiteral("pageHostOriginX"),
+                    C77LeftShellMarginWidth + C77SidebarWidth
+                        + C77SplitterGutterWidth},
+                {QStringLiteral("C56Reference"), QStringLiteral(
+                    "captures/next-c56-co-teachers-sidebar-windows-x64-20261128: the 1024x720 screenshots show an 8 px left shell margin, a 254 px sidebar, a 7 px gutter, and the page beginning around x=269; the Next schedule card is approximately 626 px wide.")},
+                {QStringLiteral("shellShimLimit"), QStringLiteral(
+                    "The C77 capture reserves the measured sidebar/gutter and top strip, but does not render the production navigation controls or menu bar.")}
+            }},
+            {QStringLiteral("contexts"), QJsonArray{
+                QStringLiteral("en_US/light"),
+                QStringLiteral("en_US/dark"),
+                QStringLiteral("ko_KR/light"),
+                QStringLiteral("ko_KR/dark")}},
+            {QStringLiteral("pairedRoutes"), QJsonArray{
+                QStringLiteral("Legacy QML Schedule"),
+                QStringLiteral("Next Widget Schedule")}},
+            {QStringLiteral("comparisonLimit"), QStringLiteral(
+                "Each context has separate Legacy and Next captures at a matched viewport. The screenshots document route behavior and are not asserted to be pixel-identical.")},
+            {QStringLiteral("nextHeaderFitAssertion"), QStringLiteral(
+                "Schedule sections 2 and 4 must fit their font-metric text width inside Qt's active-style header-label rectangle, remain within the header viewport, and have no horizontal scroll range.")},
+            {QStringLiteral("captureNames"), QJsonArray{
+                QStringLiteral("c77_next_schedule_1024x720_<locale>_<theme>.png"),
+                QStringLiteral("c77_legacy_schedule_1024x720_<locale>_<theme>.png")}}
+        }},
         {QStringLiteral("memoryScope"), QStringLiteral(
             "Process-wide snapshots; differences include the full Qt application, "
             "workspace stores, repositories, translations, widgets, and allocator behavior.")},

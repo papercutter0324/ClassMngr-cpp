@@ -12,11 +12,14 @@
 #include "next/platform/workspace_store_my_workspace_schedule_read_port.h"
 #include "next/resources/resource_catalog.h"
 #include "next/resources/resource_loader.h"
+#include "next/ui/font_size_presenter.h"
 #include "next/ui/my_workspace_page.h"
 #include "next/ui/page_host.h"
 #include "next/ui/page_host_active_page_changes_adapter.h"
+#include "font_family_availability_test_support.h"
 #include "preferences_test_ports.h"
 
+#include <QApplication>
 #include <QBuffer>
 #include <QCheckBox>
 #include <QColor>
@@ -26,34 +29,49 @@
 #include <QDialogButtonBox>
 #include <QDir>
 #include <QFile>
+#include <QFrame>
+#include <QFontMetrics>
+#include <QFontInfo>
 #include <QImage>
 #include <QLabel>
+#include <QHeaderView>
 #include <QListWidget>
 #include <QLineEdit>
 #include <QPointer>
 #include <QPushButton>
 #include <QPalette>
 #include <QScrollArea>
+#include <QScrollBar>
 #include <QSqlError>
 #include <QTabBar>
 #include <QSqlQuery>
+#include <QStyle>
 #include <QScopeGuard>
 #include <QTableView>
 #include <QTimer>
 #include <QTemporaryDir>
 #include <QTranslator>
+#include <QStyleOptionHeader>
 #include <QUuid>
 #include <QtTest/QtTest>
 
 #include <memory>
+#include <array>
 #include <optional>
 #include <string>
 #include <utility>
+#include <vector>
 
 using namespace ClassMngr::Next;
 
 namespace
 {
+
+// C56's 1024x720 shell image shows an 8 px left margin, a 254 px sidebar at
+// x=8..261, and a 7 px splitter/gutter at x=262..268. The page area begins at
+// x=269 and is 755x688 below the 32 px top shell strip.
+constexpr QSize C77PageHostViewport{755, 688};
+constexpr int C77ScheduleCardWidth = 626;
 
 QString databasePath(QTemporaryDir& directory, const QString& suffix)
 {
@@ -262,9 +280,13 @@ struct PageFixture final
     WorkspaceCalendarViewState calendarViewState;
     std::unique_ptr<Resources::ResourceCatalog> catalog;
     std::unique_ptr<Resources::ResourceLoader> loader;
+    std::vector<Resources::ScopedResource<Resources::RegisteredFont>> interFonts;
+    std::unique_ptr<Test::FixedFontFamilyAvailabilityPort> fontAvailability;
+    std::unique_ptr<Ui::FontSizePresenter> fontSizePresenter;
     Ui::CalendarViewFactory calendarViewFactory;
     std::unique_ptr<Ui::PageHost> host;
     Ui::CalendarPage* standaloneCalendar = nullptr;
+    QString initializationError;
 
     Ui::CalendarPageActions calendarActions(const Ui::PageContext&) const
     {
@@ -281,7 +303,89 @@ struct PageFixture final
         return actions;
     }
 
-    bool initialize(const bool activateDetails = true)
+    bool initializeProductionEnglishTypography()
+    {
+        const auto startupScope = Resources::ResourceScope::create(
+            Resources::ResourceScopeKind::Startup,
+            QStringLiteral("c77-header-fit-test"));
+        if (!startupScope)
+        {
+            initializationError = startupScope.error().message;
+            return false;
+        }
+
+        const std::array<QString, 6> interResourceIds{
+            QStringLiteral("resource:assets/fonts/Inter-Regular.ttf"),
+            QStringLiteral("resource:assets/fonts/Inter-Medium.ttf"),
+            QStringLiteral("resource:assets/fonts/Inter-SemiBold.ttf"),
+            QStringLiteral("resource:assets/fonts/Inter-Bold.ttf"),
+            QStringLiteral("resource:assets/fonts/Inter-BoldItalic.ttf"),
+            QStringLiteral("resource:assets/fonts/Inter-Black.ttf")
+        };
+        QString interFamily;
+        for (const QString& resourceIdText : interResourceIds)
+        {
+            const auto resourceId = Resources::ResourceId::fromString(
+                resourceIdText);
+            if (!resourceId)
+            {
+                initializationError = QStringLiteral(
+                    "Invalid packaged Inter font resource ID: %1")
+                    .arg(resourceIdText);
+                return false;
+            }
+            const auto request = Resources::ResourceRequest::create(
+                *resourceId, *startupScope);
+            if (!request)
+            {
+                initializationError = request.error().message;
+                return false;
+            }
+            auto registration = loader->loadFileBackedFont(*request);
+            if (!registration
+                || registration->get().familyNames().isEmpty())
+            {
+                initializationError = QStringLiteral(
+                    "Could not register packaged Inter font %1: %2")
+                    .arg(resourceIdText,
+                        registration
+                            ? QStringLiteral("font family name is empty")
+                            : registration.error().message);
+                return false;
+            }
+            if (interFamily.isEmpty())
+            {
+                interFamily = registration->get().familyNames().front();
+            }
+            interFonts.emplace_back(std::move(*registration));
+        }
+
+        if (!qApp || interFamily.isEmpty())
+        {
+            initializationError = QStringLiteral(
+                "The packaged Inter family or QApplication was unavailable.");
+            return false;
+        }
+        fontAvailability = std::make_unique<
+            Test::FixedFontFamilyAvailabilityPort>(
+                std::vector<std::u16string>{}, std::u16string{}, 14, 14, 15);
+        fontSizePresenter = std::make_unique<Ui::FontSizePresenter>(
+            *qApp, *fontAvailability);
+        fontSizePresenter->applyStartupPreference(
+            preferences.model.snapshot().fontSize(),
+            QStringLiteral("en_US"), interFamily, QString{});
+        if (QFontInfo(qApp->font()).family() != interFamily)
+        {
+            initializationError = QStringLiteral(
+                "Production font presentation did not resolve packaged Inter.");
+            return false;
+        }
+        return true;
+    }
+
+    bool initialize(
+        const bool activateDetails = true,
+        const bool useProductionEnglishTypography = false)
     {
         if (!directory.isValid()
             || !firstStore.open(databasePath(directory, QStringLiteral("first")))
@@ -322,6 +426,11 @@ struct PageFixture final
             std::move(*loadedCatalog));
         loader = std::make_unique<Resources::ResourceLoader>(*catalog);
         activeStore = &firstStore;
+        if (useProductionEnglishTypography
+            && !initializeProductionEnglishTypography())
+        {
+            return false;
+        }
         host = std::make_unique<Ui::PageHost>(*loader, preferences.model);
 
         Ui::PageDescriptor descriptor{
@@ -486,6 +595,7 @@ private slots:
     void signaturePreviewIsReleasedOnSuspendAndReloadedOnActivation();
     void workspaceIdentityReplacementDiscardsOldDraftWithoutSavingIt();
     void workspaceScheduleAndCalendarContentAreLazyAndReleased();
+    void scheduleHeadersFitAtCompactWorkspaceViewport();
     void scheduleReadPreservesWideTeacherIdentity();
     void scheduleWeekdayUsesLegacyCatalogWithoutChangingCanonicalSource();
     void scheduleRefreshUsesTheReplacedActiveStoreAndCloseReleasesRows();
@@ -987,6 +1097,66 @@ workspaceScheduleAndCalendarContentAreLazyAndReleased()
     tabs->setCurrentIndex(0);
     QCOMPARE(fixture.personalDetailsReadCount, 1);
     QVERIFY(page->findChild<QLineEdit*>(QStringLiteral("nextMyWorkspaceName")));
+}
+
+void NextMyWorkspacePageTests::scheduleHeadersFitAtCompactWorkspaceViewport()
+{
+    PageFixture fixture;
+    QVERIFY2(fixture.initialize(false, true),
+        qPrintable(fixture.initializationError));
+    Ui::MyWorkspacePage* const page = fixture.page();
+    auto* const tabs = page->findChild<QTabBar*>(
+        QStringLiteral("nextMyWorkspaceTabBar"));
+    auto* const table = page->findChild<QTableView*>(
+        QStringLiteral("nextMyWorkspaceScheduleTable"));
+    QVERIFY(tabs && table && table->model());
+
+    fixture.host->resize(C77PageHostViewport);
+    fixture.host->show();
+    tabs->setCurrentIndex(1);
+    QTRY_VERIFY_WITH_TIMEOUT(table->isVisible(), 5000);
+    QTRY_VERIFY_WITH_TIMEOUT(table->width() > 0, 5000);
+
+    QHeaderView* const header = table->horizontalHeader();
+    QVERIFY(header);
+    QCOMPARE(fixture.host->size(), C77PageHostViewport);
+    auto* const scheduleCard = page->findChild<QFrame*>(
+        QStringLiteral("nextMyWorkspaceScheduleCard"));
+    QVERIFY(scheduleCard);
+    QTRY_VERIFY_WITH_TIMEOUT(
+        scheduleCard->width() >= C77ScheduleCardWidth
+            && scheduleCard->width() <= C77ScheduleCardWidth + 1,
+        5000);
+    QCOMPARE(table->model()->headerData(2, Qt::Horizontal).toString(),
+             QStringLiteral("Class / Teacher"));
+    QCOMPARE(table->model()->headerData(4, Qt::Horizontal).toString(),
+             QStringLiteral("Schedule Type"));
+    QCOMPARE(table->horizontalScrollBar()->maximum(), 0);
+
+    for (const int section : {2, 4})
+    {
+        const QString label = table->model()->headerData(
+            section, Qt::Horizontal).toString();
+        const int x = header->sectionViewportPosition(section);
+        const int sectionWidth = header->sectionSize(section);
+        QStyleOptionHeader option;
+        option.initFrom(header);
+        option.orientation = Qt::Horizontal;
+        option.section = section;
+        option.text = label;
+        option.textAlignment = header->defaultAlignment();
+        option.rect = QRect(x, 0, sectionWidth, header->height());
+        const QRect labelRect = header->style()->subElementRect(
+            QStyle::SE_HeaderLabel, &option, header);
+        const int textWidth = header->fontMetrics().horizontalAdvance(label);
+        QVERIFY2(labelRect.width() >= textWidth,
+            qPrintable(QStringLiteral("Header '%1' label area is %2 px but its text needs %3 px.")
+                .arg(label).arg(labelRect.width()).arg(textWidth)));
+        QVERIFY2(x >= 0 && x + sectionWidth <= header->viewport()->width(),
+            qPrintable(QStringLiteral(
+                "Header '%1' section is outside the visible header viewport.")
+                    .arg(label)));
+    }
 }
 
 void NextMyWorkspacePageTests::

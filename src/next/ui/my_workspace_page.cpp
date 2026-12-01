@@ -47,6 +47,10 @@ namespace
 
 constexpr int AutosaveDebounceMilliseconds = 750;
 constexpr int SignaturePreviewHeight = 120;
+constexpr int CompactScheduleHeaderViewportThreshold = 700;
+constexpr int CompactScheduleDayColumnWidth = 125;
+constexpr int CompactScheduleTimeColumnWidth = 95;
+constexpr int CompactScheduleRoomColumnWidth = 68;
 constexpr int LegacyCalendarViewportLeft = 44;
 constexpr int LegacyCalendarViewportTop = 185;
 constexpr int LegacyCalendarViewportRightMargin = 44;
@@ -89,6 +93,35 @@ QString scheduleDayText(const std::string& source)
         }
     }
     return day;
+}
+
+void configureScheduleHeaderSizing(QTableView* const table)
+{
+    if (!table || !table->horizontalHeader())
+    {
+        return;
+    }
+
+    QHeaderView* const header = table->horizontalHeader();
+    header->setStretchLastSection(false);
+    if (header->viewport()->width() <= CompactScheduleHeaderViewportThreshold)
+    {
+        header->setSectionResizeMode(0, QHeaderView::Fixed);
+        header->resizeSection(0, CompactScheduleDayColumnWidth);
+        header->setSectionResizeMode(1, QHeaderView::Fixed);
+        header->resizeSection(1, CompactScheduleTimeColumnWidth);
+        header->setSectionResizeMode(2, QHeaderView::Stretch);
+        header->setSectionResizeMode(3, QHeaderView::Fixed);
+        header->resizeSection(3, CompactScheduleRoomColumnWidth);
+        header->setSectionResizeMode(4, QHeaderView::ResizeToContents);
+        return;
+    }
+
+    header->setSectionResizeMode(0, QHeaderView::ResizeToContents);
+    header->setSectionResizeMode(1, QHeaderView::ResizeToContents);
+    header->setSectionResizeMode(2, QHeaderView::Stretch);
+    header->setSectionResizeMode(3, QHeaderView::ResizeToContents);
+    header->setSectionResizeMode(4, QHeaderView::ResizeToContents);
 }
 
 class MyWorkspaceScheduleTableModel final : public QAbstractTableModel
@@ -418,6 +451,13 @@ bool MyWorkspacePage::eventFilter(QObject* watched, QEvent* event)
     {
         QTimer::singleShot(0, this, [this] {
             updateSignaturePreview();
+        });
+    }
+    if (watched == m_scheduleTable && event
+        && event->type() == QEvent::Resize)
+    {
+        QTimer::singleShot(0, this, [this] {
+            configureScheduleHeaderSizing(m_scheduleTable);
         });
     }
     return QWidget::eventFilter(watched, event);
@@ -964,20 +1004,11 @@ void MyWorkspacePage::buildUi(const PageContext& context)
     m_scheduleTable->setSelectionMode(QAbstractItemView::SingleSelection);
     m_scheduleTable->setAlternatingRowColors(true);
     m_scheduleTable->verticalHeader()->hide();
-    m_scheduleTable->horizontalHeader()->setStretchLastSection(true);
     auto* const scheduleModel = new MyWorkspaceScheduleTableModel(m_scheduleTable);
     m_scheduleModel = scheduleModel;
     m_scheduleTable->setModel(scheduleModel);
-    m_scheduleTable->horizontalHeader()->setSectionResizeMode(
-        0, QHeaderView::ResizeToContents);
-    m_scheduleTable->horizontalHeader()->setSectionResizeMode(
-        1, QHeaderView::ResizeToContents);
-    m_scheduleTable->horizontalHeader()->setSectionResizeMode(
-        2, QHeaderView::Stretch);
-    m_scheduleTable->horizontalHeader()->setSectionResizeMode(
-        3, QHeaderView::ResizeToContents);
-    m_scheduleTable->horizontalHeader()->setSectionResizeMode(
-        4, QHeaderView::ResizeToContents);
+    m_scheduleTable->installEventFilter(this);
+    configureScheduleHeaderSizing(m_scheduleTable);
     scheduleCardLayout->addWidget(m_scheduleTable, 1);
     auto* const scheduleStatusRow = new QWidget(scheduleCard);
     auto* const scheduleStatusLayout = new QHBoxLayout(scheduleStatusRow);
