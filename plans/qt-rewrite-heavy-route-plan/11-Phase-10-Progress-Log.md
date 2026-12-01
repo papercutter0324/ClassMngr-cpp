@@ -2681,3 +2681,23 @@ was not exercised. See the [C67 attempt package](../../captures/next-c67-native-
 
 C68 is next; C64–C66 remain accepted on their scoped criteria. C69 has not
 started.
+
+### 2026-12-01 - C67 native printing retry blocked by Computer Use pipe
+
+The Tester invoked `@oai/sky` through `mcp__node_repl__js`; `sky.list_apps()`
+failed twice with `Computer Use native pipe is unavailable: failed to connect
+native pipe: The system cannot find the file specified. (os error 2)`. After
+resetting and reinitializing the node_repl kernel, the single fresh-session
+`sky.list_apps()` call failed with the same error. No app was launched, no UI
+input was sent, and no print dialog, queue, or destination was reached; no
+output was generated. This attempt observed no product behavior, so C67 remains
+open, blocked, and unaccepted.
+
+`build/computer-use-test/runtime-verification.json` reports
+`launched:false` and `launchRecordPresent:false`.
+`build/computer-use-test/profiles/next/launch-record.json` lists PIDs 44180 and
+8284 without a timestamp; this stale/unproven record cannot establish a launch.
+The previously established bundled fixture is `PowerPoint Shortcuts`; the
+reflection PDF has printing disabled. Re-enter only when Computer Use
+`list_apps` returns normally, then verify a fresh isolated launch record and
+profile before sending any app input. No product failure or success is claimed.
