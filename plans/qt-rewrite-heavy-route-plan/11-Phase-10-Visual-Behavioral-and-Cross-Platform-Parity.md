@@ -66,8 +66,9 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   requires Windows ARM64, macOS universal, and Linux GCC; those runtime
   environments are unavailable here. C75 remains open and unaccepted: Windows x64 evidence exists, but
   the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
-  rows. Those hosts are unavailable here. C76 Schedule page-owned
-  Preferences is next to assess. Phase 9 remains incomplete, and the
+  rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
+  Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
+  remain unverified. C77 Schedule table-header fit is next. Phase 9 remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference
   surfaces, Schedule table-header clipping in the C56 English screenshots,
   macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake, printing,

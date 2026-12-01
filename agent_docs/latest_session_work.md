@@ -1,6 +1,6 @@
 # Latest Session Work
 
-## Handoff - Phase 10 Candidate 75 blocked; C76 Preferences review next - 2026-12-01
+## Handoff - Phase 10 Candidate 76 blocked; C77 Schedule header review next - 2026-12-01
 
 Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
 and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
@@ -35,8 +35,9 @@ C74 remains open and unaccepted: C45 covers Windows x64 only. Phase 10 also
 requires Windows ARM64, macOS universal, and Linux GCC; those runtime
 environments are unavailable here. C75 remains open and unaccepted: Windows x64 evidence exists, but
 the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
-rows. Those hosts are unavailable here. C76 Schedule page-owned
-Preferences is next to assess. Phase 9 remains
+rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
+Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
+remain unverified. C77 Schedule table-header fit is next. Phase 9 remains
 incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
 C61-C63 observations and the unaccepted C67-C68 workflows before exit.
 

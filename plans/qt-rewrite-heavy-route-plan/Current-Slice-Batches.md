@@ -19,6 +19,12 @@
 | Candidate 73 - Windows ARM64 native runtime | Attempted readiness review; blocked here and unaccepted. Host is AMD64/X64. Current-source Actions query returned only Phase 4 Resource Install Layout; the Windows baseline and release workflows use `windows-2022` and cross-build ARM64 without executing it. Requires current-source native ARM64 runtime evidence. |
 | Candidate 74 - App-wide Preferences cross-platform matrix | Attempted readiness review; blocked here and unaccepted. C45 supplies the Windows x64 Debug row (General/Appearance across English/Korean and light/dark). The Phase 10 matrix also requires Windows ARM64, macOS universal, and Linux GCC runtime rows; current-source remote builds do not provide the Preferences UI matrix, and those hosts are unavailable here. |
 | Candidate 75 - Calendar page-owned Preferences | Attempted readiness review; blocked here and unaccepted. Windows x64 evidence is in C33/C34; the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux GCC runtime rows, which are unavailable here. |
-| Candidate 76 - Schedule page-owned Preferences | Queued - Requalify cross-platform beyond Windows C45/C51. |
+| Candidate 76 - Schedule page-owned Preferences | Attempted readiness review; blocked here and unaccepted. C59 supplies focused Windows x64 Schedule Preferences behavior and popup visuals; the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux GCC runtime rows, which are unavailable here. |
 
-C75-start discovery is complete. After C76, investigate the Schedule table-header clipping visible in the C56 English captures; C54 Korean profile prompts and Classes/Navigation Preferences remain secondary leads. Defer broad output parity until a specific uncovered difference is identified. See the Phase 10 progress log.
+C75-start discovery is complete. Candidate 77 is queued to investigate the Schedule table-header clipping visible in the C56 English captures; C54 Korean profile prompts and Classes/Navigation Preferences remain secondary leads. Defer broad output parity until a specific uncovered difference is identified. See the Phase 10 progress log.
+
+## Next batch - Phase 10 Windows x64 visual behavior (Candidate 77)
+
+| Slice | Status and scope / next action |
+| --- | --- |
+| Candidate 77 - Schedule table-header fit | Queued - Reproduce the C56 clipping in My Workspace > My Schedule at 1024x720; compare Legacy and Next; capture English light/dark and Korean contexts; add a focused header-fit assertion and review fresh screenshots. This is a bounded Windows x64 visual slice, not the full platform matrix. |

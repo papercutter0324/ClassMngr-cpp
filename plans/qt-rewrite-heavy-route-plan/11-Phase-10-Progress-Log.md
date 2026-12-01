@@ -2847,3 +2847,12 @@ bounded behavior discovery. Defer broad Schedule/Roster/Speaking/Sub Prep output
 parity until a specific uncovered difference is identified because C53 and
 C64-C66 already cover bounded output slices. C76 Schedule page-owned Preferences
 is next to assess; the Schedule header candidate follows C76.
+
+### 2026-12-01 - Candidate 76 Schedule Preferences matrix blocked
+
+C76 remains open and unaccepted. C59 supplies focused Windows x64 Schedule
+Preferences behavior and popup visuals; the Phase 10 platform matrix still
+requires Windows ARM64, macOS universal, and Linux GCC runtime rows. Those hosts
+are unavailable here. No current-source remote Preferences UI matrix was
+found. No workflow was dispatched, and no build or test was run. C77 Schedule
+table-header fit is the next bounded Windows x64 candidate.

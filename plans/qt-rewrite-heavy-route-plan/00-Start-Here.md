@@ -37,8 +37,9 @@
   requires Windows ARM64, macOS universal, and Linux GCC; those runtime
   environments are unavailable here. C75 remains open and unaccepted: Windows x64 evidence exists, but
   the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
-  rows. Those hosts are unavailable here. C76 Schedule page-owned
-  Preferences is next to assess. See the
+  rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
+  Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
+  remain unverified. C77 Schedule table-header fit is next. See the
   [C70 handler attempt](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r1/)
   and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
   See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
