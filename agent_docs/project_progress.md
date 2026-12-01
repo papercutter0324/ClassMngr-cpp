@@ -1,45 +1,27 @@
 # Project Progress
 
-## Current position - Phase 10 supplemental Windows x64 - 2026-12-01
+## Current position - Phase 10 C77 handoff - 2026-12-01
 
-Deployment phase10-qt-parity-2026-12-01 remains In Progress on Heavy in the
-supplemental Windows x64 batch, Candidates 57-76. Candidates 57-66 and C69 are accepted on scoped criteria. C67, C68, and C70
-remain open and unaccepted. C67 has not reached a native print dialog or
-controlled destination. The latest C68 retry stopped at Computer Use pipe
-availability before app or exporter behavior; retry through the ClassMngr
-exporter and prove ownership of any new PowerPoint process. C70 produced a
-loopback HTTP request and an Explorer title with the unique folder leaf under
-reviewed elevated execution, but Edge identity, the full folder path, and HTTPS
-navigation were not observed; no product failure is established.
+Deployment `phase10-qt-parity-2026-12-01` remains In Progress on Heavy.
+Candidates 57-66 and C69 are accepted on scoped criteria; C67, C68, and C70
+remain open and unaccepted. C71-C76 are open and unaccepted because this host
+cannot provide their required macOS x86_64, Linux GCC, native Windows ARM64,
+and cross-platform Preferences runtime evidence.
 
-C69 passed focused launch, same-PID child-exit, missing-path, and
-invalid-executable checks against current UpdateInstaller source. The standard
-ClassMngrUpdateOperations target passed in build/windows-x64-debug after a
-reviewed retry. No production or test source changed. See the [C69 evidence
-package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
-and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
-C71 remains open and unaccepted: no qualifying current-source macOS x86_64
-runtime is available. The latest universal package run is at an older source
-commit and does not prove x86_64 execution; the last documented universal
-runtime executed arm64 only. C72 remains open and unaccepted: this host has no
-Linux/WSL runtime, Linux GCC, or Qt 6.12 Linux kit; no container or VM is
-available. No Phase 7 intake ran. C73 remains open and unaccepted: current-source evidence
-does not show native Windows ARM64 execution. The available workflows cross-build
-on windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted:
-C45 covers Windows x64 only. Phase 10 also
-requires Windows ARM64, macOS universal, and Linux GCC; those runtime
-environments are unavailable here. C75 remains open and unaccepted: Windows x64
-evidence exists, but the cross-platform matrix still needs Windows ARM64, macOS,
-and Linux runtime rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
-Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
-remain unverified. C77 Schedule table-header fit is next. Revisit open UI-dependent
-details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
+C77 is queued after C75-start discovery. C56 English light/dark captures at
+1024x720 show the My Workspace schedule headers `Class / Teacher` and
+`Schedule Type` clipped. The current implementation is in
+[`my_workspace_page.cpp`](../src/next/ui/my_workspace_page.cpp), and current
+page tests are in [`my_workspace_page_tests.cpp`](../tests/next/my_workspace_page_tests.cpp).
+C77 implementation, testing, and fresh capture have not started. Resume with
+Legacy/Next comparison at 1024x720, English light/dark and Korean contexts, a
+focused header-fit assertion, and fresh screenshots.
 
-Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS
-x86_64, Linux, native interaction, printing, and cross-host parity gates remain
-open. C75-start discovery is complete. C77 is queued to investigate the
-Schedule table-header clipping from C56; C54 Korean profile prompts and
-Classes/Navigation Preferences remain secondary leads. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
+The strongest C77 scope is the Schedule header clipping. C54 Korean profile
+prompts and Classes/Navigation Preferences remain secondary leads; defer broad
+output parity until a specific uncovered difference is identified. Phase 9
+remains incomplete, and Phase 10's cross-platform exit gate remains open. See
+the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
 and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
 
 ## Phase 8/8a exit-gate closeout — 2026-11-17

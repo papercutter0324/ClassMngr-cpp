@@ -2856,3 +2856,22 @@ requires Windows ARM64, macOS universal, and Linux GCC runtime rows. Those hosts
 are unavailable here. No current-source remote Preferences UI matrix was
 found. No workflow was dispatched, and no build or test was run. C77 Schedule
 table-header fit is the next bounded Windows x64 candidate.
+### 2026-12-01 - C77 handoff; implementation not started
+
+C77 remains queued. Review of the C56 English light/dark screenshots at
+1024x720 confirms that the `Class / Teacher` header is clipped at the left and
+`Schedule Type` is clipped at the right in Next My Workspace > My Schedule.
+Current Next table sizing is in
+[`my_workspace_page.cpp`](../../src/next/ui/my_workspace_page.cpp); section 2
+stretches, sections 0, 1, 3, and 4 resize to contents, and the last section also
+stretches. Existing coverage is in
+[`my_workspace_page_tests.cpp`](../../tests/next/my_workspace_page_tests.cpp),
+without a header-fit assertion. No C77 source or test changes, builds, tests,
+or fresh captures were made.
+
+Resume with a focused C77 acceptance: reproduce at 1024x720; compare Legacy and
+Next; verify English light/dark and Korean contexts; add a focused header-fit
+assertion; and review fresh screenshots. C75-start discovery found C54 Korean
+profile prompts and Classes/Navigation Preferences as secondary leads, while
+broad output parity should wait for a specific uncovered difference. Phase 9
+remains incomplete; Phase 10 remains In Progress.

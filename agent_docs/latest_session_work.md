@@ -1,45 +1,47 @@
 # Latest Session Work
 
-## Handoff - Phase 10 Candidate 76 blocked; C77 Schedule header review next - 2026-12-01
+## Handoff - Phase 10 C77 queued; stop point - 2026-12-01
 
-Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
-and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
-C67, C68, and C70 remain unaccepted. C67 needs a targetable native print dialog
-and a controlled destination. The latest C68 attempt stopped at Computer Use
-pipe availability before app, exporter, or COM behavior; retry the ClassMngr
-exporter and prove ownership of any new PowerPoint process. C70 had a positive
-loopback HTTP request and an Explorer title with its unique folder leaf, but
-Edge identity and the full Explorer path were not confirmed; HTTPS navigation
-was not observed.
+Deployment ID: `phase10-qt-parity-2026-12-01`; route: Heavy; branch: `Qt-Rewrite`.
+Candidates 57-66 and C69 are accepted on their scoped criteria. C67, C68, and
+C70 remain unaccepted. C67 has not reached a native print dialog or controlled
+destination. The latest C68 retry stopped before app/exporter behavior at
+Computer Use pipe availability. C70 produced a loopback HTTP request and an
+Explorer title with the unique folder leaf, but Edge identity, the full path,
+and HTTPS navigation remain unverified.
 
-C69 used the current UpdateInstaller::launch source in a disposable harness
-built with Qt 6.12.0, MSVC 19.52.37029.0, CMake 4.4.2, and Ninja. The
-no-window helper wrote PID 14232, and the harness observed that same process
-exit with code 0. Missing-path and invalid-executable failures passed. The
-standard ClassMngrUpdateOperations target passed in build/windows-x64-debug
-after one reviewed retry; the earlier default attempt failed before source
-compilation at MSBuild FileTracker with E_ACCESSDENIED. No production or test
-source changed. This is focused Windows x64 evidence, not a full-suite or
-cross-platform pass. See the [C69 evidence package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
-and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
+C69 is accepted on focused Windows x64 process evidence; see the evidence
+package and Phase 10 progress log. C71-C76 remain open and unaccepted because
+their required current-source macOS x86_64, Linux GCC, native Windows ARM64,
+or cross-platform Preferences runtime evidence is unavailable here. C75-start
+Heavy-route discovery is complete; the C56 Schedule header issue is selected
+as the clearest local Windows x64 candidate after C76. C54 Korean profile
+prompts and Classes/Navigation Preferences remain secondary discovery leads.
 
-C71 remains open and unaccepted because the current source has no qualifying
-macOS x86_64 runtime. The latest universal package run is at an older source
-commit and does not prove x86_64 execution; the last documented universal
-runtime executed arm64 only. C72 remains open and unaccepted: WSL is absent;
-this host has no Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase
-7 intake ran. C73 remains open and unaccepted: current-source evidence does not
-show native Windows ARM64 execution. The available workflows cross-build on
-windows-2022, and this host reports AMD64/X64.
-C74 remains open and unaccepted: C45 covers Windows x64 only. Phase 10 also
-requires Windows ARM64, macOS universal, and Linux GCC; those runtime
-environments are unavailable here. C75 remains open and unaccepted: Windows x64 evidence exists, but
-the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
-rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
-Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
-remain unverified. C77 Schedule table-header fit is next. Phase 9 remains
-incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
-C61-C63 observations and the unaccepted C67-C68 workflows before exit.
+The C69-C76 documentation checkpoint commits are, in order: `da387213`,
+`357b9fbd`, `2471e814`, `37803ff1`, `30545d0f`, `b735ebfa`, `b31078cc`, and
+`e39ef2bd`. The handoff commit will preserve these candidate records.
+
+C77 is queued and implementation has not started. The C56 English light/dark
+captures at 1024x720 show the `Class / Teacher` header clipped on the left and
+`Schedule Type` clipped on the right. The current Next table sizing is in
+[`my_workspace_page.cpp`](../src/next/ui/my_workspace_page.cpp): section 2
+stretches, sections 0, 1, 3, and 4 resize to contents, and the last section also
+stretches. Existing coverage is in
+[`my_workspace_page_tests.cpp`](../tests/next/my_workspace_page_tests.cpp), but
+no header-fit assertion exists. I inspected the C56 screenshots and source but
+made no C77 source/test changes, ran no C77 build/test, and created no fresh
+captures.
+
+On resume, reproduce My Workspace > My Schedule at 1024x720, compare Legacy and
+Next, verify English light/dark and Korean contexts, add a focused header-fit
+assertion, and review fresh screenshots. Keep this bounded to header fit; it
+does not close the full Phase 10 platform matrix. Phase 9 remains incomplete,
+and Phase 10 remains In Progress with its exit gate open. Revisit the C61-C63
+observations and C67-C68 workflows before exit.
+
+The two pre-existing deleted PDFs under the C44 generated-package-success
+directory remain untouched and unstaged.
 
 ## Earlier detailed handoffs and candidate evidence
 

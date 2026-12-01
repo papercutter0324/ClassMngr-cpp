@@ -1,5 +1,18 @@
 # Project Diary
 
+### Phase 10 C77 handoff - 2026-12-01
+
+C77 is queued, not implemented. The C56 English light/dark captures at 1024x720
+show clipped `Class / Teacher` and `Schedule Type` headers in My Workspace > My
+Schedule. Current Next sizing is in `src/next/ui/my_workspace_page.cpp`; existing
+coverage is in `tests/next/my_workspace_page_tests.cpp`, with no header-fit
+assertion. Resume with Legacy/Next captures at 1024x720, English light/dark and
+Korean contexts, a focused geometry assertion, and fresh screenshots. No C77
+source/test/build/capture work was done in this handoff. C75-start discovery
+selected this as the strongest bounded Windows x64 lead; the other leads remain
+listed in the Phase 10 progress log. Phase 9 and the Phase 10 exit gate remain
+open.
+
 ### Phase 10 Candidate 76 Schedule Preferences matrix gap - 2026-12-01
 
 C76 remains open and unaccepted. C59 supplies focused Windows x64 Schedule
