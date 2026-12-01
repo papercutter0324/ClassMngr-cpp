@@ -2806,6 +2806,7 @@ release workflow](../../.github/workflows/windows-release.yml) use
 result. C73 requires current-source native ARM64 execution on Windows ARM64.
 No workflow was dispatched; no push, build, test, install, or source change
 was made. C74 App-wide Preferences cross-platform matrix is next to assess.
+
 ### 2026-12-01 - Candidate 74 app-wide Preferences cross-platform matrix blocked
 
 C74 remains open and unaccepted. C45 supplies the accepted Windows x64 Debug
@@ -2818,3 +2819,31 @@ Install Layout run. The macOS/Linux release workflows do not provide the
 Preferences UI matrix. The available host cannot supply those three runtime
 rows. No workflow was dispatched, and no build or test was run. C75 Calendar
 page-owned Preferences is next to assess.
+
+### 2026-12-01 - C75 Calendar Preferences blocked; post-C76 discovery complete
+
+C75 remains open and unaccepted. C33/C34 provide Windows x64 Calendar and
+Preferences evidence, but the Phase 10 platform matrix still requires Windows
+ARM64, macOS universal, and Linux GCC runtime rows. These environments are not
+available here. No current-source remote Preferences UI matrix was found; the
+available release workflows do not establish this UI behavior on the missing
+platforms. No workflow was dispatched, and no build or test was run.
+
+The C75-start Heavy-route discovery compared three independent read-only
+reports. The strongest distinct Windows x64 candidate after C76 is the Schedule
+table-header clipping visible in both C56 English screenshots at 1024x720,
+`en_US`, light and dark in the [C56 capture package](../../captures/next-c56-co-teachers-sidebar-windows-x64-20261128/). The clipped headers read “Class / Teacher” and
+“Schedule Type.” No later fix or capture was found; current sizing is in
+[`my_workspace_page.cpp`](../../src/next/ui/my_workspace_page.cpp), and existing
+C56 tests do not assert header fit. A bounded requalification should capture
+My Workspace > My Schedule at 1024x720 in English light/dark and Korean contexts,
+add a focused geometry assertion, and review fresh screenshots. This does not
+claim the full platform matrix.
+
+Other distinct leads are the English explanatory strings in three Korean Next
+profile prompts (New Profile confirmation, dirty-close, recovery selection)
+reported in C54, and Classes/Navigation page-owned Preferences, which needs
+bounded behavior discovery. Defer broad Schedule/Roster/Speaking/Sub Prep output
+parity until a specific uncovered difference is identified because C53 and
+C64-C66 already cover bounded output slices. C76 Schedule page-owned Preferences
+is next to assess; the Schedule header candidate follows C76.

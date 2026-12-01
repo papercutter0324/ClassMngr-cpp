@@ -1,5 +1,16 @@
 # Project Diary
 
+### Phase 10 Candidate 75 Calendar Preferences matrix gap and post-C76 discovery - 2026-12-01
+
+C75 remains open and unaccepted. Windows x64 Calendar evidence exists in C33/C34,
+but the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux
+GCC runtime rows. Those hosts are unavailable here. Three independent Heavy-route
+reviews completed the C75-start discovery required by the tracker. The Schedule
+table-header clipping from C56 is the clearest locally actionable post-C76 lead;
+C54 Korean profile prompts and Classes/Navigation Preferences are secondary
+leads. Broad output parity should wait for a specific uncovered difference.
+No build or test was run. C76 Schedule page-owned Preferences is next to assess.
+
 ### Phase 10 Candidate 74 app-wide Preferences cross-platform matrix gap - 2026-12-01
 
 C74 remains open and unaccepted. C45 covers Windows x64 Debug: the capture

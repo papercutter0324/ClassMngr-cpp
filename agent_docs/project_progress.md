@@ -25,16 +25,20 @@ runtime executed arm64 only. C72 remains open and unaccepted: this host has no
 Linux/WSL runtime, Linux GCC, or Qt 6.12 Linux kit; no container or VM is
 available. No Phase 7 intake ran. C73 remains open and unaccepted: current-source evidence
 does not show native Windows ARM64 execution. The available workflows cross-build
-on windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted: C45 covers Windows x64 only.
-Phase 10 also requires Windows ARM64, macOS universal, and Linux GCC; those
-runtime environments are unavailable here. C75 Calendar page-owned
+on windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted:
+C45 covers Windows x64 only. Phase 10 also
+requires Windows ARM64, macOS universal, and Linux GCC; those runtime
+environments are unavailable here. C75 remains open and unaccepted: Windows x64
+evidence exists, but the cross-platform matrix still needs Windows ARM64, macOS,
+and Linux runtime rows. Those hosts are unavailable here. C76 Schedule page-owned
 Preferences is next to assess. Revisit open UI-dependent
 details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
 
 Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS
 x86_64, Linux, native interaction, printing, and cross-host parity gates remain
-open. Candidate 75 discovery must identify post-C76 gaps, including the
-Schedule table-header clipping observed in C56. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
+open. C75-start discovery is complete. After C76, investigate the Schedule
+table-header clipping from C56; C54 Korean profile prompts and Classes/Navigation
+Preferences remain secondary leads. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
 and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
 
 ## Phase 8/8a exit-gate closeout — 2026-11-17
