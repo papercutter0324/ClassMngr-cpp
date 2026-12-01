@@ -1,5 +1,18 @@
 # Project Diary
 
+### Phase 10 Candidate 71 macOS x86_64 runtime evidence gap - 2026-12-01
+
+C71 remains open and unaccepted. The current source HEAD `63855b0c` has no
+qualifying macOS x86_64 runtime evidence in the read-only workflow review. The
+latest macOS universal package run found was run `46425090094` at source
+`7748212c`; it builds a universal package and verifies slices, but does not
+launch the app or a test binary. The last documented universal runtime at
+`89c9abad` executed arm64 only and predates changes across 43 source/test files.
+Acceptance needs a current-source execution on Intel macOS or a run that proves
+x86_64 execution under Rosetta. No workflow was dispatched, no push was made,
+and no product or test files were changed for this candidate. C72 Linux Phase 7
+intake is next, subject to existing-host readiness.
+
 ### Phase 10 Candidate 70 Windows shell handlers - 2026-12-01
 
 C70 remains open and unaccepted. QDesktopServices::openUrl returned true in a

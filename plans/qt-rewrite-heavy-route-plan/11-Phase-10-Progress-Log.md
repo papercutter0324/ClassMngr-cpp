@@ -2766,3 +2766,18 @@ tracked test source changed. See the [C70 HTTP/folder evidence](../../captures/n
 and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
 C71, macOS universal x86_64 runtime, is next; current runtime evidence is
 ARM64-only.
+
+### 2026-12-01 - Candidate 71 macOS x86_64 runtime blocked by evidence availability
+
+C71 remains open and unaccepted. A read-only review of current-source workflow
+runs found no macOS runtime run at source HEAD `63855b0c`. The latest macOS
+universal package run found was run `46425090094` at source `7748212c`; it
+builds a universal package and checks slices, while its package verifier tests
+do not launch the application or a test binary. The last documented universal
+runtime at `89c9abad` executed arm64 only, and predates changes across 43
+source/test files. The workflow definition's Intel runner and universal output
+do not establish that a binary executed as x86_64. Acceptance requires
+current-source execution on Intel macOS or proof of x86_64 execution under
+Rosetta. The current Windows x64 host cannot provide that runtime. No push or
+workflow dispatch was initiated, and no product or test source changed. C72
+Linux Phase 7 feature intake is next, subject to existing-host readiness.

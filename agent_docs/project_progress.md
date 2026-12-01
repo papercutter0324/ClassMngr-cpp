@@ -18,7 +18,11 @@ ClassMngrUpdateOperations target passed in build/windows-x64-debug after a
 reviewed retry. No production or test source changed. See the [C69 evidence
 package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
 and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
-C71, macOS universal x86_64 runtime, is next; current runtime evidence is ARM64-only. Revisit open UI-dependent
+C71 remains open and unaccepted: no qualifying current-source macOS x86_64
+runtime is available. The latest universal package run is at an older source
+commit and does not prove x86_64 execution; the last documented universal
+runtime executed arm64 only. C72 Linux Phase 7 intake is next, subject to
+existing-host readiness. Revisit open UI-dependent
 details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
 
 Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS

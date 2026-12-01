@@ -25,7 +25,11 @@
   loopback HTTP request and found an Explorer title with the test-folder leaf.
   It did not identify Edge or confirm the Explorer path; HTTPS navigation was
   not observed. The initial unelevated calls returned false, and no product
-  failure is established. C71, macOS universal x86_64 runtime, is next. See the
+  failure is established. C71 remains open and unaccepted: the current source has no qualifying
+  macOS x86_64 runtime evidence. The latest universal macOS package run is at an
+  older source commit and does not prove x86_64 execution; the last documented
+  universal run executed arm64 only. C72 Linux Phase 7 intake is next, subject
+  to existing-host readiness. See the
   [C70 handler attempt](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r1/)
   and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
   See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),

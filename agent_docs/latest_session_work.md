@@ -1,6 +1,6 @@
 # Latest Session Work
 
-## Handoff - Phase 10 Candidate 70 open; C71 next - 2026-12-01
+## Handoff - Phase 10 Candidate 71 blocked; C72 readiness next - 2026-12-01
 
 Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
 and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
@@ -23,7 +23,11 @@ source changed. This is focused Windows x64 evidence, not a full-suite or
 cross-platform pass. See the [C69 evidence package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
 and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
 
-C71, macOS universal x86_64 runtime, is next; current runtime evidence is ARM64-only. Phase 9 remains
+C71 remains open and unaccepted because the current source has no qualifying
+macOS x86_64 runtime. The latest universal package run is at an older source
+commit and does not prove x86_64 execution; the last documented universal
+runtime executed arm64 only. C72 Linux Phase 7 intake is next if the existing
+WSL environment is ready. Phase 9 remains
 incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
 C61-C63 observations and the unaccepted C67-C68 workflows before exit.
 

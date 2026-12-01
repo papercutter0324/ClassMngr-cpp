@@ -52,9 +52,13 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   build/windows-x64-debug after a reviewed retry. No production or test source
   changed; this is focused Windows x64 evidence only. See the [C69 evidence
   package](../../captures/next-c69-updater-installer-process-windows-x64-20261201/)
-  and [progress log](11-Phase-10-Progress-Log.md). C70, Windows browser and Explorer handlers, was attempted but remains open
-  and unaccepted. C71, macOS universal x86_64 runtime, is next; current runtime
-  evidence is ARM64-only. Phase 9 remains incomplete, and the
+  and [progress log](11-Phase-10-Progress-Log.md). C70, Windows browser and
+  Explorer handlers, was attempted but remains open and unaccepted. C71 remains
+  open and unaccepted: no qualifying current-source macOS x86_64
+  runtime is available. The latest universal package run is at an older source
+  commit and does not prove x86_64 execution; the last documented universal
+  runtime executed arm64 only. C72 Linux Phase 7 intake is next, subject to
+  existing-host readiness. Phase 9 remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference
   surfaces, Schedule table-header clipping in the C56 English screenshots,
   macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake, printing,
