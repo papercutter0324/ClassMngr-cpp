@@ -2717,3 +2717,26 @@ process. `tasklist.exe` and `Get-CimInstance Win32_Process` were access denied,
 so process observation is limited; earlier Office/PID details are historical,
 not current. On re-entry, the actual handoff must use the ClassMngr exporter
 and prove it owns any newly created PowerPoint process.
+
+### 2026-12-01 - Candidate 69 Windows updater installer process accepted
+
+Accepted C69 on focused Windows x64 process evidence at source HEAD
+63855b0c33c938d5a84e75030d503fb62b6c7b77. A disposable no-window helper was
+launched through the current UpdateInstaller::launch implementation, compiled
+directly from src/core/updater/update_installer.cpp with Qt 6.12.0, MSVC
+19.52.37029.0, CMake 4.4.2, and Ninja. The helper wrote marker PID 14232. The
+harness observed that same process active, released its gate, then observed it
+exit with code 0. A missing path returned "Update installer file was not
+found."; an existing invalid executable returned "Unable to launch the update
+installer."
+
+The standard ClassMngrUpdateOperations target passed in the existing
+build/windows-x64-debug folder with
+cmake --build build/windows-x64-debug --target ClassMngrUpdateOperations --config Debug -- /m:2.
+The initial non-elevated build failed during MSBuild FileTracker initialization
+with UnauthorizedAccessException (E_ACCESSDENIED) before compilation; the
+single reviewed retry passed. This is focused Windows x64 Debug evidence, not
+a full-suite or cross-platform pass. No production or test source changed.
+The [C69 evidence package](../../captures/next-c69-updater-installer-process-windows-x64-20261201/)
+contains the harness, helper, CMake setup, runtime log, and SHA256SUMS.txt.
+C68 remains open and unaccepted; C70 is next.

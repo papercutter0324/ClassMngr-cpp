@@ -1,74 +1,34 @@
 # Latest Session Work
 
-## Handoff — Phase 10 stopped after C68; C69 next on resume — 2026-11-30
+## Handoff - Phase 10 Candidate 69 accepted; C70 next - 2026-12-01
 
-Deployment ID: `phase10-visual-parity`; route: Heavy. Candidates 57–60 in the
-active supplemental Windows x64 batch are accepted. At the user's direction,
-UI-dependent Candidates 61–63 are deferred to the end of Phase 10 so other
-candidates can proceed; all remain unaccepted. C64–C66 are accepted; C61–C63
-and C67–C68 are deferred and unaccepted. The user asked to stop after creating
-this handoff. C69 is next on resume and has not started. C61 still needs
-Save As, Export, and interrupted recovery; C62 still needs live Legacy/Next
-signature-image picker and persistence workflows. C63's offscreen captures can
-review popup content/layout, but its actual Windows screen placement remains
-open.
+Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
+and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
+C67 and C68 remain unaccepted. C67 needs a targetable native print dialog and
+a controlled destination. The latest C68 attempt stopped at Computer Use pipe
+availability before app, exporter, or COM behavior; retry the ClassMngr
+exporter and prove ownership of any new PowerPoint process.
 
-C64's evidence package is
-`captures/next-c64-schedule-hover-order-windows-x64-20261130/`. The final
-focused offscreen test passed 3/3 (exit 0) and independently passed in the
-broader SchedulePage run. The full run ended 17 passed/2 failed (exit 2): the
-row-resize assertion and platform font-family assertion failed outside the
-C64 test. No pre-change baseline establishes why those broader failures occur;
-retain them without attributing cause. The C64 test sends a mouse move and a
-Qt `QHelpEvent` to the table viewport and confirms the complete accessible and
-tooltip text. This does not establish native desktop or screen-reader behavior.
+C69 used the current UpdateInstaller::launch source in a disposable harness
+built with Qt 6.12.0, MSVC 19.52.37029.0, CMake 4.4.2, and Ninja. The
+no-window helper wrote PID 14232, and the harness observed that same process
+exit with code 0. Missing-path and invalid-executable failures passed. The
+standard ClassMngrUpdateOperations target passed in build/windows-x64-debug
+after one reviewed retry; the earlier default attempt failed before source
+compilation at MSBuild FileTracker with E_ACCESSDENIED. No production or test
+source changed. This is focused Windows x64 evidence, not a full-suite or
+cross-platform pass. See the [C69 evidence package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
+and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
 
-C65's evidence is under
-`captures/next-c65-schedule-import-accessibility-windows-x64-20261130/`. The
-focused Next and Legacy tests each passed 3/3. Full Legacy passed 62/62; full
-Next reported 17 passed/2 failed (exit 2) on
-`timeoutAndCanceledLateParseResultsAreDiscarded` and
-`bootstrapScheduleImportUsesSessionGatewayAndRejectsUnavailableGateway`.
-There is no pre-change baseline to attribute the Next failures. The Next
-keyboard path now reaches the review class table and edits/commits its action;
-the Legacy color control is reachable by Tab and opens with Space. This is
-offscreen Qt evidence only, not native screen-reader or physical desktop proof.
+C70, Windows browser and Explorer handlers, is next. Phase 9 remains
+incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
+C61-C63 observations and the unaccepted C67-C68 workflows before exit.
 
-C66's evidence is under
-`captures/next-c66-legacy-subprep-copy-search-windows-x64-20261130/`. The
-production Legacy package path now finalizes Sub Prep text; Legacy roster text
-and print/folder ports are unchanged. The updated reference Sub Prep PDF is
-87,044 bytes with SHA-256
-`8DE7931C459508880874E880C69F1FDC16CEBA2D66678A4292DDB062E753A312`; the
-prior 82,020-byte PDF and old extracted text are preserved in attempt-06. All
-19 page rasters match the old reference and Next output. Focused artifact
-verification passed 3/3, full package-service tests passed 17/17, and search/
-selection returned 13 `4:00` hits and 4 `E1 - Level 1` hits with exact text.
-This verifies Qt PDF extraction/search on this host, not every external PDF
-reader or native print behavior.
+## Earlier detailed handoffs and candidate evidence
 
-C67's native print workflow is deferred. The production path opens modal print
-dialogs, and this host reports no configured printer queue or port. Existing
-test hooks do not verify that native path; no print job was submitted. See
-the Phase 10 progress log for the source inspection and environment inventory.
-
-C68's evidence is under
-`captures/next-c68-powerpoint-com-handoff-windows-x64-20261130/README.md`. The
-PowerPoint ownership guard and policy test built; the policy test passed 3/3.
-Three real COM activation attempts failed with HRESULT `0x80070520` before a
-PowerPoint application object or deck was available. No PDFs were created; the
-pre-existing hidden PID 11792 remained unchanged. The script refuses active
-ROT instances and only hides/quits a PID proven new. If a new process starts
-but its HWND cannot be mapped, it aborts without quitting it, which could
-leave that new process running. Real Office output and cleanup remain
-unverified, so C68 is unaccepted and deferred.
-
-On resume, start C69 from its controlled-process gap: `UpdateInstaller::launch`
-uses `QProcess::startDetached`, but current tests do not launch an installer or
-observe child exit. Build a disposable console helper that writes a marker and
-exits, then verify launch, exit, missing-path, and invalid-executable behavior
-without a visible desktop. If exit-code observation needs a production seam,
-make it explicit. No C69 source or test work has started.
+The records below preserve earlier attempts and interim statuses. Their
+next items and acceptance states are superseded by the current handoff above;
+the Phase 10 progress log records later outcomes.
 
 The existing C61 focused run passed CTests #260, #261, #321, #322, #323, #324,
 and #616 (7/7) on the prior C61 package source. The new current-source UIA

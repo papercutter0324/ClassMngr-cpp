@@ -1,8 +1,18 @@
 # Project Diary
 
+### Phase 10 Candidate 69 updater installer process - 2026-12-01
+
+C69 is accepted on focused Windows x64 evidence. UpdateInstaller::launch
+reports successful process start; it does not report later completion. A
+disposable helper wrote its PID, and the harness observed that same process
+exit with code 0. Missing-path and invalid-executable failures also passed.
+No production or committed test source changed. See
+captures/next-c69-updater-installer-process-windows-x64-20261201/ and the
+Phase 10 progress log.
+
 ### Phase 10 Candidate 68 PowerPoint COM deferral — 2026-11-30
 
-C68 remains unaccepted and deferred to the Phase 10 exit gate. The ownership guard and its policy test built; the focused test passed 3/3. Three real Office handoff attempts failed at COM activation with HRESULT `0x80070520`, before an application PID/HWND or deck was available. No PDFs were created; pre-existing PowerPoint PID 11792 remained unchanged. The script only hides/quits a verified new PID, but if COM creates a process whose HWND cannot be resolved, it aborts without quitting it and could leave that new process running. The real success/cleanup path is unverified. See `captures/next-c68-powerpoint-com-handoff-windows-x64-20261130/README.md`. C69 is next on resume; no C69 work started.
+C68 remains unaccepted and deferred to the Phase 10 exit gate. The ownership guard and its policy test built; the focused test passed 3/3. Three real Office handoff attempts failed at COM activation with HRESULT `0x80070520`, before an application PID/HWND or deck was available. No PDFs were created; pre-existing PowerPoint PID 11792 remained unchanged. The script only hides/quits a verified new PID, but if COM creates a process whose HWND cannot be resolved, it aborts without quitting it and could leave that new process running. The real success/cleanup path is unverified. See `captures/next-c68-powerpoint-com-handoff-windows-x64-20261130/README.md`. A 2026-12-01 retry also stopped at Computer Use pipe availability before exporter or COM behavior; C68 remains unaccepted. C69 is accepted; C70 is next.
 
 ### Phase 10 Candidate 67 native printing deferral — 2026-11-30
 

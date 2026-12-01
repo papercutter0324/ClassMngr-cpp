@@ -38,38 +38,26 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Blocks: Final release qualification
 - Owner: Unassigned
 - Last updated: 2026-12-01
-- Current note: At user direction, UI-dependent C61–C63 and C67–C68 are reopened
-  for attempts before the Phase 10 exit gate. C61's Save As, Export, and seeded
-  interrupted-recovery workflows passed on the isolated Next runtime; C61 is
-  accepted on its published Phase 10 gates. The run separately observed a
-  QSettings AccessError for dialog-directory preference persistence (no
-  successful host registry write) and an `Open` label while the Export filename
-  was empty; the label changed to `Save` after a filename was entered. These
-  observations remain documented but did not fail the stated C61 gates. C62's
-  Cancel, fixture selection/preview, Save, and close/reopen persistence gates
-  passed in both isolated Next and Legacy; C62 is accepted on its published
-  Phase 10 criteria. Next showed a separate QSettings AccessError for dialog-
-  directory preference persistence, but the host registry key remained absent.
-  The first Legacy screenshot was misbound to VS Code; no profile input occurred
-  before a fresh isolated launch was correctly targeted. C63's published
-  Windows popup-placement gate passed in both Next and Legacy: each live
-  calendar appeared immediately below the Birthday field, aligned to its left
-  edge, and unclipped. Next measured 415x246/translucent; Legacy 242x197/opaque;
-  no size or style criterion is specified. Next dismissal and discard remain
-  unverified after the Computer Use user-input guard. Its in-memory Birthday
-  value changed during the guarded interval, but no tester date-selection input
-  or Save was sent and the workspace hash stayed unchanged. Legacy was
-  dismissed with Escape and remained Not set. C63 is accepted on the published
-  popup-placement gate. C67 was attempted but blocked
-  before a native print dialog could open because no targetable app window was
-  available and printer queue usability remains unverified. No print job was
-  submitted, so C67 is unaccepted; C68 is next. C64–C66 remain accepted on their
-  scoped criteria. C69 has not started. See the [progress
-  log](11-Phase-10-Progress-Log.md) for C61–C67 attempt evidence and integrity
-  limits. Phase 9 remains incomplete, and the
-  cross-platform Phase 10 exit gate remains open. Other page-owned preference surfaces, Schedule table-header
-  clipping in the C56 English screenshots, macOS x86_64 runtime, and broader
-  parity gaps remain open. See the [current slice-batch
+- Current note: C61-C66 and C69 are accepted on their scoped criteria for the
+  supplemental Windows x64 batch. C61-C63 passed their published workflow and
+  popup-placement gates; C63 dismissal after the input guard remains an
+  observation to revisit before exit. C67 remains unaccepted because no native
+  print dialog or controlled destination was reached. The latest C68 attempt
+  stopped at Computer Use pipe availability before app, exporter, or COM
+  behavior; C68 remains unaccepted and must be retried through the ClassMngr
+  exporter with ownership proof. C69 is accepted: the actual
+  UpdateInstaller::launch source started a disposable helper, the helper wrote
+  its PID and exited with code 0, and missing-path and invalid-executable cases
+  returned failures. The standard ClassMngrUpdateOperations target built in
+  build/windows-x64-debug after a reviewed retry. No production or test source
+  changed; this is focused Windows x64 evidence only. See the [C69 evidence
+  package](../../captures/next-c69-updater-installer-process-windows-x64-20261201/)
+  and [progress log](11-Phase-10-Progress-Log.md). C70, Windows browser and
+  Explorer handlers, is next. Phase 9 remains incomplete, and the
+  cross-platform Phase 10 exit gate remains open. Other page-owned preference
+  surfaces, Schedule table-header clipping in the C56 English screenshots,
+  macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake, printing,
+  and broader parity gaps remain open. See the [current slice-batch
   tracker](Current-Slice-Batches.md) for live scope.
 
 ### Slice batches

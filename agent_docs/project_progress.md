@@ -1,12 +1,29 @@
 # Project Progress
 
-## Current position — Phase 10 supplemental Windows x64 — 2026-11-30
+## Current position - Phase 10 supplemental Windows x64 - 2026-12-01
 
-Deployment `phase10-visual-parity` is In Progress on Heavy in the active supplemental Windows x64 batch, Candidates 57–76. At the user's direction, UI-dependent Candidates 61–63 and C67–C68 are deferred to the Phase 10 exit gate and remain unaccepted. Candidates 57–60 and C64–C66 are accepted. Work stopped after the C68 handoff; C69 is next on resume and has not started. C64's focused offscreen Qt test passed 3/3; its full SchedulePage target ended 17/2 with two failures outside the new C64 case. C65's focused Next and Legacy tests passed 3/3 each; full Legacy passed 62/62, while full Next ended 17/2 with two failures lacking a pre-change baseline. C66 corrected the Legacy Sub Prep PDF text map while preserving all 19 rendered pages; the focused artifact check passed 3/3 and the full package-service target passed 17/17. C61 still needs live Save As, Export, and interrupted-recovery workflows. C62 still needs the actual Windows signature-image picker and persistence flows; its default Debug build failed at `ZERO_CHECK`/FileTracker `E_ACCESSDENIED`, while the elevated attempt is incomplete and the executables have unverified provenance. C63's offscreen captures can review dialog content/layout, but actual Windows screen placement remains open. C67 still needs the modal native printer settings/workflow and a controlled destination; this host has no configured printer or port. C68's ownership guard built and its policy test passed 3/3, but real PowerPoint COM activation failed three times with `0x80070520` before opening a deck; no PDFs were produced and the pre-existing PID 11792 was unchanged. The Computer Use tool is not available in this session.
+Deployment phase10-qt-parity-2026-12-01 remains In Progress on Heavy in the
+supplemental Windows x64 batch, Candidates 57-76. Candidates 57-66 and C69 are
+accepted on scoped criteria. C67 and C68 remain open and unaccepted. C67 has
+not reached a native print dialog or controlled destination. The latest C68
+retry stopped at Computer Use pipe availability before app or exporter
+behavior; retry through the ClassMngr exporter and prove ownership of any new
+PowerPoint process.
 
-On resume, start C69 with the controlled installer-process proof described in the latest handoff. C69 has not started. Revisit C61–C63 and C67–C68 before Phase 10 exits; do not treat focused tests, incomplete build logs, or unverified executables as acceptance of the deferred workflows. The C61 evidence packages have checksum/index mismatches recorded in the Phase 10 log; preserve raw payloads and resolve provenance before relying on those manifests. Phase 9 remains In Progress and incomplete, and the full Windows ARM64, macOS x86_64, Linux, printing, and cross-platform gates remain open.
+C69 passed focused launch, same-PID child-exit, missing-path, and
+invalid-executable checks against current UpdateInstaller source. The standard
+ClassMngrUpdateOperations target passed in build/windows-x64-debug after a
+reviewed retry. No production or test source changed. See the [C69 evidence
+package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
+and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
+C70, Windows browser and Explorer handlers, is next. Revisit open UI-dependent
+details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
 
-Phase 10's cross-platform exit gate remains open, and Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS x86_64, Linux, native interaction, and cross-host parity gates remain open. Candidate 75 discovery must identify post-C76 gaps, including the Schedule table-header clipping observed in C56. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md), [progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md), and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
+Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS
+x86_64, Linux, native interaction, printing, and cross-host parity gates remain
+open. Candidate 75 discovery must identify post-C76 gaps, including the
+Schedule table-header clipping observed in C56. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
+and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
 
 ## Phase 8/8a exit-gate closeout — 2026-11-17
 

@@ -6,42 +6,24 @@
 - Default route: Heavy route
 - Branch scope: Qt-Rewrite
 - Last updated: 2026-12-01
-- Current milestone: Phase 9 remains In progress and is not Complete. P9-17
-  plateau and P9-18 cold cleanup remain failed and unaccepted for Phase 14.
-  User deferred the remaining Phase 9 work to Phase 14 after Phase 13: P9-19
-  plateau cleanup, conditional P9-20, P9-21, the full Windows x64 Debug CTest,
-  and final packaged Release exit gates. None is accepted by deferral. Preserve
-  current Maps page retention and the original thresholds and formulas. Phase 9
-  remains incomplete; its focused Windows x64 Release precheck is not a final
-  Release gate. Phase 10 is In progress. At user direction, UI-dependent C61–C63
-  and C67–C68 are reopened for attempts before exit. C61's Save As, Export, and
-  seeded interrupted-recovery workflows passed on the isolated Next runtime;
-  C61 is accepted on its published Phase 10 gates. The run separately observed
-  a QSettings AccessError for dialog-directory preference persistence (no
-  successful host registry write) and an `Open` label while the Export filename
-  was empty; the label changed to `Save` after a filename was entered. These
-  observations remain documented but did not fail the stated C61 gates. C62's
-  Cancel, fixture selection/preview, Save, and close/reopen persistence gates
-  passed in both isolated Next and Legacy; C62 is accepted on its published
-  Phase 10 criteria. Next showed a separate QSettings AccessError for dialog
-  directory preference persistence, but the host registry key remained absent.
-  The first Legacy screenshot was misbound to VS Code; no profile input occurred
-  before a fresh isolated launch was correctly targeted. C63's published
-  Windows popup-placement gate passed in both Next and Legacy: each live
-  calendar appeared immediately below the Birthday field, aligned to its left
-  edge, and unclipped. Next measured 415x246/translucent; Legacy 242x197/opaque;
-  no size or style criterion is specified. Next dismissal and discard remain
-  unverified after the Computer Use user-input guard. Its in-memory Birthday
-  value changed during the guarded interval, but no tester date-selection input
-  or Save was sent and the workspace hash stayed unchanged. Legacy was
-  dismissed with Escape and remained Not set. C63 is accepted on the published
-  popup-placement gate. C67 was
-  attempted but blocked before a native print dialog could open: no targetable
-  app window was available, and printer queue usability remains unverified. No
-  print job was submitted; C67 is unaccepted. C68 is next. C64–C66 remain
-  accepted on scoped criteria, and C69 has not started.
-  Phase 14 remains Not started until Phase 13. See the [Phase 9 plan](10-Phase-9-Windows-Memory-Hardening.md),
-  [progress log](10-Phase-9-Progress-Log.md), [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
+- Current milestone: Phase 9 remains In progress and incomplete. P9-17 plateau
+  and P9-18 cold cleanup remain failed and unaccepted for Phase 14. The deferred
+  P9-19 plateau cleanup, conditional P9-20, P9-21, full Windows x64 Debug CTest,
+  and packaged Release exit gates remain unaccepted. Preserve Maps retention and
+  the original thresholds and formulas.
+  Phase 10 remains In progress. Candidates 61-66 and 69 are accepted on scoped
+  criteria in the supplemental Windows x64 batch. C67 and C68 remain unaccepted
+  and must be revisited before the Phase 10 exit gate. C67 stopped before the
+  native print dialog; queue usability and a controlled destination are
+  unverified. The latest C68 retry stopped at Computer Use pipe availability
+  before app or exporter behavior; a retry must use the ClassMngr exporter and
+  prove ownership of any new PowerPoint process. C69 passed focused launch,
+  child-exit, missing-path, and invalid-executable checks against the current
+  UpdateInstaller source; the standard ClassMngrUpdateOperations target built
+  after a reviewed retry. No production or test source changed. This is focused
+  Windows x64 evidence, not full-suite or cross-platform acceptance. C70 is
+  next. See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
+  [progress log](11-Phase-10-Progress-Log.md), [C69 evidence](../../captures/next-c69-updater-installer-process-windows-x64-20261201/),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
   plan](15-Phase-14-Windows-Memory-Leak-Attribution.md).
 
