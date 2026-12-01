@@ -1,5 +1,16 @@
 # Project Diary
 
+### Phase 10 Candidate 73 Windows ARM64 native runtime gap - 2026-12-01
+
+C73 remains open and unaccepted. The current Windows host reports AMD64/X64.
+A read-only Actions query at source `63855b0c33c938d5a84e75030d503fb62b6c7b77`
+returned one run, Phase 4 Resource Install Layout, with no native ARM64 runtime
+evidence. The local Windows baseline and release workflows both use
+`windows-2022` and cross-build ARM64 targets without executing them. C73 needs
+current-source native execution on Windows ARM64. No workflow was dispatched;
+no push, build, test, install, or source change was made. C74 App-wide
+Preferences cross-platform matrix is next to assess.
+
 ### Phase 10 Candidate 72 Linux Phase 7 intake host gap - 2026-12-01
 
 C72 remains open and unaccepted. The Phase 10 intake needs the Linux GCC

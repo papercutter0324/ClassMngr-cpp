@@ -2792,3 +2792,17 @@ available Qt 6.12 kits target Windows or WebAssembly, and `build/linux-gcc-debug
 is absent. Docker, Podman, VirtualBox, and VMware command-line tools were not
 found. No builds, tests, installs, or source changes were made. C73 Windows
 ARM64 native runtime is next to assess; this host reports AMD64/X64.
+
+### 2026-12-01 - Candidate 73 Windows ARM64 native runtime blocked by host and workflow evidence
+
+C73 remains open and unaccepted. The current Windows host reports AMD64/X64.
+A read-only GitHub Actions query for source
+`63855b0c33c938d5a84e75030d503fb62b6c7b77` returned one run: [Phase 4 Resource
+Install Layout](https://github.com/papercutter0324/ClassMngr-cpp/actions/runs/46572059743),
+which provides no C73 runtime evidence. The local [Windows ARM64 baseline
+workflow](../../.github/workflows/refactoring-baseline.yml) and [Windows
+release workflow](../../.github/workflows/windows-release.yml) use
+`windows-2022`, install/cross-build the ARM64 Qt target, and do not execute the
+result. C73 requires current-source native ARM64 execution on Windows ARM64.
+No workflow was dispatched; no push, build, test, install, or source change
+was made. C74 App-wide Preferences cross-platform matrix is next to assess.
