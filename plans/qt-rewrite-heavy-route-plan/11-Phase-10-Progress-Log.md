@@ -2739,4 +2739,30 @@ single reviewed retry passed. This is focused Windows x64 Debug evidence, not
 a full-suite or cross-platform pass. No production or test source changed.
 The [C69 evidence package](../../captures/next-c69-updater-installer-process-windows-x64-20261201/)
 contains the harness, helper, CMake setup, runtime log, and SHA256SUMS.txt.
-C68 remains open and unaccepted; C70 is next.
+At C69 acceptance, C68 remained open and C70 was next.
+
+### 2026-12-01 - Candidate 70 Windows browser and folder handlers inconclusive
+
+C70 remains open and unaccepted. A disposable harness compiled the current
+QtExternalUrlLaunchAdapter source against Qt 6.12.0. Read-only association
+queries resolved HTTP and HTTPS to msedge.exe and folder opens to Explorer.exe.
+In the initial unelevated run, the adapter returned false for a unique loopback
+HTTP URL and a unique temporary folder; no browser request or matching Explorer
+view was observed. No product failure is established from that run.
+
+In one reviewed elevated retry, the adapter returned true for a unique
+loopback HTTP URL and the listener bound to 127.0.0.1 received its exact GET.
+The User-Agent and visible browser windows did not identify Edge, so receipt by
+the default browser was not proven. The folder call returned true and native
+window-title inspection found the unique test-folder leaf, but UI Automation
+and shell inspection did not confirm the full path. A final HTTPS call returned
+true for a unique example.org URL, but no address-bar nonce or request evidence
+established Edge navigation. HTTPS was not verified.
+
+The test folder remains in the temporary directory because its exact open
+window could not be identified safely; no windows were closed and no processes
+were terminated. This is focused Windows x64 evidence only. No production or
+tracked test source changed. See the [C70 HTTP/folder evidence](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r1/)
+and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
+C71, macOS universal x86_64 runtime, is next; current runtime evidence is
+ARM64-only.

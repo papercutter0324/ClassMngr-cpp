@@ -3,12 +3,14 @@
 ## Current position - Phase 10 supplemental Windows x64 - 2026-12-01
 
 Deployment phase10-qt-parity-2026-12-01 remains In Progress on Heavy in the
-supplemental Windows x64 batch, Candidates 57-76. Candidates 57-66 and C69 are
-accepted on scoped criteria. C67 and C68 remain open and unaccepted. C67 has
-not reached a native print dialog or controlled destination. The latest C68
-retry stopped at Computer Use pipe availability before app or exporter
-behavior; retry through the ClassMngr exporter and prove ownership of any new
-PowerPoint process.
+supplemental Windows x64 batch, Candidates 57-76. Candidates 57-66 and C69 are accepted on scoped criteria. C67, C68, and C70
+remain open and unaccepted. C67 has not reached a native print dialog or
+controlled destination. The latest C68 retry stopped at Computer Use pipe
+availability before app or exporter behavior; retry through the ClassMngr
+exporter and prove ownership of any new PowerPoint process. C70 produced a
+loopback HTTP request and an Explorer title with the unique folder leaf under
+reviewed elevated execution, but Edge identity, the full folder path, and HTTPS
+navigation were not observed; no product failure is established.
 
 C69 passed focused launch, same-PID child-exit, missing-path, and
 invalid-executable checks against current UpdateInstaller source. The standard
@@ -16,7 +18,7 @@ ClassMngrUpdateOperations target passed in build/windows-x64-debug after a
 reviewed retry. No production or test source changed. See the [C69 evidence
 package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
 and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
-C70, Windows browser and Explorer handlers, is next. Revisit open UI-dependent
+C71, macOS universal x86_64 runtime, is next; current runtime evidence is ARM64-only. Revisit open UI-dependent
 details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
 
 Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS

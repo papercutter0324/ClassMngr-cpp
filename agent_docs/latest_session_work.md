@@ -1,13 +1,16 @@
 # Latest Session Work
 
-## Handoff - Phase 10 Candidate 69 accepted; C70 next - 2026-12-01
+## Handoff - Phase 10 Candidate 70 open; C71 next - 2026-12-01
 
 Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
 and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
-C67 and C68 remain unaccepted. C67 needs a targetable native print dialog and
-a controlled destination. The latest C68 attempt stopped at Computer Use pipe
-availability before app, exporter, or COM behavior; retry the ClassMngr
-exporter and prove ownership of any new PowerPoint process.
+C67, C68, and C70 remain unaccepted. C67 needs a targetable native print dialog
+and a controlled destination. The latest C68 attempt stopped at Computer Use
+pipe availability before app, exporter, or COM behavior; retry the ClassMngr
+exporter and prove ownership of any new PowerPoint process. C70 had a positive
+loopback HTTP request and an Explorer title with its unique folder leaf, but
+Edge identity and the full Explorer path were not confirmed; HTTPS navigation
+was not observed.
 
 C69 used the current UpdateInstaller::launch source in a disposable harness
 built with Qt 6.12.0, MSVC 19.52.37029.0, CMake 4.4.2, and Ninja. The
@@ -20,7 +23,7 @@ source changed. This is focused Windows x64 evidence, not a full-suite or
 cross-platform pass. See the [C69 evidence package](../captures/next-c69-updater-installer-process-windows-x64-20261201/)
 and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Progress-Log.md).
 
-C70, Windows browser and Explorer handlers, is next. Phase 9 remains
+C71, macOS universal x86_64 runtime, is next; current runtime evidence is ARM64-only. Phase 9 remains
 incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
 C61-C63 observations and the unaccepted C67-C68 workflows before exit.
 

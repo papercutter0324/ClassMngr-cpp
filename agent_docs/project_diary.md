@@ -1,5 +1,16 @@
 # Project Diary
 
+### Phase 10 Candidate 70 Windows shell handlers - 2026-12-01
+
+C70 remains open and unaccepted. QDesktopServices::openUrl returned true in a
+reviewed elevated retry, and a loopback listener received the unique HTTP
+request, but the browser identity was not observed. The folder window title
+showed the unique leaf but not the full path; HTTPS navigation was also
+unverified. Keep handler success distinct from a launched-process or
+destination observation, and do not claim a product defect from the initial
+unelevated false returns. See the C70 attempt packages and Phase 10 progress
+log.
+
 ### Phase 10 Candidate 69 updater installer process - 2026-12-01
 
 C69 is accepted on focused Windows x64 evidence. UpdateInstaller::launch

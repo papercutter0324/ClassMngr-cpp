@@ -21,8 +21,14 @@
   child-exit, missing-path, and invalid-executable checks against the current
   UpdateInstaller source; the standard ClassMngrUpdateOperations target built
   after a reviewed retry. No production or test source changed. This is focused
-  Windows x64 evidence, not full-suite or cross-platform acceptance. C70 is
-  next. See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
+  Windows x64 evidence, not full-suite or cross-platform acceptance. C70 remains open and unaccepted. A reviewed elevated retry received a unique
+  loopback HTTP request and found an Explorer title with the test-folder leaf.
+  It did not identify Edge or confirm the Explorer path; HTTPS navigation was
+  not observed. The initial unelevated calls returned false, and no product
+  failure is established. C71, macOS universal x86_64 runtime, is next. See the
+  [C70 handler attempt](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r1/)
+  and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
+  See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [progress log](11-Phase-10-Progress-Log.md), [C69 evidence](../../captures/next-c69-updater-installer-process-windows-x64-20261201/),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
   plan](15-Phase-14-Windows-Memory-Leak-Attribution.md).
