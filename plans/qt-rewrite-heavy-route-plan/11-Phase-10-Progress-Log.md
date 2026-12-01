@@ -2701,3 +2701,19 @@ The previously established bundled fixture is `PowerPoint Shortcuts`; the
 reflection PDF has printing disabled. Re-enter only when Computer Use
 `list_apps` returns normally, then verify a fresh isolated launch record and
 profile before sending any app input. No product failure or success is claimed.
+
+### 2026-12-01 01:26:27 UTC - C68 Speaking Evaluation PowerPoint handoff retry stopped at availability gate
+
+In a fresh `node_repl`, after importing `@oai/sky`, the single
+`sky.list_apps()` call failed with `Computer Use native pipe is unavailable:
+failed to connect native pipe: The system cannot find the file specified.
+(os error 2)`. No ClassMngr or PowerPoint app/window inventory was available;
+no app was launched, no UI input was sent, and the exporter or COM behavior was
+not exercised. C68 remains blocked and unaccepted; no product failure or
+success is claimed.
+
+Read-only `Get-Process -Name POWERPNT` and `Get-Process -Id 28124` found no
+process. `tasklist.exe` and `Get-CimInstance Win32_Process` were access denied,
+so process observation is limited; earlier Office/PID details are historical,
+not current. On re-entry, the actual handoff must use the ClassMngr exporter
+and prove it owns any newly created PowerPoint process.
