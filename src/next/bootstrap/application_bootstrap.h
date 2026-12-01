@@ -26,7 +26,9 @@
 #include "next/bootstrap/startup_update_dispatcher.h"
 #include "next/resources/resource_root_resolver.h"
 #include "next/ui/korean_teacher_directory_actions.h"
+#include "core/appsettings.h"
 
+#include <QCoreApplication>
 #include <QStringList>
 #include <QByteArray>
 
@@ -146,6 +148,18 @@ public:
     // probe before creating QApplication, then owns startup and event-loop
     // lifetime through explicit shutdown.
     [[nodiscard]] static int run(int argc, char* argv[]);
+
+    // Retains the settings namespace shared with Legacy. Call after creating
+    // the Qt application and before composing any settings-backed services.
+    static void configureSettingsIdentity()
+    {
+        QCoreApplication::setOrganizationName(
+            QString::fromLatin1(AppSettings::OrganizationName)
+            );
+        QCoreApplication::setApplicationName(
+            QString::fromLatin1(AppSettings::ApplicationName)
+            );
+    }
 
     // Injected QApplication seam for focused startup composition tests.
     explicit ApplicationBootstrap(

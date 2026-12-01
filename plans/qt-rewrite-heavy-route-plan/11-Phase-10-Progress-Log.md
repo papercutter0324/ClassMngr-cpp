@@ -4,6 +4,33 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-02 - C78 QSettings dialog-directory identity accepted
+
+C78 is accepted for shared settings identity setup and isolated directory
+preference persistence. Production now sets organization `PaperCloud` and
+application `ClassMngr` immediately after `QApplication` creation and before
+constructing `ApplicationBootstrap`. The regression test calls that same
+setup, uses `IniFormat` with temporary user/system scope paths, writes
+`file-dialog/directories/teacher-profile` through the default adapter, and
+confirms a fresh default `QSettings` and a new default adapter read the stored
+value. It restores identity, format, and paths; the retained INI contains only
+the expected key/value. No registry or profile data and no Computer Use were
+involved.
+
+The focused adapter test target and production `ClassMngrNext` built, and
+focused CTest passed 1/1. The independent Tester reran the builds and test
+successfully; elevated access was required because sandbox FileTracker access
+was denied. `git diff --check` passed. See the [C78 evidence
+package](../../captures/next-c78-qsettings-dialog-directory-identity-windows-x64-20261202/README.md).
+The full GUI picker was not relaunched after the change, so acceptance covers
+identity and isolated persistence only.
+
+C77 and C78 complete the currently identified local Windows x64 candidates
+that do not require Computer Use; no new next local candidate is identified.
+C67/C68 and the remaining C70 UI observation require Computer Use. C71-C76
+remain open for the specified current-source platform/hosted runtime or
+cross-platform UI evidence. Phase 9 and the Phase 10 exit gate remain open.
+
 ### 2026-12-02 - C77 Schedule header fit accepted; C78 discovered
 
 C77 is accepted on the focused Windows x64 header-fit criteria. At header

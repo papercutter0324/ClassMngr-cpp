@@ -72,13 +72,22 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   Windows x64 criteria; its packaged-font test required elevated filesystem
   access, and its captures use blank shell reservations rather than production
   sidebar/menu controls. See the [C77 evidence package](../../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md).
-  C78 is next: a newly discovered, unstarted dialog-directory preference
-  persistence follow-up; proposed acceptance sets the `PaperCloud` organization
-  identity before composition and verifies the default adapter with temporary
-  INI paths and focused build/CTest. Phase 9 remains incomplete, and the
-  cross-platform Phase 10 exit gate remains open. Other page-owned preference
-  surfaces, macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake,
-  printing, and broader parity gaps remain open. See the [current slice-batch
+  C78 dialog-directory identity is accepted on isolated persistence criteria:
+  production sets `PaperCloud` / `ClassMngr` before bootstrap composition, and
+  the default adapter's stored directory was read by fresh default QSettings
+  and adapter instances under temporary INI paths. Focused adapter and
+  ClassMngrNext builds and CTest 1/1 passed. The full GUI picker was not
+  relaunched, so live dialog behavior remains unverified. See the [C78 evidence
+  package](../../captures/next-c78-qsettings-dialog-directory-identity-windows-x64-20261202/README.md)
+  and [progress log](11-Phase-10-Progress-Log.md). C77 and C78 complete the
+  currently identified local Windows x64 candidates that do not require
+  Computer Use; no new next local candidate is identified. C67/C68 and the
+  remaining C70 UI observation require Computer Use. C71-C76 still need their
+  specified current-source platform/hosted runtime or cross-platform UI
+  evidence. Phase 9 remains incomplete, and the cross-platform Phase 10 exit
+  gate remains open. Other page-owned preference surfaces, macOS x86_64 runtime,
+  Windows ARM64 native runtime, Linux intake, printing, and broader parity gaps
+  remain open. See the [current slice-batch
   tracker](Current-Slice-Batches.md) for live scope.
 
 ### Slice batches

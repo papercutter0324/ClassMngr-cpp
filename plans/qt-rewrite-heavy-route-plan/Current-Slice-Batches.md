@@ -1,6 +1,6 @@
 # Current Slice Batches
 
-## Active batch - Phase 10 supplemental Windows x64 (Candidates 57-77)
+## Active batch - Phase 10 supplemental Windows x64 (Candidates 57-78)
 
 | Slice | Status and scope / next action |
 | --- | --- |
@@ -21,11 +21,12 @@
 | Candidate 75 - Calendar page-owned Preferences | Attempted readiness review; blocked here and unaccepted. Windows x64 evidence is in C33/C34; the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux GCC runtime rows, which are unavailable here. |
 | Candidate 76 - Schedule page-owned Preferences | Attempted readiness review; blocked here and unaccepted. C59 supplies focused Windows x64 Schedule Preferences behavior and popup visuals; the Phase 10 matrix still needs Windows ARM64, macOS universal, and Linux GCC runtime rows, which are unavailable here. |
 | Candidate 77 - Schedule table-header fit | Accepted on focused Windows x64 criteria. At header viewport <=700 px, Day/Time/Room are 125/95/68 px, Schedule Type sizes to contents, and Class / Teacher stretches; deferred resize reapplies sizing after layout settles. Incremental build and focused CTest passed 1/1; capture harness passed. Packaged-font test required elevated filesystem access. Evidence uses blank shell reservations from C56, not production sidebar/menu. Existing 1024x768 Schedule and Calendar gates remain valid; see [C77 evidence](../../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md) and progress log. |
+| Candidate 78 - QSettings dialog-directory identity | Accepted for shared PaperCloud/ClassMngr identity setup and isolated persistence. The test uses temporary IniFormat scope paths, writes the stable `file-dialog/directories/teacher-profile` key through the default adapter, and reads it through fresh default QSettings and adapter instances. Focused adapter and production ClassMngrNext targets built; focused CTest passed 1/1. The full GUI picker was not relaunched, so live dialog behavior remains unverified. See [C78 evidence](../../captures/next-c78-qsettings-dialog-directory-identity-windows-x64-20261202/README.md) and progress log. |
 
-C75-start discovery produced C77, now accepted. C54 Korean profile prompts and Classes/Navigation Preferences remain secondary leads. Defer broad output parity until a specific uncovered difference is identified. C78 is a newly discovered, unstarted Next dialog-directory preference follow-up from the C61/C62 QSettings AccessError; see the Phase 10 progress log.
+C75-start discovery produced C77, now accepted; C54 Korean profile prompts and Classes/Navigation Preferences remain secondary leads. C78, the dialog-directory identity follow-up from C61/C62, is also accepted. C77 and C78 complete the currently identified local Windows x64 candidates that do not require Computer Use. No new next local candidate is identified. C67/C68 and the remaining C70 UI observation require Computer Use; C71-C76 remain open for specified current-source platform/hosted runtime or cross-platform UI evidence. Defer broad output parity until a specific uncovered difference is identified; see the Phase 10 progress log.
 
-## Next batch - Phase 10 Windows x64 preference persistence (Candidate 78)
+## Next batch - none currently identified
 
 | Slice | Status and scope / next action |
 | --- | --- |
-| Candidate 78 - Next dialog-directory preference persistence | Discovered; implementation not started. C61/C62 reported `QSettings AccessError`; discovery attributes it to Next omitting the `PaperCloud` organization identity before composition, while Legacy and `SettingsManager` use `PaperCloud` / `ClassMngr`. Proposed bounded scope: set the production organization identity before composition; add a default-adapter round-trip test using temporary INI paths and the production identity, confirming a fresh adapter reads the stored purpose directory, key names stay stable, and no host registry is touched; run focused standard build/CTest. This is a Windows x64 non-Computer-Use follow-up, not accepted work. |
+| None | C77 and C78 are accepted, completing the currently identified local Windows x64 candidates that do not require Computer Use. Resume bounded discovery when new evidence identifies another local slice. |

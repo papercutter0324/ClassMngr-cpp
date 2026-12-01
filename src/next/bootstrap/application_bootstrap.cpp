@@ -1167,7 +1167,7 @@ int ApplicationBootstrap::run(int argc, char* argv[])
     }
 
     QApplication application(argc, argv);
-    QApplication::setApplicationName(QStringLiteral(CLASSMNGR_NEXT_PRODUCT_NAME));
+    ApplicationBootstrap::configureSettingsIdentity();
     QApplication::setApplicationVersion(QStringLiteral(CLASSMNGR_NEXT_VERSION));
     QObject::connect(
         &application,

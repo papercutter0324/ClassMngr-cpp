@@ -1,8 +1,10 @@
 #include "next/application/file_dialog_directory_preferences.h"
+#include "next/bootstrap/application_bootstrap.h"
 #include "next/platform/qsettings_file_dialog_directory_preferences_adapter.h"
 
 #include <QSettings>
 #include <QCoreApplication>
+#include <QDir>
 #include <QFileInfo>
 #include <QIODevice>
 #include <QTemporaryDir>
@@ -148,6 +150,110 @@ DirectoryPreferencePath preferencePath(const QString& value)
         );
 }
 
+QString previousIniSettingsPathRoot(
+    const QSettings::Scope scope,
+    const QString& organizationName
+    )
+{
+    const QSettings settings(
+        QSettings::IniFormat,
+        scope,
+        organizationName,
+        QCoreApplication::applicationName()
+        );
+    QString path = QFileInfo(settings.fileName()).absolutePath();
+    if (!organizationName.isEmpty()
+        && QFileInfo(path).fileName() == organizationName)
+    {
+        path = QFileInfo(path).absolutePath();
+    }
+    return path;
+}
+
+class ScopedProductionIniSettingsConfiguration final
+{
+public:
+    ScopedProductionIniSettingsConfiguration()
+        : m_previousDefaultFormat(QSettings::defaultFormat()),
+          m_previousOrganization(QCoreApplication::organizationName()),
+          m_previousApplication(QCoreApplication::applicationName())
+    {
+        m_previousUserPath = previousIniSettingsPathRoot(
+            QSettings::UserScope,
+            m_previousOrganization
+            );
+        m_previousSystemPath = previousIniSettingsPathRoot(
+            QSettings::SystemScope,
+            m_previousOrganization
+            );
+        m_userPath = m_temporaryDirectory.filePath(QStringLiteral("user"));
+        m_systemPath = m_temporaryDirectory.filePath(QStringLiteral("system"));
+        // Preserve the temporary INI only for an explicit evidence capture.
+        if (qEnvironmentVariableIsSet(
+                "CLASSMNGR_C78_PRESERVE_SETTINGS_TEMP"
+                ))
+        {
+            m_temporaryDirectory.setAutoRemove(false);
+        }
+        QDir().mkpath(m_userPath);
+        QDir().mkpath(m_systemPath);
+
+        QSettings::setDefaultFormat(QSettings::IniFormat);
+        QSettings::setPath(
+            QSettings::IniFormat,
+            QSettings::UserScope,
+            m_userPath
+            );
+        QSettings::setPath(
+            QSettings::IniFormat,
+            QSettings::SystemScope,
+            m_systemPath
+            );
+    }
+
+    ~ScopedProductionIniSettingsConfiguration()
+    {
+        QSettings::setPath(
+            QSettings::IniFormat,
+            QSettings::UserScope,
+            m_previousUserPath
+            );
+        QSettings::setPath(
+            QSettings::IniFormat,
+            QSettings::SystemScope,
+            m_previousSystemPath
+            );
+        QSettings::setDefaultFormat(m_previousDefaultFormat);
+        QCoreApplication::setOrganizationName(m_previousOrganization);
+        QCoreApplication::setApplicationName(m_previousApplication);
+    }
+
+    [[nodiscard]] bool isValid() const
+    {
+        return m_temporaryDirectory.isValid();
+    }
+
+    [[nodiscard]] const QString& userPath() const
+    {
+        return m_userPath;
+    }
+
+    [[nodiscard]] const QString& systemPath() const
+    {
+        return m_systemPath;
+    }
+
+private:
+    QSettings::Format m_previousDefaultFormat;
+    QString m_previousOrganization;
+    QString m_previousApplication;
+    QString m_previousUserPath;
+    QString m_previousSystemPath;
+    QTemporaryDir m_temporaryDirectory;
+    QString m_userPath;
+    QString m_systemPath;
+};
+
 static_assert(
     std::is_same_v<
         decltype(std::declval<const FileDialogDirectoryPreferencesPort&>()
@@ -171,6 +277,7 @@ private slots:
     void failedWriteRestoresExactPriorValueAndLeavesOtherKeysUntouched();
     void failedWriteRestoresAnAbsentPurposeKey();
     void aLaterDefaultSettingsOperationCanRetry();
+    void productionIdentityPersistsDefaultAdapterPreferencesInTemporaryIni();
 };
 
 void NextPlatformQSettingsFileDialogDirectoryPreferencesAdapterTests::
@@ -511,6 +618,108 @@ aLaterDefaultSettingsOperationCanRetry()
         QStringLiteral("D:/retry")
         );
     QCOMPARE(reopened.status(), QSettings::NoError);
+}
+
+void NextPlatformQSettingsFileDialogDirectoryPreferencesAdapterTests::
+productionIdentityPersistsDefaultAdapterPreferencesInTemporaryIni()
+{
+    const QSettings::Format previousDefaultFormat = QSettings::defaultFormat();
+    const QString previousOrganization = QCoreApplication::organizationName();
+    const QString previousApplication = QCoreApplication::applicationName();
+    const QSettings previousUserSettings(
+        QSettings::IniFormat,
+        QSettings::UserScope,
+        previousOrganization,
+        previousApplication
+        );
+    const QString previousUserSettingsFile = previousUserSettings.fileName();
+    const QSettings previousSystemSettings(
+        QSettings::IniFormat,
+        QSettings::SystemScope,
+        previousOrganization,
+        previousApplication
+        );
+    const QString previousSystemSettingsFile = previousSystemSettings.fileName();
+
+    {
+        ScopedProductionIniSettingsConfiguration settingsConfiguration;
+        QVERIFY(settingsConfiguration.isValid());
+
+        ClassMngr::Next::Bootstrap::ApplicationBootstrap::
+            configureSettingsIdentity();
+        QCOMPARE(
+            QCoreApplication::organizationName(),
+            QStringLiteral("PaperCloud")
+            );
+        QCOMPARE(
+            QCoreApplication::applicationName(),
+            QStringLiteral("ClassMngr")
+            );
+        QCOMPARE(QSettings::defaultFormat(), QSettings::IniFormat);
+
+        const QString purposeKey = QStringLiteral(
+            "file-dialog/directories/teacher-profile"
+            );
+        const QString expectedDirectory = QStringLiteral(
+            "D:/remembered/teachers"
+            );
+        const QSettingsFileDialogDirectoryPreferencesAdapter adapter;
+        const auto writeResult = adapter.writeDirectory(
+            FileDialogPurpose::TeacherProfile,
+            preferencePath(expectedDirectory)
+            );
+        QVERIFY(writeResult);
+
+        QSettings freshSettings;
+        freshSettings.sync();
+        QCOMPARE(freshSettings.format(), QSettings::IniFormat);
+        QCOMPARE(freshSettings.allKeys(), QStringList{purposeKey});
+        QCOMPARE(freshSettings.value(purposeKey).toString(), expectedDirectory);
+        QCOMPARE(freshSettings.status(), QSettings::NoError);
+        const QFileInfo userSettingsFile(freshSettings.fileName());
+        QVERIFY(userSettingsFile.exists());
+        QVERIFY(userSettingsFile.isFile());
+        const QString userRelativePath = QDir(settingsConfiguration.userPath())
+            .relativeFilePath(userSettingsFile.absoluteFilePath());
+        QVERIFY(!QDir::isAbsolutePath(userRelativePath));
+        QVERIFY(!userRelativePath.startsWith(QStringLiteral("..")));
+
+        const QSettings temporarySystemSettings(
+            QSettings::IniFormat,
+            QSettings::SystemScope,
+            QStringLiteral("PaperCloud"),
+            QStringLiteral("ClassMngr")
+            );
+        const QString systemRelativePath = QDir(
+            settingsConfiguration.systemPath()
+            ).relativeFilePath(temporarySystemSettings.fileName());
+        QVERIFY(!QDir::isAbsolutePath(systemRelativePath));
+        QVERIFY(!systemRelativePath.startsWith(QStringLiteral("..")));
+
+        const QSettingsFileDialogDirectoryPreferencesAdapter reopenedAdapter;
+        const DirectoryPreferencePath readBack = reopenedAdapter.readDirectory(
+            FileDialogPurpose::TeacherProfile
+            );
+        QCOMPARE(readBack, preferencePath(expectedDirectory));
+    }
+
+    QCOMPARE(QSettings::defaultFormat(), previousDefaultFormat);
+    QCOMPARE(QCoreApplication::organizationName(), previousOrganization);
+    QCOMPARE(QCoreApplication::applicationName(), previousApplication);
+    const QSettings restoredUserSettings(
+        QSettings::IniFormat,
+        QSettings::UserScope,
+        previousOrganization,
+        previousApplication
+        );
+    QCOMPARE(restoredUserSettings.fileName(), previousUserSettingsFile);
+    const QSettings restoredSystemSettings(
+        QSettings::IniFormat,
+        QSettings::SystemScope,
+        previousOrganization,
+        previousApplication
+        );
+    QCOMPARE(restoredSystemSettings.fileName(), previousSystemSettingsFile);
 }
 
 QTEST_APPLESS_MAIN(
