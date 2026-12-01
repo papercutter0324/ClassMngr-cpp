@@ -1,6 +1,6 @@
 # Latest Session Work
 
-## Handoff - Phase 10 Candidate 71 blocked; C72 readiness next - 2026-12-01
+## Handoff - Phase 10 Candidate 72 blocked; C73 host readiness next - 2026-12-01
 
 Deployment ID: phase10-qt-parity-2026-12-01; route: Heavy. Candidates 57-66
 and C69 are accepted on scoped criteria in the supplemental Windows x64 batch.
@@ -26,8 +26,9 @@ and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Pro
 C71 remains open and unaccepted because the current source has no qualifying
 macOS x86_64 runtime. The latest universal package run is at an older source
 commit and does not prove x86_64 execution; the last documented universal
-runtime executed arm64 only. C72 Linux Phase 7 intake is next if the existing
-WSL environment is ready. Phase 9 remains
+runtime executed arm64 only. C72 remains open and unaccepted: WSL is absent;
+this host has no Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase
+7 intake ran. C73 Windows ARM64 native runtime is next to assess. Phase 9 remains
 incomplete, and the Phase 10 exit gate is still open. Revisit the remaining
 C61-C63 observations and the unaccepted C67-C68 workflows before exit.
 

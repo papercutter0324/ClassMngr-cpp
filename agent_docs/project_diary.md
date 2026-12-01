@@ -1,5 +1,15 @@
 # Project Diary
 
+### Phase 10 Candidate 72 Linux Phase 7 intake host gap - 2026-12-01
+
+C72 remains open and unaccepted. The Phase 10 intake needs the Linux GCC
+parity environment; the older 8.7.13 result is not this intake. Read-only host
+checks found that WSL is not installed, `gcc`/`g++` are absent from PATH, the
+available Qt 6.12 kits target Windows or WebAssembly, and `build/linux-gcc-debug`
+is absent. Docker, Podman, VirtualBox, and VMware command-line tools were not
+found. No build, tests, installation, or source changes were made. C73 Windows
+ARM64 native runtime is next to assess on this AMD64 host.
+
 ### Phase 10 Candidate 71 macOS x86_64 runtime evidence gap - 2026-12-01
 
 C71 remains open and unaccepted. The current source HEAD `63855b0c` has no

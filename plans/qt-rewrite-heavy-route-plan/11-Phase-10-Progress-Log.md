@@ -2781,3 +2781,14 @@ current-source execution on Intel macOS or proof of x86_64 execution under
 Rosetta. The current Windows x64 host cannot provide that runtime. No push or
 workflow dispatch was initiated, and no product or test source changed. C72
 Linux Phase 7 feature intake is next, subject to existing-host readiness.
+
+### 2026-12-01 - Candidate 72 Linux Phase 7 intake blocked by host availability
+
+C72 remains open and unaccepted. The planned focused intake requires the Linux
+GCC parity environment; the older 8.7.13 result is not this intake. Read-only
+checks found WSL is not installed. Windows CMake 4.4.2 and Ninja 1.13.2 are
+available, but `gcc`, `g++`, `clang`, and `pkg-config` are absent from PATH; the
+available Qt 6.12 kits target Windows or WebAssembly, and `build/linux-gcc-debug`
+is absent. Docker, Podman, VirtualBox, and VMware command-line tools were not
+found. No builds, tests, installs, or source changes were made. C73 Windows
+ARM64 native runtime is next to assess; this host reports AMD64/X64.

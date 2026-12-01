@@ -57,8 +57,10 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   open and unaccepted: no qualifying current-source macOS x86_64
   runtime is available. The latest universal package run is at an older source
   commit and does not prove x86_64 execution; the last documented universal
-  runtime executed arm64 only. C72 Linux Phase 7 intake is next, subject to
-  existing-host readiness. Phase 9 remains incomplete, and the
+  runtime executed arm64 only. C72 remains open and unaccepted: WSL is absent;
+  this host has no Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase
+  7 intake ran. C73 Windows ARM64 native runtime is next to assess. Phase 9
+  remains incomplete, and the
   cross-platform Phase 10 exit gate remains open. Other page-owned preference
   surfaces, Schedule table-header clipping in the C56 English screenshots,
   macOS x86_64 runtime, Windows ARM64 native runtime, Linux intake, printing,

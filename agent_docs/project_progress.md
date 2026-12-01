@@ -21,8 +21,10 @@ and [Phase 10 progress log](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Pro
 C71 remains open and unaccepted: no qualifying current-source macOS x86_64
 runtime is available. The latest universal package run is at an older source
 commit and does not prove x86_64 execution; the last documented universal
-runtime executed arm64 only. C72 Linux Phase 7 intake is next, subject to
-existing-host readiness. Revisit open UI-dependent
+runtime executed arm64 only. C72 remains open and unaccepted: this host has no
+Linux/WSL runtime, Linux GCC, or Qt 6.12 Linux kit; no container or VM is
+available. No Phase 7 intake ran. C73 Windows ARM64 native runtime is next to
+assess. Revisit open UI-dependent
 details for C61-C63 and the C67-C68 workflows before Phase 10 exits.
 
 Phase 9 remains In Progress and incomplete. The full Windows ARM64, macOS
