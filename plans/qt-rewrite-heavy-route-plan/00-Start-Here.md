@@ -5,27 +5,25 @@
 - Overall status: In progress
 - Default route: Heavy route
 - Branch scope: Qt-Rewrite
-- Last updated: 2026-12-01
+- Last updated: 2026-12-03
 - Current milestone: Phase 9 remains In progress and incomplete. P9-17 plateau
   and P9-18 cold cleanup remain failed and unaccepted for Phase 14. The deferred
   P9-19 plateau cleanup, conditional P9-20, P9-21, full Windows x64 Debug CTest,
   and packaged Release exit gates remain unaccepted. Preserve Maps retention and
   the original thresholds and formulas.
-  Phase 10 remains In progress. Candidates 61-66 and 69 are accepted on scoped
-  criteria in the supplemental Windows x64 batch. C67 and C68 remain unaccepted
-  and must be revisited before the Phase 10 exit gate. C67 stopped before the
-  native print dialog; queue usability and a controlled destination are
-  unverified. The latest C68 retry stopped at Computer Use pipe availability
-  before app or exporter behavior; a retry must use the ClassMngr exporter and
-  prove ownership of any new PowerPoint process. C69 passed focused launch,
-  child-exit, missing-path, and invalid-executable checks against the current
-  UpdateInstaller source; the standard ClassMngrUpdateOperations target built
-  after a reviewed retry. No production or test source changed. This is focused
-  Windows x64 evidence, not full-suite or cross-platform acceptance. C70 remains open and unaccepted. A reviewed elevated retry received a unique
-  loopback HTTP request and found an Explorer title with the test-folder leaf.
-  It did not identify Edge or confirm the Explorer path; HTTPS navigation was
-  not observed. The initial unelevated calls returned false, and no product
-  failure is established. C71 remains open and unaccepted: the current source has no
+  Phase 10 remains In progress. Candidates 61-67 and 69 are accepted on scoped
+  criteria in the supplemental Windows x64 batch. C67 passed the live
+  current-source native print workflow to Microsoft Print to PDF; see its
+  [evidence package](../../captures/next-c67-native-print-computer-use-20261203-r1/README.md)
+  and the [Phase 10 progress log](11-Phase-10-Progress-Log.md). C68 remains open
+  pending the current-source ClassMngr exporter workflow and proof that any new
+  PowerPoint process belongs to that handoff. C70 remains open pending visible
+  default-browser identity, HTTPS navigation, and the full Explorer path for
+  the isolated test folder. C69 passed focused launch, child-exit, missing-path,
+  and invalid-executable checks against the current UpdateInstaller source; the
+  standard ClassMngrUpdateOperations target built after a reviewed retry. C67
+  and C69 did not change production or test source. These are focused Windows x64 results, not
+  full-suite or cross-platform acceptance. C71 remains open and unaccepted: the current source has no
   qualifying macOS x86_64 runtime evidence. The latest universal macOS package run is at an
   older source commit and does not prove x86_64 execution; the last documented
   universal run executed arm64 only. C72 remains open and unaccepted: WSL is not installed, and this host has no
@@ -39,10 +37,9 @@
   the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
   rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
   Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
-  remain unverified. C77 Schedule table-header fit is next. See the
-  [C70 handler attempt](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r1/)
-  and [HTTPS follow-up](../../captures/next-c70-windows-default-handlers-windows-x64-20261201-r2/).
-  See the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
+  remain unverified. C77 Schedule table-header fit and C78 dialog-directory
+  identity are accepted on their scoped Windows x64 criteria. See the
+  [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
   [progress log](11-Phase-10-Progress-Log.md), [C69 evidence](../../captures/next-c69-updater-installer-process-windows-x64-20261201/),
   [current slice-batch tracker](Current-Slice-Batches.md), and [Phase 14
   plan](15-Phase-14-Windows-Memory-Leak-Attribution.md).

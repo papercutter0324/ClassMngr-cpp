@@ -37,23 +37,25 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
 - Depends on: Phases 7 through 9
 - Blocks: Final release qualification
 - Owner: Unassigned
-- Last updated: 2026-12-02
+- Last updated: 2026-12-03
 - Current note: C61-C66 and C69 are accepted on their scoped criteria for the
   supplemental Windows x64 batch. C61-C63 passed their published workflow and
   popup-placement gates; C63 dismissal after the input guard remains an
-  observation to revisit before exit. C67 remains unaccepted because no native
-  print dialog or controlled destination was reached. The latest C68 attempt
-  stopped at Computer Use pipe availability before app, exporter, or COM
-  behavior; C68 remains unaccepted and must be retried through the ClassMngr
-  exporter with ownership proof. C69 is accepted: the actual
+  observation to revisit before exit. C67 is accepted on the live current-source
+  native print workflow to Microsoft Print to PDF; see the [C67 evidence
+  package](../../captures/next-c67-native-print-computer-use-20261203-r1/README.md)
+  and progress log. C68 remains open pending the current-source ClassMngr
+  exporter workflow and proof that any new PowerPoint process belongs to that
+  handoff. C69 is accepted: the actual
   UpdateInstaller::launch source started a disposable helper, the helper wrote
   its PID and exited with code 0, and missing-path and invalid-executable cases
   returned failures. The standard ClassMngrUpdateOperations target built in
   build/windows-x64-debug after a reviewed retry. No production or test source
   changed; this is focused Windows x64 evidence only. See the [C69 evidence
   package](../../captures/next-c69-updater-installer-process-windows-x64-20261201/)
-  and [progress log](11-Phase-10-Progress-Log.md). C70, Windows browser and
-  Explorer handlers, was attempted but remains open and unaccepted. C71 remains
+  and [progress log](11-Phase-10-Progress-Log.md). C70 remains open pending
+  visible default-browser identity, HTTPS navigation, and the full Explorer
+  path for the isolated test folder. C71 remains
   open and unaccepted: the current-source universal app built on macOS arm64,
   but `arch -x86_64 /usr/bin/true` returned `Bad CPU type`, so no x86_64
   process ran. C72 remains open and unaccepted: WSL is absent;
@@ -84,7 +86,7 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   evidence](../../captures/next-p10-macos-c74-76-arm64-20261202/README.md).
   C77 and C78 complete the currently identified local Windows x64 candidates
   that do not require Computer Use; no new next local candidate is identified.
-  C67/C68 and the remaining C70 UI observation require Windows Computer Use.
+  C68 and the remaining C70 UI observation require Windows Computer Use.
   C71-C76 still need their specified native/current-source runtime or
   cross-platform UI evidence. Phase 9 remains incomplete, and the cross-platform Phase 10 exit
   gate remains open. Other page-owned preference surfaces, macOS x86_64 runtime,

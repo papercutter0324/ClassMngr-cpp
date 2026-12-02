@@ -4,6 +4,43 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-03 - C67 live native printing accepted
+
+C67 is accepted on the live current-source Windows x64 print workflow. The
+isolated Next app opened the catalog fixture PowerPoint Shortcuts
+(document_guides_powerpoint_shortcuts, printing enabled) and displayed the
+Print from ClassMngr - PowerPoint Shortcuts dialog. The printer field showed
+Microsoft Print to PDF; submitting the job opened the Windows Save Print
+Output As dialog. Its filename field was set to the absolute isolated path
+D:\Git\ClassMngr-cpp\build\computer-use-test\profiles\next\outputs\c67-powerpoint-shortcuts.pdf.
+The output was absent before the print action and was created at that path
+after Save.
+
+The checkout was branch Qt-Rewrite, HEAD
+d01f1a7f5e6991bcf86d91e4ef5dd7ba84381411. The staged current-source
+ClassMngrNext.exe SHA-256 was
+0D619E79133701E588140F9EADA547F333026659FC981AE1219A1FFB924C4AE4.
+Fresh launch record profiles/next/launch-record.json records the launcher
+and child PIDs, the staged executable, and settings, AppData, temp, user
+profile, and home roots under the isolated test profile. Its
+inputIdleObserved field was false; no UI input was sent until the exact
+process-backed app window was returned and its initial setup screen was
+captured.
+
+The PDF is 3,925,172 bytes, begins with %PDF-1.7, and has SHA-256
+FEEE29B0F8089CDB77C892FB2CB181CB7CF2D87C2F8282C0631E463B91D61B57.
+Poppler pdfinfo reports three A4 pages and producer Microsoft: Print To
+PDF. All three pages were rendered with Poppler at 90 dpi and visually
+reviewed; the PowerPoint Shortcut Guide title, section headings, shortcut
+tables, and page numbers are readable without clipping. The isolated PDF
+itself remains in the generated runtime; the evidence package preserves its
+hash/details and all three rendered page images. No physical printer was
+tested. No product code changed and no tests were run.
+
+See the [C67 evidence package](../../captures/next-c67-native-print-computer-use-20261203-r1/README.md).
+C68 is next in the ordered Computer Use queue; the C67 acceptance does not
+close the remaining Phase 10 UI candidates or exit gates.
+
 ### 2026-12-02 - macOS arm64 follow-up for C71 and C74-C76
 
 The standard `build/macos-clang-debug` universal Debug configuration built
