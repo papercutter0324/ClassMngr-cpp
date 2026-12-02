@@ -4,6 +4,35 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-02 - macOS arm64 follow-up for C71 and C74-C76
+
+The standard `build/macos-clang-debug` universal Debug configuration built
+`ClassMngrNext`, Bootstrap, Calendar, and Schedule test targets at HEAD
+`6cf1fca728206c5d882f7c0e696d6e6c9670de71`. The build used the checkout's
+pre-existing user-owned `CMakeLists.txt` worktree edit; that edit was preserved
+and excluded from the candidate commit, so this is not a clean-checkout build.
+
+The initial macOS arm64/offscreen `preferencesMenuRouteVisualCapture` failed
+`generalRosterControlsFit` in English/Korean × light/dark. The four General
+images showed the Max Rows spinbox and Rows to Display combo text clipped at
+680×620. Production now derives a Mac content minimum from the roster controls'
+font and native-style frame metrics, applies it after translation, and includes
+the optional PowerPoint data-access notice. The capture test keeps Windows at
+680×620, retains the fit assertion, and checks parent containment and Mac
+minimum sizing. Independent verification passed the focused Bootstrap,
+Calendar, and Schedule CTests (3/3) and all four General/Appearance data rows;
+the direct QtTest run was 6 passed, 0 failed. The eight final captures are
+readable at content-derived heights from 647 to 666 pixels. This is Qt's
+offscreen macOS arm64 evidence, not native-screen evidence.
+
+C71 remains open: although the built app contains both `arm64` and `x86_64`
+slices, `arch -x86_64 /usr/bin/true` returned `Bad CPU type`; no translated
+process ran. The Computer Use inventory reached the Mac host once, but later
+app-surface calls returned `bootstrapTimedOut`; no app was launched and no UI
+input was sent. C74-C76 remain open pending native macOS UI observations and
+the Windows ARM64/Linux matrix rows. Phase 9 and the Phase 10 exit gate remain
+open. See the [macOS partial-evidence package](../../captures/next-p10-macos-c74-76-arm64-20261202/README.md).
+
 ### 2026-12-02 - C78 QSettings dialog-directory identity accepted
 
 C78 is accepted for shared settings identity setup and isolated directory

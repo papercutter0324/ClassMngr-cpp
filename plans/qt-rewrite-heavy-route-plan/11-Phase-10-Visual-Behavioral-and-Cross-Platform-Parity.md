@@ -54,21 +54,22 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   package](../../captures/next-c69-updater-installer-process-windows-x64-20261201/)
   and [progress log](11-Phase-10-Progress-Log.md). C70, Windows browser and
   Explorer handlers, was attempted but remains open and unaccepted. C71 remains
-  open and unaccepted: no qualifying current-source macOS x86_64
-  runtime is available. The latest universal package run is at an older source
-  commit and does not prove x86_64 execution; the last documented universal
-  runtime executed arm64 only. C72 remains open and unaccepted: WSL is absent;
+  open and unaccepted: the current-source universal app built on macOS arm64,
+  but `arch -x86_64 /usr/bin/true` returned `Bad CPU type`, so no x86_64
+  process ran. C72 remains open and unaccepted: WSL is absent;
   this host has no Linux GCC or Qt 6.12 Linux kit, container, or VM. No Phase
   7 intake ran. C73 remains open and unaccepted: current-source evidence does not
   show native Windows ARM64 execution. The available workflows cross-build on
   windows-2022, and this host reports AMD64/X64. C74 remains open and unaccepted:
-  C45 covers Windows x64 only. Phase 10 also
-  requires Windows ARM64, macOS universal, and Linux GCC; those runtime
-  environments are unavailable here. C75 remains open and unaccepted: Windows x64 evidence exists, but
-  the cross-platform matrix still needs Windows ARM64, macOS, and Linux runtime
-  rows. Those hosts are unavailable here. C76 remains open and unaccepted: C59 covers focused Windows x64
-  Schedule Preferences behavior and popup visuals; ARM64, macOS, and Linux
-  remain unverified. C77 Schedule table-header fit is accepted on focused
+  a 2026-12-02 macOS arm64/offscreen follow-up fixed General-tab roster-control
+  clipping and passed focused Bootstrap/Calendar/Schedule tests and four
+  General/Appearance capture contexts. Native app UI did not launch because
+  Computer Use timed out; Windows ARM64 and Linux rows remain. C75 remains open
+  and unaccepted: its focused Calendar test passed on macOS arm64, but native UI,
+  Windows ARM64, and Linux rows remain. C76 remains open and unaccepted: its
+  focused Schedule test passed on macOS arm64, but native UI, Windows ARM64, and
+  Linux rows remain. The pre-existing user-owned CMakeLists worktree edit was
+  preserved and excluded from candidate changes. C77 Schedule table-header fit is accepted on focused
   Windows x64 criteria; its packaged-font test required elevated filesystem
   access, and its captures use blank shell reservations rather than production
   sidebar/menu controls. See the [C77 evidence package](../../captures/next-c77-schedule-header-fit-windows-x64-20261202/README.md).
@@ -79,12 +80,13 @@ Read [00-Start-Here.md](00-Start-Here.md) first for the overall plan, workflow, 
   ClassMngrNext builds and CTest 1/1 passed. The full GUI picker was not
   relaunched, so live dialog behavior remains unverified. See the [C78 evidence
   package](../../captures/next-c78-qsettings-dialog-directory-identity-windows-x64-20261202/README.md)
-  and [progress log](11-Phase-10-Progress-Log.md). C77 and C78 complete the
-  currently identified local Windows x64 candidates that do not require
-  Computer Use; no new next local candidate is identified. C67/C68 and the
-  remaining C70 UI observation require Computer Use. C71-C76 still need their
-  specified current-source platform/hosted runtime or cross-platform UI
-  evidence. Phase 9 remains incomplete, and the cross-platform Phase 10 exit
+  and [progress log](11-Phase-10-Progress-Log.md). See the [C74-C76 Mac partial
+  evidence](../../captures/next-p10-macos-c74-76-arm64-20261202/README.md).
+  C77 and C78 complete the currently identified local Windows x64 candidates
+  that do not require Computer Use; no new next local candidate is identified.
+  C67/C68 and the remaining C70 UI observation require Windows Computer Use.
+  C71-C76 still need their specified native/current-source runtime or
+  cross-platform UI evidence. Phase 9 remains incomplete, and the cross-platform Phase 10 exit
   gate remains open. Other page-owned preference surfaces, macOS x86_64 runtime,
   Windows ARM64 native runtime, Linux intake, printing, and broader parity gaps
   remain open. See the [current slice-batch

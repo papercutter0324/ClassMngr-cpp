@@ -10251,3 +10251,15 @@ does not provide a safe route.
 ## 2026-11-27 — Phase 10 Candidate 38 capture fonts
 
 Synthetic Qt page-capture fixtures need the same packaged font registration and locale-specific family ordering as production before visual review. Check Latin and Hangul glyph coverage and restore shared QApplication state after each locale/theme capture. A default-sandbox packaged-resource access failure may require a reviewed-access rerun; attribute that limitation to the execution context unless a product failure is reproduced. Candidate 38 required only a fixture correction, not production changes.
+
+## 2026-12-02 — Phase 10 macOS Preferences sizing and runtime evidence
+
+The macOS Preferences capture showed the shared roster controls clipped at the
+fixed Windows-sized 680x620 dialog. Keep the font/style fit assertion and
+derive the Mac window minimum from its content after retranslation; preserve the
+Windows geometry. Review parent containment as well as control height so a
+passing height check cannot hide a clipped group. A universal binary's
+x86_64 slice does not prove translated execution: this host rejected
+`arch -x86_64 /usr/bin/true` with `Bad CPU type`. A successful Computer Use app
+inventory also does not prove native UI access when subsequent app-surface
+calls time out before launch or input.

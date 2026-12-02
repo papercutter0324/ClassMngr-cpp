@@ -16,11 +16,14 @@
 #include <QScrollArea>
 #include <QSignalBlocker>
 #include <QScopedValueRollback>
+#include <QSpinBox>
+#include <QStyle>
 #include <QTabWidget>
 #include <QUrl>
 #include <QVBoxLayout>
 #include <QDialogButtonBox>
 #include <QEvent>
+#include <QLayout>
 
 #include <exception>
 #include <utility>
@@ -78,6 +81,48 @@ void setFormLabel(QFormLayout* form, QWidget* field, const QString& value)
             label->setText(value);
         }
     }
+}
+
+void updateMacContentMinimumSize(QDialog* dialog)
+{
+#if defined(Q_OS_MACOS)
+    if (!dialog)
+    {
+        return;
+    }
+
+    auto* const maximumRows = dialog->findChild<QSpinBox*>(
+        QStringLiteral("preferencesMaximumRosterRows"));
+    auto* const rowsToDisplay = dialog->findChild<QComboBox*>(
+        QStringLiteral("preferencesRosterRowDisplayMode"));
+    const auto fitControlHeightToText = [](
+        QWidget* control,
+        const QStyle::PixelMetric frameMetric)
+    {
+        if (control && control->style())
+        {
+            const int frameWidth = control->style()->pixelMetric(
+                frameMetric, nullptr, control);
+            control->setMinimumHeight(
+                control->fontMetrics().height() + 2 * frameWidth);
+        }
+    };
+    fitControlHeightToText(maximumRows, QStyle::PM_SpinBoxFrameWidth);
+    fitControlHeightToText(rowsToDisplay, QStyle::PM_ComboBoxFrameWidth);
+
+    if (QLayout* const rootLayout = dialog->layout())
+    {
+        rootLayout->activate();
+    }
+    const QSize contentMinimumSize = dialog->minimumSizeHint();
+    if (contentMinimumSize.isValid())
+    {
+        dialog->setMinimumSize(contentMinimumSize);
+        dialog->resize(dialog->size().expandedTo(contentMinimumSize));
+    }
+#else
+    Q_UNUSED(dialog);
+#endif
 }
 
 }  // namespace
@@ -554,6 +599,7 @@ void PreferencesDialog::retranslateUi()
             text(m_failureFieldSource.toUtf8().constData()), m_failureDetail));
         m_error->show();
     }
+    updateMacContentMinimumSize(this);
 }
 
 void PreferencesDialog::showFailure(

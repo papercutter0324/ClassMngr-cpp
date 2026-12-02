@@ -1,29 +1,29 @@
 # Project Progress
 
-## Current position - Phase 10 C77/C78 handoff - 2026-12-02
+## Current position - Phase 10 macOS continuation - 2026-12-02
 
-Deployment `phase10-non-computer-use-20261201` completed its local Windows x64
-work on Heavy. C77 and C78 were independently accepted and committed separately:
-`d4c80746` fixes compact Schedule header fit, and `89f669cf` aligns the Next
-QSettings identity with Legacy and tests isolated remembered-directory
-persistence. These commits are local; this task did not push or dispatch a
-hosted workflow.
+Deployment `phase10-cu-20261202` completed a bounded macOS arm64 investigation
+and repair on Heavy. C74's General Preferences capture exposed vertically
+clipped roster controls in English/Korean and light/dark. The Mac-only fix now
+derives the dialog minimum from native control metrics and re-evaluates it
+after translation; Windows remains at its 680x620 capture size. An independent
+review passed the Bootstrap, Calendar, and Schedule focused CTests (3/3) and all
+four General/Appearance capture rows. See the [C74-C76 macOS evidence package](../captures/next-p10-macos-c74-76-arm64-20261202/README.md).
 
-C77 captures and the focused geometry test confirm that `Class / Teacher` and
-`Schedule Type` fit at the 1024x720 content width shown in C56, across English
-light/dark and Korean light/dark. Its capture reserves the C56 sidebar/gutter
-width with a documented blank shell shim; it does not reproduce production
-navigation controls. C78's default-adapter round trip uses temporary INI
-UserScope/SystemScope paths and the production `PaperCloud` / `ClassMngr`
-identity. The live GUI picker was not relaunched after C78.
+This is arm64/offscreen test evidence, not native-screen observation. Computer
+Use inventory identified the host as macOS arm64, but the native app surface
+timed out before any app launch or input. `arch -x86_64 /usr/bin/true` returned
+`Bad CPU type`; the universal binary's x86_64 slice does not establish x86_64
+execution. C71 remains open. C74-C76 remain open pending native macOS UI
+observations and the remaining Windows ARM64/Linux platform rows. The user's
+pre-existing `CMakeLists.txt` worktree edit was preserved and excluded from the
+candidate changes. No source-equivalent clean-checkout claim is made for this
+local build.
 
-C67, C68, and C70 remain open and unaccepted because their external print,
-PowerPoint, browser, and Explorer observations require Computer Use. C71-C76
-remain open for current-source macOS x86_64, Linux GCC, native Windows ARM64,
-and cross-platform Preferences runtime evidence unavailable on this host.
-Phase 9 is incomplete and Phase 10's cross-platform exit gate remains open.
-Resume with those required Computer Use sessions or platform runtimes; see the
-[Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
+C77 and C78 remain accepted on their scoped Windows x64 criteria, with local
+commits `d4c80746` and `89f669cf`. C67, C68, and C70 still need their Windows
+print, PowerPoint, browser, and Explorer observations. Phase 9 is incomplete
+and Phase 10's cross-platform exit gate remains open. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
 and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
 
 ## Phase 8/8a exit-gate closeout — 2026-11-17

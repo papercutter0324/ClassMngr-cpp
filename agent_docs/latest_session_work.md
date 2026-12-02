@@ -1,5 +1,42 @@
 # Latest Session Work
 
+## Handoff - Phase 10 macOS continuation - 2026-12-02
+
+Deployment ID: `phase10-cu-20261202`; route: Heavy; branch: `Qt-Rewrite`.
+The bounded macOS pass built the current-source universal Debug targets in the
+standard `build/macos-clang-debug` folder. The build used the checkout's
+pre-existing, user-owned `CMakeLists.txt` worktree edit; that file was preserved
+and excluded from this candidate. No claim is made that the package was built
+from a clean checkout.
+
+C74 initially failed the Mac General Preferences fit check in all four
+English/Korean × light/dark contexts. Independent review confirmed the Max Rows
+spinbox and Rows to Display combo were visibly clipped at 680×620. The Mac-only
+repair derives a content minimum from the controls' font/style metrics and
+applies it after translation, including the optional PowerPoint notice. The
+capture test retains its fit assertion, adds parent/visibility checks, keeps
+Windows at 680×620, and uses the content minimum on macOS.
+
+Independent verification passed `ClassMngrNextBootstrapTests`,
+`ClassMngrNextCalendarPageTests`, and `ClassMngrNextSchedulePageTests` (3/3),
+plus the four direct preference capture rows (6 QtTest passes, 0 failures).
+The final eight images show General and Appearance in both locales and themes;
+the controls, values, and Mac notice are readable. This verifies Qt's offscreen
+macOS arm64 path only, not native-screen/Aqua behavior.
+
+C71 remains open: Rosetta execution failed with `Bad CPU type` and no x86_64
+process ran. C74-C76 remain open: Computer Use calls to the Mac app surface
+returned `bootstrapTimedOut`, so no app was launched and no UI input was sent;
+the remaining Windows ARM64 and Linux rows are also outstanding. No ordinary
+profile, workspace, system permission, or host preference was touched. The
+universal binary's x86_64 slice is not runtime evidence. The [C74-C76 macOS
+evidence package](../captures/next-p10-macos-c74-76-arm64-20261202/README.md)
+records the logs, captures, and limits. Phase 9 and the Phase 10 cross-platform
+exit gate remain open; stop this batch here unless the user reopens it.
+
+The earlier [C77/C78 Windows x64 handoff](#handoff---phase-10-local-non-computer-use-work---2026-12-02)
+remains below as prior context.
+
 ## Handoff - Phase 10 local non-Computer-Use work - 2026-12-02
 
 Deployment ID: `phase10-non-computer-use-20261201`; route: Heavy; branch:

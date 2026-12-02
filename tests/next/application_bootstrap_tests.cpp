@@ -4758,9 +4758,14 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
     bool appearanceCaptured = false;
     bool generalDimensionsValid = false;
     bool appearanceDimensionsValid = false;
+    QString generalDimensionsDiagnostic;
     bool generalTranslationValid = false;
     bool appearanceTranslationValid = false;
     bool generalRosterControlsFit = false;
+    bool rosterControlsAndGroupWithinParent = false;
+    bool macContentMinimumAppliedAtStartup = true;
+    bool macContentMinimumAppliedAfterRetranslation = true;
+    bool macPowerPointNoticeWithinTab = true;
     bool windowsPowerPointNoticeAbsent = true;
     QTimer::singleShot(0, [&] {
         auto* const dialog = qobject_cast<QDialog*>(
@@ -4806,9 +4811,43 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
                 : nullptr;
             return label ? label->text() : QString{};
         };
-        dialog->setFixedSize(680, 620);
+        const auto isVisibleWithinParent = [](const QWidget* const widget) {
+            const QWidget* const parent = widget ? widget->parentWidget() : nullptr;
+            return widget && parent && widget->isVisible()
+                && parent->rect().contains(widget->geometry());
+        };
+        QSize expectedCaptureSize(680, 620);
+#if defined(Q_OS_WIN)
+        dialog->setFixedSize(expectedCaptureSize);
+#elif defined(Q_OS_MACOS)
+        const QSize contentMinimumSize = dialog->minimumSizeHint();
+        macContentMinimumAppliedAtStartup =
+            dialog->minimumSize().expandedTo(contentMinimumSize)
+                == dialog->minimumSize()
+            && dialog->size().expandedTo(contentMinimumSize) == dialog->size();
+        expectedCaptureSize = QSize(680, 0).expandedTo(contentMinimumSize);
+        dialog->resize(expectedCaptureSize);
+#else
+        dialog->setFixedSize(expectedCaptureSize);
+#endif
         dialog->show();
         QCoreApplication::processEvents();
+#if defined(Q_OS_MACOS)
+        QEvent languageChange(QEvent::LanguageChange);
+        QCoreApplication::sendEvent(dialog, &languageChange);
+        QCoreApplication::processEvents();
+        const QSize retranslatedContentMinimumSize = dialog->minimumSizeHint();
+        macContentMinimumAppliedAfterRetranslation =
+            dialog->minimumSize().expandedTo(retranslatedContentMinimumSize)
+                == dialog->minimumSize()
+            && dialog->size().expandedTo(retranslatedContentMinimumSize)
+                == dialog->size();
+        expectedCaptureSize = QSize(680, 0).expandedTo(
+            retranslatedContentMinimumSize);
+        dialog->resize(expectedCaptureSize);
+        QCoreApplication::processEvents();
+        expectedCaptureSize = dialog->size();
+#endif
         const bool korean = locale == QStringLiteral("ko_KR");
         tabs->setCurrentIndex(0);
         QCoreApplication::processEvents();
@@ -4836,10 +4875,34 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
         generalRosterControlsFit = maximumRosterRows->height()
                 >= maximumRowsTextHeight
             && rosterRowDisplayMode->height() >= displayModeTextHeight;
+        rosterControlsAndGroupWithinParent =
+            isVisibleWithinParent(rosterRowsGroup)
+            && isVisibleWithinParent(maximumRosterRows)
+            && isVisibleWithinParent(rosterRowDisplayMode);
+        if (QFormLayout* const rosterForm = qobject_cast<QFormLayout*>(
+                rosterRowsGroup->layout()))
+        {
+            rosterControlsAndGroupWithinParent =
+                rosterControlsAndGroupWithinParent
+                && isVisibleWithinParent(qobject_cast<QWidget*>(
+                    rosterForm->labelForField(maximumRosterRows)))
+                && isVisibleWithinParent(qobject_cast<QWidget*>(
+                    rosterForm->labelForField(rosterRowDisplayMode)));
+        }
+#if defined(Q_OS_MACOS)
+        macPowerPointNoticeWithinTab = powerPointNotice
+            && isVisibleWithinParent(powerPointNotice);
+#endif
         const QPixmap generalPixmap = dialog->grab();
-        generalDimensionsValid = dialog->size() == QSize(680, 620)
-            && generalPixmap.size() == QSize(680, 620)
+        generalDimensionsValid = dialog->size() == expectedCaptureSize
+            && generalPixmap.size() == expectedCaptureSize
             && generalPixmap.devicePixelRatioF() == 1.0;
+        generalDimensionsDiagnostic = QStringLiteral(
+            "expected=%1x%2 dialog=%3x%4 capture=%5x%6 dpr=%7")
+            .arg(expectedCaptureSize.width()).arg(expectedCaptureSize.height())
+            .arg(dialog->width()).arg(dialog->height())
+            .arg(generalPixmap.width()).arg(generalPixmap.height())
+            .arg(generalPixmap.devicePixelRatioF());
         generalCaptured = generalPixmap.save(generalCapturePath, "PNG");
 
         tabs->setCurrentIndex(1);
@@ -4857,8 +4920,8 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
                            : QStringLiteral("Font Size:"))
             && theme->isVisible() && language->isVisible() && fontSize->isVisible();
         const QPixmap appearancePixmap = dialog->grab();
-        appearanceDimensionsValid = dialog->size() == QSize(680, 620)
-            && appearancePixmap.size() == QSize(680, 620)
+        appearanceDimensionsValid = dialog->size() == expectedCaptureSize
+            && appearancePixmap.size() == expectedCaptureSize
             && appearancePixmap.devicePixelRatioF() == 1.0;
         appearanceCaptured = appearancePixmap.save(appearanceCapturePath, "PNG");
         dialog->reject();
@@ -4868,10 +4931,16 @@ void ApplicationBootstrapTests::preferencesMenuRouteVisualCapture()
         .arg(generalCapturePath)));
     QVERIFY2(appearanceCaptured, qPrintable(QStringLiteral("could not capture %1")
         .arg(appearanceCapturePath)));
-    QVERIFY(generalDimensionsValid);
+    QVERIFY2(generalDimensionsValid, qPrintable(generalDimensionsDiagnostic));
     QVERIFY(appearanceDimensionsValid);
     QVERIFY(generalTranslationValid);
     QVERIFY(generalRosterControlsFit);
+    QVERIFY(rosterControlsAndGroupWithinParent);
+#if defined(Q_OS_MACOS)
+    QVERIFY(macContentMinimumAppliedAtStartup);
+    QVERIFY(macContentMinimumAppliedAfterRetranslation);
+    QVERIFY(macPowerPointNoticeWithinTab);
+#endif
     QVERIFY(appearanceTranslationValid);
     QVERIFY(windowsPowerPointNoticeAbsent);
     QVERIFY(QFileInfo(generalCapturePath).size() > 0);
