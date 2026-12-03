@@ -1,29 +1,19 @@
 # Project Progress
 
-## Current position - Phase 10 macOS continuation - 2026-12-02
+## Current position - Phase 10 Computer Use handoff - 2026-12-03
 
-Deployment `phase10-cu-20261202` completed a bounded macOS arm64 investigation
-and repair on Heavy. C74's General Preferences capture exposed vertically
-clipped roster controls in English/Korean and light/dark. The Mac-only fix now
-derives the dialog minimum from native control metrics and re-evaluates it
-after translation; Windows remains at its 680x620 capture size. An independent
-review passed the Bootstrap, Calendar, and Schedule focused CTests (3/3) and all
-four General/Appearance capture rows. See the [C74-C76 macOS evidence package](../captures/next-p10-macos-c74-76-arm64-20261202/README.md).
+Deployment `phase10-cu-handoff-20261203` closed on Heavy with a handoff for the
+Windows Computer Use candidates. Source and C67 evidence are at commit
+`34a0401f30fc9cdbd4b22f138c7156533914eec6`; the branch is `Qt-Rewrite`.
+C67 is accepted on its scoped live Windows x64 native-printing workflow. See
+the [C67 evidence package](../captures/next-c67-native-print-computer-use-20261203-r1/README.md).
 
-This is arm64/offscreen test evidence, not native-screen observation. Computer
-Use inventory identified the host as macOS arm64, but the native app surface
-timed out before any app launch or input. `arch -x86_64 /usr/bin/true` returned
-`Bad CPU type`; the universal binary's x86_64 slice does not establish x86_64
-execution. C71 remains open. C74-C76 remain open pending native macOS UI
-observations and the remaining Windows ARM64/Linux platform rows. The user's
-pre-existing `CMakeLists.txt` worktree edit was preserved and excluded from the
-candidate changes. No source-equivalent clean-checkout claim is made for this
-local build.
-
-C77 and C78 remain accepted on their scoped Windows x64 criteria, with local
-commits `d4c80746` and `89f669cf`. C67, C68, and C70 still need their Windows
-print, PowerPoint, browser, and Explorer observations. Phase 9 is incomplete
-and Phase 10's cross-platform exit gate remains open. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
+C68 Speaking Evaluation PowerPoint handoff and C70 browser/Explorer handlers
+remain open. Their acceptance gates and resume steps are in the [Computer Use
+handoff](../plans/qt-rewrite-heavy-route-plan/Phase-10-Computer-Use-Handoff-2026-12-03.md).
+C77 and C78 remain accepted on their scoped Windows x64 criteria. C71-C76 still
+need their specified runtime/platform evidence. Phase 9 is incomplete and
+Phase 10's cross-platform exit gate remains open. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)
 and [current batch tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
 
 ## Phase 8/8a exit-gate closeout — 2026-11-17

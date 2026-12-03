@@ -1,5 +1,13 @@
 # Project Diary
 
+### Phase 10 C67 live native-print acceptance - 2026-12-03
+
+C67 passed its scoped live Windows x64 workflow using the isolated PowerPoint
+Shortcuts catalog fixture and Microsoft Print to PDF. Reviewing the generated
+three-page PDF completed the artifact check; this does not establish physical
+printer behavior. The [C67 evidence package](../captures/next-c67-native-print-computer-use-20261203-r1/README.md)
+contains the output and observations.
+
 ### Phase 10 C77/C78 completion - 2026-12-02
 
 C77's constrained Schedule table needed a focused geometry check using the

@@ -1,5 +1,39 @@
 # Latest Session Work
 
+## Handoff - Phase 10 Computer Use candidates - 2026-12-03
+
+Deployment ID: `phase10-cu-handoff-20261203`; route: Heavy; branch: `Qt-Rewrite`.
+The source/evidence candidate is `34a0401f30fc9cdbd4b22f138c7156533914eec6`.
+Candidate work is stopped at the user's direction. The local handoff commit is
+separate from that source/evidence commit.
+
+C67 is accepted on the scoped live Windows x64 native-printing workflow. The
+isolated Next app printed the PowerPoint Shortcuts catalog fixture through the
+native print dialog to Microsoft Print to PDF. The reviewed output is a
+three-page A4 PDF. See the [C67 evidence package](../captures/next-c67-native-print-computer-use-20261203-r1/README.md).
+No physical printer was tested.
+
+C68 Speaking Evaluation PowerPoint handoff remains open. Resume with the
+generated Speaking Evaluation fixture at
+`docs/qt-rewrite/visual-baseline/release/large-speaking-evaluation-boundary/generated-large-speaking-evaluation.tps`;
+use the current-source ClassMngr exporter, then prove that the exporter created
+the PowerPoint process and inspect the resulting deck in that process.
+
+C70 browser/Explorer handlers remain open. Resume by observing the default
+browser identity, a unique HTTPS navigation, and the full path of an isolated
+Explorer folder opened through the current-source adapter. Use a Windows
+browser session that supports URL-policy observation before attempting the
+browser gate.
+
+C77 and C78 remain accepted on their scoped Windows x64 criteria. C71-C76
+remain open for their required platform/runtime evidence. Phase 9 remains
+incomplete, and Phase 10's cross-platform exit gate remains open. See the
+[Phase 10 handoff](../plans/qt-rewrite-heavy-route-plan/Phase-10-Computer-Use-Handoff-2026-12-03.md),
+[plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md),
+and [current slice tracker](../plans/qt-rewrite-heavy-route-plan/Current-Slice-Batches.md).
+
+No builds or tests were run for this documentation handoff.
+
 ## Handoff - Phase 10 macOS continuation - 2026-12-02
 
 Deployment ID: `phase10-cu-20261202`; route: Heavy; branch: `Qt-Rewrite`.
