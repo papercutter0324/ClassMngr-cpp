@@ -9,8 +9,10 @@ C67 is accepted on its scoped live Windows x64 native-printing workflow. See
 the [C67 evidence package](../captures/next-c67-native-print-computer-use-20261203-r1/README.md).
 
 C68 Speaking Evaluation PowerPoint handoff and C70 browser/Explorer handlers
-remain open. Their acceptance gates and resume steps are in the [Computer Use
-handoff](../plans/qt-rewrite-heavy-route-plan/Phase-10-Computer-Use-Handoff-2026-12-03.md).
+are accepted on their scoped live Windows x64 criteria. See the [C68 evidence
+package](../captures/next-c68-speaking-evaluation-powerpoint-20261204/README.md),
+[C70 evidence package](../captures/next-c70-windows-default-handlers-20261204/README.md),
+and [Phase 10 Computer Use handoff](../plans/qt-rewrite-heavy-route-plan/Phase-10-Computer-Use-Handoff-2026-12-03.md).
 C77 and C78 remain accepted on their scoped Windows x64 criteria. C71-C76 still
 need their specified runtime/platform evidence. Phase 9 is incomplete and
 Phase 10's cross-platform exit gate remains open. See the [Phase 10 plan](../plans/qt-rewrite-heavy-route-plan/11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity.md)

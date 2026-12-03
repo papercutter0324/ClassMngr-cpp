@@ -4,6 +4,27 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-04 - C68 and C70 live Windows workflows accepted
+
+C68 passed on the current-source isolated Windows x64 workflow. The standard
+Debug target `ClassMngrSpeakingEvalBatchReportServiceTests` built, and the
+focused `windowsPowerPointScriptUsesMsoTriStateValues` QtTest passed. The
+PowerPoint handoff used Office `MsoTriState` values, kept the owned app visible,
+opened the report window, and retried only `RPC_E_CALL_REJECTED` during `Quit`.
+The app showed “Reports created successfully”; the ZIP contains 25 non-empty
+PDFs from StudentAA through StudentAY. Archive size is 6,109,759 bytes and
+SHA-256 is `B3FE8C0C7E3DAEB87F103156EBCB86C732582767B4D9C43F5B797FA861EBA4E7`.
+See the [C68 evidence package](../../captures/next-c68-speaking-evaluation-powerpoint-20261204/README.md).
+
+C70 passed on the current-source Windows x64 workflow through the production
+Qt URL/folder adapter. A loopback HTTP listener received the unique request
+with a Firefox user-agent; the unique HTTPS URL opened in Firefox; and Explorer
+showed the full path of the isolated proof folder. See the
+[C70 evidence package](../../captures/next-c70-windows-default-handlers-20261204/README.md).
+
+C68 and C70 are accepted on these scoped Windows criteria only. Phase 10
+remains in progress; C71-C76 and the broader exit gate remain outstanding.
+
 ### 2026-12-03 - C67 live native printing accepted
 
 C67 is accepted on the live current-source Windows x64 print workflow. The

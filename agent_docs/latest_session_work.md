@@ -1,5 +1,18 @@
 # Latest Session Work
 
+## C68 and C70 Windows Computer Use completion - 2026-12-04
+
+C68 and C70 passed their scoped live Windows x64 workflows. C68 used the
+current-source isolated ClassMngr exporter and produced a 25-PDF ZIP through a
+visible owned PowerPoint handoff. Its focused Windows x64 QtTest passed. C70
+used the current-source Qt URL/folder adapter to open unique HTTP and HTTPS
+targets in Firefox and a proof directory in Explorer with its full path
+visible. See the [C68 evidence package](../captures/next-c68-speaking-evaluation-powerpoint-20261204/README.md)
+and [C70 evidence package](../captures/next-c70-windows-default-handlers-20261204/README.md).
+
+Phase 10 remains incomplete: C71-C76 and the cross-platform exit gate remain
+open. Phase 9 also remains incomplete.
+
 ## Handoff - Phase 10 Computer Use candidates - 2026-12-03
 
 Deployment ID: `phase10-cu-handoff-20261203`; route: Heavy; branch: `Qt-Rewrite`.
@@ -13,17 +26,15 @@ native print dialog to Microsoft Print to PDF. The reviewed output is a
 three-page A4 PDF. See the [C67 evidence package](../captures/next-c67-native-print-computer-use-20261203-r1/README.md).
 No physical printer was tested.
 
-C68 Speaking Evaluation PowerPoint handoff remains open. Resume with the
-generated Speaking Evaluation fixture at
+At the time of this 2026-12-03 handoff, C68 Speaking Evaluation PowerPoint
+handoff remained open. The 2026-12-04 follow-up above records its completion.
+The retry used the generated Speaking Evaluation fixture at
 `docs/qt-rewrite/visual-baseline/release/large-speaking-evaluation-boundary/generated-large-speaking-evaluation.tps`;
-use the current-source ClassMngr exporter, then prove that the exporter created
-the PowerPoint process and inspect the resulting deck in that process.
+the current-source exporter completed the handoff described in the linked
+C68 evidence package.
 
-C70 browser/Explorer handlers remain open. Resume by observing the default
-browser identity, a unique HTTPS navigation, and the full path of an isolated
-Explorer folder opened through the current-source adapter. Use a Windows
-browser session that supports URL-policy observation before attempting the
-browser gate.
+C70 browser/Explorer handlers were also open at the time of this handoff.
+The 2026-12-04 update above records the unique URL and folder observations.
 
 C77 and C78 remain accepted on their scoped Windows x64 criteria. C71-C76
 remain open for their required platform/runtime evidence. Phase 9 remains
