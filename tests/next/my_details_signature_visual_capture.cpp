@@ -13,6 +13,7 @@
 #include "next/ui/page_host.h"
 
 #include <QApplication>
+#include <QCoreApplication>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
@@ -27,12 +28,17 @@
 #include <QLineEdit>
 #include <QLocale>
 #include <QPushButton>
+#include <QProcess>
+#include <QSaveFile>
 #include <QTabBar>
 #include <QTemporaryDir>
 #include <QTranslator>
 
+#include <algorithm>
+#include <array>
 #include <memory>
 #include <optional>
+#include <set>
 #include <string>
 #include <utility>
 
@@ -511,20 +517,175 @@ bool captureNext(
 
 } // namespace
 
-int main(int argc, char* argv[])
+namespace
 {
-    QApplication application(argc, argv);
-    QApplication::setStyle(QStringLiteral("Fusion"));
-    if (argc != 2)
+struct LocaleThemePair final
+{
+    QString locale;
+    QString theme;
+};
+
+const std::array<LocaleThemePair, 4>& localeThemePairs()
+{
+    static const std::array<LocaleThemePair, 4> pairs{{
+        {QStringLiteral("en_US"), QStringLiteral("light")},
+        {QStringLiteral("en_US"), QStringLiteral("dark")},
+        {QStringLiteral("ko_KR"), QStringLiteral("light")},
+        {QStringLiteral("ko_KR"), QStringLiteral("dark")}
+    }};
+    return pairs;
+}
+
+QString pairName(const LocaleThemePair& pair)
+{
+    return pair.locale + QLatin1Char('-') + pair.theme;
+}
+
+QString captureFileName(
+    const QString& variant,
+    const LocaleThemePair& pair,
+    const QString& mode
+    )
+{
+    return QStringLiteral("%1_%2-%3_%4.png")
+        .arg(variant, pair.locale, pair.theme, mode);
+}
+
+QStringList expectedPairFileNames(const LocaleThemePair& pair)
+{
+    QStringList names;
+    for (const QString& mode : {QStringLiteral("image"), QStringLiteral("type")})
     {
-        qCritical("Usage: ClassMngrMyDetailsSignatureVisualCapture OUTPUT_DIR");
+        for (const QString& variant : {
+                 QStringLiteral("legacy"), QStringLiteral("next")})
+        {
+            names.append(captureFileName(variant, pair, mode));
+        }
+    }
+    return names;
+}
+
+bool isSupportedPair(const LocaleThemePair& pair)
+{
+    return std::any_of(localeThemePairs().cbegin(), localeThemePairs().cend(),
+                       [&pair](const LocaleThemePair& supported) {
+                           return supported.locale == pair.locale
+                               && supported.theme == pair.theme;
+                       });
+}
+
+bool writeJsonAtomically(const QString& path, const QJsonObject& object)
+{
+    QSaveFile file(path);
+    const QByteArray bytes = QJsonDocument(object).toJson(QJsonDocument::Indented);
+    return file.open(QIODevice::WriteOnly)
+        && file.write(bytes) == bytes.size()
+        && file.commit();
+}
+
+bool readJsonObject(const QString& path, QJsonObject* object, QString* error)
+{
+    QFile file(path);
+    if (!object || !file.open(QIODevice::ReadOnly))
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Could not read pair manifest: %1").arg(path);
+        }
+        return false;
+    }
+    QJsonParseError parseError;
+    const QJsonDocument document = QJsonDocument::fromJson(file.readAll(), &parseError);
+    if (parseError.error != QJsonParseError::NoError || !document.isObject())
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Invalid pair manifest %1: %2")
+                .arg(path, parseError.errorString());
+        }
+        return false;
+    }
+    *object = document.object();
+    return true;
+}
+
+bool registerSignaturePreviewFonts(
+    const QString& resourceRoot,
+    QJsonArray* fonts,
+    QString* error
+    )
+{
+    if (!fonts)
+    {
+        return false;
+    }
+    for (const QString& font : {
+             QStringLiteral("DancingScript-wght.ttf"),
+             QStringLiteral("GreatVibes-Regular.ttf"),
+             QStringLiteral("Caveat-wght.ttf"),
+             QStringLiteral("JustAnotherHand-Regular.ttf")
+         })
+    {
+        const QString path = QDir(resourceRoot).filePath(
+            QStringLiteral("assets/fonts/") + font);
+        if (!QFile::exists(path))
+        {
+            if (error)
+            {
+                *error = QStringLiteral("Missing signature preview font: %1").arg(path);
+            }
+            return false;
+        }
+        const int fontId = QFontDatabase::addApplicationFont(path);
+        if (fontId < 0)
+        {
+            if (error)
+            {
+                *error = QStringLiteral("Could not register signature preview font: %1")
+                    .arg(path);
+            }
+            return false;
+        }
+        const QStringList families = QFontDatabase::applicationFontFamilies(fontId);
+        if (families.isEmpty())
+        {
+            if (error)
+            {
+                *error = QStringLiteral("Registered signature font has no family: %1")
+                    .arg(path);
+            }
+            return false;
+        }
+        fonts->append(QJsonObject{
+            {QStringLiteral("file"), font},
+            {QStringLiteral("family"), families.first()}
+        });
+    }
+    return true;
+}
+
+int runPairWorker(
+    int argc,
+    char* argv[],
+    const QString& locale,
+    const QString& theme,
+    const QString& requestedOutputDirectory
+    )
+{
+    const LocaleThemePair pair{locale, theme};
+    if (!isSupportedPair(pair))
+    {
+        qCritical("Invalid internal locale/theme pair");
         return 2;
     }
+
+    QApplication application(argc, argv);
+    QApplication::setStyle(QStringLiteral("Fusion"));
     QDir::setCurrent(QStringLiteral(CLASSMNGR_SOURCE_DIR));
-    const QString outputDirectory = QString::fromLocal8Bit(argv[1]);
+    const QString outputDirectory = QFileInfo(requestedOutputDirectory).absoluteFilePath();
     if (!QDir().mkpath(outputDirectory))
     {
-        qCritical("Could not create capture output directory");
+        qCritical().noquote() << "Could not create pair staging directory:" << outputDirectory;
         return 2;
     }
 
@@ -543,36 +704,11 @@ int main(int argc, char* argv[])
         preferencesRead, preferencesPersist);
 
     QJsonArray signatureFonts;
-    for (const QString& font : {
-             QStringLiteral("DancingScript-wght.ttf"),
-             QStringLiteral("GreatVibes-Regular.ttf"),
-             QStringLiteral("Caveat-wght.ttf"),
-             QStringLiteral("JustAnotherHand-Regular.ttf")
-         })
+    QString error;
+    if (!registerSignaturePreviewFonts(resourceRoot, &signatureFonts, &error))
     {
-        const QString path = QDir(resourceRoot).filePath(
-            QStringLiteral("assets/fonts/") + font);
-        if (!QFile::exists(path))
-        {
-            qCritical().noquote() << "Missing signature preview font:" << path;
-            return 1;
-        }
-        const int fontId = QFontDatabase::addApplicationFont(path);
-        if (fontId < 0)
-        {
-            qCritical().noquote() << "Could not register signature preview font:" << path;
-            return 1;
-        }
-        const QStringList families = QFontDatabase::applicationFontFamilies(fontId);
-        if (families.isEmpty())
-        {
-            qCritical().noquote() << "Registered signature font has no family:" << path;
-            return 1;
-        }
-        signatureFonts.append(QJsonObject{
-            {QStringLiteral("file"), font},
-            {QStringLiteral("family"), families.first()}
-        });
+        qCritical().noquote() << error;
+        return 1;
     }
 
     QTemporaryDir temporaryDirectory;
@@ -583,129 +719,509 @@ int main(int argc, char* argv[])
     }
     const QString databasePath = temporaryDirectory.filePath(
         QStringLiteral("my-details-signature.tps"));
-    QString error;
     if (!seedWorkspace(databasePath, &error))
     {
         qCritical().noquote() << error;
         return 1;
     }
 
+    QLocale::setDefault(locale == QStringLiteral("ko_KR")
+        ? QLocale(QLocale::Korean, QLocale::SouthKorea)
+        : QLocale(QLocale::English, QLocale::UnitedStates));
+    FontManager::applyGlobalFont(application, locale);
+    const QString expectedFontFamily = locale == QStringLiteral("ko_KR")
+        ? QStringLiteral("Pretendard") : QStringLiteral("Inter");
+    const QString resolvedApplicationFontFamily =
+        resolvedRegisteredFontFamily(application.font());
+    if (resolvedApplicationFontFamily.isEmpty()
+        || !resolvedApplicationFontFamily.contains(
+            expectedFontFamily, Qt::CaseInsensitive))
+    {
+        qCritical().noquote() << "Capture font did not resolve to"
+                              << expectedFontFamily << ":"
+                              << resolvedApplicationFontFamily;
+        return 1;
+    }
+    const bool supportsHangul =
+        QFontMetrics(application.font()).inFont(QChar(0xD55C));
+    if (locale == QStringLiteral("ko_KR") && !supportsHangul)
+    {
+        qCritical("Korean capture font does not support the Hangul sample glyph.");
+        return 1;
+    }
+    const QJsonObject captureFontFamily{
+        {QStringLiteral("locale"), locale},
+        {QStringLiteral("configuredFamily"), application.font().family()},
+        {QStringLiteral("resolvedFamily"), resolvedApplicationFontFamily},
+        {QStringLiteral("supportsHangul"), supportsHangul}
+    };
+
+    const QString stylesheet = readText(QDir(resourceRoot).filePath(
+        QStringLiteral("assets/styles/%1.qss").arg(theme)));
+    if (stylesheet.isEmpty())
+    {
+        qCritical().noquote() << "Missing theme stylesheet for" << theme;
+        return 1;
+    }
+    application.setStyleSheet(stylesheet);
+    QTranslator translator;
+    bool installed = false;
+    if (locale == QStringLiteral("ko_KR"))
+    {
+        const QString translationDirectory = QFileInfo(
+            QString::fromUtf8(CLASSMNGR_NEXT_TEST_RESOURCE_CATALOG)
+            ).absolutePath() + QStringLiteral("/assets/translations");
+        if (!translator.load(QDir(translationDirectory).filePath(
+                QStringLiteral("ClassMngr_ko_KR.qm")))
+            || !application.installTranslator(&translator))
+        {
+            qCritical("Could not install Korean translation");
+            return 1;
+        }
+        installed = true;
+    }
+
     PlatformProcessMemorySnapshotProvider memoryProvider;
     QJsonArray captures;
-    QJsonArray captureFontFamilies;
-    for (const auto& [locale, theme] : {
-             std::pair{QStringLiteral("en_US"), QStringLiteral("light")},
-             std::pair{QStringLiteral("en_US"), QStringLiteral("dark")},
-             std::pair{QStringLiteral("ko_KR"), QStringLiteral("light")},
-             std::pair{QStringLiteral("ko_KR"), QStringLiteral("dark")}
-         })
+    for (const QString& mode : {QStringLiteral("image"), QStringLiteral("type")})
     {
-        QLocale::setDefault(locale == QStringLiteral("ko_KR")
-            ? QLocale(QLocale::Korean, QLocale::SouthKorea)
-            : QLocale(QLocale::English, QLocale::UnitedStates));
-        FontManager::applyGlobalFont(application, locale);
-        const QString expectedFontFamily = locale == QStringLiteral("ko_KR")
-            ? QStringLiteral("Pretendard") : QStringLiteral("Inter");
-        const QString resolvedApplicationFontFamily =
-            resolvedRegisteredFontFamily(application.font());
-        if (resolvedApplicationFontFamily.isEmpty()
-            || !resolvedApplicationFontFamily.contains(
-                expectedFontFamily, Qt::CaseInsensitive))
+        for (const QString& variant : {
+                 QStringLiteral("legacy"), QStringLiteral("next")})
         {
-            qCritical().noquote() << "Capture font did not resolve to"
-                                  << expectedFontFamily << ":"
-                                  << resolvedApplicationFontFamily;
-            return 1;
-        }
-        const bool supportsHangul =
-            QFontMetrics(application.font()).inFont(QChar(0xD55C));
-        if (locale == QStringLiteral("ko_KR") && !supportsHangul)
-        {
-            qCritical("Korean capture font does not support the Hangul sample glyph.");
-            return 1;
-        }
-        captureFontFamilies.append(QJsonObject{
-            {QStringLiteral("locale"), locale},
-            {QStringLiteral("configuredFamily"), application.font().family()},
-            {QStringLiteral("resolvedFamily"), resolvedApplicationFontFamily},
-            {QStringLiteral("supportsHangul"), supportsHangul}
-        });
-
-        const QString stylesheet = readText(QDir(resourceRoot).filePath(
-            QStringLiteral("assets/styles/%1.qss").arg(theme)));
-        if (stylesheet.isEmpty())
-        {
-            qCritical().noquote() << "Missing theme stylesheet for" << theme;
-            return 1;
-        }
-        application.setStyleSheet(stylesheet);
-        QTranslator translator;
-        bool installed = false;
-        if (locale == QStringLiteral("ko_KR"))
-        {
-            const QString translationDirectory = QFileInfo(
-                QString::fromUtf8(CLASSMNGR_NEXT_TEST_RESOURCE_CATALOG)
-                ).absolutePath() + QStringLiteral("/assets/translations");
-            if (!translator.load(QDir(translationDirectory).filePath(
-                    QStringLiteral("ClassMngr_ko_KR.qm")))
-                || !application.installTranslator(&translator))
+            const QString fileName = captureFileName(variant, pair, mode);
+            const QString path = QDir(outputDirectory).filePath(fileName);
+            CaptureMemory memory;
+            const bool saved = variant == QStringLiteral("legacy")
+                ? captureLegacy(databasePath, mode, path, memoryProvider,
+                                &memory, &error)
+                : captureNext(loader, preferences, databasePath, mode, path,
+                              memoryProvider, &memory, &error);
+            if (!saved)
             {
-                qCritical("Could not install Korean translation");
+                qCritical().noquote() << error << "(" << path << ")";
                 return 1;
             }
-            installed = true;
+            captures.append(QJsonObject{
+                {QStringLiteral("variant"), variant},
+                {QStringLiteral("locale"), locale},
+                {QStringLiteral("theme"), theme},
+                {QStringLiteral("signatureMode"), mode},
+                {QStringLiteral("file"), fileName},
+                {QStringLiteral("width"), Viewport.width()},
+                {QStringLiteral("height"), Viewport.height()},
+                {QStringLiteral("applicationFontFamily"),
+                 application.font().family()},
+                {QStringLiteral("resolvedApplicationFontFamily"),
+                 resolvedApplicationFontFamily},
+                {QStringLiteral("supportsHangul"), supportsHangul},
+                {QStringLiteral("previewHasVisibleSignature"),
+                 memory.previewHasVisibleSignature},
+                {QStringLiteral("footerHiddenWhileClean"),
+                 memory.footerHiddenWhileClean},
+                {QStringLiteral("footerHiddenWhileDirty"),
+                 memory.footerHiddenWhileDirty},
+                {QStringLiteral("manualSaveButtonAbsent"),
+                 memory.manualSaveButtonAbsent},
+                {QStringLiteral("memory"), QJsonObject{
+                     {QStringLiteral("before"), memoryJson(memory.before)},
+                     {QStringLiteral("rendered"), memoryJson(memory.rendered)},
+                     {QStringLiteral("afterCleanup"), memoryJson(memory.cleaned)}}}
+            });
+        }
+    }
+    if (installed)
+    {
+        application.removeTranslator(&translator);
+    }
+
+    const QJsonObject pairManifest{
+        {QStringLiteral("locale"), locale},
+        {QStringLiteral("theme"), theme},
+        {QStringLiteral("applicationFontFamily"), captureFontFamily},
+        {QStringLiteral("signaturePreviewFonts"), signatureFonts},
+        {QStringLiteral("captures"), captures}
+    };
+    if (!writeJsonAtomically(
+            QDir(outputDirectory).filePath(QStringLiteral("pair-manifest.json")),
+            pairManifest))
+    {
+        qCritical("Could not write pair capture manifest");
+        return 1;
+    }
+    qInfo().noquote() << "Captured pair" << pairName(pair) << "in" << outputDirectory;
+    return 0;
+}
+
+bool jsonArrayMatches(const QJsonArray& left, const QJsonArray& right)
+{
+    return QJsonDocument(left).toJson(QJsonDocument::Compact)
+        == QJsonDocument(right).toJson(QJsonDocument::Compact);
+}
+
+bool validatePairArtifact(
+    const LocaleThemePair& pair,
+    const QString& pairDirectory,
+    QJsonArray* signatureFonts,
+    QJsonArray* captures,
+    QJsonObject* captureFontFamily,
+    QString* error
+    )
+{
+    const QString pairManifestPath = QDir(pairDirectory).filePath(
+        QStringLiteral("pair-manifest.json"));
+    QJsonObject result;
+    if (!readJsonObject(pairManifestPath, &result, error))
+    {
+        return false;
+    }
+    if (result.value(QStringLiteral("locale")).toString() != pair.locale
+        || result.value(QStringLiteral("theme")).toString() != pair.theme)
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Worker manifest pair does not match %1")
+                .arg(pairName(pair));
+        }
+        return false;
+    }
+
+    const QJsonObject fontFamily = result.value(
+        QStringLiteral("applicationFontFamily")).toObject();
+    const QString expectedFamily = pair.locale == QStringLiteral("ko_KR")
+        ? QStringLiteral("Pretendard") : QStringLiteral("Inter");
+    const QString configuredFamily = fontFamily.value(
+        QStringLiteral("configuredFamily")).toString();
+    const QString resolvedFamily = fontFamily.value(
+        QStringLiteral("resolvedFamily")).toString();
+    if (fontFamily.value(QStringLiteral("locale")).toString() != pair.locale
+        || configuredFamily.isEmpty()
+        || resolvedFamily.isEmpty()
+        || !resolvedFamily.contains(expectedFamily, Qt::CaseInsensitive)
+        || !fontFamily.value(QStringLiteral("supportsHangul")).isBool()
+        || (pair.locale == QStringLiteral("ko_KR")
+            && !fontFamily.value(QStringLiteral("supportsHangul")).toBool()))
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Invalid font metadata for %1")
+                .arg(pairName(pair));
+        }
+        return false;
+    }
+
+    const QJsonArray fonts = result.value(
+        QStringLiteral("signaturePreviewFonts")).toArray();
+    if (fonts.size() != 4)
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Invalid signature font metadata for %1")
+                .arg(pairName(pair));
+        }
+        return false;
+    }
+    for (const QJsonValue& fontValue : fonts)
+    {
+        const QJsonObject font = fontValue.toObject();
+        if (font.value(QStringLiteral("file")).toString().isEmpty()
+            || font.value(QStringLiteral("family")).toString().isEmpty())
+        {
+            if (error)
+            {
+                *error = QStringLiteral("Incomplete signature font metadata for %1")
+                    .arg(pairName(pair));
+            }
+            return false;
+        }
+    }
+    if (!signatureFonts)
+    {
+        return false;
+    }
+    if (signatureFonts->isEmpty())
+    {
+        *signatureFonts = fonts;
+    }
+    else if (!jsonArrayMatches(*signatureFonts, fonts))
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Signature font metadata differs for %1")
+                .arg(pairName(pair));
+        }
+        return false;
+    }
+
+    const QJsonArray pairCaptures = result.value(QStringLiteral("captures")).toArray();
+    const QStringList expectedFiles = expectedPairFileNames(pair);
+    if (pairCaptures.size() != expectedFiles.size())
+    {
+        if (error)
+        {
+            *error = QStringLiteral("Expected four captures for %1")
+                .arg(pairName(pair));
+        }
+        return false;
+    }
+    for (qsizetype index = 0; index < pairCaptures.size(); ++index)
+    {
+        const QJsonObject capture = pairCaptures.at(index).toObject();
+        const QString fileName = capture.value(QStringLiteral("file")).toString();
+        const QString expectedFile = expectedFiles.at(index);
+        const QString expectedVariant = index % 2 == 0
+            ? QStringLiteral("legacy") : QStringLiteral("next");
+        const QString expectedMode = index < 2
+            ? QStringLiteral("image") : QStringLiteral("type");
+        const bool isNext = expectedVariant == QStringLiteral("next");
+        const QJsonValue previewVisible = capture.value(
+            QStringLiteral("previewHasVisibleSignature"));
+        if (fileName != expectedFile
+            || capture.value(QStringLiteral("variant")).toString() != expectedVariant
+            || capture.value(QStringLiteral("signatureMode")).toString() != expectedMode
+            || capture.value(QStringLiteral("locale")).toString() != pair.locale
+            || capture.value(QStringLiteral("theme")).toString() != pair.theme
+            || capture.value(QStringLiteral("width")).toInt() != Viewport.width()
+            || capture.value(QStringLiteral("height")).toInt() != Viewport.height()
+            || capture.value(QStringLiteral("applicationFontFamily")).toString()
+                != configuredFamily
+            || capture.value(QStringLiteral("resolvedApplicationFontFamily")).toString()
+                != resolvedFamily
+            || capture.value(QStringLiteral("supportsHangul")).toBool()
+                != fontFamily.value(QStringLiteral("supportsHangul")).toBool()
+            || !previewVisible.isBool() || !previewVisible.toBool()
+            || capture.value(QStringLiteral("footerHiddenWhileClean")).toBool() != isNext
+            || capture.value(QStringLiteral("footerHiddenWhileDirty")).toBool() != isNext
+            || capture.value(QStringLiteral("manualSaveButtonAbsent")).toBool() != isNext)
+        {
+            if (error)
+            {
+                *error = QStringLiteral("Invalid capture metadata for %1")
+                    .arg(fileName.isEmpty() ? expectedFile : fileName);
+            }
+            return false;
         }
 
-        for (const QString& mode : {QStringLiteral("image"), QStringLiteral("type")})
+        const QJsonObject memory = capture.value(QStringLiteral("memory")).toObject();
+        const QStringList metricKeys{
+            QStringLiteral("available"), QStringLiteral("platform"),
+            QStringLiteral("workingSetBytes"), QStringLiteral("peakWorkingSetBytes"),
+            QStringLiteral("privateUsageBytes"), QStringLiteral("privateWorkingSetBytes"),
+            QStringLiteral("handleCount"), QStringLiteral("threadCount"),
+            QStringLiteral("capturedAt")
+        };
+        for (const QString& stage : {QStringLiteral("before"),
+                                     QStringLiteral("rendered"),
+                                     QStringLiteral("afterCleanup")})
         {
-            for (const QString& variant : {
-                     QStringLiteral("legacy"), QStringLiteral("next")})
+            const QJsonObject metrics = memory.value(stage).toObject();
+            if (metrics.isEmpty())
             {
-                const QString fileName = QStringLiteral("%1_%2-%3_%4.png")
-                    .arg(variant, locale, theme, mode);
-                const QString path = QDir(outputDirectory).filePath(fileName);
-                CaptureMemory memory;
-                const bool saved = variant == QStringLiteral("legacy")
-                    ? captureLegacy(databasePath, mode, path, memoryProvider,
-                                    &memory, &error)
-                    : captureNext(loader, preferences, databasePath, mode, path,
-                                  memoryProvider, &memory, &error);
-                if (!saved)
+                if (error)
                 {
-                    qCritical().noquote() << error << "(" << path << ")";
-                    return 1;
+                    *error = QStringLiteral("Missing %1 memory metrics for %2")
+                        .arg(stage, expectedFile);
                 }
-                captures.append(QJsonObject{
-                    {QStringLiteral("variant"), variant},
-                    {QStringLiteral("locale"), locale},
-                    {QStringLiteral("theme"), theme},
-                    {QStringLiteral("signatureMode"), mode},
-                    {QStringLiteral("file"), fileName},
-                    {QStringLiteral("width"), Viewport.width()},
-                    {QStringLiteral("height"), Viewport.height()},
-                    {QStringLiteral("applicationFontFamily"),
-                     application.font().family()},
-                    {QStringLiteral("resolvedApplicationFontFamily"),
-                     resolvedApplicationFontFamily},
-                    {QStringLiteral("supportsHangul"), supportsHangul},
-                    {QStringLiteral("previewHasVisibleSignature"),
-                     memory.previewHasVisibleSignature},
-                    {QStringLiteral("footerHiddenWhileClean"),
-                     memory.footerHiddenWhileClean},
-                    {QStringLiteral("footerHiddenWhileDirty"),
-                     memory.footerHiddenWhileDirty},
-                    {QStringLiteral("manualSaveButtonAbsent"),
-                     memory.manualSaveButtonAbsent},
-                    {QStringLiteral("memory"), QJsonObject{
-                         {QStringLiteral("before"), memoryJson(memory.before)},
-                         {QStringLiteral("rendered"), memoryJson(memory.rendered)},
-                         {QStringLiteral("afterCleanup"), memoryJson(memory.cleaned)}}}
-                });
+                return false;
+            }
+            for (const QString& key : metricKeys)
+            {
+                if (!metrics.contains(key))
+                {
+                    if (error)
+                    {
+                        *error = QStringLiteral("Missing %1.%2 metric for %3")
+                            .arg(stage, key, expectedFile);
+                    }
+                    return false;
+                }
             }
         }
-        if (installed)
+        const QImage image(QDir(pairDirectory).filePath(fileName));
+        if (image.isNull() || image.size() != Viewport || !hasVisibleContent(image))
         {
-            application.removeTranslator(&translator);
+            if (error)
+            {
+                *error = QStringLiteral("Invalid staged capture image: %1")
+                    .arg(expectedFile);
+            }
+            return false;
+        }
+    }
+
+    if (captures)
+    {
+        *captures = pairCaptures;
+    }
+    if (captureFontFamily)
+    {
+        *captureFontFamily = fontFamily;
+    }
+    return true;
+}
+
+bool copyFileAtomically(const QString& sourcePath, const QString& destinationPath)
+{
+    QFile source(sourcePath);
+    if (!source.open(QIODevice::ReadOnly))
+    {
+        return false;
+    }
+    const QByteArray bytes = source.readAll();
+    QSaveFile destination(destinationPath);
+    return destination.open(QIODevice::WriteOnly)
+        && destination.write(bytes) == bytes.size()
+        && destination.commit();
+}
+
+bool writePairLog(
+    const QString& path,
+    const QString& pairLabel,
+    const QByteArray& output,
+    const QString& status
+    )
+{
+    QFile file(path);
+    if (!file.open(QIODevice::WriteOnly | QIODevice::Truncate | QIODevice::Text))
+    {
+        return false;
+    }
+    const QByteArray header = QStringLiteral("Pair: %1\nStatus: %2\n\n")
+        .arg(pairLabel, status).toUtf8();
+    return file.write(header) == header.size()
+        && file.write(output) == output.size();
+}
+
+int runCoordinator(const QString& requestedOutputDirectory)
+{
+    QDir::setCurrent(QStringLiteral(CLASSMNGR_SOURCE_DIR));
+    const QString outputDirectory = QFileInfo(requestedOutputDirectory).absoluteFilePath();
+    if (!QDir().mkpath(outputDirectory))
+    {
+        qCritical().noquote() << "Could not create capture output directory:" << outputDirectory;
+        return 2;
+    }
+
+    QTemporaryDir stagingRoot(QDir(outputDirectory).filePath(
+        QStringLiteral(".my-details-signature-capture-XXXXXX")));
+    if (!stagingRoot.isValid())
+    {
+        qCritical("Could not create capture staging directory");
+        return 1;
+    }
+    stagingRoot.setAutoRemove(false);
+    const QString stagingPath = stagingRoot.path();
+
+    QJsonArray captures;
+    QJsonArray captureFontFamilies;
+    QJsonArray signatureFonts;
+    QStringList allExpectedFiles;
+    for (const LocaleThemePair& pair : localeThemePairs())
+    {
+        const QString pairDirectory = QDir(stagingPath).filePath(pairName(pair));
+        if (!QDir().mkpath(pairDirectory))
+        {
+            qCritical().noquote() << "Could not create pair staging directory:"
+                                  << pairDirectory;
+            return 1;
+        }
+
+        QProcess process;
+        process.setProcessChannelMode(QProcess::MergedChannels);
+        process.setProgram(QCoreApplication::applicationFilePath());
+        process.setArguments({QStringLiteral("--capture-pair"), pair.locale,
+                              pair.theme, pairDirectory});
+        process.start();
+        QString status;
+        QByteArray workerOutput;
+        bool processSucceeded = false;
+        if (!process.waitForStarted())
+        {
+            status = QStringLiteral("could not start: %1").arg(process.errorString());
+        }
+        else if (!process.waitForFinished(-1))
+        {
+            status = QStringLiteral("did not finish: %1").arg(process.errorString());
+            process.kill();
+            process.waitForFinished();
+            workerOutput = process.readAllStandardOutput();
+        }
+        else
+        {
+            workerOutput = process.readAllStandardOutput();
+            processSucceeded = process.exitStatus() == QProcess::NormalExit
+                && process.exitCode() == 0;
+            status = process.exitStatus() == QProcess::NormalExit
+                ? QStringLiteral("exit code %1").arg(process.exitCode())
+                : QStringLiteral("terminated abnormally");
+        }
+
+        const QString logPath = QDir(pairDirectory).filePath(QStringLiteral("worker.log"));
+        const bool logWritten = writePairLog(logPath, pairName(pair), workerOutput, status);
+        const bool pairManifestExists = QFile::exists(QDir(pairDirectory).filePath(
+            QStringLiteral("pair-manifest.json")));
+        if (!processSucceeded || !logWritten || !pairManifestExists)
+        {
+            qCritical().noquote() << "Capture worker failed for" << pairName(pair)
+                                  << "(" << status << "); staging and logs retained at"
+                                  << stagingPath;
+            return process.exitCode() > 0 ? process.exitCode() : 1;
+        }
+
+        QJsonArray pairCaptures;
+        QJsonObject fontFamily;
+        QString error;
+        if (!validatePairArtifact(pair, pairDirectory, &signatureFonts,
+                                  &pairCaptures, &fontFamily, &error))
+        {
+            qCritical().noquote() << "Capture worker output failed validation for"
+                                  << pairName(pair) << ":" << error
+                                  << "; staging and logs retained at" << stagingPath;
+            return 1;
+        }
+        captureFontFamilies.append(fontFamily);
+        for (const QJsonValue& capture : pairCaptures)
+        {
+            captures.append(capture);
+        }
+        allExpectedFiles += expectedPairFileNames(pair);
+    }
+
+    std::set<QString> uniqueExpectedFiles;
+    for (const QString& fileName : allExpectedFiles)
+    {
+        uniqueExpectedFiles.insert(fileName);
+    }
+    if (allExpectedFiles.size() != 16 || uniqueExpectedFiles.size() != 16
+        || captures.size() != 16 || captureFontFamilies.size() != 4)
+    {
+        qCritical().noquote() << "Capture matrix did not produce 16 unique validated images;"
+                              << "staging retained at" << stagingPath;
+        return 1;
+    }
+
+    for (const LocaleThemePair& pair : localeThemePairs())
+    {
+        const QString pairDirectory = QDir(stagingPath).filePath(pairName(pair));
+        for (const QString& fileName : expectedPairFileNames(pair))
+        {
+            if (!copyFileAtomically(QDir(pairDirectory).filePath(fileName),
+                                    QDir(outputDirectory).filePath(fileName)))
+            {
+                qCritical().noquote() << "Could not publish capture image" << fileName
+                                      << "; staging retained at" << stagingPath;
+                return 1;
+            }
+        }
+    }
+
+    for (const QString& fileName : allExpectedFiles)
+    {
+        const QImage image(QDir(outputDirectory).filePath(fileName));
+        if (image.isNull() || image.size() != Viewport || !hasVisibleContent(image))
+        {
+            qCritical().noquote() << "Published capture image failed validation:" << fileName
+                                  << "; staging retained at" << stagingPath;
+            return 1;
         }
     }
 
@@ -738,15 +1254,40 @@ int main(int argc, char* argv[])
              "Platform process snapshots measure the whole process and include Qt, legacy runtime, and loaded resources; they are comparative lifecycle observations, not a page-specific allocation budget.")},
         {QStringLiteral("captures"), captures}
     };
-    QFile manifestFile(QDir(outputDirectory).filePath(QStringLiteral("manifest.json")));
-    if (!manifestFile.open(QIODevice::WriteOnly | QIODevice::Truncate)
-        || manifestFile.write(QJsonDocument(manifest).toJson(
-               QJsonDocument::Indented)) < 0)
+    if (!writeJsonAtomically(
+            QDir(outputDirectory).filePath(QStringLiteral("manifest.json")), manifest))
     {
-        qCritical("Could not write capture manifest");
+        qCritical().noquote() << "Could not publish complete capture manifest; staging retained at"
+                              << stagingPath;
         return 1;
     }
     qInfo().noquote() << "Captured My Details and Signature surfaces in"
                       << outputDirectory;
+    QDir(stagingPath).removeRecursively();
     return 0;
+}
+} // namespace
+
+int main(int argc, char* argv[])
+{
+    if (argc >= 2 && QString::fromLocal8Bit(argv[1]) == QStringLiteral("--capture-pair"))
+    {
+        if (argc != 5)
+        {
+            qCritical("Invalid internal capture worker arguments");
+            return 2;
+        }
+        const QString locale = QString::fromLocal8Bit(argv[2]);
+        const QString theme = QString::fromLocal8Bit(argv[3]);
+        const QString outputDirectory = QString::fromLocal8Bit(argv[4]);
+        return runPairWorker(argc, argv, locale, theme, outputDirectory);
+    }
+    if (argc != 2)
+    {
+        qCritical("Usage: ClassMngrMyDetailsSignatureVisualCapture OUTPUT_DIR");
+        return 2;
+    }
+    const QString outputDirectory = QString::fromLocal8Bit(argv[1]);
+    QCoreApplication application(argc, argv);
+    return runCoordinator(outputDirectory);
 }

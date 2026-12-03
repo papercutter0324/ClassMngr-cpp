@@ -4,6 +4,42 @@ Read the [Phase 10 plan](11-Phase-10-Visual-Behavioral-and-Cross-Platform-Parity
 for current status, requirements, and contracts. This file is the historical
 progress record for Phase 10; do not put dated progress updates in the plan.
 
+### 2026-12-03 - C74-C76 native macOS UI observation attempt blocked
+
+The requested native macOS observations for C74-C76 remain uncollected. The
+Computer Use app-state call rejected the executable path, then timed out on the
+`.app` bundle path. A Computer Use inventory showed the app stopped. The
+current-source app was prepared with an isolated temporary home/settings root
+and a disposable eight-class workspace; a Qt 6.12 path probe confirmed its
+QStandardPaths locations resolve inside that temporary root. Launching the
+original bundle with `/usr/bin/open -n` returned exit code 0, but no process
+remained. A temporary bundle copy with a unique ID and `LSEnvironment` passed
+plist validation; its Computer Use app-state call remained pending for over 15
+minutes and was interrupted. A final inventory and process check found no
+ClassMngrNext process. No screenshots were returned, no UI input or preference
+changes occurred, and no product/test source or build was changed.
+
+C74-C76 remain open for native macOS observations and their Windows ARM64 and
+Linux GCC rows. This is an unavailable observation, not a product failure.
+See the [2026-12-03 C74-C76 attempt package](../../captures/next-p10-macos-c74-76-ui-20261203/README.md)
+and isolated runtime receipt at
+`/private/tmp/phase10-c74-c76-macos-ui-20261203T063644Z-51039/setup-receipt.json`.
+
+A further user-directed retry used CUA_REPL against the isolated bundle. The
+app inventory showed the original app stopped; selecting the isolated bundle
+timed out with `Computer Use server error -10005: timeoutReached` after about
+20.5 seconds. No app state, screenshot, or UI input was obtained. A read-only
+process check at 2026-12-03 11:10:44 UTC found no `ClassMngrNext` process, so no
+cleanup was required. The native observations remain outstanding; see the
+same [attempt package](../../captures/next-p10-macos-c74-76-ui-20261203/README.md).
+
+A later user-directed retry checked for existing processes, then called
+Computer Use with the isolated bundle ID
+`com.PaperCloud.ClassMngrNext.IsolatedP10C7476`. The app was rejected as
+`Invalid app`; the inventory did not list the isolated copy. A read-only
+process check found no `ClassMngrNext` process. No UI state, screenshot, or
+input was obtained. C74-C76 remain open; see the same attempt package.
+
 ### 2026-12-03 - C67 live native printing accepted
 
 C67 is accepted on the live current-source Windows x64 print workflow. The
@@ -3006,3 +3042,43 @@ assertion; and review fresh screenshots. C75-start discovery found C54 Korean
 profile prompts and Classes/Navigation Preferences as secondary leads, while
 broad output parity should wait for a specific uncovered difference. Phase 9
 remains incomplete; Phase 10 remains In Progress.
+
+### 2026-12-03 - Candidates 12 and 16 macOS offscreen follow-up
+
+Current-source macOS arm64/offscreen work completed the C12 forced grade-tab
+overflow matrix and the C16 My Details and Signature capture matrix. Source
+HEAD is `0aa014d3ca533b704a47a06c0300682d741c6548`; the capture-only worktree
+changes are identified by SHA-256
+`fdc583cb48aebde3df9714f743457c9419fec85888ce036fb1e9bb98d9487343` for
+[`my_classes_visual_capture.cpp`](../../tests/next/my_classes_visual_capture.cpp)
+and `d30fadb39f82dfaa15aac13bdacc0e78b4d537472316049dd37d8490f80e5f7d` for
+[`my_details_signature_visual_capture.cpp`](../../tests/next/my_details_signature_visual_capture.cpp).
+No production files changed.
+
+For C12, the capture target built successfully and `--overflow` produced 16
+320x768 PNGs: Legacy and Next start/final views across English/Korean and
+light/dark. The isolated fixture contains six ordered grades, E4 through M3.
+All eight per-pair variant records mark the final grade reachable. The Legacy
+page scrollbar reveals M3 at offsets 126-132 within a maximum range of 423-425;
+Next records final-tab offsets of 123-130 and M3 as the final grade. The
+manifest includes each image hash, and independent hash/dimension sidecars
+were checked. The five scoped C12 page slots passed in the initial current-source
+run; see the [baseline report](../../artifacts/phase10/p10-macos-current-source-c12-c16-20261203T114153Z-0aa014d3/report.md).
+The fresh overflow artifacts are in the [C12 package](../../artifacts/phase10/p10-c12-overflow-verification-20261203-05/).
+
+For C16, both focused build targets succeeded, all three signature slots passed,
+and the process-isolated capture completed the 16-image 1024x768 matrix across
+both variants, signature modes, locales, and themes. The combined manifest
+records visibility and lifecycle checks; the 16 image hashes and dimensions
+were independently recorded. The capture coordinator launches one process per
+locale/theme pair, avoiding the prior stylesheet-transition crash in the
+single-process matrix run. Details and logs are in the [combined evidence
+package](../../artifacts/phase10/p10-c12-c16-harness-verification-20261203-01/).
+
+The run used Qt 6.12.0 on macOS 27.2.1 arm64 with the universal Debug build;
+runtime evidence is arm64 only. No Computer Use, native Cocoa interaction,
+x86_64 runtime, CTest capture case, or full suite was run. The fixed CTest
+capture paths remain absent. C12 and C16 remain open; this work adds no native
+Cocoa or x86_64 runtime evidence. C71 remains open for x86_64 runtime proof, while
+C74-C76 still need native Mac UI and their Windows ARM64/Linux GCC rows. Phase
+10 remains In Progress.
