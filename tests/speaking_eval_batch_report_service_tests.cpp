@@ -639,6 +639,7 @@ private slots:
     void mixedPowerPointTemplatesAreRejected();
     void generatedAssetsMatchSvgSourcesWhenEnabled();
     void powerPointOwnershipPolicyRejectsPreExistingProcessIds();
+    void windowsPowerPointScriptUsesMsoTriStateValues();
     void powerPointRendererCreatesReadablePdfWhenAvailable_data();
     void powerPointRendererCreatesReadablePdfWhenAvailable();
     void powerPointBatchCancellationLeavesNoFilesWhenAvailable();
@@ -7770,6 +7771,26 @@ void SpeakingEvalBatchReportServiceTests::
 #else
     QSKIP("PowerPoint COM ownership is verified on Windows only.");
 #endif
+}
+
+void SpeakingEvalBatchReportServiceTests::
+    windowsPowerPointScriptUsesMsoTriStateValues()
+{
+    const QString script = QtSpeakingEvalPowerPointScripts::windowsScript();
+    QVERIFY(script.contains(QStringLiteral("$msoFalse = 0")));
+    QVERIFY(script.contains(QStringLiteral("$msoTrue = -1")));
+    QVERIFY(script.contains(QStringLiteral("$ppt.Visible = $msoTrue")));
+    QVERIFY(script.contains(QStringLiteral(
+        "            $msoFalse,\n            $msoFalse,\n            $msoTrue")));
+    QVERIFY(script.contains(QStringLiteral(
+        "function Quit-OwnedPowerPoint($application)")));
+    QVERIFY(script.contains(QStringLiteral("$exception.ErrorCode -ne -2147418111")));
+    QVERIFY(script.contains(QStringLiteral("Start-Sleep -Milliseconds 100")));
+    QVERIFY(script.contains(QStringLiteral("Quit-OwnedPowerPoint $ppt")));
+    QCOMPARE(script.count(QStringLiteral("$presentation.Saved = $msoTrue")), 2);
+    QVERIFY(!script.contains(QStringLiteral("$ppt.Visible = $msoFalse")));
+    QVERIFY(!script.contains(QStringLiteral("$ppt.Visible = $false")));
+    QVERIFY(!script.contains(QStringLiteral("$presentation.Saved = $true")));
 }
 
 void SpeakingEvalBatchReportServiceTests::

@@ -165,6 +165,31 @@ function Get-PowerPointProcessId($application) {
     return [int]$processId
 }
 
+function Quit-OwnedPowerPoint($application) {
+    # A visible PowerPoint window can briefly reject COM calls while closing.
+    # Retry only RPC_E_CALL_REJECTED and preserve every other failure.
+    $maximumAttempts = 50
+    for ($attempt = 0; $attempt -lt $maximumAttempts; ++$attempt) {
+        try {
+            $application.Quit()
+            return
+        }
+        catch {
+            $exception = $_.Exception
+            while ($null -ne $exception -and `
+                    -not ($exception -is [System.Runtime.InteropServices.COMException])) {
+                $exception = $exception.InnerException
+            }
+            if ($null -eq $exception -or `
+                    $exception.ErrorCode -ne -2147418111 -or `
+                    $attempt -eq ($maximumAttempts - 1)) {
+                throw
+            }
+            Start-Sleep -Milliseconds 100
+        }
+    }
+}
+
 function Test-IsNewPowerPointProcess(
     [int]$processId,
     [int[]]$preExistingProcessIds
@@ -187,6 +212,9 @@ $pptProcessId = 0
 $pptOwned = $false
 $presentation = $null
 $canceled = $false
+# Office MsoTriState values are integer constants, not PowerShell Booleans.
+$msoFalse = 0
+$msoTrue = -1
 
 try {
     $activePowerPoint = $null
@@ -232,7 +260,9 @@ try {
     Write-Output (
         "ClassMngr PowerPoint owned process ID: $pptProcessId"
     )
-    $ppt.Visible = $false
+    # PowerPoint rejects hiding a newly COM-activated application. Keep the
+    # handoff process visible so its output can be inspected by the user.
+    $ppt.Visible = $msoTrue
 
     $firstGradeColumn = [int]$data.firstGradeColumn
     $grey = [int]$data.neutralFill
@@ -258,9 +288,9 @@ try {
         # SaveAs never changes the presentation used by the next report.
         $presentation = $ppt.Presentations.Open(
             $pptxPath,
-            $false,
-            $false,
-            $false
+            $msoFalse,
+            $msoFalse,
+            $msoTrue
         )
         $slide = $presentation.Slides.Item(1)
         $shapes = $slide.Shapes
@@ -330,7 +360,7 @@ try {
                 -f ([string]$student.displayName), $pdfPath
         )
         $presentation.SaveAs($pdfPath, [int]32)
-        $presentation.Saved = $true
+        $presentation.Saved = $msoTrue
         $presentation.Close()
         $presentation = $null
         [System.IO.File]::WriteAllText(
@@ -342,7 +372,7 @@ try {
 finally {
     try {
         if ($null -ne $presentation) {
-            $presentation.Saved = $true
+            $presentation.Saved = $msoTrue
             $presentation.Close()
         }
     }
@@ -350,7 +380,7 @@ finally {
         if ($null -ne $ppt) {
             try {
                 if ($pptOwned) {
-                    $ppt.Quit()
+                    Quit-OwnedPowerPoint $ppt
                 }
             }
             finally {
